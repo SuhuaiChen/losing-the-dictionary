@@ -558,7 +558,7 @@ def fig_why_blind():
             if j:
                 b += arrow(x - 15, y + 37, x - 1, MUTE)
     b += arrow(176, 121, 194, MUTE) + arrow(176, 199, 194, MUTE)
-    b += para(24, 254, "The better the model guesses, the less a written note seems to add, so a test that only counts wins stops seeing documentation. That is also why the effect grows with model capability (Result 1).", 120, 12.5, INK, 17)
+    b += para(24, 254, "The better the model guesses, the less a written note seems to add, so a test that only counts wins stops seeing documentation. That is also why the effect grows with model capability (Result 4).", 120, 12.5, INK, 17)
     svg("why_blind", 800, 290, b, "Honest newcomer without a note says it cannot tell, so the new note wins; guessing newcomer scores well anyway, so the test ties and nothing is handed down")
 
 

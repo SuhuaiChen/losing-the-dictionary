@@ -2,7 +2,7 @@
 // Uses your installed Google Chrome; set CHROME=/path/to/chrome to override.
 import { spawnSync } from "node:child_process";
 import { mkdirSync } from "node:fs";
-const ids = ["game", "guess", "lineage", "gatekeeper", "drift", "results"];
+const ids = ["hero", "loop", "game", "relay", "sentence", "quiz", "dropped", "outsider", "drift", "smarter", "trade", "wrong"];
 const only = process.argv.slice(2).filter((a) => !a.startsWith("--"));
 const mp4 = process.argv.includes("--mp4");
 const chrome = process.env.CHROME || "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome";

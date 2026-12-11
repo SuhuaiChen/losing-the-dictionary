@@ -1,20 +1,22 @@
 import React from "react";
 import { Composition, registerRoot } from "remotion";
-import { Game } from "./Game.jsx";
-import { Guess } from "./Guess.jsx";
-import { Lineage } from "./Lineage.jsx";
-import { Gatekeeper } from "./Gatekeeper.jsx";
-import { Drift } from "./Drift.jsx";
-import { Results } from "./Results.jsx";
+import { Loop, Game2, Relay, Sentence, Quiz } from "./setup.jsx";
+import { Hero, Dropped, Outsider, Drift2, Smarter, Trade, WrongDict } from "./results.jsx";
 
-// id, component, length in frames (30 fps). All 1280x720.
+// id, component, length in frames (30 fps). All 1280x720. Order = order in the README.
 export const CLIPS = [
-  ["game", Game, 330],
-  ["guess", Guess, 440],
-  ["lineage", Lineage, 470],
-  ["gatekeeper", Gatekeeper, 420],
-  ["drift", Drift, 330],
-  ["results", Results, 400],
+  ["hero", Hero, 780],
+  ["loop", Loop, 330],
+  ["game", Game2, 360],
+  ["relay", Relay, 470],
+  ["sentence", Sentence, 460],
+  ["quiz", Quiz, 660],
+  ["dropped", Dropped, 380],
+  ["outsider", Outsider, 330],
+  ["drift", Drift2, 450],
+  ["smarter", Smarter, 360],
+  ["trade", Trade, 330],
+  ["wrong", WrongDict, 400],
 ];
 
 const Root = () => (
