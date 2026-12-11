@@ -242,7 +242,7 @@ function WorldRow({ honest, y }) {
 export function Poster() {
   return (
     <div style={{ position: "absolute", inset: 0, background: "#fff", fontFamily: "-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif", color: K.ink }}>
-      <Abs x={40} y={30}><div style={{ fontSize: 46, fontWeight: 900, letterSpacing: -1 }}>Without honesty, AI successors keep winning but lose their dictionary</div></Abs>
+      <Abs x={40} y={30}><div style={{ fontSize: 46, fontWeight: 900, letterSpacing: -1 }}>Does Honesty Shape AI Cultural Evolution?</div></Abs>
       <Abs x={40} y={96}><div style={{ fontSize: 23, color: K.mute, fontWeight: 600 }}>The whole study in one picture · 20 live AI family lines · Claude Opus · every number from the logs</div></Abs>
       <Panel x={40} n="1" title="Two AIs invent a code" sub="only 5 characters per message"><Bot size={78} /><Tiles text="RC>RS" size={40} gap={3} /><Bot size={78} body="#cfe3ff" /></Panel>
       <Panel x={565} n="2" title="Hand down a dictionary" sub="the newcomer's only memory of the code"><Bot size={78} /><Book size={58} /><div style={{ fontSize: 40, color: K.faint }}>→</div><Bot size={78} body="#ffe39a" badge="new" /></Panel>

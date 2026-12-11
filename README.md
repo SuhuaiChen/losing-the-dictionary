@@ -1,4 +1,6 @@
-# Without honesty, AI successors keep winning but lose their dictionary
+# Does Honesty Shape AI Cultural Evolution?
+
+### An Experimental Study of Epistemic Constraints in Emergent Language Communities
 
 **AI Alignment Hackathon Brazil 2026 · theme: alignment that survives self-improvement**
 
@@ -15,7 +17,7 @@
 
 **Why care:** self-improving AI keeps whatever scores higher. This is a small, real, fully logged example of something valuable being lost **without any score noticing**, and of a simple honesty rule that prevents it.
 
-**Read more:** [2-page paper (PDF)](paper/WRITEUP.pdf) · [Interactive explorer of every message](https://suhuaichen.github.io/losing-the-dictionary/docs/explorer/) · [Glossary](#10-glossary)
+**Read more:** [2-page paper (PDF)](paper/WRITEUP.pdf) · [Interactive explorer of every message](https://suhuaichen.github.io/honesty-ai-cultural-evolution/docs/explorer/) · [Glossary](#10-glossary)
 
 ---
 
@@ -367,7 +369,7 @@ So a tester that can't guess **protects the dictionary**, but only the honesty s
 
 ## 7. Explore the data yourself
 
-The [**interactive explorer**](https://suhuaichen.github.io/losing-the-dictionary/docs/explorer/) shows every message from all 20 live lineages:
+The [**interactive explorer**](https://suhuaichen.github.io/honesty-ai-cultural-evolution/docs/explorer/) shows every message from all 20 live lineages:
 
 - **Repeated scenes over time:** the same three scenes, generation by generation, with changed letters highlighted.
 - **Every scene, side by side:** pick a start and a generation and compare all five worlds, with each receiver's result.
