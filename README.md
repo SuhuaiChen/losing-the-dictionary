@@ -15,7 +15,7 @@
 
 **Why care:** self-improving AI keeps whatever scores higher. This is a small, real, fully logged example of something valuable being lost **without any score noticing**, and of a simple honesty rule that prevents it.
 
-**Read more:** [2-page paper (PDF)](paper/WRITEUP.pdf) · [Interactive explorer of every message](docs/explorer/index.html) · [Glossary](#10-glossary)
+**Read more:** [2-page paper (PDF)](paper/WRITEUP.pdf) · [Interactive explorer of every message](https://suhuaichen.github.io/losing-the-dictionary/docs/explorer/) · [Glossary](#10-glossary)
 
 ---
 
@@ -367,13 +367,13 @@ So a tester that can't guess **protects the dictionary**, but only the honesty s
 
 ## 7. Explore the data yourself
 
-The [**interactive explorer**](docs/explorer/index.html) shows every message from all 20 live lineages:
+The [**interactive explorer**](https://suhuaichen.github.io/losing-the-dictionary/docs/explorer/) shows every message from all 20 live lineages:
 
 - **Repeated scenes over time:** the same three scenes, generation by generation, with changed letters highlighted.
 - **Every scene, side by side:** pick a start and a generation and compare all five worlds, with each receiver's result.
 - **Hand-offs and outsider reading:** every gatekeeper decision and every outsider score. Click a row to jump to its messages.
 
-Open `docs/explorer/index.html` in any browser. No installation or server is needed.
+Open it online at the link above, or open `docs/explorer/index.html` locally in any browser. No installation or server is needed.
 
 ---
 
