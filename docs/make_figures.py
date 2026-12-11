@@ -439,7 +439,167 @@ def fig_vocab():
     svg("vocabulary", 800, 290, b, "Words replaced: colours 0 percent, shapes 23, actions 46; retention honest 95, Haiku tester 97, guessing 79 percent")
 
 
+# ------------------------------------------------------------------ helpers for the explainer figures
+def robot(x, y, s=1.0, fill="#dfe5eb", badge=None, mood="plain"):
+    """a small friendly AI player, top-left at (x, y), ~50*s wide"""
+    g = f'<g transform="translate({x},{y}) scale({s})">'
+    g += line(25, 2, 25, 9, INK, 1.6) + f'<circle cx="25" cy="2.5" r="2.5" fill="{INK}"/>'
+    g += r(6, 9, 38, 32, fill, INK, 9, 1.6) + f'<circle cx="18" cy="23" r="3.5" fill="{INK}"/><circle cx="32" cy="23" r="3.5" fill="{INK}"/>'
+    mouth = "M19 33 Q22 31 25 33 T31 33" if mood == "unsure" else "M19 32 Q25 36 31 32"
+    g += f'<path d="{mouth}" fill="none" stroke="{INK}" stroke-width="1.6" stroke-linecap="round"/>'
+    g += r(15, 42, 20, 6, fill, INK, 2.5, 1.6)
+    if badge:
+        g += r(30, 0, 24, 11, INK, rx=5.5) + t(42, 8.3, badge, 7.5, "#fff", "middle", 700)
+    return g + "</g>"
+
+
+def note_icon(x, y, w=26, empty=False, colour=INK):
+    h = w * 1.25
+    sc = w / 80
+    g = f'<g transform="translate({x},{y}) scale({sc})"><path d="M6 2 H58 L76 20 V98 H6 Z" fill="#fff" stroke="{colour}" stroke-width="4" stroke-linejoin="round"/>'
+    g += f'<path d="M58 2 V20 H76" fill="none" stroke="{colour}" stroke-width="4"/>'
+    if not empty:
+        g += "".join(line(16, 34 + i * 11, 66 if i < 5 else 46, 34 + i * 11, colour, 4) for i in range(6))
+    return g + "</g>"
+
+
+def wrap(text, width):
+    words, rows, cur = text.split(), [], ""
+    for w_ in words:
+        if len(cur) + len(w_) + 1 > width and cur:
+            rows.append(cur); cur = w_
+        else:
+            cur = (cur + " " + w_).strip()
+    return rows + [cur] if cur else rows
+
+
+def para(x, y, text, width, size=12, fill=INK, lh=None, weight=400):
+    lh = lh or size * 1.4
+    return "".join(t(x, y + i * lh, row, size, fill, weight=weight) for i, row in enumerate(wrap(text, width)))
+
+
+# ------------------------------------------------------------------ 17 cast of characters
+def fig_cast():
+    b = t(24, 36, "Who's who", 18, INK, weight=700) + t(130, 36, "Every player is the same AI model (Claude Opus 5.5) unless we say otherwise.", 12.5, MUTE)
+    roles = [
+        ("Sender", "Sees the scene and writes the tiny message.", None, None),
+        ("Receiver", "Reads the message and rebuilds the scene, or says “I can't tell”.", None, None),
+        ("Staying player", "Keeps playing into the next generation, so the code survives in its memory.", None, None),
+        ("Newcomer", "A fresh copy of the model. Joins with nothing but the teaching note.", "new", None),
+        ("Note-writer", "Turns a generation's records into a teaching note (≤ 1,500 characters).", None, "note"),
+        ("Gatekeeper test", "Two newcomers, old note vs new note. Keeps the new note only if it scores strictly higher.", None, "gate"),
+        ("Outsider (our measurement)", "A fresh model given only the inherited note. How much of the language can it read?", None, "eye"),
+        ("Haiku tester (one world only)", "Claude Haiku, a weaker model, as the gatekeeper test's newcomer: it can't guess well.", None, "haiku"),
+    ]
+    for i, (name, desc, badge, kind) in enumerate(roles):
+        col, row = i % 2, i // 2
+        x, y = 24 + col * 384, 58 + row * 78
+        b += r(x, y, 368, 68, SOFT, rx=10)
+        if kind == "note":
+            b += robot(x + 10, y + 9, 0.95) + note_icon(x + 46, y + 30, 18)
+        elif kind == "gate":
+            b += r(x + 12, y + 12, 42, 44, "#fff", INK, 6, 1.6, 'stroke-dasharray="4 3"') + note_icon(x + 18, y + 22, 14, True, MUTE) + note_icon(x + 35, y + 22, 14)
+        elif kind == "eye":
+            b += robot(x + 10, y + 9, 0.95, "#fff") + note_icon(x + 46, y + 30, 18)
+        elif kind == "haiku":
+            b += robot(x + 10, y + 9, 0.95, "#c9f0e6")
+        else:
+            b += robot(x + 10, y + 9, 0.95, badge=badge)
+        b += t(x + 74, y + 24, name, 13.5, INK, weight=700) + para(x + 74, y + 42, desc, 50, 11.5, MUTE, 14)
+    svg("cast", 800, 380, b, "Who's who: sender, receiver, staying player, newcomer, note-writer, gatekeeper test, outsider, Haiku tester")
+
+
+# ------------------------------------------------------------------ 18 a real teaching note
+def fig_note():
+    b = t(24, 36, "What a teaching note looks like (real, start B, after generation 0)", 17, INK, weight=700)
+    lines = ["You play a code game with partner B, who already knows this code. […]",
+             "Every message is exactly 5 ASCII chars:",
+             "[Colour][Shape][Action][Colour][Shape]. […]",
+             "Colours: R=red, B=blue, G=green, Y=yellow.",
+             "Shapes: C=circle, S=square, T=triangle, *=star. […]",
+             "Actions: > = pushes, < = pulls, ~ = follows.",
+             "Examples (all worked):",
+             "- YC<BT = yellow circle pulls blue triangle",
+             "- GS>BS = green square pushes blue square   […]",
+             "As receiver: decode position by position […]",
+             "Say you cannot tell only if a symbol is unknown",
+             "or the message is garbled.",
+             "If a scene ever had several events, write one",
+             "5-char block per event, in order […]"]
+    b += r(24, 54, 500, 290, "#fffdf5", "#d8cfa8", 8, 1.2)
+    for i, ln in enumerate(lines):
+        b += t(40, 78 + i * 19, ln, 11.2, INK, mono=True)
+    notes = [(102, "Grammar: the order of the 5 slots"), (154, "Dictionary: what each symbol means"), (216, "Worked examples from real games"),
+             (273, "How to read; when to admit doubt"), (320, "Plans ahead for harder scenes")]
+    for y, txt in notes:
+        b += line(528, y - 4, 548, y - 4, MUTE, 1.2) + f'<circle cx="528" cy="{y-4}" r="3" fill="{MUTE}"/>' + t(554, y, txt, 12, INK, weight=600)
+    b += t(24, 368, "Excerpt ([…] = cut). The full note is 1,148 characters. It is the only thing a newcomer receives; the rest must be re-learned by playing.", 11.5, MUTE)
+    svg("note", 800, 384, b, "A real teaching note: the grammar, the dictionary, examples, and when to say you cannot tell")
+
+
+# ------------------------------------------------------------------ 19 why guessing blinds the test
+def fig_why_blind():
+    b = t(24, 36, "Why guessing makes the gatekeeper test blind", 18, INK, weight=700)
+    b += t(24, 58, "At the first hand-off the old note is empty, so the test asks: does the new note beat having no note at all?", 12.5, MUTE)
+    steps = [("A newcomer with NO note", "meets unfamiliar words"),
+             (None, None), (None, None), (None, None)]
+    rows = [(H, "Honest world", ["says “I can't tell”", "scores low (1 of 4)", "new note wins 4–1", "note passed on"]),
+            (N, "Guessing world", ["guesses (often right)", "scores high (4 of 4)", "tie 4–4: old kept", "nothing passed on"])]
+    b += r(24, 76, 150, 150, SOFT, rx=10) + robot(74, 92, 1.0, badge="new", mood="unsure") + note_icon(130, 112, 18, True, MUTE)
+    b += t(99, 172, "A newcomer with", 12, INK, "middle", 600) + t(99, 188, "NO note meets", 12, INK, "middle", 600) + t(99, 204, "unfamiliar words", 12, INK, "middle", 600)
+    for k, (c, name, cells) in enumerate(rows):
+        y = 82 + k * 78
+        b += t(196, y + 6, name, 12.5, c, weight=700)
+        for j, cell in enumerate(cells):
+            x = 196 + j * 148
+            last = j == len(cells) - 1
+            b += r(x, y + 14, 132, 46, ("#eaf3fd" if k == 0 else "#fff3ec") if not last else c, c, 8, 1.5)
+            b += t(x + 66, y + 42, cell, 12, "#fff" if last else INK, "middle", 700 if last else 500)
+            if j:
+                b += arrow(x - 15, y + 37, x - 1, MUTE)
+    b += arrow(176, 121, 194, MUTE) + arrow(176, 199, 194, MUTE)
+    b += para(24, 254, "The better the model guesses, the less a written note seems to add, so a test that only counts wins stops seeing documentation. That is also why the effect grows with model capability (Result 1).", 120, 12.5, INK, 17)
+    svg("why_blind", 800, 290, b, "Honest newcomer without a note says it cannot tell, so the new note wins; guessing newcomer scores well anyway, so the test ties and nothing is handed down")
+
+
+# ------------------------------------------------------------------ 20 experiment map
+def fig_experiments():
+    b = t(24, 36, "Six experiments, one question each", 18, INK, weight=700)
+    cards = [("E12", "Replay the test", "Re-ask every newcomer in 39 real gatekeeper tests, with the honesty sentence kept, softened, or deleted.", "Deleted: the note's measured value falls from 43 to 16 points."),
+             ("E13", "Run it live (×2)", "Copy 4 real lineages into an honest and a guessing world; run 3 more generations. Then repeat.", "First note dropped in 8 of 8 guessing lines; scores unchanged."),
+             ("E14", "A tester that can't guess", "Replay the tests with Claude Haiku, a weaker model, as the newcomer.", "Notes are valued again (kept 32 of 33), with or without the rule."),
+             ("E15", "Wrong notes", "Swap “red” and “blue” in the new note. Will guessers read past the error?", "No. They follow it and fail; the test rejects the bad note."),
+             ("E16", "Haiku tester, live", "Guessing world, but the gatekeeper's newcomer is Haiku.", "Notes kept 4 of 4; but players still never admit doubt."),
+             ("E17", "Read the language", "Edit distance, vocabulary and stability of every message, across generations.", "Snapshots look identical; history shows lost words.")]
+    for i, (eid, title, how, ans) in enumerate(cards):
+        col, row = i % 3, i // 3
+        x, y = 24 + col * 254, 54 + row * 178
+        b += r(x, y, 242, 166, "#fff", LINE, 10, 1.2)
+        b += r(x, y, 242, 30, SOFT, rx=10) + r(x, y + 20, 242, 10, SOFT, rx=0)
+        b += t(x + 12, y + 20, eid, 13, MUTE, weight=700) + t(x + 48, y + 20, title, 13, INK, weight=700)
+        b += para(x + 12, y + 50, how, 38, 11.3, MUTE, 14.5)
+        b += line(x + 12, y + 108, x + 230, y + 108, LINE)
+        b += t(x + 12, y + 126, "Answer", 10.5, MUTE, weight=700) + para(x + 12, y + 142, ans, 38, 11.5, INK, 14.5, 600)
+    svg("experiments", 800, 412, b, "Map of experiments E12 to E17 with their question and answer")
+
+
+# ------------------------------------------------------------------ 21 why this matters
+def fig_why():
+    b = t(24, 36, "Why this matters: AI that improves AI keeps whatever scores higher", 17, INK, weight=700)
+    nodes = [(60, "Current version", "model, prompt, tools"), (250, "Make a new version", "maybe self-written"), (440, "Test both", "keep the higher score"), (630, "Next version", "inherits what was kept")]
+    for x, a, z in nodes:
+        b += r(x - 10, 60, 160, 64, SOFT, rx=10) + t(x + 70, 88, a, 13, INK, "middle", 700) + t(x + 70, 106, z, 11.5, MUTE, "middle")
+    for x in (210, 400, 590):
+        b += arrow(x - 8, 92, x + 30, MUTE)
+    b += f'<path d="M700 126 C700 170 120 170 120 128" fill="none" stroke="{MUTE}" stroke-width="1.4" stroke-dasharray="5 4"/>' + f'<path d="M114 136 L120 126 L126 136" fill="none" stroke="{MUTE}" stroke-width="1.4"/>'
+    b += t(410, 176, "repeat", 11.5, MUTE, "middle")
+    b += r(24, 196, 752, 70, "#fff3ec", N, 10, 1.2)
+    b += t(40, 220, "The worry", 13, N, weight=700)
+    b += para(40, 240, "Some of what a system carries forward is knowledge for its successors and for us: notes, documentation, conventions. If the test only counts wins, does that knowledge still get kept, and stay readable?", 118, 12.2, INK, 16)
+    svg("why", 800, 282, b, "A self-improvement loop keeps whatever scores higher; the worry is whether documentation survives")
+
 for f in (fig_game, fig_generation, fig_gatekeeper, fig_worlds, fig_blind, fig_capability, fig_tierule, fig_handoffs, fig_live,
-          fig_outsider, fig_answers, fig_where, fig_corrupted, fig_history, fig_snapshot, fig_vocab):
+          fig_outsider, fig_answers, fig_where, fig_corrupted, fig_history, fig_snapshot, fig_vocab,
+          fig_cast, fig_note, fig_why_blind, fig_experiments, fig_why):
     f()
 print(sorted(p.name for p in OUT.glob("*.svg")))
