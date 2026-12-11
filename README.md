@@ -11,6 +11,8 @@
 - Players are told: **"if you can't tell, say so instead of guessing."** With that one sentence, the test works.
 - **Delete the sentence** and today's strong AI guesses so well that the dictionary looks useless. It is thrown away, and **the scores don't change**. Underneath, the code drifts, outsiders can read much less of it, and about a fifth of its words are replaced for good.
 
+<p align="center"><img src="docs/media/poster.png" width="880" alt="The whole study in one picture. Setup: two AIs invent a code in 5 characters; a dictionary is handed to a newcomer as its only memory; a test keeps the new dictionary only if its player wins more. One sentence differs. Honest world: the newcomer without a dictionary says I can't tell, the test is 4 beats 1, the dictionary is handed down in 8 of 8; games won 82%, outsider can read 68%, original words kept 95%. Guessing world: the newcomer guesses 4 of 4, the test ties 4-4, handed down 0 of 8; games won 85%, outsider can read 29%, original words kept 79%."></p>
+
 **Why care:** self-improving AI keeps whatever scores higher. This is a small, real, fully logged example of something valuable being lost **without any score noticing**, and of a simple honesty rule that prevents it.
 
 **Read more:** [2-page paper (PDF)](paper/WRITEUP.pdf) · [Interactive explorer of every message](docs/explorer/index.html) · [Glossary](#14-glossary)
@@ -79,6 +81,12 @@ But some of what a system carries forward isn't measured by the score: **notes, 
 - The other AI **rebuilds the picture**, or answers **"I can't tell"**.
 - A plain program checks the answer. **No AI judges anything.**
 - "Red circle pushes red square" doesn't fit in 5 characters, so the pair **invents a code**, like `RC>RS`. They write it down in a **dictionary** for whoever comes next.
+
+**The code grows with the game.** Each generation the pictures get harder and the messages a little longer. The AIs invent new grammar to keep up. Every message below is real, from one family line (start B):
+
+<p align="center"><img src="docs/media/grow.gif" width="800" alt="Animation of real messages: YC<BT (yellow circle pulls blue triangle); RS~YC2>B* where 2 means the yellow circle again; RC<Y*bt~rs3~YC where lowercase means for a long time and 3 refers back to the blue triangle; then the grammar the AIs invented: lowercase block = for a long time, last letter lowercase = twice, plus = at the same time, a digit = an earlier thing, no action letter = same action as before"></p>
+
+Early on, the code is mostly English initials, so a clever newcomer can **guess** it. Later it is not. Keep this in mind: it is why the problem appears at the first hand-off (§5).
 
 <details>
 <summary><b>More detail: colours, shapes, levels</b></summary>
@@ -195,6 +203,8 @@ In the code this is the *gatekeeper test*. The new dictionary must win on the fi
 # Part 2 · What we found
 
 ## 6. Seven results
+
+<p align="center"><img src="docs/media/scoreboard.png" width="880" alt="Seven results at a glance. 1: dictionary handed down 0 of 8 guessing vs 8 of 8 honest; games won 85% vs 82%. 2: an outsider decodes 29% vs 68%. 3: original words still in use 79% vs 95%. 4: with Opus, the test sees only about a third of the dictionary's value without honesty. 5: 13 right answers given up for 63 mistakes avoided. 6: wrong dictionaries rejected in 30 to 32 of 33 tests. 7: with only a weak tester, players said I can't tell 0 of 288 times."></p>
 
 | # | In one sentence |
 |---|---|
@@ -366,6 +376,16 @@ So a tester that can't guess **protects the dictionary**, but only the honesty s
 
 ## 7. How we tested it
 
+<p align="center"><img src="docs/media/design.gif" width="800" alt="Animation: type 1, rewind a recorded test and replay it with the same pictures, messages and dictionary, changing only one thing: delete the honesty sentence (E12), swap in a weaker AI as the newcomer (E14), or swap red and blue in the dictionary (E15). Type 2: copy a real family line into twin worlds (honest, guessing, guessing with a Haiku tester) and run 3 generations live. Then measure with an outsider AI, language comparisons, and a program that scores every answer"></p>
+
+We used two kinds of experiment:
+
+- **Rewind and replay.** Take a real recorded test, replay it with everything identical, and change exactly **one** thing. Any difference must come from that change. This gives clean cause and effect.
+- **Twin worlds, run live.** Copy a real family line into identical worlds that differ only in the sentence (or the tester), and let them run for 3 more generations. This shows what actually happens over time.
+
+<details>
+<summary><b>The full list of experiments</b></summary>
+
 ![Six experiments](docs/figures/experiments.svg)
 
 | | What we did | Size | Cost |
@@ -380,6 +400,7 @@ So a tester that can't guess **protects the dictionary**, but only the honesty s
 | **E17** | Measured the language itself: edit distance, vocabulary, stability | all logs | $0 |
 
 Total spend for this week's experiments: **about $144**. Every paid call is recorded in a ledger file.
+</details>
 
 <details>
 <summary><b>How we checked each replay before spending money</b></summary>
@@ -466,7 +487,7 @@ python3 docs/explorer/build_data.py
 
 ```bash
 cd docs/animations && npm install
-npm run render            # writes docs/media/*.gif using your installed Chrome
+npm run render            # writes docs/media/*.gif and *.png using your installed Chrome
 node render.mjs --mp4     # also writes full-size MP4s to docs/media/mp4/
 npx remotion studio src/index.jsx   # live preview and editing
 ```
@@ -492,7 +513,7 @@ Each experiment folder has a `REPORT.md` with its exact commands, checks and res
 | Path | What it is |
 |---|---|
 | `paper/WRITEUP.pdf` | The 2-page hackathon write-up |
-| `docs/media/` | The 12 animations (GIF) |
+| `docs/media/` | The 14 animations (GIF) and 2 summary images (PNG) |
 | `docs/animations/` | Remotion source for the animations |
 | `docs/figures/` | Every static figure (SVG), drawn by `docs/make_figures.py` from the reported numbers |
 | `docs/explorer/` | The interactive explorer (`index.html`) and its data |

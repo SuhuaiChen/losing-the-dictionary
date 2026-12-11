@@ -2,12 +2,18 @@
 // Uses your installed Google Chrome; set CHROME=/path/to/chrome to override.
 import { spawnSync } from "node:child_process";
 import { mkdirSync } from "node:fs";
-const ids = ["hero", "loop", "game", "relay", "sentence", "quiz", "dropped", "outsider", "drift", "smarter", "trade", "wrong"];
+const ids = ["hero", "loop", "game", "relay", "sentence", "quiz", "dropped", "outsider", "drift", "smarter", "trade", "wrong", "grow", "design"];
+const stills = ["poster", "scoreboard"];
 const only = process.argv.slice(2).filter((a) => !a.startsWith("--"));
 const mp4 = process.argv.includes("--mp4");
 const chrome = process.env.CHROME || "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome";
 mkdirSync("../media/mp4", { recursive: true });
-for (const id of only.length ? only : ids) {
+for (const id of stills.filter((x) => !only.length || only.includes(x))) {
+  console.log("rendering still", id);
+  const r = spawnSync("npx", ["remotion", "still", "src/index.jsx", id, `../media/${id}.png`, "--browser-executable", chrome, "--log", "error"], { stdio: "inherit" });
+  if (r.status) process.exit(r.status);
+}
+for (const id of only.length ? only.filter((x) => !stills.includes(x)) : ids) {
   const common = ["remotion", "render", "src/index.jsx", id, "--browser-executable", chrome, "--log", "error"];
   const gif = [...common, `../media/${id}.gif`, "--codec", "gif", "--scale", "0.625", "--every-nth-frame", "2"];
   console.log("rendering", id);

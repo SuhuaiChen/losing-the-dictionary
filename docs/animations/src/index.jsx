@@ -1,6 +1,7 @@
 import React from "react";
-import { Composition, registerRoot } from "remotion";
+import { Composition, Still, registerRoot } from "remotion";
 import { Loop, Game2, Relay, Sentence, Quiz } from "./setup.jsx";
+import { Grow, Design, Poster, Scoreboard } from "./extra.jsx";
 import { Hero, Dropped, Outsider, Drift2, Smarter, Trade, WrongDict } from "./results.jsx";
 
 // id, component, length in frames (30 fps). All 1280x720. Order = order in the README.
@@ -8,6 +9,7 @@ export const CLIPS = [
   ["hero", Hero, 780],
   ["loop", Loop, 330],
   ["game", Game2, 360],
+  ["grow", Grow, 700],
   ["relay", Relay, 470],
   ["sentence", Sentence, 460],
   ["quiz", Quiz, 660],
@@ -17,6 +19,13 @@ export const CLIPS = [
   ["smarter", Smarter, 360],
   ["trade", Trade, 330],
   ["wrong", WrongDict, 400],
+  ["design", Design, 720],
+];
+
+// still images: id, component, width, height
+export const STILLS = [
+  ["poster", Poster, 1600, 940],
+  ["scoreboard", Scoreboard, 1600, 820],
 ];
 
 const Root = () => (
@@ -24,6 +33,7 @@ const Root = () => (
     {CLIPS.map(([id, Comp, n]) => (
       <Composition key={id} id={id} component={Comp} durationInFrames={n} fps={30} width={1280} height={720} />
     ))}
+    {STILLS.map(([id, Comp, w, h]) => <Still key={id} id={id} component={Comp} width={w} height={h} />)}
   </>
 );
 registerRoot(Root);
