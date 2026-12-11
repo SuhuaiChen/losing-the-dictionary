@@ -3,7 +3,7 @@
 import { spawnSync } from "node:child_process";
 import { mkdirSync } from "node:fs";
 const ids = ["hero", "loop", "game", "relay", "sentence", "quiz", "dropped", "outsider", "drift", "smarter", "trade", "wrong", "grow", "design"];
-const stills = ["poster", "scoreboard"];
+const stills = ["poster", "scoreboard", "banner"];
 const only = process.argv.slice(2).filter((a) => !a.startsWith("--"));
 const mp4 = process.argv.includes("--mp4");
 const chrome = process.env.CHROME || "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome";

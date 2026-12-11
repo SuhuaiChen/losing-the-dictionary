@@ -291,3 +291,37 @@ export function Scoreboard() {
     </div>
   );
 }
+
+/* Wide cover banner for the hackathon project card (3:1). */
+export function Banner() {
+  const Arrow = () => <div style={{ fontSize: 34, color: K.faint, margin: "0 10px" }}>→</div>;
+  const Row = ({ honest }) => (
+    <div style={{ display: "flex", alignItems: "center" }}>
+      <div style={{ width: 178, fontSize: 30, fontWeight: 900, color: honest ? K.honest : K.guess }}>{honest ? "Honest" : "Guessing"}</div>
+      <Bot size={72} />
+      <Arrow />
+      {honest ? <Book size={50} /> : <Bin size={56} />}
+      <Arrow />
+      <Bot size={72} body={honest ? "#cfe3ff" : "#ffe0cc"} badge="new" />
+      <div style={{ width: 34 }} />
+      <Tiles text={honest ? "RC>RS" : "Ro>R#"} size={48} gap={4} hot={honest ? [] : [1, 4]} />
+    </div>
+  );
+  return (
+    <div style={{ position: "absolute", inset: 0, background: "linear-gradient(90deg,#ffffff 0%,#f4f7fa 100%)", fontFamily: "-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif", color: K.ink }}>
+      <div style={{ position: "absolute", left: 0, top: 0, bottom: 0, width: 14, background: `linear-gradient(180deg, ${K.honest} 50%, ${K.guess} 50%)` }} />
+      <Abs x={90} y={150} w={930}>
+        <div style={{ fontSize: 22, fontWeight: 700, color: K.mute, letterSpacing: 1, textTransform: "uppercase" }}>AI Alignment Hackathon Brazil 2026</div>
+        <div style={{ fontSize: 70, fontWeight: 900, lineHeight: 1.05, letterSpacing: -1.5, marginTop: 18 }}>Does Honesty Shape AI Cultural Evolution?</div>
+        <div style={{ fontSize: 26, fontWeight: 600, lineHeight: 1.3, color: K.mute, marginTop: 22 }}>An Experimental Study of Epistemic Constraints<br />in Emergent Language Communities</div>
+      </Abs>
+      <Abs x={1040} y={168} w={710}>
+        <div style={{ display: "flex", flexDirection: "column", gap: 44 }}>
+          <Row honest />
+          <Row honest={false} />
+        </div>
+        <div style={{ marginTop: 40, fontSize: 28, fontWeight: 800, textAlign: "center" }}>Same score. Different inheritance.</div>
+      </Abs>
+    </div>
+  );
+}

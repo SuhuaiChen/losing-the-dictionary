@@ -1,7 +1,7 @@
 import React from "react";
 import { Composition, Still, registerRoot } from "remotion";
 import { Loop, Game2, Relay, Sentence, Quiz } from "./setup.jsx";
-import { Grow, Design, Poster, Scoreboard } from "./extra.jsx";
+import { Grow, Design, Poster, Scoreboard, Banner } from "./extra.jsx";
 import { Hero, Dropped, Outsider, Drift2, Smarter, Trade, WrongDict } from "./results.jsx";
 
 // id, component, length in frames (30 fps). All 1280x720. Order = order in the README.
@@ -26,6 +26,7 @@ export const CLIPS = [
 export const STILLS = [
   ["poster", Poster, 1600, 940],
   ["scoreboard", Scoreboard, 1600, 820],
+  ["banner", Banner, 1800, 600],
 ];
 
 const Root = () => (
