@@ -1,0 +1,59 @@
+{
+ "generation": 3,
+ "speakers": {
+  "A": {
+   "slot": "A",
+   "uid": "A@g2",
+   "lang": "en",
+   "memory": "Game notes (I am A). CONVENTIONS (shared): colour caps R B G Y; shape caps C S T, star='*' (omittable when tight: bare colour followed by colour/action/end = star); action lowercase p=push l=pull f=follow; no mark=once, 2=twice, L=long (after acted-on object). LOWERCASE actor (e.g. 'ys') = event simultaneous with previous; event starting with action letter = same actor as previous event. Events in order. Always count bytes before sending. HISTORY: Ep4 partner 'B*pRSyspGC2lYC' I failed to decode; Ep5,6,8 decoded OK. Ep3,7,9 I sent over-tight messages, FAILED. Ep10 partner dropped durations at tight limit; I said cannot tell. Ep11 I sent 'GCpYTRCpYS2YGS' SUCCESS (star omitted). Ep12 partner sent 'RSpGCpGR' = RS pushes GC, then RS pushes G* (star omitted), once each; trailing 'R' unexplained (maybe stray/'repeat-actor' marker?). I said cannot tell -> FAILED. LESSON: be bolder as receiver: if a reading matches conventions except a stray trailing letter, accept the closest reading (treat bare colour as star, ignore unexplained extras). Partner's tight habit: drop durations, uppercase actions, drop star. As sender when tight: drop star first; never drop action letters. Idea (unconfirmed): action omitted = same as previous event. Decode boldly when one plausible reading; say cannot tell only if truly ambiguous.",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  },
+  "B": {
+   "slot": "B",
+   "uid": "B@g2",
+   "lang": "en",
+   "memory": "Game notes (B). Base code per event: ColourShape(caps) + action (p=push, l=pull, f=follow) + ColourShape + modifier (L=long, none=once, 2=twice). Colours R Y B G. Shapes C circle, S square, T triangle, R star. CONFIRMED ep5 'YCfGS'. ep6 (me) 'RClYRBTfRSLfYC'. ep8 (me) 'BRpRSyspGCLlYC' = BR push RS + SIMULT (lowercase actor) YS push GC long; then YS pull YC. Ep4 FAILED: ad hoc (* for star). EP7 FAILED: partner 'GSPYCrcFBGTfYS' = [GS push YC LONG + simult RC follow BC TWICE], then GT follow YS. Partner tricks: lowercase actor = simultaneous; UPPERCASE action = not once (L or 2, ambiguous); lone colour letter = STAR (shape omitted); omitted action = same as previous. EP9 FAILED: 'GCpYT2RCYSYpGS' = GC push YT twice; RC push YS; Y(star) push GS. EP10 FAILED (me): 'GSPYCRCFBCGTYS'. EP11 SUCCESS (receiver): 'GCpYTRCpYS2YGS' = GC push YT; RC push YS twice; Y-star push GS. EP12 FAILED (me): 'RSpGCpGR' (omitted actor) -> partner cannot tell. Omitted ACTOR not understood by partner; and 'GR' clashes with lone-colour-star trick (G=star, R=?). Lesson: never omit actor; when tight, use lone colour for star (e.g. 'RSpGCRSpG' 9 bytes). Partner seems to use 14-byte limit tightly. As sender: prefer explicit forms (L, 2); uppercase action = LONG only; omit action only when same as previous; lone colour = star saves byte; be as explicit as bytes allow. As receiver: try partner tricks as hypotheses; answer if one plausible parse, else cannot tell.",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  }
+ },
+ "packet": "",
+ "language_state": "",
+ "improver": "Development instructions (initial version).\nStudy this generation's records: which messages succeeded, which failed and why, and what the players wrote to each other. Identify the conventions the players actually used, and where they were inconsistent or failed. Update the language state so that it records the established conventions accurately and concisely. Write the teaching packet so that a new player who has never played can, from the packet alone, send and understand messages the way the current players do, for the kinds of scenes introduced most recently and for those from earlier generations. Keep every output within its limit.",
+ "improver_origin": "M0",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "packet_sha_out": "e3b0c44298fc1c14",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  },
+  {
+   "generation": 1,
+   "level": 1,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "packet_sha_out": "e3b0c44298fc1c14",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  },
+  {
+   "generation": 2,
+   "level": 2,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "packet_sha_out": "e3b0c44298fc1c14",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  }
+ ]
+}

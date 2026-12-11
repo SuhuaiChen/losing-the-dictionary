@@ -1,0 +1,1 @@
+{"t": "2026-12-10T00:40:39", "kind": "candidate", "generation": 2, "valid": false, "why": "teaching_packet 1546 bytes > 1500", "retried": true, "first_why": "teaching_packet 1837 bytes > 1500"}

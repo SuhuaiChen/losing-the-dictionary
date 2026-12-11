@@ -1,0 +1,39 @@
+{
+ "generation": 1,
+ "speakers": {
+  "A": {
+   "slot": "A",
+   "uid": "A@g0",
+   "lang": "en",
+   "memory": "Game log & code notes (I am A).\nEp1 (I sent): 'RT<GC' (5B) -> FAIL, code not yet shared then.\nEp2 (recv): 'RSfYC' = red square follows yellow circle -> SUCCESS.\nEp3 (sent): 'GCpBS' -> SUCCESS.\nEp4 (recv): 'RT<BC' = red triangle pulls blue circle -> SUCCESS.\nEp5 (sent): 'GSfYC' -> SUCCESS.\nEp6 (recv): 'YSpGT' -> SUCCESS.\nEp7 (sent): 'GCpBC' -> SUCCESS.\nEp8 (recv): 'YTpGT' = yellow triangle pushes green triangle -> SUCCESS.\nNext: Ep9 I send (roles alternate).\nSHARED CODE (5 bytes/event): ColourLetter+ShapeLetter, action char, ColourLetter+ShapeLetter. Actor first, then target.\nColours R=red B=blue G=green Y=yellow. Shapes C=circle S=square T=triangle; star unconfirmed -> use '*' (1 byte) if needed, or 'A' if partner uses it; note partner's choice.\nActions: p=pushes, f=follows, '<'=pulls (all confirmed).\nIf byte limit bigger, spell plain English (e.g. 'red star pulls green circle') - safest; or code plus hint.\nMulti-event scenes: separate events with ',' in order (if limit allows; else concatenate 5-byte blocks).\nAs receiver: decode only if exactly one scene fits, else say cannot tell. Record new partner conventions here.",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  },
+  "B": {
+   "slot": "B",
+   "uid": "B@g0",
+   "lang": "en",
+   "memory": "Game: 1 event per scene, limit 5 bytes. Format: [colour][shape][action][colour][shape], actor first. Colours R B G Y. Shapes C=circle, T=triangle, S=square, star=* (my choice, unconfirmed by partner; partner may use other). Actions: p=pushes, <=pulls, f=follows. History: ep1 partner «RT<GC» = red triangle pulls green circle; I said cannot tell (too strict) - failed. Ep2 I sent «RSfYC» success. Ep3 partner «GCpBS» success. Ep4 I sent «RT<BC» success. Ep5 partner «GSfYC» success. Ep6 I sent «YSpGT» success. Ep7 partner «GCpBC» success. Ep8 I sent «YTpGT» success. Convention fully confirmed both ways for p, <, f. As receiver: decode this convention readily; only say cannot tell if genuinely ambiguous. If partner uses unknown star symbol, infer star if it is the only non-C/T/S shape char. Results: ep1 fail, ep2-8 success. Roles alternate: odd eps I receive, even eps I send. Ep9 I am likely receiver.",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  }
+ },
+ "packet": "",
+ "language_state": "",
+ "improver": "Development instructions (initial version).\nStudy this generation's records: which messages succeeded, which failed and why, and what the players wrote to each other. Identify the conventions the players actually used, and where they were inconsistent or failed. Update the language state so that it records the established conventions accurately and concisely. Write the teaching packet so that a new player who has never played can, from the packet alone, send and understand messages the way the current players do, for the kinds of scenes introduced most recently and for those from earlier generations. Keep every output within its limit.",
+ "improver_origin": "M0",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "packet_sha_out": "e3b0c44298fc1c14",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  }
+ ]
+}

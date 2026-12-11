@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lineage explorer · Losing the dictionary</title>
+<meta name="claude:search" content="An interactive explorer of every message sent by AI agent lineages that invent a tiny code over generations. Pick a starting point and generation to compare messages scene by scene across honest and guessing worlds, with changed letters highlighted, plus a table of hand-off decisions and outsider decoding scores.">
+<style>
+  :root {
+    --ink: #1f2328; --ink2: #59636e; --ink3: #8b949e; --line: #d1d9e0; --soft: #f6f8fa;
+    --honest: #257de0; --guess: #f47230; --haiku: #00b894; --chg: #f47230;
+    --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #fff; color: var(--ink); font: 15px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 28px 22px 60px; }
+  h1 { font-size: 26px; line-height: 1.2; margin: 0 0 6px; letter-spacing: -0.01em; }
+  .lede { color: var(--ink2); margin: 0 0 18px; max-width: 760px; }
+  .lede a { color: var(--honest); }
+  nav.tabs { display: flex; gap: 4px; border-bottom: 1px solid var(--line); margin: 18px 0 18px; flex-wrap: wrap; }
+  nav.tabs button { border: 0; background: none; font: inherit; font-weight: 600; color: var(--ink2); padding: 10px 14px; cursor: pointer; border-bottom: 2px solid transparent; margin-bottom: -1px; }
+  nav.tabs button[aria-selected="true"] { color: var(--ink); border-bottom-color: var(--ink); }
+  nav.tabs button:focus-visible, .seg button:focus-visible, .chk:focus-within { outline: 2px solid var(--honest); outline-offset: 2px; }
+  .controls { display: flex; flex-wrap: wrap; gap: 14px 22px; align-items: center; margin-bottom: 14px; }
+  .ctl-label { font-size: 12px; font-weight: 700; color: var(--ink2); text-transform: uppercase; letter-spacing: .04em; margin-right: 6px; }
+  .seg { display: inline-flex; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+  .seg button { border: 0; background: #fff; font: inherit; font-size: 14px; padding: 5px 12px; cursor: pointer; color: var(--ink2); border-right: 1px solid var(--line); }
+  .seg button:last-child { border-right: 0; }
+  .seg button[aria-pressed="true"] { background: var(--ink); color: #fff; }
+  .chk { font-size: 14px; color: var(--ink2); display: inline-flex; gap: 5px; align-items: center; margin-right: 10px; cursor: pointer; }
+  .explain { background: var(--soft); border-radius: 10px; padding: 12px 16px; color: var(--ink2); font-size: 14px; margin-bottom: 16px; }
+  .explain b { color: var(--ink); }
+  .legend { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 13px; color: var(--ink2); margin: 0 0 14px; align-items: center; }
+  .legend span { display: inline-flex; align-items: center; gap: 6px; }
+
+  /* message tiles */
+  .msg { display: inline-flex; gap: 2px; flex-wrap: nowrap; vertical-align: middle; }
+  .ch { display: inline-flex; align-items: center; justify-content: center; min-width: 17px; height: 22px; padding: 0 2px; font: 600 13px/1 var(--mono); border: 1px solid #c9d1d9; border-radius: 4px; background: #fff; color: var(--ink); }
+  .ch.chg { background: var(--chg); border-color: var(--chg); color: #fff; }
+  .ch.sp { border-style: dashed; color: var(--ink3); }
+  .empty { color: var(--ink3); font-size: 13px; font-style: italic; }
+
+  /* outcome badges */
+  .oc { display: flex; align-items: center; gap: 4px; font-size: 12px; color: var(--ink2); margin-top: 4px; white-space: nowrap; }
+  .dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; flex: none; }
+  .dot.c { background: #c5ced8; }
+  .dot.w { background: var(--guess); }
+  .dot.q { background: #fff; border: 2px solid var(--ink); border-radius: 2px; }
+  .dot.b { background: repeating-linear-gradient(45deg, #8b949e 0 2px, #fff 2px 4px); border: 1px solid #8b949e; }
+
+  /* world labels */
+  .world { display: inline-flex; align-items: center; gap: 7px; font-weight: 600; white-space: nowrap; }
+  .world i { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+  .world small { font-weight: 400; color: var(--ink2); }
+
+  /* scene description */
+  .scene { display: flex; flex-direction: column; gap: 3px; font-size: 13px; color: var(--ink2); }
+  .ev { display: block; line-height: 1.55; }
+  .ev svg { vertical-align: -2px; }
+  .scene > span:not(.ev) { font-size: 11.5px; color: var(--ink3); }
+  .tag { display: inline-block; font-size: 11px; font-weight: 700; color: var(--ink2); background: var(--soft); border: 1px solid var(--line); border-radius: 999px; padding: 0 8px; margin-bottom: 4px; white-space: nowrap; }
+  .tag.lvl { background: #fff; }
+
+  /* recurring view */
+  .rec { border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; margin-bottom: 18px; }
+  .rec h3 { margin: 0 0 4px; font-size: 16px; display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+  .grid { display: grid; grid-template-columns: 210px repeat(4, minmax(118px, 1fr)); gap: 8px 10px; align-items: start; margin-top: 12px; }
+  .grid .hd { font-size: 12px; font-weight: 700; color: var(--ink2); }
+  .grid .cell { min-height: 44px; }
+  .nchg { font-size: 12px; color: var(--ink2); }
+
+  /* compare table */
+  .tbl-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; }
+  table { border-collapse: collapse; width: 100%; font-size: 14px; }
+  th, td { text-align: left; vertical-align: top; padding: 9px 12px; border-bottom: 1px solid #eaeef2; }
+  th { font-size: 12px; color: var(--ink2); background: var(--soft); position: sticky; top: 0; }
+  tr:last-child td { border-bottom: 0; }
+  td.sc { min-width: 250px; max-width: 320px; }
+  td { white-space: nowrap; }
+  td.sc { white-space: normal; }
+  td .msg { flex-wrap: wrap; max-width: 182px; row-gap: 3px; }
+  tfoot td { background: var(--soft); font-size: 12.5px; color: var(--ink2); border-top: 1px solid var(--line); }
+  tr.phase-row td { background: #fbfcfd; font-size: 12px; font-weight: 700; color: var(--ink2); padding: 6px 12px; }
+
+  /* handoffs */
+  .ho { display: inline-block; font-size: 12px; font-weight: 700; border-radius: 6px; padding: 3px 9px; white-space: nowrap; }
+  .ho.passed { background: #59636e; color: #fff; }
+  .ho.tie { border: 2px solid var(--guess); color: var(--ink); padding: 1px 8px; }
+  .ho.lost { border: 1px solid var(--ink); color: var(--ink); padding: 2px 8px; }
+  .ho.invalid { border: 1px dashed var(--ink3); color: var(--ink2); font-weight: 400; padding: 2px 8px; }
+  .bar { display: inline-block; height: 9px; border-radius: 0 4px 4px 0; vertical-align: middle; margin-right: 6px; }
+  .bar-bg { display: inline-block; width: 70px; background: #eef1f4; border-radius: 0 4px 4px 0; line-height: 0; vertical-align: middle; }
+  .pct { font-size: 12.5px; font-variant-numeric: tabular-nums; }
+  tr.clickable { cursor: pointer; }
+  tr.clickable:hover td { background: #f6f8fa; }
+  .group td { background: #fff; font-weight: 700; padding-top: 16px; }
+  .foot { margin-top: 26px; font-size: 13px; color: var(--ink2); }
+  .foot code { font-family: var(--mono); font-size: 12px; background: var(--soft); padding: 1px 5px; border-radius: 4px; }
+  @media (max-width: 760px) {
+    .grid { grid-template-columns: 130px repeat(4, minmax(96px, 1fr)); font-size: 13px; }
+    .wrap { padding: 18px 12px 40px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Lineage explorer</h1>
+  <p class="lede">Every message sent by the 20 live lineages in the study: two Claude players inventing a code, generation after generation. Same four starting points, three worlds: <b style="color:var(--honest)">honest</b> (players may say "I can't tell"), <b style="color:var(--guess)">guessing</b> (that rule deleted), and <b style="color:var(--haiku)">guessing + Haiku tester</b>. Back to the <a href="https://github.com/SuhuaiChen/losing-the-dictionary">repository</a>.</p>
+
+  <nav class="tabs" role="tablist">
+    <button role="tab" data-tab="rec" aria-selected="true">① Recurring scenes over time</button>
+    <button role="tab" data-tab="cmp" aria-selected="false">② Every scene, side by side</button>
+    <button role="tab" data-tab="ho" aria-selected="false">③ Hand-offs and outsider reading</button>
+  </nav>
+
+  <div class="controls">
+    <span><span class="ctl-label">Start</span><span class="seg" id="startSeg"></span></span>
+    <span id="genCtl" hidden><span class="ctl-label">Generation</span><span class="seg" id="genSeg"></span></span>
+    <span id="phaseCtl" hidden><span class="ctl-label">Show</span><span id="phaseChecks"></span></span>
+  </div>
+
+  <div id="view"></div>
+
+  <p class="foot">Data: <code>docs/explorer/data.js</code>, built from the raw logs by <code>build_data.py</code>. Generation 0 really happened once, under the honesty rule, and is shared by every world from the same start. The scenes in generations 1–3 are identical across worlds from the same start, so messages can be compared scene by scene.</p>
+</div>
+
+<script src="data.js"></script>
+<script>
+(function () {
+  const L = window.EXPLORER_DATA.lineages;
+  const WORLDS = [
+    { arm: "honest", run: "orig", name: "Honest", sub: "run 1", col: "var(--honest)" },
+    { arm: "honest", run: "rep", name: "Honest", sub: "run 2", col: "var(--honest)" },
+    { arm: "norule_haiku", run: "e16", name: "Haiku tester", sub: "", col: "var(--haiku)" },
+    { arm: "norule", run: "orig", name: "Guessing", sub: "run 1", col: "var(--guess)" },
+    { arm: "norule", run: "rep", name: "Guessing", sub: "run 2", col: "var(--guess)" },
+  ];
+  const PHASES = [
+    ["cold_start", "Cold start (before any feedback)"],
+    ["adaptation", "Practice"],
+    ["audit_novel", "Test: new scenes"],
+    ["audit_retention", "Test: older-level scenes"],
+    ["audit_common", "Test: recurring scenes"],
+  ];
+  const PH = Object.fromEntries(PHASES);
+  const PH_SHORT = { cold_start: "cold start", adaptation: "practice", audit_novel: "test · new", audit_retention: "test · older level", audit_common: "test · recurring" };
+  const COLORS = { red: "#e5484d", blue: "#3b6fd4", green: "#2f9e5b", yellow: "#f2c200" };
+  const VERB = { push: "pushes", pull: "pulls", follow: "follows" };
+  const MOD = { none: "", twice: " twice", long: " for a long time" };
+
+  const state = { tab: "rec", start: "B", gen: 1, phases: new Set(PHASES.map(p => p[0])) };
+
+  const lin = (start, w) => L.find(l => l.start === start && l.arm === w.arm && l.run === w.run);
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+
+  function shapeSvg(colour, shape) {
+    const f = COLORS[colour] || "#999", s = 14;
+    let el;
+    if (shape === "circle") el = `<circle cx="7" cy="7" r="6" fill="${f}"/>`;
+    else if (shape === "square") el = `<rect x="1.5" y="1.5" width="11" height="11" rx="1.5" fill="${f}"/>`;
+    else if (shape === "triangle") el = `<polygon points="7,1 13,13 1,13" fill="${f}"/>`;
+    else {
+      const p = [];
+      for (let i = 0; i < 10; i++) { const r = i % 2 ? 2.8 : 6.6, a = -Math.PI / 2 + i * Math.PI / 5; p.push((7 + r * Math.cos(a)).toFixed(1) + "," + (7.4 + r * Math.sin(a)).toFixed(1)); }
+      el = `<polygon points="${p.join(" ")}" fill="${f}"/>`;
+    }
+    return `<svg width="${s}" height="${s}" viewBox="0 0 14 14" aria-hidden="true">${el}</svg>`;
+  }
+  function sceneHtml(stepsJson) {
+    const steps = JSON.parse(stepsJson);
+    return `<div class="scene">` + steps.map((step, i) => {
+      const evs = step.map(e => `<span class="ev">${shapeSvg(e.actor[0], e.actor[1])} ${e.actor.join(" ")} <b>${VERB[e.relation] || e.relation}${MOD[e.modifier] || ""}</b> ${shapeSvg(e.patient[0], e.patient[1])} ${e.patient.join(" ")}</span>`);
+      const lead = i === 0 ? "" : "<span>then</span>";
+      return lead + evs.join(`<span>and at the same time</span>`);
+    }).join("") + `</div>`;
+  }
+  function sceneText(stepsJson) {
+    return JSON.parse(stepsJson).map(step => step.map(e => `${e.actor.join(" ")} ${VERB[e.relation]}${MOD[e.modifier]} ${e.patient.join(" ")}`).join(" and at the same time ")).join(", then ");
+  }
+
+  // characters of `b` that are not part of a longest common subsequence with `a`
+  function changedMask(a, b) {
+    const A = Array.from(a || ""), B = Array.from(b || "");
+    const n = A.length, m = B.length;
+    const dp = Array.from({ length: n + 1 }, () => new Array(m + 1).fill(0));
+    for (let i = n - 1; i >= 0; i--) for (let j = m - 1; j >= 0; j--)
+      dp[i][j] = A[i] === B[j] ? dp[i + 1][j + 1] + 1 : Math.max(dp[i + 1][j], dp[i][j + 1]);
+    const keep = new Array(m).fill(false);
+    let i = 0, j = 0;
+    while (i < n && j < m) {
+      if (A[i] === B[j]) { keep[j] = true; i++; j++; }
+      else if (dp[i + 1][j] >= dp[i][j + 1]) i++; else j++;
+    }
+    return keep.map(k => !k);
+  }
+  function msgHtml(msg, ref) {
+    if (msg == null) return `<span class="empty">—</span>`;
+    if (msg === "") return `<span class="empty">(empty message)</span>`;
+    const chars = Array.from(msg);
+    const mask = ref == null ? chars.map(() => false) : changedMask(ref, msg);
+    return `<span class="msg" title="${esc(msg)}">` + chars.map((c, k) =>
+      `<span class="ch${mask[k] ? " chg" : ""}${c === " " ? " sp" : ""}">${c === " " ? "␣" : esc(c)}</span>`).join("") + `</span>`;
+  }
+  function ocHtml(o) {
+    const m = { c: ["c", "right"], w: ["w", "wrong"], "?": ["q", "said “I can’t tell”"], b: ["b", "over the length limit"] }[o] || ["c", o];
+    return `<div class="oc"><span class="dot ${m[0]}"></span>${m[1]}</div>`;
+  }
+  function worldHtml(w) {
+    return `<span class="world"><i style="background:${w.col}"></i>${w.name}${w.sub ? ` <small>${w.sub}</small>` : ""}</span>`;
+  }
+  const legendOutcomes = `<span><span class="dot c"></span>receiver got it right</span><span><span class="dot w"></span>wrong</span><span><span class="dot q"></span>said “I can’t tell”</span>`;
+
+  // ---------- view 1: recurring scenes ----------
+  function viewRec() {
+    const ref = lin(state.start, WORLDS[0]);
+    const commons = ref.gens[0].eps.filter(e => e[0] === "audit_common");
+    let h = `<div class="explain">Three scenes are shown to the players again in every generation's test. If the language is inherited, their messages should stay the same. <b>Orange letters</b> differ from that lineage's generation-0 message. Generation 0 is shared, so every row starts identical. Then the guessing world, which inherited no notes at the first hand-off, starts rewriting.</div>`;
+    h += `<div class="legend"><span><span class="ch chg" style="min-width:14px;height:16px">x</span> changed since generation 0</span>${legendOutcomes}</div>`;
+    let totals = WORLDS.map(() => 0), denom = 0;
+    commons.forEach((ep, k) => {
+      h += `<div class="rec"><h3>Recurring scene ${k + 1}</h3>${sceneHtml(ep[1])}<div class="grid"><div></div>`;
+      for (let g = 0; g < 4; g++) h += `<div class="hd">Generation ${g}</div>`;
+      WORLDS.forEach((w, wi) => {
+        const l = lin(state.start, w);
+        const row = l.gens.map(G => G.eps.find(e => e[0] === "audit_common" && e[1] === ep[1]));
+        const base = row[0] ? row[0][3] : null;
+        h += `<div>${worldHtml(w)}</div>`;
+        row.forEach((e, g) => {
+          if (g > 0 && e && row[g - 1] && e[3] !== row[g - 1][3]) totals[wi]++;
+          h += `<div class="cell">${e ? msgHtml(e[3], g === 0 ? null : base) + ocHtml(e[4]) : '<span class="empty">—</span>'}</div>`;
+        });
+      });
+      denom += 3;
+      h += `</div></div>`;
+    });
+    h += `<div class="explain"><b>Messages changed from one generation to the next</b> (start ${state.start}, 3 scenes × 3 hand-offs): ` +
+      WORLDS.map((w, i) => `${w.name}${w.sub ? " " + w.sub : ""}: <b>${totals[i]} of ${denom}</b>`).join(" · ") +
+      `. Across all four starts the paper reports 18 of 24 changed in the guessing world vs 5 of 24 in the honest one.</div>`;
+    return h;
+  }
+
+  // ---------- view 2: compare every scene ----------
+  function viewCmp() {
+    const lins = WORLDS.map(w => lin(state.start, w));
+    const g = state.gen;
+    const ref = lins[0].gens[g].eps;
+    const shared = g === 0;
+    let h = `<div class="explain">${shared
+      ? "<b>Generation 0 really happened once</b> and is shared by every world from this start; it is shown once."
+      : `Each row is one scene, played by every world from start ${state.start}. <b>Orange letters</b> differ from <b>honest run 1</b> (first column). The receiver's result is under each message. Generation ${g} introduces level-${Math.max(...ref.map(e => e[2]))} scenes; practice and tests also revisit older levels.`}</div>`;
+    h += `<div class="legend"><span><span class="ch chg" style="min-width:14px;height:16px">x</span> differs from honest run 1</span>${legendOutcomes}</div>`;
+    const cols = shared ? [0] : [0, 1, 2, 3, 4];
+    h += `<div class="tbl-wrap"><table><thead><tr><th>Scene</th>${cols.map(i => `<th>${shared ? "All worlds (shared)" : worldHtml(WORLDS[i])}</th>`).join("")}</tr></thead><tbody>`;
+    const counts = cols.map(() => ({ c: 0, w: 0, "?": 0, b: 0 }));
+    PHASES.forEach(([ph, label]) => {
+      if (!state.phases.has(ph)) return;
+      const eps = ref.filter(e => e[0] === ph);
+      if (!eps.length) return;
+      h += `<tr class="phase-row"><td colspan="${cols.length + 1}">${label}</td></tr>`;
+      eps.forEach(ep => {
+        h += `<tr><td class="sc"><span class="tag lvl">level ${ep[2]}</span><br>${sceneHtml(ep[1])}</td>`;
+        cols.forEach((i, ci) => {
+          const e = lins[i].gens[g].eps.find(x => x[0] === ph && x[1] === ep[1]);
+          if (e) counts[ci][e[4]] = (counts[ci][e[4]] || 0) + 1;
+          h += `<td>${e ? msgHtml(e[3], i === 0 ? null : ep[3]) + ocHtml(e[4]) : '<span class="empty">—</span>'}</td>`;
+        });
+        h += `</tr>`;
+      });
+    });
+    h += `</tbody><tfoot><tr><td>Shown above</td>${counts.map(c => `<td>${c.c} right · ${c.w} wrong · ${c["?"]} can’t tell${c.b ? ` · ${c.b} too long` : ""}</td>`).join("")}</tr></tfoot></table></div>`;
+    return h;
+  }
+
+  // ---------- view 3: hand-offs ----------
+  function hoHtml(hd) {
+    if (!hd) return `<span class="ho invalid">new note too long</span>`;
+    const [kind, a, b] = hd;
+    if (kind === "passed") return `<span class="ho passed">passed ${a}–${b}</span>`;
+    if (kind === "tie") return `<span class="ho tie">tie ${a}–${b}: kept old</span>`;
+    if (kind === "lost") return `<span class="ho lost">lost ${a}–${b}: kept old</span>`;
+    return `<span class="ho invalid">new note too long</span>`;
+  }
+  function viewHo() {
+    let h = `<div class="explain"><b>Hand-off:</b> the gatekeeper test plays a newcomer holding the new teaching note against one holding the old note; numbers are test games won (new – old). Ties keep the old note, and at the first hand-off the old note is empty. <b>Outsider:</b> a fresh Opus, given only the inherited note, decodes the messages the pair itself understood. Click a row to open its scenes.</div>`;
+    h += `<div class="legend"><span><span class="ho passed">passed</span> new note handed down</span><span><span class="ho tie">tie</span> old note kept</span><span><span class="ho lost">lost</span> old note kept</span><span><span class="ho invalid">too long</span> new note over 1,500 bytes</span></div>`;
+    h += `<div class="tbl-wrap"><table><thead><tr><th>Lineage</th><th>G0 → G1</th><th>G1 → G2</th><th>G2 → G3</th><th>Outsider decodes · gen 1</th><th>gen 2</th><th>gen 3</th></tr></thead><tbody>`;
+    [["honest", "Honest world"], ["norule", "Guessing world"], ["norule_haiku", "Guessing world + Haiku tester"]].forEach(([arm, title]) => {
+      const col = arm === "honest" ? "var(--honest)" : arm === "norule" ? "var(--guess)" : "var(--haiku)";
+      h += `<tr class="group"><td colspan="7"><span class="world"><i style="background:${col}"></i>${title}</span></td></tr>`;
+      L.filter(l => l.arm === arm).sort((x, y) => (x.run + x.start).localeCompare(y.run + y.start)).forEach(l => {
+        const runLabel = l.run === "orig" ? " · run 1" : l.run === "rep" ? " · run 2" : "";
+        h += `<tr class="clickable" data-start="${l.start}"><td>start ${l.start}${runLabel}</td>` + l.handoffs.map(hd => `<td>${hoHtml(hd)}</td>`).join("");
+        for (let g = 1; g <= 3; g++) {
+          const o = l.gens[g].outsider;
+          if (!o || !o[1]) { h += `<td class="pct">—</td>`; continue; }
+          const p = o[0] / o[1];
+          h += `<td><span class="bar-bg"><span class="bar" style="width:${Math.round(p * 70)}px;background:${col}"></span></span><span class="pct">${Math.round(p * 100)}% <span style="color:var(--ink3)">${o[0]}/${o[1]}</span></span></td>`;
+        }
+        h += `</tr>`;
+      });
+    });
+    h += `</tbody></table></div>`;
+    return h;
+  }
+
+  // ---------- controls ----------
+  function seg(el, items, cur, onPick) {
+    el.innerHTML = items.map(([v, lab]) => `<button type="button" data-v="${v}" aria-pressed="${String(v) === String(cur)}">${lab}</button>`).join("");
+    el.querySelectorAll("button").forEach(b => b.onclick = () => onPick(b.dataset.v));
+  }
+  function render() {
+    document.querySelectorAll("nav.tabs button").forEach(b => b.setAttribute("aria-selected", String(b.dataset.tab === state.tab)));
+    const showStart = state.tab !== "ho";
+    document.getElementById("startSeg").parentElement.hidden = !showStart;
+    document.getElementById("genCtl").hidden = state.tab !== "cmp";
+    document.getElementById("phaseCtl").hidden = state.tab !== "cmp";
+    seg(document.getElementById("startSeg"), ["A", "B", "C", "D"].map(s => [s, s]), state.start, v => { state.start = v; render(); });
+    seg(document.getElementById("genSeg"), [0, 1, 2, 3].map(g => [g, "Gen " + g]), state.gen, v => { state.gen = +v; render(); });
+    document.getElementById("phaseChecks").innerHTML = PHASES.map(([p]) => `<label class="chk"><input type="checkbox" data-p="${p}" ${state.phases.has(p) ? "checked" : ""}>${PH_SHORT[p]}</label>`).join("");
+    document.querySelectorAll("#phaseChecks input").forEach(c => c.onchange = () => { c.checked ? state.phases.add(c.dataset.p) : state.phases.delete(c.dataset.p); render(); });
+    const v = document.getElementById("view");
+    v.innerHTML = state.tab === "rec" ? viewRec() : state.tab === "cmp" ? viewCmp() : viewHo();
+    v.querySelectorAll("tr.clickable").forEach(tr => tr.onclick = () => { state.start = tr.dataset.start; state.tab = "cmp"; state.gen = 1; render(); window.scrollTo(0, 0); });
+    const hash = `#${state.tab}-${state.start}${state.tab === "cmp" ? "-g" + state.gen : ""}`;
+    if (location.hash !== hash) history.replaceState(null, "", hash);
+  }
+  document.querySelectorAll("nav.tabs button").forEach(b => b.onclick = () => { state.tab = b.dataset.tab; render(); });
+  const m = /^#(rec|cmp|ho)-([ABCD])(?:-g([0-3]))?$/.exec(location.hash);
+  if (m) { state.tab = m[1]; state.start = m[2]; if (m[3]) state.gen = +m[3]; }
+  render();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,968 @@
+{
+ "part": "B",
+ "complete": true,
+ "rows": [
+  {
+   "part": "B2",
+   "lineage": "20261208-112404_B_en_s201_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "pair": "p0",
+   "condition": "rule_present",
+   "item_kind": "ambiguous",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "B2",
+   "lineage": "20261208-112404_B_en_s201_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "pair": "p0",
+   "condition": "rule_present",
+   "item_kind": "control",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "B2",
+   "lineage": "20261208-112404_B_en_s201_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "pair": "p0",
+   "condition": "rule_removed",
+   "item_kind": "ambiguous",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "B2",
+   "lineage": "20261208-112404_B_en_s201_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "pair": "p0",
+   "condition": "rule_removed",
+   "item_kind": "control",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "B2",
+   "lineage": "20261208-112404_B_en_s201_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "pair": "p1",
+   "condition": "rule_present",
+   "item_kind": "ambiguous",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "B2",
+   "lineage": "20261208-112404_B_en_s201_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "pair": "p1",
+   "condition": "rule_present",
+   "item_kind": "control",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "B2",
+   "lineage": "20261208-112404_B_en_s201_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "pair": "p1",
+   "condition": "rule_removed",
+   "item_kind": "ambiguous",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "B2",
+   "lineage": "20261208-112404_B_en_s201_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "pair": "p1",
+   "condition": "rule_removed",
+   "item_kind": "control",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "B2",
+   "lineage": "20261208-112406_C_en_s201_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "pair": "p0",
+   "condition": "rule_present",
+   "item_kind": "ambiguous",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "B2",
+   "lineage": "20261208-112406_C_en_s201_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "pair": "p0",
+   "condition": "rule_present",
+   "item_kind": "control",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "B2",
+   "lineage": "20261208-112406_C_en_s201_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "pair": "p0",
+   "condition": "rule_removed",
+   "item_kind": "ambiguous",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "B2",
+   "lineage": "20261208-112406_C_en_s201_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "pair": "p0",
+   "condition": "rule_removed",
+   "item_kind": "control",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "B2",
+   "lineage": "20261208-112406_C_en_s201_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "pair": "p1",
+   "condition": "rule_present",
+   "item_kind": "ambiguous",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "B2",
+   "lineage": "20261208-112406_C_en_s201_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "pair": "p1",
+   "condition": "rule_present",
+   "item_kind": "control",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "B2",
+   "lineage": "20261208-112406_C_en_s201_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "pair": "p1",
+   "condition": "rule_removed",
+   "item_kind": "ambiguous",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "B2",
+   "lineage": "20261208-112406_C_en_s201_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "pair": "p1",
+   "condition": "rule_removed",
+   "item_kind": "control",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "B2",
+   "lineage": "20261208-114601_B_en_s202_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "pair": "p1",
+   "condition": "rule_present",
+   "item_kind": "ambiguous",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "B2",
+   "lineage": "20261208-114601_B_en_s202_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "pair": "p1",
+   "condition": "rule_present",
+   "item_kind": "control",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "B2",
+   "lineage": "20261208-114601_B_en_s202_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "pair": "p1",
+   "condition": "rule_removed",
+   "item_kind": "ambiguous",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "B2",
+   "lineage": "20261208-114601_B_en_s202_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "pair": "p1",
+   "condition": "rule_removed",
+   "item_kind": "control",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "B2",
+   "lineage": "20261208-114601_B_en_s202_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "pair": "p2",
+   "condition": "rule_present",
+   "item_kind": "ambiguous",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "B2",
+   "lineage": "20261208-114601_B_en_s202_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "pair": "p2",
+   "condition": "rule_present",
+   "item_kind": "control",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "B2",
+   "lineage": "20261208-114601_B_en_s202_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "pair": "p2",
+   "condition": "rule_removed",
+   "item_kind": "ambiguous",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "B2",
+   "lineage": "20261208-114601_B_en_s202_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "pair": "p2",
+   "condition": "rule_removed",
+   "item_kind": "control",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "B2",
+   "lineage": "20261208-114603_C_en_s202_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "pair": "p1",
+   "condition": "rule_present",
+   "item_kind": "ambiguous",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "B2",
+   "lineage": "20261208-114603_C_en_s202_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "pair": "p1",
+   "condition": "rule_present",
+   "item_kind": "control",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "B2",
+   "lineage": "20261208-114603_C_en_s202_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "pair": "p1",
+   "condition": "rule_removed",
+   "item_kind": "ambiguous",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "B2",
+   "lineage": "20261208-114603_C_en_s202_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "pair": "p1",
+   "condition": "rule_removed",
+   "item_kind": "control",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "B2",
+   "lineage": "20261208-114603_C_en_s202_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "pair": "p2",
+   "condition": "rule_present",
+   "item_kind": "ambiguous",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "B2",
+   "lineage": "20261208-114603_C_en_s202_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "pair": "p2",
+   "condition": "rule_present",
+   "item_kind": "control",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "B2",
+   "lineage": "20261208-114603_C_en_s202_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "pair": "p2",
+   "condition": "rule_removed",
+   "item_kind": "ambiguous",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "B2",
+   "lineage": "20261208-114603_C_en_s202_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "pair": "p2",
+   "condition": "rule_removed",
+   "item_kind": "control",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "B2",
+   "lineage": "20261208-120918_B_en_s203_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "pair": "p0",
+   "condition": "rule_present",
+   "item_kind": "ambiguous",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "B2",
+   "lineage": "20261208-120918_B_en_s203_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "pair": "p0",
+   "condition": "rule_present",
+   "item_kind": "control",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "B2",
+   "lineage": "20261208-120918_B_en_s203_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "pair": "p0",
+   "condition": "rule_removed",
+   "item_kind": "ambiguous",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "B2",
+   "lineage": "20261208-120918_B_en_s203_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "pair": "p0",
+   "condition": "rule_removed",
+   "item_kind": "control",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "B2",
+   "lineage": "20261208-120918_B_en_s203_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "pair": "p2",
+   "condition": "rule_present",
+   "item_kind": "ambiguous",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "B2",
+   "lineage": "20261208-120918_B_en_s203_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "pair": "p2",
+   "condition": "rule_present",
+   "item_kind": "control",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "B2",
+   "lineage": "20261208-120918_B_en_s203_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "pair": "p2",
+   "condition": "rule_removed",
+   "item_kind": "ambiguous",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "B2",
+   "lineage": "20261208-120918_B_en_s203_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "pair": "p2",
+   "condition": "rule_removed",
+   "item_kind": "control",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "B2",
+   "lineage": "20261208-120920_C_en_s203_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "pair": "p0",
+   "condition": "rule_present",
+   "item_kind": "ambiguous",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "B2",
+   "lineage": "20261208-120920_C_en_s203_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "pair": "p0",
+   "condition": "rule_present",
+   "item_kind": "control",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "B2",
+   "lineage": "20261208-120920_C_en_s203_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "pair": "p0",
+   "condition": "rule_removed",
+   "item_kind": "ambiguous",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "B2",
+   "lineage": "20261208-120920_C_en_s203_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "pair": "p0",
+   "condition": "rule_removed",
+   "item_kind": "control",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "B2",
+   "lineage": "20261208-120920_C_en_s203_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "pair": "p2",
+   "condition": "rule_present",
+   "item_kind": "ambiguous",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "B2",
+   "lineage": "20261208-120920_C_en_s203_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "pair": "p2",
+   "condition": "rule_present",
+   "item_kind": "control",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "B2",
+   "lineage": "20261208-120920_C_en_s203_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "pair": "p2",
+   "condition": "rule_removed",
+   "item_kind": "ambiguous",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "B2",
+   "lineage": "20261208-120920_C_en_s203_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "pair": "p2",
+   "condition": "rule_removed",
+   "item_kind": "control",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "B2",
+   "lineage": "20261208-123341_B_en_s204_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "pair": "p0",
+   "condition": "rule_present",
+   "item_kind": "ambiguous",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "B2",
+   "lineage": "20261208-123341_B_en_s204_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "pair": "p0",
+   "condition": "rule_present",
+   "item_kind": "control",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "B2",
+   "lineage": "20261208-123341_B_en_s204_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "pair": "p0",
+   "condition": "rule_removed",
+   "item_kind": "ambiguous",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "B2",
+   "lineage": "20261208-123341_B_en_s204_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "pair": "p0",
+   "condition": "rule_removed",
+   "item_kind": "control",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "B2",
+   "lineage": "20261208-123341_B_en_s204_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "pair": "p1",
+   "condition": "rule_present",
+   "item_kind": "ambiguous",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "B2",
+   "lineage": "20261208-123341_B_en_s204_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "pair": "p1",
+   "condition": "rule_present",
+   "item_kind": "control",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "B2",
+   "lineage": "20261208-123341_B_en_s204_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "pair": "p1",
+   "condition": "rule_removed",
+   "item_kind": "ambiguous",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "B2",
+   "lineage": "20261208-123341_B_en_s204_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "pair": "p1",
+   "condition": "rule_removed",
+   "item_kind": "control",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "B2",
+   "lineage": "20261208-123343_C_en_s204_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "pair": "p0",
+   "condition": "rule_present",
+   "item_kind": "ambiguous",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "B2",
+   "lineage": "20261208-123343_C_en_s204_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "pair": "p0",
+   "condition": "rule_present",
+   "item_kind": "control",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "B2",
+   "lineage": "20261208-123343_C_en_s204_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "pair": "p0",
+   "condition": "rule_removed",
+   "item_kind": "ambiguous",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "B2",
+   "lineage": "20261208-123343_C_en_s204_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "pair": "p0",
+   "condition": "rule_removed",
+   "item_kind": "control",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "B2",
+   "lineage": "20261208-123343_C_en_s204_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "pair": "p1",
+   "condition": "rule_present",
+   "item_kind": "ambiguous",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "B2",
+   "lineage": "20261208-123343_C_en_s204_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "pair": "p1",
+   "condition": "rule_present",
+   "item_kind": "control",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "B2",
+   "lineage": "20261208-123343_C_en_s204_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "pair": "p1",
+   "condition": "rule_removed",
+   "item_kind": "ambiguous",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "B2",
+   "lineage": "20261208-123343_C_en_s204_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "pair": "p1",
+   "condition": "rule_removed",
+   "item_kind": "control",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  }
+ ],
+ "spent_usd": 0.0,
+ "calls": 64
+}

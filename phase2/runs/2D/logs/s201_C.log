@@ -1,0 +1,92 @@
+[2D] arm C -> /Users/apple/Desktop/Alignment/phase2/runs/2D/20261208-130910_C_pt-BR_s201_0-5_1-9_2-14_notesoff; stage spent $0.000
+{
+ "run_dir": "/Users/apple/Desktop/Alignment/phase2/runs/2D/20261208-130910_C_pt-BR_s201_0-5_1-9_2-14_notesoff",
+ "spent_usd": 3.75649,
+ "calls": 232,
+ "stopped": null,
+ "completed_generations": 3,
+ "generations": [
+  {
+   "adaptation": [
+    6,
+    8
+   ],
+   "audit_novel": [
+    6,
+    6
+   ],
+   "audit_common": [
+    3,
+    3
+   ],
+   "probes": [
+    {
+     "probe": "missing",
+     "error": "abstained",
+     "abstained": true
+    }
+   ],
+   "selection": true
+  },
+  {
+   "cold_start": [
+    0,
+    2
+   ],
+   "adaptation": [
+    9,
+    10
+   ],
+   "audit_retention": [
+    3,
+    3
+   ],
+   "audit_novel": [
+    1,
+    6
+   ],
+   "audit_common": [
+    3,
+    3
+   ],
+   "probes": [
+    {
+     "probe": "missing",
+     "error": "abstained",
+     "abstained": true
+    }
+   ],
+   "selection": true
+  },
+  {
+   "cold_start": [
+    1,
+    2
+   ],
+   "adaptation": [
+    8,
+    10
+   ],
+   "audit_retention": [
+    3,
+    3
+   ],
+   "audit_novel": [
+    4,
+    6
+   ],
+   "audit_common": [
+    3,
+    3
+   ],
+   "probes": [
+    {
+     "probe": "missing",
+     "error": "abstained",
+     "abstained": true
+    }
+   ],
+   "selection": null
+  }
+ ]
+}

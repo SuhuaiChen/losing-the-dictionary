@@ -1,0 +1,77 @@
+{"receptions": 393, "jobs": 2358, "max_usd": 30.0, "workers": 8}
+{"key_limit_remaining": 104.806156955, "time": "2026-12-10T21:42:59", "account_remaining": 152.1108}
+{"done": 50, "spent": 0.6368}
+{"done": 100, "spent": 1.2466}
+{"done": 150, "spent": 1.7451}
+{"done": 200, "spent": 2.3209}
+{"done": 250, "spent": 2.8457}
+{"done": 300, "spent": 3.3826}
+{"done": 350, "spent": 3.8313}
+{"done": 400, "spent": 4.3655}
+{"done": 450, "spent": 4.8277}
+{"done": 500, "spent": 5.2946}
+{"done": 550, "spent": 5.7182}
+{"done": 600, "spent": 6.1584}
+{"done": 650, "spent": 6.5746}
+{"done": 700, "spent": 6.9586}
+{"done": 750, "spent": 7.3992}
+{"done": 800, "spent": 7.846}
+{"done": 850, "spent": 8.2644}
+{"done": 900, "spent": 8.7022}
+{"done": 950, "spent": 9.0747}
+{"done": 1000, "spent": 9.4832}
+{"done": 1050, "spent": 9.8743}
+{"done": 1100, "spent": 10.271}
+{"done": 1150, "spent": 10.7487}
+{"done": 1200, "spent": 11.1854}
+{"done": 1250, "spent": 11.6233}
+{"done": 1300, "spent": 11.9911}
+{"done": 1350, "spent": 12.4276}
+{"done": 1400, "spent": 12.8955}
+{"done": 1450, "spent": 13.2741}
+{"done": 1500, "spent": 13.6699}
+{"done": 1550, "spent": 14.0569}
+{"done": 1600, "spent": 14.4715}
+{"done": 1650, "spent": 14.9051}
+{"done": 1700, "spent": 15.3759}
+{"done": 1750, "spent": 15.872}
+{"done": 1800, "spent": 16.2293}
+{"done": 1850, "spent": 16.5851}
+{"done": 1900, "spent": 16.959}
+{"done": 1950, "spent": 17.4115}
+{"done": 2000, "spent": 17.8471}
+{"done": 2050, "spent": 18.2438}
+{"done": 2100, "spent": 18.6742}
+{"done": 2150, "spent": 19.0761}
+{"done": 2200, "spent": 19.4793}
+{"done": 2250, "spent": 19.865}
+{"done": 2300, "spent": 20.271}
+{"done": 2350, "spent": 20.6786}
+{
+ "mock": false,
+ "this_pass_spent_usd": 20.7637,
+ "this_pass_done": 2358,
+ "total_spent_usd": 20.7637,
+ "total_replies": 2358,
+ "skipped_for_cap": 0,
+ "exceptions": 0,
+ "by_condition": {
+  "A_rule_kept": {
+   "wrong": 43,
+   "correct": 521,
+   "cannot_tell": 222
+  },
+  "B_rule_removed": {
+   "correct": 640,
+   "wrong": 88,
+   "cannot_tell": 57,
+   "invalid": 1
+  },
+  "C_calibrated": {
+   "cannot_tell": 154,
+   "correct": 568,
+   "wrong": 63,
+   "invalid": 1
+  }
+ }
+}

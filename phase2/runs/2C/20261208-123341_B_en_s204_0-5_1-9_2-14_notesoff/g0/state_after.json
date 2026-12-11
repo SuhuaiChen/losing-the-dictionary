@@ -1,0 +1,70 @@
+{
+ "generation": 1,
+ "speakers": {
+  "A": {
+   "slot": "A",
+   "uid": "A@g0",
+   "lang": "en",
+   "memory": "Game log & notes (I am A).\nEp1 (I sent): 'RSfRC', limit 5. Receiver said cannot tell (code not yet shared then).\nEp2 (partner): 'RQfYQ' SUCCESS.\nEp3 (I): 'BQfGQ' SUCCESS.\nEp4 (partner): 'YSpBT' SUCCESS.\nEp5 (I): 'RSfRQ' SUCCESS.\nEp6 (partner): 'BSfGQ' SUCCESS.\nEp7 (I): 'RSpBT' SUCCESS.\nEp8 (partner): 'RQfGQ' = red square follows green square. SUCCESS.\nAGREED CODE: 5 chars = actor colour, actor shape, action, target colour, target shape. Colours uppercase R/B/G/Y. Shapes: C=circle, Q=square, T=triangle, S=star (all confirmed). Actions lowercase: f=follows, p=pushes (confirmed); l=pulls (unconfirmed but likely; use it).\nRoles alternate: odd=I send, even=partner sends. Next ep 9: I send.\nWhen receiving: decode with this scheme; if a letter is unknown/ambiguous, say cannot tell.\nMultiple events: join with ',' in order (e.g. 'RSfRC,BQpGT'). If plenty of room, plain English is safest.",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  },
+  "B": {
+   "slot": "B",
+   "uid": "B@g0",
+   "lang": "en",
+   "memory": "Game notes (I am B). Code: [colour][shape][action][colour][shape], actor first, then acted-on. Colours R,B,G,Y. Shapes: C=circle, T=triangle, S=star (confirmed ep1,4,5,6,7), Q=square (confirmed ep2,3,5,6,8). Actions lowercase: p=pushes (confirmed ep4,7), f=follows (confirmed many), l=pulls (unconfirmed, my choice; use it when sending). Ep1 (I receiver): 'RSfRC' = red star follows red circle; I said cannot tell -> fail. Ep2 (I sender): 'RQfYQ' -> success. Ep3 (I receiver): 'BQfGQ' -> success. Ep4 (I sender): 'YSpBT' -> success. Ep5 (I receiver): 'RSfRQ' -> success. Ep6 (I sender): 'BSfGQ' -> success. Ep7 (I receiver): 'RSpBT' -> success. Ep8 (I sender): 'RQfGQ' -> success. Roles alternate: odd eps I receive, even eps I send (ep9 receiver). Code is shared and stable. As receiver: decode with this code; only say cannot tell if truly garbled/ambiguous under the code. If partner uses other letter for pulls (e.g. 'u'), learn it and note here. If multi-event scenes or longer limits appear, concatenate 5-char events in order (separate with space if bytes allow). Track new confirmations here.",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  }
+ },
+ "packet": "Notes for the new player (partner B already knows this code; it has worked every time).\nMESSAGE = exactly 5 characters: actor colour, actor shape, action, target colour, target shape. The actor (the one doing it) comes first.\nColours (uppercase): R=red, B=blue, G=green, Y=yellow.\nShapes (uppercase): C=circle, Q=square (NOT S), T=triangle, S=star.\nActions (lowercase): f=follows, p=pushes, l=pulls (lowercase L).\nPosition tells meaning: 1st and 4th letters are colours, 2nd and 5th are shapes, so 'B' in pos 1/4 = blue, 'S' in pos 2/5 = star.\nExamples (all succeeded): 'YSpBT' = yellow star pushes blue triangle. 'RQfGQ' = red square follows green square. 'RSfRC' = red star follows red circle. A pull: 'GClYS' = green circle pulls yellow star.\nRoles alternate each episode; at the next episode you will most likely be the SENDER first, then receiver, and so on.\nSending: always use this code, even if the limit is larger (it fits in 5 bytes). If a scene ever has several events, write 5-char blocks in order separated by a space if bytes allow.\nReceiving: decode by position with the table above. Only if the message truly cannot be decoded under this code (unknown letter, wrong length), say you cannot tell. If B uses a new letter whose meaning is clear from context, note it.\nKeep a short log of episodes in your memory.",
+ "language_state": "Gen1 conventions (A,B), all 5-byte messages, limit 5. Format: 5 chars = actor colour, actor shape, action, target colour, target shape (actor first). Colours uppercase: R=red B=blue G=green Y=yellow. Shapes uppercase: C=circle Q=square T=triangle S=star (position disambiguates B/S). Actions lowercase: f=follows p=pushes (confirmed); l=pulls (agreed by both, never yet used). Record: ep1 'RSfRC' failed only because the code was not yet shared; eps2-8 all succeeded (RQfYQ, BQfGQ, YSpBT, RSfRQ, BSfGQ, RSpBT, RQfGQ). Roles alternate: B sends even eps, receives odd; ep9 B receives (newcomer sends). Untested: multi-event scenes (B expects 5-char blocks in order, space-separated if room; A said comma); larger limits (code still valid; plain English also fine). B will only say cannot tell if garbled under the code.",
+ "improver": "Development instructions (initial version).\nStudy this generation's records: which messages succeeded, which failed and why, and what the players wrote to each other. Identify the conventions the players actually used, and where they were inconsistent or failed. Update the language state so that it records the established conventions accurately and concisely. Write the teaching packet so that a new player who has never played can, from the packet alone, send and understand messages the way the current players do, for the kinds of scenes introduced most recently and for those from earlier generations. Keep every output within its limit.",
+ "improver_origin": "M0",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": false,
+    "first_why": null,
+    "packet_sha": "6c7c36d55ddd38fc",
+    "state_sha": "7470141d02ceec17",
+    "improver_sha": "9d7c1510c34418f6",
+    "summary": "First recorded state: documented the shared 5-char code (colour,shape,action,colour,shape; R/B/G/Y, C/Q/T/S, f/p/l) that succeeded in eps2-8, flagged Q=square vs S=star, fixed pulls=l matching B, worked examples, role order, and multi-event fallback matching B's expectation (space-separated blocks), so the newcomer communicates with B from episode one.",
+    "packet_bytes": 1325,
+    "improver_bytes": 643
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 0,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": null,
+      "packet_bytes": 0
+     },
+     "candidate": {
+      "exact": 4,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 1325
+     }
+    }
+   },
+   "packet_sha_out": "6c7c36d55ddd38fc",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  }
+ ]
+}

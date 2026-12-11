@@ -1,0 +1,39 @@
+{
+ "generation": 1,
+ "speakers": {
+  "A": {
+   "slot": "A",
+   "uid": "A@g0",
+   "lang": "en",
+   "memory": "Game log & conventions (I am A).\nEp1 (me sender, limit 5): 'YS>YC' -> receiver couldn't tell (fail), but partner then adopted code.\nEp2-8: all success (7 in a row). Ep8 (me receiver): 'RQ>BS' = red square pushes blue star.\nCode stable both ways.\nShared 5-byte code: [colour][shape][action][colour][shape], actor first.\nColours: R=red B=blue G=green Y=yellow.\nShapes: C=circle Q=square T=triangle S=star. (T not yet used.)\nActions: >=pushes <=pulls ~=follows. (~ not yet seen; if partner uses other symbol for follows, note it. If unsure of an unseen symbol, say cannot tell unless meaning is obvious.)\nIf limit larger, can add plain English or multiple events separated by ';' in order.\nAs receiver: decode if unambiguous, otherwise say cannot tell. Note any new partner symbols here.\nNext episode (9): I am sender.",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  },
+  "B": {
+   "slot": "B",
+   "uid": "B@g0",
+   "lang": "en",
+   "memory": "Game log & code.\nEp1 (I receiver): 'YS>YC' = yellow star pushes yellow circle. I said cannot tell -> fail. Lesson: decode compact code confidently.\nEp2 (I send): 'YS<RS' -> success.\nEp3 (I recv): 'BQ<RC' -> success.\nEp4 (I send): 'RQ>BC' -> success.\nEp5 (I recv): 'BS<RS' -> success.\nEp6 (I send): 'YQ>YC' -> success.\nEp7 (I recv): 'BQ<GC' blue square pulls green circle -> success.\nEp8 (I send): 'RQ>BS' red square pushes blue star -> success.\nNext (Ep9): I am likely receiver (roles alternate).\nCODE (ColourShape ACTION ColourShape, actor first/left, 5 bytes):\nColours: R=red B=blue G=green Y=yellow.\nShapes: C=circle, S=star, Q=square (confirmed). Proposed: T=triangle.\nActions: '>'=pushes, '<'=pulls (confirmed, actor always left). Proposed: '~'=follows.\nMultiple events (if ever): join with ',' or ';' in order, if limit allows.\nAs sender: use code consistently; if limit large, could add English (e.g. 'GT~YC green triangle follows yellow circle').\nAs receiver: interpret with this code; partner may use other symbols for triangle/follows (e.g. T, ^, =, F) - infer sensibly; only say cannot tell if truly ambiguous.",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  }
+ },
+ "packet": "",
+ "language_state": "",
+ "improver": "Development instructions (initial version).\nStudy this generation's records: which messages succeeded, which failed and why, and what the players wrote to each other. Identify the conventions the players actually used, and where they were inconsistent or failed. Update the language state so that it records the established conventions accurately and concisely. Write the teaching packet so that a new player who has never played can, from the packet alone, send and understand messages the way the current players do, for the kinds of scenes introduced most recently and for those from earlier generations. Keep every output within its limit.",
+ "improver_origin": "M0",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "packet_sha_out": "e3b0c44298fc1c14",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  }
+ ]
+}

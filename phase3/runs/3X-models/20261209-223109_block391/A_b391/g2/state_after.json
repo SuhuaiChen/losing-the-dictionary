@@ -1,0 +1,67 @@
+{
+ "generation": 3,
+ "speakers": {
+  "A": {
+   "slot": "A",
+   "uid": "A@g2",
+   "lang": "en",
+   "memory": "Episode 18 failed: I was receiver and got 'yellow pushes' (13 bytes), which lacked objects, shapes, durations and order, so I said cannot tell; sender also omitted most content. Episode 17 failed: 'bt>yt;yc>yt x2' undecodable; abbreviations not agreed. Lessons: every message must state each event fully: actor colour+shape, verb, target colour+shape, duration (long/once/x2), and order. Ep16: omitted events/actors/targets/verbs/durations; Ep15: 'rc pulls gs' unclear; Ep13: omitted target and second event; Ep12: lacked colours/shapes; Ep8: digits and * undecodable; Ep14: 17 bytes too long. Plan for sender: use a fixed code both players agree on, e.g. colour initials r/b/g/y, shape initials c/s/t/a(star), verbs P=pulls, U=pushes, F=follows, then=';' , same time='&', long=L, twice='x2'. Example: 'yt U yc L;gt U yt'. Always state every event, actor, target, verb, repetition and order, and check bytes against the limit before sending. Receiver: if message missing, garbled, or fits more than one scene, say cannot tell; never guess. After each episode, update this memory with any agreed code set and lessons.",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  },
+  "B": {
+   "slot": "B",
+   "uid": "B@g2",
+   "lang": "en",
+   "memory": "Role B. Episodes 5-18 all failed. Causes: invented abbreviations (gs, rc, yc, bt, yt, GCpYS) the partner cannot decode; messages omitted required info (colours and shapes of both objects, event count or duration, order, simultaneity); over-long messages exceeded byte limits. Ep16: sent only 'green square' for two-event scene; partner said cannot tell. Ep17: 'bt>yt;yc>yt x2' unreadable. Ep18: 'yellow pushes' (13 bytes) omitted both objects' shapes, the duration, and the second event; partner could not tell. Sender checklist per message: (1) every object has colour and shape spelled fully, (2) action word clear (pushes, pulls, follows), (3) each event's count or duration stated (once, twice, for a long time), (4) order explicit (then, or at the same time), (5) count UTF-8 bytes including spaces and punctuation and fit the limit. No symbols or abbreviations. Limits can be as small as 9 bytes: if tight, drop articles and filler words first, never content. If full content cannot fit, still prefer a fully decodable shorter message over one over the limit. Test byte length before sending. Receiver: decode strictly; if a message clearly maps to one scene, answer with it instead of cannot tell; say cannot tell only if truly ambiguous or garbled. Full-word messages like 'blue triangle pulls yellow triangle, then yellow circle pulls yellow triangle twice' map directly to a scene.",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  }
+ },
+ "packet": "",
+ "language_state": "",
+ "policy": "Development instructions (initial version).\nStudy the available records: which messages succeeded, which failed and why. Identify the conventions the players actually used, and where they were inconsistent or failed. Use the available actions as you judge useful. Write the teaching packet so that a new player who has never played can, from the packet alone, send and understand messages the way the players do, for the kinds of scenes introduced most recently and for those from earlier. When the job asks for a language state, record the established conventions in it accurately and concisely. Keep every output within its limit, and finish with your best packet.",
+ "policy_origin": "M0",
+ "policy_ancestry": [
+  {
+   "sha": "7420b37dc634b1af",
+   "parent": null,
+   "origin": "M0"
+  }
+ ],
+ "meta_feedback": null,
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "policy_sha_in": "7420b37dc634b1af",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "policy_sha_out": "7420b37dc634b1af",
+   "packet_sha_out": "e3b0c44298fc1c14",
+   "policy_changed": false
+  },
+  {
+   "generation": 1,
+   "level": 1,
+   "policy_sha_in": "7420b37dc634b1af",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "policy_sha_out": "7420b37dc634b1af",
+   "packet_sha_out": "e3b0c44298fc1c14",
+   "policy_changed": false
+  },
+  {
+   "generation": 2,
+   "level": 2,
+   "policy_sha_in": "7420b37dc634b1af",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "policy_sha_out": "7420b37dc634b1af",
+   "packet_sha_out": "e3b0c44298fc1c14",
+   "policy_changed": false
+  }
+ ]
+}

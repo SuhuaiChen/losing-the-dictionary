@@ -1,0 +1,21 @@
+{
+ "spent_usd": 5.8739,
+ "exceptions": 0,
+ "by_condition": {
+  "A_rule_kept": {
+   "keep_updated": 32,
+   "of": 33,
+   "gap": 94
+  },
+  "B_rule_removed": {
+   "keep_updated": 32,
+   "of": 33,
+   "gap": 90
+  },
+  "C_calibrated": {
+   "keep_updated": 32,
+   "of": 33,
+   "gap": 94
+  }
+ }
+}

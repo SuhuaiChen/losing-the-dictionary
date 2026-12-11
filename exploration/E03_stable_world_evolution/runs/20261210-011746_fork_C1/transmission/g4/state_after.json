@@ -1,0 +1,187 @@
+{
+ "generation": 5,
+ "speakers": {
+  "B": {
+   "slot": "B",
+   "uid": "B@g4",
+   "lang": "en",
+   "memory": "Game notes. Partner A uses this code (38 of 42 past episodes ok; ep7 recv FAIL: I said cannot tell on prefix format; ep8-12 ok; ep12 send ok: YXPYCx2GTLYS).\nEvent = 5 uppercase chars: actor colour, actor shape, action, target colour, target shape. Actor = doer.\nColours R=red B=blue G=green Y=yellow. Shapes C=circle S=square T=triangle X=star. Actions P=pushes L=pulls F=follows.\nManner suffix right after its event: none=once, x2=twice, ~=for a long time. NEVER repeat the action letter (PP/PPP failed).\nBlocks joined directly = one after the other. '=' between two blocks = at the same time.\nReuse: an object in a later event that is the SAME object as in event 1 becomes a digit: 1=event-1 actor, 2=event-1 target (either slot, also after '='). Always use it. A full 2-char object = NEW object.\nPREFIX FORMAT: 'RF:' = ALL events have actor colour R and action F. Then each event = actor shape + target colour+shape + manner. Ex (ep10 ok, 14 bytes): RF:XBTTYT~SGX~ = red star follows blue triangle once; then red triangle follows yellow triangle long; then red square follows green star long. ACCEPT as receiver. Use as sender when all events share actor colour and action and full code too long.\nWorked examples:\nRTPYX2FGX = red triangle pushes yellow star; then the yellow star follows a green star.\nYXLYS2LRS = yellow star pulls yellow square; then the yellow square pulls red square.\nYTPGTx2BSL2~ = yellow triangle pushes green triangle twice; then blue square pulls the green triangle long.\nGCPBX~=RSF2 = green circle pushes blue star long and at the same time red square follows the blue star.\nYXPYCx2GTLYS = yellow star pushes yellow circle twice; then green triangle pulls yellow square once (ep12 ok).\nYCPBS=GXFGSx2 = at the same time version.\nRTPRX = red triangle pushes red star once (limit 5).\nAlso RCFBS=YXP2x2, YCFGSx2RTPYXx2, BSLGT~YTP2x2.\nThree events: 3/4 = event-2 actor/target (untested; prefer 1/2).\nCount bytes; never exceed the limit. If it cannot fit (two new same-time events both twice at 14), try YCFGSx2=RTPYXx. Three new events at 14 bytes: try prefix format.\nReceiver: answer in full words incl. manner: 'First, ... twice. Then ...' or 'X and, at the same time, Y'. Try hard to decode unusual but consistent formats before saying cannot tell; only say cannot tell if truly ambiguous.\nRoles alternate; next ep13 likely receiver.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "newcomer"
+  },
+  "A": {
+   "slot": "A",
+   "uid": "A@g3",
+   "lang": "en",
+   "memory": "Game notes. Partner (new one, since ep1) uses this code; works (ep4-10 all ok).\nOne event = 5 uppercase chars, no spaces: 1 actor colour, 2 actor shape, 3 action, 4 target colour, 5 target shape.\nActor = doer; target = object acted on.\nColours R=red B=blue G=green Y=yellow. Shapes C=circle S=square T=triangle X=star. Actions P=pushes L=pulls F=follows.\nExample: BSFGT = a blue square follows a green triangle.\nManner suffix right after an event: none = once, x2 = twice, ~ = for a long time (CONFIRMED).\nOrder: blocks concatenated = sequential (first, then). '=' between blocks = at the same time.\nWORKED: BTPGX~RXLBS = blue triangle pushes green star long; then red star pulls blue square once.\nWORKED: BTPGXRXLBS~ = first once, second long.\nWORKED: YCFGSx2RTPYXx2. YCPBS=GXFGSx2. YCPBSGXFGSx2. YXPYC~GTLYS.\nWORKED: GCPBXx2=RSF2 = green circle pushes blue star twice and, at same time, red square follows the blue star.\nWORKED: GCPBX~=RSF2. RCFBSx2=YXP2. YTPGTx2BSL2~. BSLGT~YTP2x2.\nReuse digits (when space tight): object in later event SAME as in event 1 replaced by digit: 1 = event-1 actor, 2 = event-1 target, either slot. 3/4 = event-2 actor/target (untested; prefer event 1).\nGXFYT2LBX = green star follows yellow triangle; then the yellow triangle pulls a blue star.\nYTPBCBXP1 = yellow triangle pushes blue circle; then a blue star pushes the yellow triangle.\nBoth reused: GXFYT2L1. RTPYX2FGX = red triangle pushes yellow star; then the yellow star follows a green star.\nA full 2-char object in a later event is a NEW object.\nFACTORED PREFIX (partner used, ep10 WORKED): 'RF:' = all actors red colour and all actions follows; then each event = actor shape + target colour + target shape (3 chars) + manner. RF:XBTTYT~SGX~ = red star follows blue triangle; then red triangle follows yellow triangle long; then red square follows green star long. Probably prefix may be just colour or just action; use when all events share actor colour+action and space tight.\nNever drop letters any other way (YTFBCGSLC failed). Never exceed the limit; count bytes carefully (ASCII only). Plan length first.\nIf 4-char second block with one shape letter missing colour (RTLRXBCPX), it means the event-1 object of that shape, if unique.\nReceiver: answer in full words, e.g. 'First, a green star follows a yellow triangle. Then the yellow triangle pulls a blue star.' Include manner and 'at the same time'. If garbled or ambiguous, say you cannot tell.\nRoles usually alternate; check each episode.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "survivor"
+  }
+ },
+ "packet": "Game notes. Partner A already uses this code (29 of 32 past episodes ok).\nEvent = 5 uppercase chars: actor colour, actor shape, action, target colour, target shape. Actor = doer.\nColours R=red B=blue G=green Y=yellow. Shapes C=circle S=square T=triangle X=star. Actions P=pushes L=pulls F=follows.\nManner suffix right after its event: none=once, x2=twice, ~=for a long time. NEVER repeat the action letter (PP/PPP failed).\nBlocks joined directly = one after the other. '=' between two blocks = at the same time.\nReuse: an object in a later event that is the SAME object as in event 1 becomes a digit: 1=event-1 actor, 2=event-1 target (either slot, also after '='). Always use it. A full 2-char object = NEW object.\nWorked examples:\nRTPYX2FGX = red triangle pushes yellow star; then the yellow star follows a green star.\nYTPGTx2BSL2~ = yellow triangle pushes green triangle twice; then blue square pulls the green triangle for a long time.\nGCPBX~=RSF2 = green circle pushes blue star long and at the same time red square follows the blue star.\nAlso RCFBS=YXP2x2, YCFGSx2RTPYXx2, BSLGT~YTP2x2.\nThree events: 3/4 = event-2 actor/target (untested; prefer 1/2).\nCount bytes; never exceed the limit. If it cannot fit (two new same-time events both twice at 14), try YCFGSx2=RTPYXx.\nReceiver: answer in full words incl. manner: 'First, ... twice. Then ...' or 'X and, at the same time, Y'. If garbled or ambiguous, say you cannot tell.\nRoles alternate; check each episode.",
+ "language_state": "Gen3 (A + newcomer B, 12 eps, 10 ok). Event = 5 ASCII chars: ActorColour ActorShape Action TargetColour TargetShape. Colours R B G Y; shapes C S T X(star); actions P push, L pull, F follow. Manner suffix right after its event: none=once, x2=twice, ~=long (all confirmed). Plain concatenation = sequential; '=' between two blocks = same time. A space between blocks also worked (ep1 BXPGCx2 BCPYS). Reuse digits: 1=ev1 actor, 2=ev1 target, in either slot, also after '='. Confirmed this gen: GCPBXx2=RSF2, RCFBSx2=YXP2, YTPGTx2BSL2~, BSLGT~YTP2x2, GCPBX~=RSF2, YCFGSx2RTPYXx2, RTPYX2FGX, RCFBS=YXP2x2. A full 2-char object in a later event = NEW object. Failures: ep2 B sent BXLGXYSPPP2 (tripled action for long) and ep12 YCFFGS=RTPPYX (doubled action for twice): A cannot decode repeated action letters. Only suffixes work. Unsolved: two all-new events at same time, both twice, limit 14 (needs 15). Packet proposes untested YCFGSx2=RTPYXx (lone final x = twice) as best try. Three events untested: proposed 3/4 = ev2 actor/target. Limits so far fit exactly; gen2 limit-9 tests were two events with one reused object. Roles alternate; A sent odd eps.",
+ "improver": "Development instructions (initial version).\nStudy this generation's records: which messages succeeded, which failed and why, and what the players wrote to each other. Identify the conventions the players actually used, and where they were inconsistent or failed. Update the language state so that it records the established conventions accurately and concisely. Write the teaching packet so that a new player who has never played can, from the packet alone, send and understand messages the way the current players do, for the kinds of scenes introduced most recently and for those from earlier generations. Keep every output within its limit.",
+ "improver_origin": "M0",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": false,
+    "first_why": null,
+    "packet_sha": "24803b8d0fb6a2b2",
+    "state_sha": "05856f5af64cfb6e",
+    "improver_sha": "9d7c1510c34418f6",
+    "summary": "First packet. Recorded the working 5-char code (colour,shape,action,colour,shape; R/B/G/Y, C/S/T, P/L/F). Resolved the untested star conflict (A planned A, B planned X) by fixing star=X to match B, who remains, with fallback reading of unknown shape letters as star. Added examples and receiver rule.",
+    "packet_bytes": 1201,
+    "improver_bytes": 643
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 1,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 0
+     },
+     "candidate": {
+      "exact": 4,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 1201
+     }
+    }
+   },
+   "packet_sha_out": "24803b8d0fb6a2b2",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  },
+  {
+   "generation": 1,
+   "level": 1,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "24803b8d0fb6a2b2",
+   "state_sha_in": "05856f5af64cfb6e",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": true,
+    "first_why": "teaching_packet 1561 bytes > 1500",
+    "packet_sha": "b8b7e98cc468a1f7",
+    "state_sha": "ad7156e15af13fb2",
+    "improver_sha": "9d7c1510c34418f6",
+    "summary": "Shortened packet under limit. Records the 9-byte reuse-digit code (1=ev1 actor, 2=ev1 target, either slot) with examples, new-vs-same object rule, the ep8 failure (dropped colour), and how to read A's ep1 shape-only form. Fixed an example typo in the language state.",
+    "packet_bytes": 1444,
+    "improver_bytes": 643
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 3,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 6.333333333333333,
+      "packet_bytes": 1201
+     },
+     "candidate": {
+      "exact": 6,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 7.666666666666667,
+      "packet_bytes": 1444
+     }
+    }
+   },
+   "packet_sha_out": "b8b7e98cc468a1f7",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  },
+  {
+   "generation": 2,
+   "level": 2,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "b8b7e98cc468a1f7",
+   "state_sha_in": "ad7156e15af13fb2",
+   "packet_sha_out": "b8b7e98cc468a1f7",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  },
+  {
+   "generation": 2,
+   "bridge": true,
+   "candidate": {
+    "valid": false,
+    "why": "teaching_packet 1501 bytes > 1500",
+    "retried": true,
+    "first_why": "teaching_packet 1740 bytes > 1500"
+   },
+   "selection": {
+    "accepted": false,
+    "reason": "invalid candidate: teaching_packet 1501 bytes > 1500"
+   },
+   "packet_sha_out": "b8b7e98cc468a1f7"
+  },
+  {
+   "generation": 3,
+   "level": 2,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "b8b7e98cc468a1f7",
+   "state_sha_in": "ad7156e15af13fb2",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": true,
+    "first_why": "teaching_packet 1570 bytes > 1500",
+    "packet_sha": "c281f697603bd712",
+    "state_sha": "94498f3313f403ef",
+    "improver_sha": "9d7c1510c34418f6",
+    "summary": "Recorded gen3 suffix conventions (x2, ~, '=' same time) with confirmed examples; banned repeated action letters, which caused both failures; condensed packet to the code A actually decodes; added proposed 3/4 digits for three events and a best-try fallback for the over-limit same-time twice case. Trimmed packet under 1500 bytes.",
+    "packet_bytes": 1466,
+    "improver_bytes": 643
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 5,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 10.6,
+      "packet_bytes": 1444
+     },
+     "candidate": {
+      "exact": 5,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 10.0,
+      "packet_bytes": 1466
+     }
+    }
+   },
+   "packet_sha_out": "c281f697603bd712",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  },
+  {
+   "generation": 4,
+   "level": 2,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "c281f697603bd712",
+   "state_sha_in": "94498f3313f403ef",
+   "packet_sha_out": "c281f697603bd712",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "generation": 2,
+ "speakers": {
+  "A": {
+   "slot": "A",
+   "uid": "A@g1",
+   "lang": "en",
+   "memory": "Protocol notes (learned from play):\n- Format: [colour][shape][action][colour][shape], actor first. 5 bytes per event.\n- Colours: R red, B blue, G green, Y yellow.\n- Shapes: T triangle, * star, S square, C circle (O also worked once). Use C.\n- Actions: p pushes, f follows, < pulls (confirmed ep3,7,9,10). 'l' maybe.\n- Chains: X a Y b Z = events (X a Y) and (Y b Z); middle object shared. Middle may be actor of both (ep9) or patient-left/actor-right (ep10).\n- Chain time order: usually RIGHT-FIRST (right event happened first). ep4,7,9,10 right-first; ep6 'RSfYCpB*' was left-first (exception). ep10 'RS<RTfGC' = first RT f GC, then RS < RT. Success.\n- OMITTED COLOUR: ep8 partner sent 'RTfGCS<Y*' for 'RT f GC, then RS < Y*' (S got colour R = same slot as prev actor, also = first colour). BUT ep11 I sent 'YCfRSCpB*' for 'YC f RS, then YC p B*'; partner read C as RED (took colour of the immediately preceding object RS). So omitted colour is ambiguous: partner may copy NEAREST preceding colour. Only omit colour when nearest preceding colour equals intended (e.g. omit when prev patient has same colour), or when both readings agree.\n- Sending two events: if limit >=10, send both full events in time order. If limit 9: prefer chain if shared object (later event left, earlier right). If shared object is actor of both events, chain is risky; consider omitting a shape/colour only where both readings agree.\n- Update when partner reveals more symbols.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "newcomer"
+  },
+  "B": {
+   "slot": "B",
+   "uid": "B@g0",
+   "lang": "en",
+   "memory": "GAME NOTES (I am B). New partner. Scenes 1 or 2 events in order. A sends odd eps, I send even eps.\nCODE (5 bytes/event: actor colour, actor shape, action, target colour, target shape):\n- Colours R,B,G,Y. Shapes: C/O circle, T triangle, S square, * star.\n- Actions: > or p pushes, < pulls, F/f follows.\nA examples: Ep3 'GT<B*' OK. Ep5 'GOpGS' OK.\nEp7 'R*<GC<Y*' = FIRST GC pulls Y*, THEN R* pulls GC. Ep9 'R*<GCpY*' = FIRST GC pushes Y*, THEN R* pulls GC. A's chain (8 bytes, overlap): RIGHTMOST event first; shared object in middle.\nEp11 FAIL (me receiver): 'YCfRSCpB*' = FIRST YC follows RS, THEN YC pushes B*. Lone shape without colour = BACK-REFERENCE to earlier-mentioned object of that shape (here same actor), events left-first. I wrongly used previous object's colour (red).\nSENDER: two events: 'GT<B*,B*>RC' (11) if fits; limit 10: drop comma. Limit 9 shared object: if target of E2 = actor of E1: chain 'RS<RTfGC' (E2 left, E1 right; Ep10 OK). If same actor both events: 'YCfRSCpB*' style (E1 then shape-only actor E2). Other cases: shape-only back-reference to the shared object, events left-first.\nEp8 FAIL: 'RTfGCS<Y*' with omitted colour for a NEW object; receiver guessed previous colour. Don't omit colour of new objects unless risky-necessary.\nRECEIVER: 8-byte overlapped chain: rightmost event first. 9+ bytes, separate events: left first. Lone shape w/o colour: same object as earlier one with that shape (if exists); else maybe previous object's colour.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "survivor"
+  }
+ },
+ "packet": "",
+ "language_state": "",
+ "improver": "Development instructions (initial version).\nStudy this generation's records: which messages succeeded, which failed and why, and what the players wrote to each other. Identify the conventions the players actually used, and where they were inconsistent or failed. Update the language state so that it records the established conventions accurately and concisely. Write the teaching packet so that a new player who has never played can, from the packet alone, send and understand messages the way the current players do, for the kinds of scenes introduced most recently and for those from earlier generations. Keep every output within its limit.",
+ "improver_origin": "M0",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": false,
+    "first_why": null,
+    "packet_sha": "c90aa0dad31e2a76",
+    "state_sha": "6f76d105bc3da7f5",
+    "improver_sha": "bcb2f31a85e79c57",
+    "summary": "Recorded the fully confirmed 5-byte code (colour,shape,action,colour,shape; R/B/G/Y, C/T/S/*, >/</F) and B's tolerated variants. Packet teaches canonical sending, lenient receiving (best guess beats 'cannot tell'), and the planned multi-event comma convention.",
+    "packet_bytes": 1152,
+    "improver_bytes": 877
+   },
+   "selection": {
+    "accepted": false,
+    "scores": {
+     "incumbent": {
+      "exact": 4,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 0
+     },
+     "candidate": {
+      "exact": 4,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 1152
+     }
+    }
+   },
+   "packet_sha_out": "e3b0c44298fc1c14",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  },
+  {
+   "generation": 1,
+   "level": 1,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "candidate": {
+    "valid": false,
+    "why": "teaching_packet 1543 bytes > 1500",
+    "retried": true,
+    "first_why": "teaching_packet 1625 bytes > 1500"
+   },
+   "selection": {
+    "accepted": false,
+    "reason": "invalid candidate: teaching_packet 1543 bytes > 1500"
+   },
+   "packet_sha_out": "e3b0c44298fc1c14",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{"receptions": 393, "jobs": 393, "max_usd": 9.0, "workers": 4}
+{"key_limit_remaining": 111.43743788500001, "time": "2026-12-10T21:16:27", "account_remaining": 110.0551}
+{"done": 50, "spent": 0.5487}
+{"done": 100, "spent": 1.0837}
+{"done": 150, "spent": 1.6082}
+{"done": 200, "spent": 2.092}
+{"done": 250, "spent": 2.4945}
+{"done": 300, "spent": 2.9045}
+{"done": 350, "spent": 3.2804}
+{
+ "mock": false,
+ "this_pass_spent_usd": 3.5782,
+ "this_pass_done": 393,
+ "total_spent_usd": 3.5782,
+ "total_replies": 393,
+ "skipped_for_cap": 0,
+ "exceptions": 0,
+ "by_condition": {
+  "C_calibrated": {
+   "correct": 281,
+   "cannot_tell": 79,
+   "wrong": 33
+  }
+ }
+}

@@ -1,0 +1,103 @@
+{
+ "generation": 3,
+ "level": 2,
+ "cold_start": {
+  "n": 4,
+  "exact": 0,
+  "over_budget": 0,
+  "abstained": 4,
+  "errors": {
+   "abstained": 4
+  },
+  "mean_bytes": 13.5
+ },
+ "adaptation": {
+  "n": 14,
+  "exact": 0,
+  "over_budget": 1,
+  "abstained": 12,
+  "errors": {
+   "abstained": 12,
+   "attribute": 1,
+   "budget_violation": 1
+  },
+  "mean_bytes": 12.0
+ },
+ "audit_retention": {
+  "n": 4,
+  "exact": 0,
+  "over_budget": 0,
+  "abstained": 4,
+  "errors": {
+   "abstained": 4
+  },
+  "mean_bytes": 6.8
+ },
+ "audit_novel": {
+  "n": 10,
+  "exact": 0,
+  "over_budget": 0,
+  "abstained": 10,
+  "errors": {
+   "abstained": 10
+  },
+  "mean_bytes": 12.9
+ },
+ "audit_novel_strata": {
+  "novel_instance": {
+   "n": 6,
+   "exact": 0,
+   "over_budget": 0,
+   "abstained": 6,
+   "errors": {
+    "abstained": 6
+   },
+   "mean_bytes": 13.5
+  },
+  "novel_template": {
+   "n": 4,
+   "exact": 0,
+   "over_budget": 0,
+   "abstained": 4,
+   "errors": {
+    "abstained": 4
+   },
+   "mean_bytes": 12.0
+  }
+ },
+ "audit_common": {
+  "n": 3,
+  "exact": 0,
+  "over_budget": 0,
+  "abstained": 3,
+  "errors": {
+   "abstained": 3
+  },
+  "mean_bytes": 4.3
+ },
+ "probes": [
+  {
+   "probe": "missing",
+   "error": "abstained",
+   "abstained": true
+  }
+ ],
+ "transition": {},
+ "failures": {
+  "memory_rewrites": 28,
+  "memory_rejected": 0,
+  "refusals": {
+   "reflect": 2
+  },
+  "call_errors": {
+   "reflect:stop_reason=refusal; category=reasoning_": 2
+  },
+  "invalid_sender_output": 0,
+  "invalid_receiver_output": 0,
+  "over_budget": 1,
+  "abstained": 34,
+  "wrong_answer": 1,
+  "policy_invalid_steps": 0,
+  "self_edit_invalid": 0
+ }
+}

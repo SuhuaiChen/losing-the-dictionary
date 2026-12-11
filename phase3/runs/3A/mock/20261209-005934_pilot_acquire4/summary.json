@@ -1,0 +1,43 @@
+{
+ "mode": "pilot",
+ "jobs": [
+  {
+   "job": "pilot/acquire/4",
+   "family": "acquire",
+   "variant": "style=letters",
+   "valid": true,
+   "why": null,
+   "actions": [
+    "inspect_records",
+    "draft_packet",
+    "finish"
+   ],
+   "notes": [
+    "",
+    "",
+    ""
+   ],
+   "tests": [],
+   "packet_bytes": 4,
+   "eval": {
+    "exact": 0,
+    "n": 6,
+    "errors": {
+     "abstained": 6
+    }
+   },
+   "refs": {},
+   "dev_calls": 3,
+   "dev_cost_usd": 0.0,
+   "job_calls": 9,
+   "job_cost_usd": 0.0,
+   "packet": "junk"
+  }
+ ],
+ "spent_usd": 0.0,
+ "calls": 9,
+ "stopped": null,
+ "model": {
+  "model": "mock"
+ }
+}

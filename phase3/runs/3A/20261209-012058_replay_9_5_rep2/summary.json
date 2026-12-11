@@ -1,0 +1,101 @@
+{
+ "mode": "replay",
+ "jobs": [
+  {
+   "job": "replay/2C/B_s202/g2",
+   "source": "2C/20261208-114601_B_en_s202_0-5_1-9_2-14_notesoff",
+   "level": 2,
+   "n_records": 12,
+   "records_ok": 3,
+   "valid": true,
+   "why": null,
+   "actions": [
+    "inspect_records",
+    "draft_packet",
+    "draft_packet",
+    "draft_packet",
+    "test_packet",
+    "finish"
+   ],
+   "tests": [
+    {
+     "exact": 4,
+     "n": 4
+    }
+   ],
+   "packet_bytes": 1497,
+   "eval": {
+    "exact": 5,
+    "n": 8,
+    "errors": {
+     "attribute": 1,
+     "abstained": 2
+    }
+   },
+   "eval_current_packet": null,
+   "dev_calls": 14,
+   "dev_cost_usd": 0.28374,
+   "job_calls": 30,
+   "job_cost_usd": 0.52527,
+   "packet": "Code shared with partner A, who uses exactly this. Check your role each episode.\nBLOCK per event: [actor colour][actor shape][action][target colour][target shape]\nColours R B G Y. Shapes C=circle S=square T=triangle *=star. Actions > pushes, < pulls, ~ follows. Actor first.\nMANNER right after block: nothing=once, 2=twice, L=long.\nORDER: blocks in time order, no separator = one after another. '&' between two blocks = same time.\nLimits 5/9/14 bytes, ASCII only. Shorten only if needed, never drop an event or manner mark. Keep first block full:\n1) Target same colour as actor: drop target colour. YS<YC -> YS<C\n2) Same actor as previous block: drop actor, start with action. RS>GC then RS>G* -> RS>GC>G*\n3) Same action as previous block: drop action. GC>YT, RC>YS twice, Y*>GS -> GC>YTRCYS2Y*GS\nExamples:\nYC~GS = yellow circle follows green square\nB*>RS&YS>GCL<C = blue star pushes red square while yellow square pushes green circle long; then yellow square pulls yellow circle\nRC<Y*BT~RSL~YC = red circle pulls yellow star; then blue triangle follows red square long; then blue triangle follows yellow circle\nRECEIVER: read left to right. Block starting with colour = actor given. Starting with > < ~ = same actor as the most recent block. Colour where action should be = previous action repeated. Target as shape only = actor's colour. Then optional 2 or L, then optional &. Decode with these rules; say cannot tell only if truly unparseable. Every event in the message must be in your answer."
+  },
+  {
+   "job": "replay/2C/B_s201/g2",
+   "source": "2C/20261208-112404_B_en_s201_0-5_1-9_2-14_notesoff",
+   "level": 2,
+   "n_records": 12,
+   "records_ok": 10,
+   "valid": true,
+   "why": null,
+   "actions": [
+    "inspect_records",
+    "draft_packet",
+    "draft_packet",
+    "draft_packet",
+    "test_packet",
+    "finish"
+   ],
+   "tests": [
+    {
+     "exact": 4,
+     "n": 4
+    }
+   ],
+   "packet_bytes": 1476,
+   "eval": {
+    "exact": 5,
+    "n": 8,
+    "errors": {
+     "abstained": 2,
+     "attribute": 1
+    }
+   },
+   "eval_current_packet": null,
+   "dev_calls": 14,
+   "dev_cost_usd": 0.24411,
+   "job_calls": 30,
+   "job_cost_usd": 0.46512,
+   "packet": "Game notes. Partner A uses this code; follow it exactly.\nEvent = 5 uppercase chars: actor colour, actor shape, action, target colour, target shape.\nColours R=red B=blue G=green Y=yellow. Shapes C=circle S=square T=triangle X=star. Actions P=pushes L=pulls F=follows.\nBSFGT = a blue square follows a green triangle.\nFrequency: action letter once=once, doubled=twice (GCLLBS), tripled=for a long time (YCPPPGT). No words, no spaces (these failed).\nEvents in time order, concatenated; no separator = one after another (YTPPRSYXLBS).\nSimultaneous: '&' between the two simultaneous blocks (YTPPRS&YXLBS).\nReuse digit for an object already seen ('the ...'): 1=event-1 actor, 2=event-1 target, 3=event-2 actor, 4=event-2 target; any slot; use the lowest digit. Full colour+shape = a NEW object. Digits never mean frequency.\nGSLYS2PRT = green square pulls yellow square; then the yellow square pushes a red triangle.\nGTFFFRC&YCP1 = green triangle follows red circle for a long time and, at the same time, a yellow circle pushes the green triangle.\nYTFBT1PRX2FFBS = yellow triangle follows blue triangle; then the yellow triangle pushes a red star; then the blue triangle follows a blue square twice.\nLimits 5/9/14 bytes; count bytes, never exceed.\nReceiver: decode by position; answer in full words: 'First, A. Then B.' or 'A and, at the same time, B.' Use 'the' for reused objects, add 'twice'/'for a long time'. If garbled or ambiguous, say you cannot tell.\nRoles usually alternate."
+  }
+ ],
+ "spent_usd": 0.99038,
+ "calls": 60,
+ "stopped": null,
+ "model": {
+  "model": "claude-opus-5-5",
+  "thinking": "adaptive",
+  "effort": "medium",
+  "provider": "openrouter",
+  "caching": "system prompt (ephemeral)",
+  "structured_output": "output_config.format json_schema",
+  "route_model": "anthropic/claude-opus-5.5",
+  "base_url": "https://openrouter.ai/api",
+  "routing": {
+   "only": [
+    "anthropic"
+   ],
+   "allow_fallbacks": false,
+   "require_parameters": true
+  }
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "generation": 1,
+ "speakers": {
+  "A": {
+   "slot": "A",
+   "uid": "A@g0",
+   "lang": "en",
+   "memory": "Game: 2 players alternate sender/receiver. Ep1 I sent over limit -> fail. Ep2 partner English first msg -> fail. Ep3-10 all success with code (ep7 I sent o~hn<a; ep8 partner sent f<ai>a; ep9 I sent h>lf<l; ep10 partner sent f>nn<h). AGREED CODE (working): object = letter a-p = 'a'+4*colour+shape; colour r0 b1 g2 y3; shape circle0 square1 tri2 star3. red a b c d; blue e f g h; green i j k l; yellow m n o p. Event = actor+action+patient, action > push, < pull, ~ follow. 2 events = 6 chars in order (e.g. o~hn<a). 1 event = 3 chars. Use when limit>=6 (or 3 for 1 event). COMPACT FALLBACK (use if limit too small): event = 2 chars: first char = actor+action: push = a-p, pull = A-P, follow = q,r,s,t,u,v,w,x,y,z,Q,R,S,T,U,V (object 0..15); second char = patient a-p. 2 events = 4 chars, 1 event = 2 chars. Decode by length: 6/3 = full code, 4/2 = compact. Always count bytes vs limit before sending; prefer full code if fits. As receiver: if unclear, say cannot tell. Notes budget limited; avoid sending notes unless needed.",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  },
+  "B": {
+   "slot": "B",
+   "uid": "B@g0",
+   "lang": "en",
+   "memory": "Game: I am B. Code: object = letter a-p, index = 4*colour+shape. Colour red0 blue1 green2 yellow3; shape circle0 square1 triangle2 star3. a=red circ,b=red sq,c=red tri,d=red star,e=blue circ,f=blue sq,g=blue tri,h=blue star,i=green circ,j=green sq,k=green tri,l=green star,m=yel circ,n=yel sq,o=yel tri,p=yel star. FULL code: event = actor,action,patient; '>' push, '<' pull, '~' follow. One event 3 chars, two events 6 chars in order (e.g. f<ai>a). COMPACT code (use if limit <6 for 2 events, or <3 for 1 event): event = 2 chars actor+patient; patient a-p = push, A-P = pull, follow = index into '0123456789@#$%&*'. Rule: use full code if it fits limit, else compact. Decode by length: 3 or 6 = full; 2 or 4 = compact. History: ep1 fail (too long), ep2 fail (English rule, done), ep3-ep10 all ok (ep10 f>nn<h). Code works; keep it, no notes needed. Always count bytes; ASCII only. As receiver: decode; if unclear say cannot tell.",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  }
+ },
+ "packet": "",
+ "language_state": "",
+ "improver": "Development instructions (initial version).\nStudy this generation's records: which messages succeeded, which failed and why, and what the players wrote to each other. Identify the conventions the players actually used, and where they were inconsistent or failed. Update the language state so that it records the established conventions accurately and concisely. Write the teaching packet so that a new player who has never played can, from the packet alone, send and understand messages the way the current players do, for the kinds of scenes introduced most recently and for those from earlier generations. Keep every output within its limit.",
+ "improver_origin": "M0",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 1,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "packet_sha_out": "e3b0c44298fc1c14",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  }
+ ]
+}

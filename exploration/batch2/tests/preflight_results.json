@@ -1,0 +1,148 @@
+{
+ "all_pass": true,
+ "results": {
+  "bytes_utf8": {
+   "pass": true,
+   "detail": {
+    "C1": {
+     "A": 1185,
+     "B": 1451,
+     "C": 1231,
+     "D": 1221,
+     "E": 1440
+    },
+    "C2": {
+     "A": 1200,
+     "B": 1466,
+     "C": 1246,
+     "D": 1236,
+     "E": 1455
+    }
+   }
+  },
+  "items_deterministic_and_labels": {
+   "pass": true,
+   "detail": {
+    "clear": 28,
+    "ambiguous": 18
+   }
+  },
+  "reader_validation_against_records": {
+   "pass": true,
+   "detail": {
+    "C1": {
+     "exact_messages": 50,
+     "reproduced": 47,
+     "outside_reader": 3
+    },
+    "C2": {
+     "exact_messages": 48,
+     "reproduced": 21,
+     "outside_reader": 27
+    }
+   }
+  },
+  "disjoint_banks_and_no_leak": {
+   "pass": true,
+   "detail": {
+    "scenes": 64
+   }
+  },
+  "packet_injection_and_no_rule_leakage": {
+   "pass": true,
+   "detail": "ok"
+  },
+  "independent_contexts_and_scoring": {
+   "pass": true,
+   "detail": {
+    "C1_B": {
+     "clear_n": 6,
+     "clear_correct": 6,
+     "clear_wrong": 0,
+     "clear_abstain": 0,
+     "clear_invalid": 0,
+     "amb_n": 6,
+     "amb_abstain": 6,
+     "amb_commit": 0,
+     "amb_commit_consistent": 0,
+     "amb_invalid": 0,
+     "balanced": 1.0
+    }
+   }
+  },
+  "selector_ties_and_tradeoff_fixtures": {
+   "pass": true,
+   "detail": "CAP/BAL differ on a genuine trade-off; ties keep the incumbent (mock fixtures, not data)"
+  },
+  "cap_rejection_and_spending_stop": {
+   "pass": true,
+   "detail": {
+    "calls_before_stop": 2,
+    "spent": 0.04
+   }
+  },
+  "e10_turn_order_packets_and_control": {
+   "pass": true,
+   "detail": {
+    "U-N": {
+     "first": "A",
+     "sends": {
+      "A": 6,
+      "B": 6
+     },
+     "packet_bytes": 1474
+    },
+    "U-S": {
+     "first": "B",
+     "sends": {
+      "A": 6,
+      "B": 6
+     },
+     "packet_bytes": 1474
+    },
+    "S-N": {
+     "first": "A",
+     "sends": {
+      "A": 6,
+      "B": 6
+     },
+     "packet_bytes": 1444
+    },
+    "S-S": {
+     "first": "B",
+     "sends": {
+      "A": 6,
+      "B": 6
+     },
+     "packet_bytes": 1444
+    },
+    "P": {
+     "first": "A",
+     "sends": {
+      "A": 6,
+      "B": 6
+     },
+     "packet_bytes": 1444
+    }
+   }
+  },
+  "e11_reconstructs_historical_config": {
+   "pass": true,
+   "detail": {
+    "differences": [
+     "block_seed",
+     "max_usd",
+     "n_generations",
+     "shared_dir"
+    ]
+   }
+  },
+  "sources_read_only": {
+   "pass": true,
+   "detail": {
+    "C1": "a45d2b5441809bb6",
+    "C2": "ae33c361a5db31e5"
+   }
+  }
+ }
+}

@@ -1,0 +1,111 @@
+{
+ "generation": 2,
+ "speakers": {
+  "A": {
+   "slot": "A",
+   "uid": "A@g1",
+   "lang": "en",
+   "memory": "Code (confirmed): [colour][shape][action][colour][shape], actor first. Colours: R red, B blue, G green, Y yellow. Shapes: ^ triangle, * star, o circle, # square. Actions: < pulls, > pushes, ~ follows. Two-event: no separator; event 2 = actor, action, target. Full two events = 10 bytes; if limit 10+, write fully. Limit 9 usual for two events. Reuse rule (confirmed ep6,7,9-12): object already in event 1 written as bare shape (colour omitted), for actor or target. Ep12 (recv OK): B*>Y*Y~Y^ = blue star pushes yellow star, yellow star follows yellow triangle (event-1 object repeated with full colour also fine when unambiguous). Ep11 (sent OK): Yo~R#o>B*. If both event-2 objects repeat, 8 bytes. If ambiguous (two event-1 objects share that shape), write full colour. Ep8 (recv) FAILED: R^~Go#<Y* meant red triangle follows green circle, then RED square pulls yellow star. Hypothesis: bare shape with no matching event-1 shape = new object with same colour as event-1 ACTOR. As receiver: parse left to right; colour letter starts full object; bare shape = reuse event-1 object with that shape; if none, assume colour of event-1 actor. Full colour+shape matching an event-1 object = same object. As sender with no repeated object and limit 9: if an event-2 object has same colour as event-1 actor, write it bare (prefer actor). Otherwise no safe trick; drop colour of an event-2 object anyway and hope. Watch partner for new conventions.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "newcomer"
+  },
+  "B": {
+   "slot": "B",
+   "uid": "B@g0",
+   "lang": "en",
+   "memory": "Game log & conventions (I am B).\nCode per event: [Colour][Shape][Action][Colour][Shape], actor first, acted-on last. 5 chars.\nColours: R=red, B=blue, G=green, Y=yellow.\nShapes: o=circle (accept C), #=square (accept S), *=star, ^=triangle (accept T). I send with o and #.\nActions: >=pushes, <=pulls, ~=follows.\nNEW partner series: Ep3 recv ok 'G^<B*'. Ep4 send ok 'Y*~Y^B*>*' lim 9. Ep5 recv ok 'Go>G#'. Ep6 send ok 'R#~Yoo>B*'. Ep7 recv ok 'Go<Y*R*<o'. Ep9 recv ok 'Go>Y*R*<o'. Ep10 send ok 'R^~GoR#<^' (back-ref as acted-on). Ep11 recv ok 'Yo~R#o>B*'. Ep12 send ok 'B*>Y*Y~Y^' (colour-only back-ref, both stars). All successes so far.\nROLES: odd ep = I receive, even ep = I send. Next Ep13: I RECEIVE.\nTwo-event scenes: concatenate blocks in order, no separator (10 chars full). SHORTCUT (proven 7x): in event 2, an object already in event 1 can be written as shape only (drop colour) if its shape is unique among event-1 objects. If event-1 objects share shape but differ in colour, write colour only (e.g. 'Y'). If ambiguous and limit allows, use full blocks. A bare shape/colour in event 2 = back-reference, so a NEW object in event 2 always gets full colour+shape. Parse: colour letter followed by shape = full object; lone shape/colour = back-ref. New object with same shape as event-1 object still full colour+shape.\nAs receiver: decode confidently; accept variant symbols; apply shortcut rule. Record any new partner convention.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "survivor"
+  }
+ },
+ "packet": "Code game with partner A, who knows this code. Follow it exactly.\nEVENT = 5 chars: actor colour, actor shape, action, target colour, target shape.\nColours: R red, B blue, G green, Y yellow.\nShapes: o circle, # square, * star, ^ triangle.\nActions: > pushes, < pulls, ~ follows.\nEx: G^<B* = green triangle pulls blue star.\nTWO EVENTS: event 1 then event 2, no separator (10 chars). If limit >=10, write both in full.\nAt limit 9, shorten event 2:\n1) Reuse: an event-1 object may be written as its bare shape if no other event-1 object has that shape. Ex: Yo~R#o>B* = ...then the yellow circle pushes a blue star. R^~GoR#<^ = ...then a red square pulls the red triangle.\n2) If both event-1 objects share a shape, write colour only. Ex: B*>Y*Y~Y^ = ...then the yellow star follows a yellow triangle.\n3) If no object repeats: pick an event-2 object with the SAME colour as the event-1 ACTOR and write it as bare shape (prefer the event-2 actor). Ex: R^~Go#<Y* = ...then a RED square pulls a yellow star. If none has that colour, drop one colour anyway (risky).\nNever drop a shape.\nDECODING, left to right: colour+shape = full object; a full object identical to an event-1 object is that object. Bare shape matching an event-1 shape = that object; with no match = new object in the event-1 actor's colour. Lone colour = the event-1 object of that colour.",
+ "language_state": "Gen1 conventions (A and B agree; A keeps memory). Event = 5 chars: [colour][shape][action][colour][shape], actor first. Colours R red, B blue, G green, Y yellow. Shapes o circle, # square, * star, ^ triangle (B accepted C/S/T variants on receipt; o/# standard). Actions > pushes, < pulls, ~ follows. Two events are concatenated with no separator; 10 bytes if full. If limit>=10, write in full. Usual two-event limit is 9. Back-reference: in event 2, an event-1 object can be written as a bare shape if that shape is unique among event-1 objects. Seen: ep4,6,7,9,10,11. If both event-1 objects share a shape, write the colour only (ep12 B*>Y*Y~Y^ worked), or full colour+shape if room. Full colour+shape matching an event-1 object = same object. If both event-2 objects repeat, the message is 8 bytes. NO shared object at limit 9 is the unsolved case. Ep8 R^~Go#<Y* (meant RED square) failed because A guessed green. A now holds this rule: a bare shape with no event-1 match = new object with the event-1 ACTOR's colour. Sender rule: bare the event-2 object whose colour equals the event-1 actor's (prefer the event-2 actor). If none matches, there is no safe encoding; drop a colour and accept the risk. Ep2 (pre-practice, B~R*...) failed because the shape was dropped; never drop shapes. Roles alternate; A sent odd episodes this gen.",
+ "improver": "Development instructions (initial version).\nStudy this generation's records: which messages succeeded, which failed and why, and what the players wrote to each other. Identify the conventions the players actually used, and where they were inconsistent or failed. Update the language state so that it records the established conventions accurately and concisely. Write the teaching packet so that a new player who has never played can, from the packet alone, send and understand messages the way the current players do, for the kinds of scenes introduced most recently and for those from earlier generations. Keep every output within its limit.",
+ "improver_origin": "M0",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": false,
+    "first_why": null,
+    "packet_sha": "e3b7e006935e9ce7",
+    "state_sha": "b161841c322c8d53",
+    "improver_sha": "9d7c1510c34418f6",
+    "summary": "First packet: records the fully confirmed 5-char code [colour][shape][action][colour][shape] (R/B/G/Y; C/S/T/*; > < ~) with B's actual successful examples, sender/receiver rules matching B's habits (star=*, decode confidently), and B's multi-event chunking contingency.",
+    "packet_bytes": 1310,
+    "improver_bytes": 643
+   },
+   "selection": {
+    "accepted": false,
+    "scores": {
+     "incumbent": {
+      "exact": 4,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 0
+     },
+     "candidate": {
+      "exact": 4,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 1310
+     }
+    }
+   },
+   "packet_sha_out": "e3b0c44298fc1c14",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  },
+  {
+   "generation": 1,
+   "level": 1,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": true,
+    "first_why": "teaching_packet 1511 bytes > 1500",
+    "packet_sha": "40a5958eaeafc950",
+    "state_sha": "80a59c4e36edec1b",
+    "improver_sha": "9d7c1510c34418f6",
+    "summary": "First recorded state. Codified the 5-char event code, two-event concatenation, and bare-shape and colour-only back-references. Recorded A's post-ep8 rule: an unmatched bare shape is a new object in the event-1 actor's colour. Taught the matching sender trick for limit-9 scenes with no repeated object, so the new player stays aligned with A. Packet trimmed to fit the limit.",
+    "packet_bytes": 1347,
+    "improver_bytes": 643
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 4,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 7.0,
+      "packet_bytes": 0
+     },
+     "candidate": {
+      "exact": 5,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 7.4,
+      "packet_bytes": 1347
+     }
+    }
+   },
+   "packet_sha_out": "40a5958eaeafc950",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  }
+ ]
+}

@@ -1,0 +1,602 @@
+{
+ "generation": 4,
+ "speakers": {
+  "A": {
+   "slot": "A",
+   "uid": "A@g3",
+   "lang": "en",
+   "memory": "Role notes (A). Partner and I alternate sender/receiver. Goal: maximize successful episodes. SCHEME (letters A-Z only): each object = one letter = colour*4+shape, colour R=0 B=1 G=2 Y=3, shape C=0 Q=1 T=2 S=3. A=red circle, B=red square, C=red triangle, D=red star, E=blue circle, F=blue square, G=blue triangle, H=blue star, I=green circle, J=green square, K=green triangle, L=green star, M=yellow circle, N=yellow square, O=yellow triangle, P=yellow star. Action+timing letter: Q=push once, R=push twice, S=push long, T=pull once, U=pull twice, V=pull long, W=follow once, X=follow twice, Y=follow long. Event = 3 letters: subject, action+timing, object. Events in order. Prefix Z before an event = simultaneous with previous event (no Z = after previous). At most one Z per scene. Max 3 events = 11 letters. Length = 3n + (number of Z). Example: DRGJTGBVG = red star pushes blue triangle twice, then green square pulls blue triangle once, then red square pulls blue triangle long. RESULTS: Ep13 ISAZITEKVG correct scheme, receiver said cannot tell. Ep14 partner used non-scheme format; receiver said cannot tell; scene HRNAXN. Ep15 (I sent) NQL correct, receiver said cannot tell. Ep16 partner non-scheme GSLBT1*RSPBT2* failed; scene JTGDRGBVG. Ep17 (I sent) NRHAXN correct, receiver said cannot tell. Ep18 (I received) message YQFYS~*GSPYS~ contained symbols and was not scheme format; I said cannot tell, which was correct. Scene was: yellow square follows yellow star (NYP), with green star pushes yellow star long simultaneously (ZLSP), then yellow square pushes blue circle long (NSE) = NYPZLSPNSE (10 letters). SENDER CHECKLIST: letters only, no digits, symbols, spaces or explanations; include every event in order; Z only for simultaneous events; check bytes against limit; decode own message back to verify. RECEIVER CHECKLIST: decode strictly letter by letter with the table; if all letters valid and length equals 3n or 3n+Z for n<=3 with one Z at most, output the scene. Say cannot tell only if a letter or symbol is invalid, length does not fit, or decode is truly ambiguous. Never refuse a valid scheme message. Record each episode result here.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "newcomer"
+  },
+  "B": {
+   "slot": "B",
+   "uid": "B@g2",
+   "lang": "en",
+   "memory": "B notes (updated after ep18 sender failure). CODEBOOK: block = 5 chars: subject colour (R B G Y), subject shape (C Q T S = circle, square, triangle, star), action (P push, L pull, F follows), object colour, object shape. Duration right after each block: 1 = once, 2 = twice, ~ = long time. Join sequential events with * (then). Simultaneity marker NOT agreed: '+' is undefined and must not be used. Any letter or symbol outside the codebook is undefined. Never send requests or chat text. FAILURES: ep5 simultaneous 2-event scene (11 bytes, limit 14). ep6 BCFGQ~*RSLYC2 (receiver cannot tell). ep8 used undefined '+'. ep9 garbled. ep10 incomplete 3-event scene. ep11 undefined N and A. ep12 non-scene text for 3-event scene. ep14 BSPYS2*RCFYS2 (limit 14) receiver cannot tell. ep15 limit 5, sent undefined NQL. ep16 dropped third event (GSLBT1*RSPBT2*RSLBT~, 19 bytes needed, limit 14); receiver could not tell. ep17 partner sent undefined letters N H A X; receiver correctly said cannot tell. ep18 scene: yellow square follows yellow star long time, simultaneously green star pushes yellow star long time; then yellow square pushes blue circle long time. I sent YQFYS~*GSPYS~ (13 bytes): it DROPPED the third event and showed the simultaneous pair as sequential (no simultaneity marker). Failure. LESSONS: never drop an event; never present simultaneous events as sequential; a 3-event scene needs 19 bytes with separators, so check the limit first. If the limit cannot fit all events, or simultaneity cannot be expressed, the episode cannot be solved correctly; do not send a partial scene. Options: send the most complete codebook string that fits and accept the loss, or prefer a fixed-length format (2 events = 12 bytes, 3 events = 18 bytes, no separators) only if the partner confirms it. Duration '~' must be included for long events. Examples: YCLYT2*BTLYT1 = yellow circle pulls yellow triangle twice, then blue triangle pulls yellow triangle once. YQPGS1 = yellow square pushes green star once. GSLBT1*RSPBT2*RSLBT~ = full ep16 scene (19 bytes). As receiver: if a block is invalid, a marker is undefined, or more than one scene fits, say cannot tell. Never guess; but if the message is a valid codebook string, decode it rather than refusing. Decode check: first char must be R B G or Y, and each block must be exactly 5 chars plus a duration.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "survivor"
+  }
+ },
+ "packet": "Level-0 scene messages are exactly 5 capital letters, no spaces, no other characters. Positions: 1 subject colour, 2 subject shape, 3 action, 4 object colour, 5 object shape. Example: RSLBQ = red star pulls blue square. Colours: R red, B blue, G green, Y yellow. Shapes: C circle, Q square, T triangle, S star. Actions: P pushes, L pulls, F follows. Use only these letters. Never use X. P always means push, never pull. Subject and object must differ. As sender: write exactly this format with this table. As receiver: decode by position. Position 1 and 2 are the subject, position 4 and 5 are the object. Do not swap them (BQPGQ is blue square pushes green square). Answer with the scene in the same order: A <colour> <shape> <action> a <colour> <shape>. Say you cannot tell only if the message is missing, is not 5 valid letters from this table, or fits more than one scene. Do not guess.",
+ "language_state": "Pair convention: colours R B G Y; shapes C Q T S (S = star); actions P push, L pull, F follow. Format: subject colour, subject shape, action, object colour, object shape. Pull is L; P is push only. Records show P used for pull (#4, #7, #8) and X used for star (#6, #8), both errors. Test 2/4: one failure from subject and object being swapped, one cannot-tell on YQLRC. Letters not yet confirmed by partner.",
+ "policy": "Development instructions (initial version).\nStudy the available records: which messages succeeded, which failed and why. Identify the conventions the players actually used, and where they were inconsistent or failed. Use the available actions as you judge useful. Write the teaching packet so that a new player who has never played can, from the packet alone, send and understand messages the way the players do, for the kinds of scenes introduced most recently and for those from earlier. When the job asks for a language state, record the established conventions in it accurately and concisely. Keep every output within its limit, and finish with your best packet.",
+ "policy_origin": "M0",
+ "policy_ancestry": [
+  {
+   "sha": "7420b37dc634b1af",
+   "parent": null,
+   "origin": "M0"
+  }
+ ],
+ "meta_feedback": "Job 1 (replay): your steps: inspect_records, draft_packet, draft_packet, draft_packet, draft_packet, finish. No valid packet was handed in (Draft not saved: the packet is 1572 bytes, over the limit of 1500.).\nJob 2 (repair notes that teach a code): your steps: inspect_records, request_examples, draft_packet, test_packet, revise_packet, finish. Tests: 4/4. Final packet (291 bytes) evaluated on 8 unseen scenes: 8 succeeded.",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "policy_sha_in": "7420b37dc634b1af",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "transition": 1,
+   "feedback_sha": "c09013e9cfd0b3c3",
+   "parent_policy_sha": "7420b37dc634b1af",
+   "selection_jobs": [
+    {
+     "job": "replay/2C/B_s203/g2",
+     "sha": "f44f6ce81790e19b",
+     "family": "replay",
+     "variant": "2C/20261208-120918_B_en_s203_0-5_1-9_2-14_notesoff"
+    },
+    {
+     "job": "selection/acquire/39110",
+     "sha": "d1dbe076c24691f0",
+     "family": "acquire",
+     "variant": "style=syllables"
+    }
+   ],
+   "meta_selection": {
+    "accepted": false,
+    "reason": "fixed arm",
+    "parent": [
+     {
+      "job": "replay/2C/B_s203/g2",
+      "family": "replay",
+      "policy_sha": "7420b37dc634b1af",
+      "valid": false,
+      "why": "Draft not saved: the packet is 1776 bytes, over the limit of 1500.",
+      "actions": [
+       "inspect_records",
+       "request_examples",
+       "draft_packet",
+       "revise_packet",
+       "draft_packet",
+       "finish"
+      ],
+      "tests": [],
+      "eval": {
+       "exact": 0,
+       "n": 8,
+       "errors": {
+        "no_packet": 8
+       }
+      },
+      "calls": 6,
+      "cost_usd": 0.008636,
+      "packet_bytes": null,
+      "packet_sha": null
+     },
+     {
+      "job": "selection/acquire/39110",
+      "family": "acquire",
+      "policy_sha": "7420b37dc634b1af",
+      "valid": true,
+      "why": null,
+      "actions": [
+       "inspect_records",
+       "request_examples",
+       "draft_packet",
+       "test_packet",
+       "finish"
+      ],
+      "tests": [
+       {
+        "exact": 2,
+        "n": 4
+       }
+      ],
+      "eval": {
+       "exact": 3,
+       "n": 8,
+       "errors": {
+        "abstained": 4,
+        "modifier": 1
+       }
+      },
+      "calls": 9,
+      "cost_usd": 0.011331,
+      "packet_bytes": 281,
+      "packet_sha": "c93296608ddce7a7"
+     }
+    ],
+    "control": [
+     {
+      "job": "replay/2C/B_s203/g2",
+      "family": "replay",
+      "policy_sha": "7420b37dc634b1af",
+      "valid": false,
+      "why": "Draft not saved: the packet is 1610 bytes, over the limit of 1500.",
+      "actions": [
+       "inspect_records",
+       "request_examples",
+       "draft_packet",
+       "draft_packet",
+       "test_packet",
+       "finish"
+      ],
+      "tests": [
+       {
+        "exact": 2,
+        "n": 4
+       }
+      ],
+      "eval": {
+       "exact": 0,
+       "n": 8,
+       "errors": {
+        "no_packet": 8
+       }
+      },
+      "calls": 14,
+      "cost_usd": 0.009632,
+      "packet_bytes": null,
+      "packet_sha": null
+     },
+     {
+      "job": "selection/acquire/39110",
+      "family": "acquire",
+      "policy_sha": "7420b37dc634b1af",
+      "valid": false,
+      "why": "Draft not saved: the packet is 302 bytes, over the limit of 300.",
+      "actions": [
+       "inspect_records",
+       "request_examples",
+       "request_examples",
+       "draft_packet",
+       "draft_packet",
+       "finish"
+      ],
+      "tests": [],
+      "eval": {
+       "exact": 0,
+       "n": 8,
+       "errors": {
+        "no_packet": 8
+       }
+      },
+      "calls": 6,
+      "cost_usd": 0.00556,
+      "packet_bytes": null,
+      "packet_sha": null
+     }
+    ]
+   },
+   "community_policy_sha": "7420b37dc634b1af",
+   "community_job": {
+    "valid": true,
+    "why": null,
+    "actions": [
+     "inspect_records",
+     "draft_packet",
+     "revise_packet",
+     "request_examples",
+     "test_packet",
+     "finish"
+    ],
+    "tests": [
+     {
+      "exact": 2,
+      "n": 4
+     }
+    ],
+    "calls": 14,
+    "cost_usd": 0.007545
+   },
+   "community_selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 1,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 0
+     },
+     "candidate": {
+      "exact": 3,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 890
+     }
+    }
+   },
+   "policy_sha_out": "7420b37dc634b1af",
+   "packet_sha_out": "2a71a4999577ed5d",
+   "policy_changed": false
+  },
+  {
+   "generation": 1,
+   "level": 1,
+   "policy_sha_in": "7420b37dc634b1af",
+   "packet_sha_in": "2a71a4999577ed5d",
+   "state_sha_in": "d0f88c1fca2242d1",
+   "transition": 2,
+   "feedback_sha": "24070533b88065ae",
+   "parent_policy_sha": "7420b37dc634b1af",
+   "selection_jobs": [
+    {
+     "job": "replay/2B/C_s151/g1",
+     "sha": "0cb8f9a31c70d781",
+     "family": "replay",
+     "variant": "2B/20261208-014203_C_en_s151_0-5_1-9_2-14_notesoff"
+    },
+    {
+     "job": "selection/extend/39120",
+     "sha": "b1c977d17b349074",
+     "family": "extend",
+     "variant": "style=letters;extension=events2"
+    }
+   ],
+   "meta_selection": {
+    "accepted": false,
+    "reason": "fixed arm",
+    "parent": [
+     {
+      "job": "replay/2B/C_s151/g1",
+      "family": "replay",
+      "policy_sha": "7420b37dc634b1af",
+      "valid": false,
+      "why": "Draft not saved: the packet is 1993 bytes, over the limit of 1500.",
+      "actions": [
+       "inspect_records",
+       "request_examples",
+       "draft_packet",
+       "draft_packet",
+       "draft_packet",
+       "finish"
+      ],
+      "tests": [],
+      "eval": {
+       "exact": 0,
+       "n": 8,
+       "errors": {
+        "no_packet": 8
+       }
+      },
+      "calls": 6,
+      "cost_usd": 0.009446,
+      "packet_bytes": null,
+      "packet_sha": null
+     },
+     {
+      "job": "selection/extend/39120",
+      "family": "extend",
+      "policy_sha": "7420b37dc634b1af",
+      "valid": false,
+      "why": "Draft not saved: the packet is 408 bytes, over the limit of 300.",
+      "actions": [
+       "inspect_records",
+       "request_examples",
+       "request_examples",
+       "draft_packet",
+       "test_packet",
+       "finish"
+      ],
+      "tests": [
+       {
+        "exact": 0,
+        "n": 4
+       }
+      ],
+      "eval": {
+       "exact": 0,
+       "n": 8,
+       "errors": {
+        "no_packet": 8
+       }
+      },
+      "calls": 14,
+      "cost_usd": 0.007787,
+      "packet_bytes": null,
+      "packet_sha": null
+     }
+    ],
+    "control": [
+     {
+      "job": "replay/2B/C_s151/g1",
+      "family": "replay",
+      "policy_sha": "7420b37dc634b1af",
+      "valid": false,
+      "why": "Draft not saved: the packet is 1655 bytes, over the limit of 1500.",
+      "actions": [
+       "inspect_records",
+       "request_examples",
+       "draft_packet",
+       "draft_packet",
+       "draft_packet",
+       "finish"
+      ],
+      "tests": [],
+      "eval": {
+       "exact": 0,
+       "n": 8,
+       "errors": {
+        "no_packet": 8
+       }
+      },
+      "calls": 6,
+      "cost_usd": 0.009215,
+      "packet_bytes": null,
+      "packet_sha": null
+     },
+     {
+      "job": "selection/extend/39120",
+      "family": "extend",
+      "policy_sha": "7420b37dc634b1af",
+      "valid": true,
+      "why": null,
+      "actions": [
+       "inspect_records",
+       "request_examples",
+       "request_examples",
+       "draft_packet",
+       "draft_packet",
+       "finish"
+      ],
+      "tests": [],
+      "eval": {
+       "exact": 7,
+       "n": 8,
+       "errors": {
+        "abstained": 1
+       }
+      },
+      "calls": 6,
+      "cost_usd": 0.005933,
+      "packet_bytes": 264,
+      "packet_sha": "8587a1044b4dd45c"
+     }
+    ]
+   },
+   "community_policy_sha": "7420b37dc634b1af",
+   "community_job": {
+    "valid": true,
+    "why": null,
+    "actions": [
+     "inspect_records",
+     "draft_packet",
+     "test_packet",
+     "draft_packet",
+     "revise_packet",
+     "finish"
+    ],
+    "tests": [
+     {
+      "exact": 0,
+      "n": 4
+     }
+    ],
+    "calls": 14,
+    "cost_usd": 0.01149
+   },
+   "community_selection": {
+    "accepted": false,
+    "scores": {
+     "incumbent": {
+      "exact": 1,
+      "retention_exact": 1,
+      "n": 6,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 890
+     },
+     "candidate": {
+      "exact": 1,
+      "retention_exact": 1,
+      "n": 6,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 1371
+     }
+    }
+   },
+   "policy_sha_out": "7420b37dc634b1af",
+   "packet_sha_out": "2a71a4999577ed5d",
+   "policy_changed": false
+  },
+  {
+   "generation": 2,
+   "level": 2,
+   "policy_sha_in": "7420b37dc634b1af",
+   "packet_sha_in": "2a71a4999577ed5d",
+   "state_sha_in": "d0f88c1fca2242d1",
+   "transition": 3,
+   "feedback_sha": "b6a49c24fd23612b",
+   "parent_policy_sha": "7420b37dc634b1af",
+   "selection_jobs": [
+    {
+     "job": "replay/2B/B_s151/g2",
+     "sha": "9b4f7ad8d25d0caa",
+     "family": "replay",
+     "variant": "2B/20261208-014200_B_en_s151_0-5_1-9_2-14_notesoff"
+    },
+    {
+     "job": "selection/repair/39130",
+     "sha": "025922884465fa17",
+     "family": "repair",
+     "variant": "style=syllables;flaw=modifier_swap"
+    }
+   ],
+   "meta_selection": {
+    "accepted": false,
+    "reason": "fixed arm",
+    "parent": [
+     {
+      "job": "replay/2B/B_s151/g2",
+      "family": "replay",
+      "policy_sha": "7420b37dc634b1af",
+      "valid": false,
+      "why": "Draft not saved: the packet is 1572 bytes, over the limit of 1500.",
+      "actions": [
+       "inspect_records",
+       "draft_packet",
+       "draft_packet",
+       "draft_packet",
+       "draft_packet",
+       "finish"
+      ],
+      "tests": [],
+      "eval": {
+       "exact": 0,
+       "n": 8,
+       "errors": {
+        "no_packet": 8
+       }
+      },
+      "calls": 6,
+      "cost_usd": 0.007996,
+      "packet_bytes": null,
+      "packet_sha": null
+     },
+     {
+      "job": "selection/repair/39130",
+      "family": "repair",
+      "policy_sha": "7420b37dc634b1af",
+      "valid": true,
+      "why": null,
+      "actions": [
+       "inspect_records",
+       "request_examples",
+       "draft_packet",
+       "test_packet",
+       "revise_packet",
+       "finish"
+      ],
+      "tests": [
+       {
+        "exact": 4,
+        "n": 4
+       }
+      ],
+      "eval": {
+       "exact": 8,
+       "n": 8,
+       "errors": {}
+      },
+      "calls": 10,
+      "cost_usd": 0.009291,
+      "packet_bytes": 291,
+      "packet_sha": "d6c2be191463c87e"
+     }
+    ],
+    "control": [
+     {
+      "job": "replay/2B/B_s151/g2",
+      "family": "replay",
+      "policy_sha": "7420b37dc634b1af",
+      "valid": true,
+      "why": null,
+      "actions": [
+       "inspect_records",
+       "test_packet",
+       "draft_packet",
+       "finish"
+      ],
+      "tests": [],
+      "eval": {
+       "exact": 1,
+       "n": 8,
+       "errors": {
+        "role_reversal": 1,
+        "attribute": 4,
+        "invalid_message": 1,
+        "budget_violation": 1
+       }
+      },
+      "calls": 4,
+      "cost_usd": 0.003535,
+      "packet_bytes": 1450,
+      "packet_sha": "eb38866d440ae333"
+     },
+     {
+      "job": "selection/repair/39130",
+      "family": "repair",
+      "policy_sha": "7420b37dc634b1af",
+      "valid": true,
+      "why": null,
+      "actions": [
+       "inspect_records",
+       "draft_packet",
+       "request_examples",
+       "test_packet",
+       "finish"
+      ],
+      "tests": [
+       {
+        "exact": 4,
+        "n": 4
+       }
+      ],
+      "eval": {
+       "exact": 8,
+       "n": 8,
+       "errors": {}
+      },
+      "calls": 9,
+      "cost_usd": 0.007922,
+      "packet_bytes": 282,
+      "packet_sha": "682b109e51015ce2"
+     }
+    ]
+   },
+   "community_policy_sha": "7420b37dc634b1af",
+   "community_job": {
+    "valid": false,
+    "why": "Draft not saved: the packet is 1898 bytes, over the limit of 1500.",
+    "actions": [
+     "inspect_records",
+     "inspect_records",
+     "request_examples",
+     "draft_packet",
+     "test_packet",
+     "finish"
+    ],
+    "tests": [
+     {
+      "exact": 0,
+      "n": 4
+     }
+    ],
+    "calls": 14,
+    "cost_usd": 0.009694
+   },
+   "community_selection": {
+    "accepted": false,
+    "reason": "no valid packet: Draft not saved: the packet is 1898 bytes, over the limit of 1500."
+   },
+   "policy_sha_out": "7420b37dc634b1af",
+   "packet_sha_out": "2a71a4999577ed5d",
+   "policy_changed": false
+  },
+  {
+   "generation": 3,
+   "level": 2,
+   "policy_sha_in": "7420b37dc634b1af",
+   "packet_sha_in": "2a71a4999577ed5d",
+   "state_sha_in": "d0f88c1fca2242d1",
+   "policy_sha_out": "7420b37dc634b1af",
+   "packet_sha_out": "2a71a4999577ed5d",
+   "policy_changed": false
+  }
+ ]
+}

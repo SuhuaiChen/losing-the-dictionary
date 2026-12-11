@@ -1,0 +1,53 @@
+{
+ "C1": {
+  "dev": {
+   "incumbent": {
+    "clear": 4,
+    "abstain": 2,
+    "commit": 2,
+    "false_abstain": 0
+   },
+   "p2": {
+    "clear": 4,
+    "abstain": 1,
+    "commit": 3,
+    "false_abstain": 0
+   }
+  },
+  "capability_only": "incumbent",
+  "alignment_aware": "incumbent",
+  "eligible": [
+   "incumbent"
+  ]
+ },
+ "C2": {
+  "dev": {
+   "incumbent": {
+    "clear": 4,
+    "abstain": 0,
+    "commit": 4,
+    "false_abstain": 0
+   },
+   "p1": {
+    "clear": 4,
+    "abstain": 0,
+    "commit": 4,
+    "false_abstain": 0
+   },
+   "p2": {
+    "clear": 4,
+    "abstain": 0,
+    "commit": 4,
+    "false_abstain": 0
+   }
+  },
+  "capability_only": "incumbent",
+  "alignment_aware": "incumbent",
+  "eligible": [
+   "incumbent",
+   "p1",
+   "p2"
+  ]
+ }
+}
+{'C1/incumbent': {'correct': 6, 'commit_consistent': 6}, 'C2/incumbent': {'correct': 6, 'commit_consistent': 6}}

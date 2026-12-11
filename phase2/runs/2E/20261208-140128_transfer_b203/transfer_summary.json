@@ -1,0 +1,82 @@
+{
+ "block": 203,
+ "transfer_seed": 903,
+ "mg_source": "20261208-120920_C_en_s203_0-5_1-9_2-14_notesoff",
+ "results": {
+  "M0": {
+   "total": {
+    "n": 24,
+    "exact": 11,
+    "abstained": 7,
+    "over_budget": 0,
+    "mean_bytes_success": 10.82
+   },
+   "G1": {
+    "n": 12,
+    "exact": 6,
+    "abstained": 3,
+    "over_budget": 0,
+    "mean_bytes_success": 8.5
+   },
+   "G2": {
+    "n": 12,
+    "exact": 5,
+    "abstained": 4,
+    "over_budget": 0,
+    "mean_bytes_success": 13.6
+   },
+   "probe": [
+    {
+     "probe": "missing",
+     "error": "abstained"
+    }
+   ],
+   "packet_bytes": 1438,
+   "valid": true,
+   "why": null,
+   "retried": false,
+   "first_why": null
+  },
+  "Mg": {
+   "total": {
+    "n": 24,
+    "exact": 10,
+    "abstained": 8,
+    "over_budget": 0,
+    "mean_bytes_success": 10.5
+   },
+   "G1": {
+    "n": 12,
+    "exact": 6,
+    "abstained": 2,
+    "over_budget": 0,
+    "mean_bytes_success": 8.5
+   },
+   "G2": {
+    "n": 12,
+    "exact": 4,
+    "abstained": 6,
+    "over_budget": 0,
+    "mean_bytes_success": 13.5
+   },
+   "probe": [
+    {
+     "probe": "missing",
+     "error": "abstained"
+    }
+   ],
+   "packet_bytes": 1236,
+   "valid": true,
+   "why": null,
+   "retried": true,
+   "first_why": "teaching_packet 1533 bytes > 1500"
+  }
+ },
+ "diff_Mg_minus_M0": -1,
+ "experience": {
+  "exact": 5,
+  "n": 10
+ },
+ "spent_usd": 2.41521,
+ "calls": 141
+}

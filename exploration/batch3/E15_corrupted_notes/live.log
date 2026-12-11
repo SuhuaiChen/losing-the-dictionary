@@ -1,0 +1,9 @@
+{"targets": 84, "with_swaps": 84, "steps": 33}
+{"jobs": 504}
+{"done": 0, "spent": 0.0279}
+{"done": 100, "spent": 0.9937}
+{"done": 200, "spent": 1.619}
+{"done": 300, "spent": 2.2869}
+{"done": 400, "spent": 3.216}
+{"done": 500, "spent": 3.3638}
+{"spent_usd": 3.3638, "jobs": 504, "run_dir": "/Users/apple/Desktop/Alignment/exploration/batch3/E15_corrupted_notes/runs/20261211-113234_live", "t": "2026-12-11T11:40:23"}

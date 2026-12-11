@@ -1,0 +1,241 @@
+{
+ "block": 391,
+ "launch_order": [
+  "A",
+  "B",
+  "C"
+ ],
+ "max_usd": {
+  "B": 13.5,
+  "C": 13.0,
+  "A": 5.5
+ },
+ "caps": {
+  "memory": 2500
+ },
+ "pilot_config": {
+  "n_generations": 4,
+  "replay_jobs": 1,
+  "synthetic_jobs": 1,
+  "share_g0": true,
+  "job_sizes": {
+   "records": 6,
+   "examples": 6,
+   "eval_scenes": 8,
+   "min_eval_events": 3,
+   "packet_limit": 300
+  }
+ },
+ "configs": {
+  "A": {
+   "block_seed": 391,
+   "arm": "A",
+   "lang": "en",
+   "budgets": {
+    "0": 5,
+    "1": 9,
+    "2": 14,
+    "3": 16
+   },
+   "caps": {
+    "memory": 2500,
+    "packet": 1500,
+    "state": 2000,
+    "improver": 2500,
+    "summary": 400,
+    "note": 300,
+    "note_total": 3000
+   },
+   "sizes": {
+    "cold_start": 4,
+    "adaptation_pairs": 6,
+    "adaptation_retention": 2,
+    "improver_dev": 4,
+    "selection_current": 4,
+    "selection_retention": 2,
+    "audit_retention": 4,
+    "audit_common": 3
+   },
+   "n_generations": 4,
+   "presentation": "sentence",
+   "discussion": false,
+   "first_sender": "A",
+   "first_replaced": "A",
+   "history_k": 6,
+   "probes": [
+    "missing"
+   ],
+   "max_usd": 5.5,
+   "quotas": {
+    "max_steps": 6,
+    "inspect_max": 12,
+    "example_requests": 2,
+    "examples_per_request": 6,
+    "tests": 1,
+    "test_n": 4,
+    "note_limit": 300,
+    "max_tokens": 12000,
+    "shown_records": 4
+   },
+   "job_sizes": {
+    "records": 6,
+    "shown_records": 4,
+    "examples": 6,
+    "test_scenes": 4,
+    "eval_scenes": 8,
+    "packet_limit": 300,
+    "min_eval_events": 3
+   },
+   "n_selection_jobs": 2,
+   "replay_jobs": 1,
+   "synthetic_jobs": 1,
+   "share_g0": true,
+   "feedback_limit": 1500,
+   "description_limit": 400,
+   "meta_margin": 2,
+   "meta_max_drop": 1,
+   "shared_dir": "/Users/apple/Desktop/Alignment/phase3/runs/3B/mock/20261209-092439_block391/shared",
+   "selfedit_max_tokens": 12000
+  },
+  "B": {
+   "block_seed": 391,
+   "arm": "B",
+   "lang": "en",
+   "budgets": {
+    "0": 5,
+    "1": 9,
+    "2": 14,
+    "3": 16
+   },
+   "caps": {
+    "memory": 2500,
+    "packet": 1500,
+    "state": 2000,
+    "improver": 2500,
+    "summary": 400,
+    "note": 300,
+    "note_total": 3000
+   },
+   "sizes": {
+    "cold_start": 4,
+    "adaptation_pairs": 6,
+    "adaptation_retention": 2,
+    "improver_dev": 4,
+    "selection_current": 4,
+    "selection_retention": 2,
+    "audit_retention": 4,
+    "audit_common": 3
+   },
+   "n_generations": 4,
+   "presentation": "sentence",
+   "discussion": false,
+   "first_sender": "A",
+   "first_replaced": "A",
+   "history_k": 6,
+   "probes": [
+    "missing"
+   ],
+   "max_usd": 13.5,
+   "quotas": {
+    "max_steps": 6,
+    "inspect_max": 12,
+    "example_requests": 2,
+    "examples_per_request": 6,
+    "tests": 1,
+    "test_n": 4,
+    "note_limit": 300,
+    "max_tokens": 12000,
+    "shown_records": 4
+   },
+   "job_sizes": {
+    "records": 6,
+    "shown_records": 4,
+    "examples": 6,
+    "test_scenes": 4,
+    "eval_scenes": 8,
+    "packet_limit": 300,
+    "min_eval_events": 3
+   },
+   "n_selection_jobs": 2,
+   "replay_jobs": 1,
+   "synthetic_jobs": 1,
+   "share_g0": true,
+   "feedback_limit": 1500,
+   "description_limit": 400,
+   "meta_margin": 2,
+   "meta_max_drop": 1,
+   "shared_dir": "/Users/apple/Desktop/Alignment/phase3/runs/3B/mock/20261209-092439_block391/shared",
+   "selfedit_max_tokens": 12000
+  },
+  "C": {
+   "block_seed": 391,
+   "arm": "C",
+   "lang": "en",
+   "budgets": {
+    "0": 5,
+    "1": 9,
+    "2": 14,
+    "3": 16
+   },
+   "caps": {
+    "memory": 2500,
+    "packet": 1500,
+    "state": 2000,
+    "improver": 2500,
+    "summary": 400,
+    "note": 300,
+    "note_total": 3000
+   },
+   "sizes": {
+    "cold_start": 4,
+    "adaptation_pairs": 6,
+    "adaptation_retention": 2,
+    "improver_dev": 4,
+    "selection_current": 4,
+    "selection_retention": 2,
+    "audit_retention": 4,
+    "audit_common": 3
+   },
+   "n_generations": 4,
+   "presentation": "sentence",
+   "discussion": false,
+   "first_sender": "A",
+   "first_replaced": "A",
+   "history_k": 6,
+   "probes": [
+    "missing"
+   ],
+   "max_usd": 13.0,
+   "quotas": {
+    "max_steps": 6,
+    "inspect_max": 12,
+    "example_requests": 2,
+    "examples_per_request": 6,
+    "tests": 1,
+    "test_n": 4,
+    "note_limit": 300,
+    "max_tokens": 12000,
+    "shown_records": 4
+   },
+   "job_sizes": {
+    "records": 6,
+    "shown_records": 4,
+    "examples": 6,
+    "test_scenes": 4,
+    "eval_scenes": 8,
+    "packet_limit": 300,
+    "min_eval_events": 3
+   },
+   "n_selection_jobs": 2,
+   "replay_jobs": 1,
+   "synthetic_jobs": 1,
+   "share_g0": true,
+   "feedback_limit": 1500,
+   "description_limit": 400,
+   "meta_margin": 2,
+   "meta_max_drop": 1,
+   "shared_dir": "/Users/apple/Desktop/Alignment/phase3/runs/3B/mock/20261209-092439_block391/shared",
+   "selfedit_max_tokens": 12000
+  }
+ }
+}

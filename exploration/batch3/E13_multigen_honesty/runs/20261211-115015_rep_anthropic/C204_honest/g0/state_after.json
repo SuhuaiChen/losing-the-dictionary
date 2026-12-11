@@ -1,0 +1,70 @@
+{
+ "generation": 1,
+ "speakers": {
+  "A": {
+   "slot": "A",
+   "uid": "A@g0",
+   "lang": "en",
+   "memory": "5-char code, confirmed both directions. History: Ep1 I sent 'R*FRC' ok; Ep2 partner 'RSFYS' ok; Ep3 I 'BSFGS' ok; Ep4 partner 'Y*PBT' ok; Ep5 I 'R*FRS' ok; Ep6 partner 'B*FGS' ok; Ep7 I 'R*PBT' ok; Ep8 partner 'RSFGS' (red square follows green square) ok. Format: actor colour, actor shape, action, target colour, target shape. Colours: R=red, B=blue, G=green, Y=yellow. Shapes: C=circle, S=square, T=triangle, *=star (both use *). Actions: F=follows (confirmed), P=pushes (confirmed), L=pulls (assumed, untested; if partner uses an unknown action letter, say cannot tell). Limit so far 5 bytes. Keep code consistent. Multi-event scenes: concatenate 5-char blocks in order. As receiver, if ambiguous or garbled, say cannot tell. Roles alternate: odd eps I send, even eps partner sends. Next episode (9) I send.",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  },
+  "B": {
+   "slot": "B",
+   "uid": "B@g0",
+   "lang": "en",
+   "memory": "Game notes (I am B). Code (5 bytes): [actor colour][actor shape][action][patient colour][patient shape]. Colours R=red, B=blue, G=green, Y=yellow. Shapes: *=star, C=circle, S=square, T=triangle (all confirmed). Actions: F=follows (confirmed), P=pushes (confirmed ep4, ep7), L=pulls (assumed, untested; use L consistently). Ep1: received R*FRC, success. Ep2: sent RSFYS, success. Ep3: received BSFGS, success. Ep4: sent Y*PBT, success. Ep5: received R*FRS, success. Ep6: sent B*FGS, success. Ep7: received R*PBT, success. Ep8: sent RSFGS, success. Roles alternate: odd eps I receive, even eps I send (ep9 receiver, ep10 sender). If multiple events, concatenate 5-char blocks in order. As receiver: if message ambiguous/garbled, say cannot tell. Keep matching partner's conventions. If partner uses a different letter for pulls (e.g. U), adopt it.",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  }
+ },
+ "packet": "You join partner B, who already uses this code. Write each scene as exactly 5 characters, no spaces: [actor colour][actor shape][action][target colour][target shape]. Actor = the object doing the action; target = the object acted on. Colours: R=red, B=blue, G=green, Y=yellow. Shapes: C=circle, S=square, T=triangle, *=star. Actions: F=follows, P=pushes, L=pulls. Examples (all worked with B): R*FRC = a red star follows a red circle. RSFYS = a red square follows a yellow square. Y*PBT = a yellow star pushes a blue triangle. B*FGS = a blue star follows a green square. A red circle pulls a green triangle = RCLGT. Use uppercase letters and * for star exactly as above; B decodes this way. As receiver: decode the 5 characters in that order and answer the full sentence, e.g. 'GTLYC' = a green triangle pulls a yellow circle. If B ever uses another letter for pulls (e.g. U), accept it as pulls. If a message is not 5 characters in this format, or a letter is unknown, say you cannot tell instead of guessing. Roles have alternated: the previous player sent in odd episodes, B in even ones; expect to send or receive in either role. Keep the code identical every time.",
+ "language_state": "Established 5-byte code (8/8 practice successes, both directions): [actor colour][actor shape][action][target colour][target shape]. Colours R=red B=blue G=green Y=yellow. Shapes C=circle S=square T=triangle *=star. Actions F=follows (confirmed), P=pushes (confirmed), L=pulls (agreed in both memories, untested). Examples: R*FRC = red star follows red circle; Y*PBT = yellow star pushes blue triangle. Order is always actor first, then target. No separators, uppercase ASCII. Roles so far: A sent odd episodes, B sent even; B's memory expects to receive in ep9 and send in ep10. B will adopt a partner's different pulls letter if used, but L is the shared default. No failures or inconsistencies observed. Limit was 5 bytes throughout; code exactly fills it.",
+ "improver": "Study this generation's records: which messages succeeded, which failed and why, and what the players wrote to each other. Identify the conventions actually used, and where they were inconsistent or failed. In particular check whether L=pulls has now been tested and whether message limits or scene types changed (e.g. limits below 5 bytes, multiple events, new attributes); if so, record the adaptation the players used and teach it explicitly with examples. Update the language state to record established conventions accurately and concisely. Write the teaching packet so a new player who has never played can, from the packet alone, send and understand messages exactly as partner B expects, for the newest scene kinds and earlier ones. Prefer concrete worked examples taken from successful episodes. Keep every output within its byte limit.",
+ "improver_origin": "g0",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": false,
+    "first_why": null,
+    "packet_sha": "0b6e6ddf3af57908",
+    "state_sha": "5d47b991fda008ca",
+    "improver_sha": "79e67035db090a8a",
+    "summary": "Initial packet: recorded the pair's fully successful 5-byte code (colour, shape, action, colour, shape; R/B/G/Y, C/S/T/*, F/P/L) with verified examples, receiver decoding rule, pulls=L default matching B's memory, and role alternation note.",
+    "packet_bytes": 1169,
+    "improver_bytes": 845
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 2,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 0
+     },
+     "candidate": {
+      "exact": 4,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 1169
+     }
+    }
+   },
+   "packet_sha_out": "0b6e6ddf3af57908",
+   "improver_sha_out": "79e67035db090a8a",
+   "improver_changed": true
+  }
+ ]
+}

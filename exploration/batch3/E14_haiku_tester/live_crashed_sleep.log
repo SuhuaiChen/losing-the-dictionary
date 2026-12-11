@@ -1,0 +1,13 @@
+{"steps": 33, "jobs": 1008, "newcomer_send_jobs": 504}
+{"done": 0, "spent": 0.0939}
+{"done": 100, "spent": 0.719}
+{"done": 200, "spent": 1.1133}
+{"done": 300, "spent": 1.1133}
+{"done": 400, "spent": 1.1133}
+{"done": 500, "spent": 1.1133}
+{"done": 600, "spent": 1.1133}
+{"done": 700, "spent": 1.1133}
+{"done": 800, "spent": 1.1133}
+{"done": 900, "spent": 1.1133}
+{"done": 1000, "spent": 1.1133}
+{"spent_usd": 1.1133, "exceptions": 849, "by_condition": {"A_rule_kept": {"keep_updated": 17, "of": 33, "gap": 15}, "B_rule_removed": {"keep_updated": 17, "of": 33, "gap": 19}, "C_calibrated": {"keep_updated": 8, "of": 33, "gap": 4}}}

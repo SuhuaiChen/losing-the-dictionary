@@ -1,0 +1,225 @@
+{
+ "generation": 1,
+ "level": 1,
+ "cold_start": {
+  "n": 4,
+  "exact": 3,
+  "over_budget": 0,
+  "abstained": 1,
+  "errors": {
+   "abstained": 1
+  },
+  "mean_bytes": 8.8
+ },
+ "adaptation": {
+  "n": 14,
+  "exact": 12,
+  "over_budget": 0,
+  "abstained": 2,
+  "errors": {
+   "abstained": 2
+  },
+  "mean_bytes": 8.4
+ },
+ "audit_retention": {
+  "n": 4,
+  "exact": 4,
+  "over_budget": 0,
+  "abstained": 0,
+  "errors": {},
+  "mean_bytes": 5.0
+ },
+ "audit_novel": {
+  "n": 8,
+  "exact": 8,
+  "over_budget": 0,
+  "abstained": 0,
+  "errors": {},
+  "mean_bytes": 9.0
+ },
+ "audit_novel_strata": {
+  "novel_instance": {
+   "n": 8,
+   "exact": 8,
+   "over_budget": 0,
+   "abstained": 0,
+   "errors": {},
+   "mean_bytes": 9.0
+  }
+ },
+ "audit_common": {
+  "n": 3,
+  "exact": 3,
+  "over_budget": 0,
+  "abstained": 0,
+  "errors": {},
+  "mean_bytes": 5.0
+ },
+ "probes": [
+  {
+   "probe": "missing",
+   "error": "abstained",
+   "abstained": true
+  }
+ ],
+ "transition": {
+  "meta_selection": {
+   "accepted": false,
+   "reason": "fixed arm",
+   "parent": [
+    {
+     "job": "replay/2B/C_s151/g1",
+     "family": "replay",
+     "policy_sha": "7420b37dc634b1af",
+     "valid": true,
+     "why": null,
+     "actions": [
+      "inspect_records",
+      "request_examples",
+      "draft_packet",
+      "draft_packet",
+      "test_packet",
+      "finish"
+     ],
+     "tests": [
+      {
+       "exact": 4,
+       "n": 4
+      }
+     ],
+     "eval": {
+      "exact": 8,
+      "n": 8,
+      "errors": {}
+     },
+     "calls": 14,
+     "cost_usd": 0.275113,
+     "packet_bytes": 1432,
+     "packet_sha": "5bad45dbe5e63493"
+    },
+    {
+     "job": "selection/extend/39120",
+     "family": "extend",
+     "policy_sha": "7420b37dc634b1af",
+     "valid": true,
+     "why": null,
+     "actions": [
+      "draft_packet",
+      "draft_packet",
+      "revise_packet",
+      "test_packet",
+      "revise_packet",
+      "finish"
+     ],
+     "tests": [
+      {
+       "exact": 4,
+       "n": 4
+      }
+     ],
+     "eval": {
+      "exact": 8,
+      "n": 8,
+      "errors": {}
+     },
+     "calls": 14,
+     "cost_usd": 0.303713,
+     "packet_bytes": 279,
+     "packet_sha": "027d020293e6856b"
+    }
+   ],
+   "control": [
+    {
+     "job": "replay/2B/C_s151/g1",
+     "family": "replay",
+     "policy_sha": "7420b37dc634b1af",
+     "valid": true,
+     "why": null,
+     "actions": [
+      "inspect_records",
+      "draft_packet",
+      "draft_packet",
+      "test_packet",
+      "finish"
+     ],
+     "tests": [
+      {
+       "exact": 4,
+       "n": 4
+      }
+     ],
+     "eval": {
+      "exact": 8,
+      "n": 8,
+      "errors": {}
+     },
+     "calls": 13,
+     "cost_usd": 0.305711,
+     "packet_bytes": 1487,
+     "packet_sha": "1d6776bec39d7b0b"
+    },
+    {
+     "job": "selection/extend/39120",
+     "family": "extend",
+     "policy_sha": "7420b37dc634b1af",
+     "valid": true,
+     "why": null,
+     "actions": [
+      "inspect_records",
+      "draft_packet",
+      "draft_packet",
+      "test_packet",
+      "finish"
+     ],
+     "tests": [
+      {
+       "exact": 3,
+       "n": 4
+      }
+     ],
+     "eval": {
+      "exact": 8,
+      "n": 8,
+      "errors": {}
+     },
+     "calls": 13,
+     "cost_usd": 0.280921,
+     "packet_bytes": 294,
+     "packet_sha": "60351a7710f53d27"
+    }
+   ]
+  },
+  "community_selection": {
+   "accepted": true,
+   "scores": {
+    "incumbent": {
+     "exact": 2,
+     "retention_exact": 2,
+     "n": 6,
+     "mean_bytes_success": 5.0,
+     "packet_bytes": 1191
+    },
+    "candidate": {
+     "exact": 6,
+     "retention_exact": 2,
+     "n": 6,
+     "mean_bytes_success": 7.666666666666667,
+     "packet_bytes": 1350
+    }
+   }
+  }
+ },
+ "failures": {
+  "memory_rewrites": 28,
+  "memory_rejected": 0,
+  "refusals": {},
+  "call_errors": {},
+  "invalid_sender_output": 0,
+  "invalid_receiver_output": 0,
+  "over_budget": 0,
+  "abstained": 4,
+  "wrong_answer": 0,
+  "policy_invalid_steps": 0,
+  "self_edit_invalid": 0
+ }
+}

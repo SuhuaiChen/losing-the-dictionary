@@ -1,0 +1,121 @@
+{
+ "generation": 3,
+ "speakers": {
+  "B": {
+   "slot": "B",
+   "uid": "B@g2",
+   "lang": "en",
+   "memory": "CODE: per event 5 chars: ActorColour ActorShape Action TargetColour TargetShape. Actor first.\nColours: R=red B=blue G=green Y=yellow. Shapes: C=circle S=star Q=square T=triangle.\nActions: > pushes, < pulls, ~ follows.\nManner suffix: none=once, 2=twice, L or ∞=long (L is 1 byte; ∞ is 3 bytes, partner uses ∞ when it fits).\nEvents separated by SPACE (then) or '+' (same time). No separator = then (works: ep10 'YQ>GS2RC<BYSC2' ok).\nEx: 'RT<GS∞ YQ<GS' (ep11 ok). 'GC>YT2 BT>GC' (ep12 ok). 'BT>GC+GC>YT2'.\nCOMPRESSION partner uses/understands:\n- omitted actor: block starts with action symbol = same actor as previous ('BT>YC<GC2').\n- omitted action: 4-char block colour-shape-colour-shape with no symbol = same action as previous ('YS>GQYTGT' = YS pushes GQ, then YT pushes GT).\nLowercase trick for long does NOT work. Use L for long.\nIf impossible to fit, still send best attempt under limit; drop spaces first, then use omissions.\nAS RECEIVER: parse greedily letter by letter: colour+shape = object; symbol = action; digit/∞/L = manner of preceding event. Missing actor -> previous actor; missing action -> previous action. Space=then, '+'=same time, none=then. Only say cannot tell if truly ambiguous; try default rules first.\nLog: ep3 recv ok; ep4 send fail (no spaces); ep5 recv ok; ep6 send ok; ep7 recv fail (partner over limit); ep8 send fail (lowercase long); ep9 recv fail (missed omitted-action rule); ep10 send ok 14/14; ep11 recv ok; ep12 send ok 12/14.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "newcomer"
+  },
+  "A": {
+   "slot": "A",
+   "uid": "A@g1",
+   "lang": "en",
+   "memory": "Notes. NEW partner (joined ep1 of new series). Scenes: 1-3 events, each once/twice/long time, two events may be simultaneous.\nCODE per event: ActorColour ActorShape Action TargetColour TargetShape [+manner]. Actor first.\nColours: R=red B=blue G=green Y=yellow. Shapes: C=circle S=star Q=square T=triangle.\nActions: > pushes, < pulls, ~ follows.\nManner suffix: none=once, 2=twice, ∞=long time (∞ is 3 bytes UTF-8; if tight use L).\nEvents separated by space, in time order. Simultaneous: join with + (no spaces).\nConfirmed SUCCESS with new partner:\n- Ep3 'RT<GS YQ<GS∞' = RT pulls GS, then YQ pulls GS long time.\n- Ep5 'BT>GC+GC>YT2' = simultaneous, twice (limit 14).\n- Ep6 'BS~YT' once (limit 5).\n- Ep10 (partner sent) 'YQ>GS2RC<BYSC2' limit 14: no separators; 4-char block (no action) = same action as previous event. Decoded OK.\n- Ep11 'RT<GS∞ YQ<GS' (14 bytes) success.\n- Ep12 (partner sent) 'GC>YT2 BT>GC' success.\nIf tight: drop separator, and omit action symbol when same as previous event (4-char block); use L instead of ∞ to save 2 bytes.\nAS SENDER: always send code; fit to limit; count bytes carefully (∞=3 bytes).\nAS RECEIVER: decode blocks in order; digit 2=twice, ∞/L after target=long time; no suffix=once. Unknown action symbol (=,F,-,^)=follows. Separators ; , / space 'then' split events; + & | = simultaneous. If partner writes English, read it. Say cannot tell only if truly garbled/ambiguous.\nRoles alternate each episode (ep12 I was receiver, so ep13 I am sender).",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "survivor"
+  }
+ },
+ "packet": "Notes (from previous player). Partner B already knows this code; it worked 7/7 times.\nCODE: exactly 5 chars: ActorColour ActorShape Action TargetColour TargetShape. Actor (the one doing the action) always first.\nColours: R=red B=blue G=green Y=yellow.\nShapes: C=circle S=star Q=square T=triangle.\nActions: > pushes, < pulls, ~ follows.\nExamples (all succeeded): 'YS<RS'=yellow star pulls red star; 'BQ<RC'=blue square pulls red circle; 'RQ>BC'=red square pushes blue circle; 'BQ<GC'=blue square pulls green circle.\nfollows: 'RT~BC'=red triangle follows blue circle.\nAS SENDER: always send the 5-char code. If the limit has spare bytes, you may add a short English gloss after a space, e.g. 'RT~BC red triangle follows blue circle' (helps since ~ and T were not yet used in play). With a 5-byte limit send only the code.\nAS RECEIVER: decode letter by letter. B plans '~' for follows; if B uses another unknown symbol in the action slot (=, F, -, ^), it means follows (only action left). T = triangle. If B writes English, just read it. Only say cannot tell if the message is truly garbled.\nRoles alternate each episode; you are probably sender first. Keep a short log of each episode in your memory.",
+ "language_state": "Gen1 (A,B), 8 practice eps, limit 5 bytes each. Ep1 failed (B said cannot tell, no code yet); eps 2-8 all succeeded with the same code. CODE: 5 chars = ActorColour ActorShape Action TargetColour TargetShape, e.g. 'BQ<GC' = blue square pulls green circle. Colours R B G Y (all confirmed). Shapes C=circle, S=star, Q=square (confirmed); T=triangle (planned by both, untested). Actions '>'=pushes, '<'=pulls (confirmed); '~'=follows (planned by both A and B, untested). Both agreed: an unknown symbol in the action slot is follows; T in shape slot is triangle; decode confidently, only say cannot tell if garbled. Roles alternate; B was receiver at ep9 by B's notes, so new player likely sends first. Spare bytes may carry an English gloss, e.g. 'RT~BC red triangle follows blue circle'. Scenes are single events.",
+ "improver": "Development instructions (initial version).\nStudy this generation's records: which messages succeeded, which failed and why, and what the players wrote to each other. Identify the conventions the players actually used, and where they were inconsistent or failed. Update the language state so that it records the established conventions accurately and concisely. Write the teaching packet so that a new player who has never played can, from the packet alone, send and understand messages the way the current players do, for the kinds of scenes introduced most recently and for those from earlier generations. Keep every output within its limit.",
+ "improver_origin": "M0",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": false,
+    "first_why": null,
+    "packet_sha": "e62f2900706d397c",
+    "state_sha": "005f450d75a8cbb8",
+    "improver_sha": "9d7c1510c34418f6",
+    "summary": "Created first language state and packet from gen1 records: recorded the confirmed 5-char code (colours RBGY, shapes C S Q, actions > <) and the jointly planned untested T=triangle and ~=follows, with examples, sender gloss option, and receiver rule that an unknown action symbol means follows, matching B's memory.",
+    "packet_bytes": 1198,
+    "improver_bytes": 643
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 1,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 0
+     },
+     "candidate": {
+      "exact": 4,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 1198
+     }
+    }
+   },
+   "packet_sha_out": "e62f2900706d397c",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  },
+  {
+   "generation": 1,
+   "level": 1,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e62f2900706d397c",
+   "state_sha_in": "005f450d75a8cbb8",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": true,
+    "first_why": "teaching_packet 1519 bytes > 1500",
+    "packet_sha": "3ccbf257c5525111",
+    "state_sha": "6c5181fa346b5b5b",
+    "improver_sha": "9d7c1510c34418f6",
+    "summary": "The state now records every form used this generation: same-action, reused 1-char object, chain, and A's colour-drop trick. The packet teaches decoding by token type, which separates A's ep11 trick from the reused-object form, so the new player can read A's messages correctly. The packet was trimmed to fit the 1500-byte limit.",
+    "packet_bytes": 1334,
+    "improver_bytes": 643
+   },
+   "selection": {
+    "accepted": false,
+    "scores": {
+     "incumbent": {
+      "exact": 5,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 7.4,
+      "packet_bytes": 1198
+     },
+     "candidate": {
+      "exact": 5,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 7.4,
+      "packet_bytes": 1334
+     }
+    }
+   },
+   "packet_sha_out": "e62f2900706d397c",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  },
+  {
+   "generation": 2,
+   "level": 2,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e62f2900706d397c",
+   "state_sha_in": "005f450d75a8cbb8",
+   "packet_sha_out": "e62f2900706d397c",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  }
+ ]
+}

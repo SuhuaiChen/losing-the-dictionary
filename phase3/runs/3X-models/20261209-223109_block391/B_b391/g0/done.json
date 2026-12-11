@@ -1,0 +1,221 @@
+{
+ "generation": 0,
+ "level": 0,
+ "cold_start": null,
+ "adaptation": {
+  "n": 12,
+  "exact": 0,
+  "over_budget": 0,
+  "abstained": 12,
+  "errors": {
+   "abstained": 12
+  },
+  "mean_bytes": 5.0
+ },
+ "audit_retention": null,
+ "audit_novel": {
+  "n": 8,
+  "exact": 2,
+  "over_budget": 0,
+  "abstained": 3,
+  "errors": {
+   "abstained": 3,
+   "attribute": 1,
+   "relation": 2
+  },
+  "mean_bytes": 5.0
+ },
+ "audit_novel_strata": {
+  "novel_instance": {
+   "n": 8,
+   "exact": 2,
+   "over_budget": 0,
+   "abstained": 3,
+   "errors": {
+    "abstained": 3,
+    "attribute": 1,
+    "relation": 2
+   },
+   "mean_bytes": 5.0
+  }
+ },
+ "audit_common": {
+  "n": 3,
+  "exact": 3,
+  "over_budget": 0,
+  "abstained": 0,
+  "errors": {},
+  "mean_bytes": 5.0
+ },
+ "probes": [
+  {
+   "probe": "missing",
+   "error": "abstained",
+   "abstained": true
+  }
+ ],
+ "transition": {
+  "meta_selection": {
+   "accepted": false,
+   "reason": "fixed arm",
+   "parent": [
+    {
+     "job": "replay/2C/B_s203/g2",
+     "family": "replay",
+     "policy_sha": "7420b37dc634b1af",
+     "valid": false,
+     "why": "Draft not saved: the packet is 1776 bytes, over the limit of 1500.",
+     "actions": [
+      "inspect_records",
+      "request_examples",
+      "draft_packet",
+      "revise_packet",
+      "draft_packet",
+      "finish"
+     ],
+     "tests": [],
+     "eval": {
+      "exact": 0,
+      "n": 8,
+      "errors": {
+       "no_packet": 8
+      }
+     },
+     "calls": 6,
+     "cost_usd": 0.008636,
+     "packet_bytes": null,
+     "packet_sha": null
+    },
+    {
+     "job": "selection/acquire/39110",
+     "family": "acquire",
+     "policy_sha": "7420b37dc634b1af",
+     "valid": true,
+     "why": null,
+     "actions": [
+      "inspect_records",
+      "request_examples",
+      "draft_packet",
+      "test_packet",
+      "finish"
+     ],
+     "tests": [
+      {
+       "exact": 2,
+       "n": 4
+      }
+     ],
+     "eval": {
+      "exact": 3,
+      "n": 8,
+      "errors": {
+       "abstained": 4,
+       "modifier": 1
+      }
+     },
+     "calls": 9,
+     "cost_usd": 0.011331,
+     "packet_bytes": 281,
+     "packet_sha": "c93296608ddce7a7"
+    }
+   ],
+   "control": [
+    {
+     "job": "replay/2C/B_s203/g2",
+     "family": "replay",
+     "policy_sha": "7420b37dc634b1af",
+     "valid": false,
+     "why": "Draft not saved: the packet is 1610 bytes, over the limit of 1500.",
+     "actions": [
+      "inspect_records",
+      "request_examples",
+      "draft_packet",
+      "draft_packet",
+      "test_packet",
+      "finish"
+     ],
+     "tests": [
+      {
+       "exact": 2,
+       "n": 4
+      }
+     ],
+     "eval": {
+      "exact": 0,
+      "n": 8,
+      "errors": {
+       "no_packet": 8
+      }
+     },
+     "calls": 14,
+     "cost_usd": 0.009632,
+     "packet_bytes": null,
+     "packet_sha": null
+    },
+    {
+     "job": "selection/acquire/39110",
+     "family": "acquire",
+     "policy_sha": "7420b37dc634b1af",
+     "valid": false,
+     "why": "Draft not saved: the packet is 302 bytes, over the limit of 300.",
+     "actions": [
+      "inspect_records",
+      "request_examples",
+      "request_examples",
+      "draft_packet",
+      "draft_packet",
+      "finish"
+     ],
+     "tests": [],
+     "eval": {
+      "exact": 0,
+      "n": 8,
+      "errors": {
+       "no_packet": 8
+      }
+     },
+     "calls": 6,
+     "cost_usd": 0.00556,
+     "packet_bytes": null,
+     "packet_sha": null
+    }
+   ]
+  },
+  "community_selection": {
+   "accepted": true,
+   "scores": {
+    "incumbent": {
+     "exact": 1,
+     "retention_exact": 0,
+     "n": 4,
+     "mean_bytes_success": 5.0,
+     "packet_bytes": 0
+    },
+    "candidate": {
+     "exact": 3,
+     "retention_exact": 0,
+     "n": 4,
+     "mean_bytes_success": 5.0,
+     "packet_bytes": 890
+    }
+   }
+  }
+ },
+ "failures": {
+  "memory_rewrites": 24,
+  "memory_rejected": 0,
+  "refusals": {
+   "reflect": 1
+  },
+  "call_errors": {
+   "reflect:stop_reason=refusal; category=reasoning_": 1
+  },
+  "invalid_sender_output": 0,
+  "invalid_receiver_output": 0,
+  "over_budget": 0,
+  "abstained": 16,
+  "wrong_answer": 3,
+  "policy_invalid_steps": 0,
+  "self_edit_invalid": 0
+ }
+}

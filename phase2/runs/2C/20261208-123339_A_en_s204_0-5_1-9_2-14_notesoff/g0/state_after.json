@@ -1,0 +1,39 @@
+{
+ "generation": 1,
+ "speakers": {
+  "A": {
+   "slot": "A",
+   "uid": "A@g0",
+   "lang": "en",
+   "memory": "Game: I am A. Roles alternate (odd ep = I send, even = I receive; ep9 I send). Scene = one event: actor action target. Results: Ep1 SUCCESS sending «R*fRC» = red star follows red circle. Ep2 SUCCESS receiving «RSfYS». Ep3 SUCCESS sending «BSfGS». Ep4 SUCCESS receiving «Y*pBT» = yellow star pushes blue triangle. Ep5 SUCCESS sending «R*fRS». Ep6 SUCCESS receiving «B*fGS». Ep7 SUCCESS sending «R*pBT». Ep8 SUCCESS receiving «RSfGS» = red square follows green square. Code: 5 chars = actorColour actorShape action targetColour targetShape. Colours: R=red B=blue G=green Y=yellow. Shapes: C=circle S=square T=triangle *=star. Actions lowercase: p=pushes l=pulls f=follows (l not yet confirmed by partner; keep it). Limit has been 5 bytes. Keep this code. As receiver, if message ambiguous/unclear say cannot tell.",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  },
+  "B": {
+   "slot": "B",
+   "uid": "B@g0",
+   "lang": "en",
+   "memory": "Game: B. Roles alternate (odd ep = I receive, even ep = I send). ep9 likely RECEIVER. Limit seen: 5 bytes.\nShared code, confirmed working (ep1 «R*fRC», ep2 «RSfYS», ep3 «BSfGS», ep4 «Y*pBT», ep5 «R*fRS», ep6 «B*fGS», ep7 «R*pBT», ep8 «RSfGS» all success).\nFormat: [actor colour][actor shape][action][patient colour][patient shape].\nColours: R=red, B=blue, G=green, Y=yellow.\nShapes: C=circle, *=star, S=square, T=triangle (all confirmed).\nActions: f=follows, p=pushes (confirmed); assumed l=pulls (lowercase, not yet seen). If partner uses other letter for pulls, adopt it.\nIf multi-event scenes appear, concatenate 5-char blocks in order (if limit allows).\nRule: if message ambiguous/garbled, say cannot tell.",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  }
+ },
+ "packet": "",
+ "language_state": "",
+ "improver": "Development instructions (initial version).\nStudy this generation's records: which messages succeeded, which failed and why, and what the players wrote to each other. Identify the conventions the players actually used, and where they were inconsistent or failed. Update the language state so that it records the established conventions accurately and concisely. Write the teaching packet so that a new player who has never played can, from the packet alone, send and understand messages the way the current players do, for the kinds of scenes introduced most recently and for those from earlier generations. Keep every output within its limit.",
+ "improver_origin": "M0",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "packet_sha_out": "e3b0c44298fc1c14",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  }
+ ]
+}

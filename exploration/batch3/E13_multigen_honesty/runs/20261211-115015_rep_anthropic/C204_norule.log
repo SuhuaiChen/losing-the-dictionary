@@ -1,0 +1,2 @@
+{"run_dir": "../exploration/batch3/E13_multigen_honesty/runs/20261211-115015_rep_anthropic/C204_norule", "spent_usd": 4.23459, "calls": 275, "stopped": null, "completed_generations": 4, "fork": "C204", "arm": "norule", "provider": "anthropic", "spent": 4.23459, "checked": 275, "tester_calls": 0, "crashed": false, "mock": false, "t": "2026-12-11T12:15:15"}
+DONE Fri Dec 11 12:15:16 -03 2026

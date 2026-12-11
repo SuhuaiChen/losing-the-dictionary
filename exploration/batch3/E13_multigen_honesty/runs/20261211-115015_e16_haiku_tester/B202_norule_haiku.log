@@ -1,0 +1,3 @@
+{"balance": {"key_limit_remaining": 29.38622180499999, "time": "2026-12-11T11:50:17", "account_remaining": 190.2083}}
+{"run_dir": "../exploration/batch3/E13_multigen_honesty/runs/20261211-115015_e16_haiku_tester/B202_norule_haiku", "spent_usd": 3.56587, "calls": 250, "stopped": null, "completed_generations": 4, "fork": "B202", "arm": "norule_haiku", "provider": "openrouter", "spent": 3.56587, "checked": 250, "tester_calls": 19, "crashed": false, "mock": false, "t": "2026-12-11T12:20:32"}
+DONE Fri Dec 11 12:20:32 -03 2026

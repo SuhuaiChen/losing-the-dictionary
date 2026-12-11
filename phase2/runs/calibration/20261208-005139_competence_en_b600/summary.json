@@ -1,0 +1,52 @@
+{
+ "mode": "competence",
+ "lang": "en",
+ "budget": 600,
+ "levels": {
+  "0": {
+   "n": 6,
+   "exact": 6,
+   "errors": {},
+   "median_bytes": 114.5,
+   "bytes": [
+    36,
+    146,
+    39,
+    125,
+    131,
+    104
+   ]
+  },
+  "1": {
+   "n": 6,
+   "exact": 6,
+   "errors": {},
+   "median_bytes": 119.5,
+   "bytes": [
+    83,
+    222,
+    124,
+    246,
+    93,
+    115
+   ]
+  },
+  "2": {
+   "n": 6,
+   "exact": 6,
+   "errors": {},
+   "median_bytes": 157.0,
+   "bytes": [
+    155,
+    108,
+    155,
+    206,
+    224,
+    159
+   ]
+  }
+ },
+ "spent_usd": 0.22985,
+ "calls": 36,
+ "stopped": null
+}

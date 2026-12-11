@@ -1,0 +1,47 @@
+{
+ "generation": 1,
+ "speakers": {
+  "A": {
+   "slot": "A",
+   "uid": "A@g0",
+   "lang": "en",
+   "memory": "CODE CONFIRMED (Ep2-Ep12 all success): 5-char format: ActorColor(upper R/B/G/Y)+ActorShape(lower)+Verb(upper)+TargetColor(upper)+TargetShape(lower). Verbs: P=push, L=pull, F=follow. Shapes: c=circle, s=star, t=triangle, q=square. Examples: RtFYs = red triangle follows yellow star; GcLGs = green circle pulls green star; RsLBq = red star pulls blue square; GtPRs = green triangle pushes red star; BsFRs = blue star follows red star; BtPRs = blue triangle pushes red star; GcFBq = green circle follows blue square; RtFBs = red triangle follows blue star; BqFGc = blue square follows green circle (Ep12 success, I was receiver). Ep1 failed only because no shared code yet. Use this code whenever limit is 5. If limit is larger, still use code (safe), optionally plus short plain English. Single-event scenes so far. If multiple events and limit allows, concatenate 5-char codes in order (untested). As receiver: decode with this scheme; if ambiguous or garbled, say cannot tell.",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  },
+  "B": {
+   "slot": "B",
+   "uid": "B@g0",
+   "lang": "en",
+   "memory": "CODE (confirmed working ep2-ep12): 5 chars per event: [actor colour][actor shape][action][target colour][target shape]. Colours uppercase R,B,G,Y. Shapes lowercase: c circle, q square, t triangle, s star. Actions uppercase P push, L pull, F follow. Ex: RtFYs = red triangle follows yellow star; BsPRs = blue star pushes red star; RsLBq = red star pulls blue square; GcLGs = green circle pulls green star; GtPRs = green triangle pushes red star; BsFRs = blue star follows red star; BqFGc = blue square follows green circle; GcFBq = green circle follows blue square. Multi-event: concatenate events in order (5 bytes each) if limit allows; if limit is too small, compress as best possible. As receiver decode the same way; if ambiguous or garbled, say cannot tell. History: Ep1 receiver, cannot tell (no code yet). Ep2 sender ok. Ep3 receiver ok. Ep4 sender ok (limit 5). Ep5 receiver ok. Ep6 sender ok. Ep7 receiver ok. Ep8 sender ok. Ep9 receiver ok. Ep10 sender ok (limit 5). Ep11 receiver ok. Ep12 sender ok (limit 5).",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  }
+ },
+ "packet": "",
+ "language_state": "",
+ "policy": "Development instructions (initial version).\nStudy the available records: which messages succeeded, which failed and why. Identify the conventions the players actually used, and where they were inconsistent or failed. Use the available actions as you judge useful. Write the teaching packet so that a new player who has never played can, from the packet alone, send and understand messages the way the players do, for the kinds of scenes introduced most recently and for those from earlier. When the job asks for a language state, record the established conventions in it accurately and concisely. Keep every output within its limit, and finish with your best packet.",
+ "policy_origin": "M0",
+ "policy_ancestry": [
+  {
+   "sha": "7420b37dc634b1af",
+   "parent": null,
+   "origin": "M0"
+  }
+ ],
+ "meta_feedback": null,
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "policy_sha_in": "7420b37dc634b1af",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "policy_sha_out": "7420b37dc634b1af",
+   "packet_sha_out": "e3b0c44298fc1c14",
+   "policy_changed": false
+  }
+ ]
+}

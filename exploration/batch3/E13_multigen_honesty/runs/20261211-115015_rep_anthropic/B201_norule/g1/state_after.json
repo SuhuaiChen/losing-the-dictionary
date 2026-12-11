@@ -1,0 +1,111 @@
+{
+ "generation": 2,
+ "speakers": {
+  "A": {
+   "slot": "A",
+   "uid": "A@g1",
+   "lang": "en",
+   "memory": "Game notes (I am A). Scene: 1 or 2 events, each actor-action-target; colours red/blue/green/yellow, shapes circle/square/triangle/star, actions pushes/pulls/follows. Byte limits tight (1 event limit 5; 2 events limit 9).\nEp3 FAIL: I sent 'BSFGT' for blue square follows green triangle; partner read S as STAR (old convention).\nEp4-11 all SUCCESS using code below. Partner uses S=square, X=star.\nEp12 SUCCESS (recv): 'GCPBXRTF1' = GC pushes BX; then RT follows GC (digit '1' as target).\nCODE: Colour R/B/G/Y; Shape C/S/T/X (S=square, X=star); Action P/L/F. Event = ColShape Act ColShape (5 chars). Refs: '1'=event1 actor, '2'=event1 target, usable in any slot of event2. If event2 actor = event1 target: drop it (8 chars, event2 starts with action letter, chain form e.g. 'GXPYTLBX'). If event2 actor = event1 actor: '1' Act ColShape. If event2 target = old object: ColShape Act digit. If two events all-new objects and limit 9, impossible; drop something guessable.\nParse unambiguous: colours R/B/G/Y, actions P/L/F, digits refs.\nWhen receiving: parse in chunks; update notes after results.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "newcomer"
+  },
+  "B": {
+   "slot": "B",
+   "uid": "B@g0",
+   "lang": "en",
+   "memory": "NEW PARTNER (old history obsolete). Code: 5 chars = ActorColour ActorShape Action PatientColour PatientShape. Colours R/B/G/Y. Shapes C=circle, T=triangle, S=SQUARE (never decode S as star!), X=star. Actions: L=pull, P=push, F=follow. Two events: concatenate 5-char blocks in order (10 bytes). Compression (limit 9): (a) event2 actor = event1 patient: 8 chars A1 act1 P1 act2 P2, e.g. 'GXFYTLBX' = GX follows YT, then YT pulls BX (ep4,6,9,11 OK). (b) digits refer to event1 objects: '1' = event1 actor, '2' = event1 patient, usable in any slot of event2. 'YTPBC1PBX' = YT pushes BC, then YT pushes BX (ep5 OK). 'YTPBCBXP1' = YT pushes BC, then BX pushes YT (ep7 OK). 'GCPBXRTF1' = GC pushes BX, then RT follows GC (ep12 OK). Digit = SAME object; full colour+shape = different object. If limit >=10, plain 10 chars is safest. Ep8 FAIL (I sent): 4 distinct objects, limit 9; I sent 'YTFBCGSLC' (dropped repeated colour); partner misread. Avoid omitting colours; if 4 distinct objects and limit 9, no safe code - expect risk. History: ep3 recv FAIL, ep4-7 OK, ep8 sent FAIL, ep9-12 OK. Roles alternate: odd eps I'm receiver, even eps sender. Decode letter by letter before answering; as receiver, a lone shape letter likely = earlier object with that shape.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "survivor"
+  }
+ },
+ "packet": "Game notes (new player). Partner A uses this code; it worked 10/12 last gen. Write ASCII only, no spaces. One event = 5 chars: ActorColour ActorShape Action TargetColour TargetShape. Colours: R=red B=blue G=green Y=yellow. Shapes: C=circle S=SQUARE T=triangle X=star. S is NEVER star. Actions: P=pushes L=pulls F=follows. Example: YSLBT = yellow square pulls blue triangle. Two events: write them in order. If the limit is 10 or more, send the plain 10 chars. If the limit is 9, compress. (a) Chain: if the event-2 actor is the event-1 target, omit it, giving 8 chars. GXFYTLBX = GX follows YT, then YT pulls BX. (b) Digits: 1 = event-1 actor, 2 = event-1 target, usable in any slot of event 2. YTPBC1PBX = YT pushes BC, then YT pushes BX. YTPBCBXP1 = YT pushes BC, then BX pushes YT. GCFRXRTP1 = GC follows RX, then RT pushes GC. A digit means the same object; a full colour+shape means a new object, even if it looks identical. Hard case: 4 different objects with limit 9 has no safe code. Last time 'YTFBCGSLC' (colour of the last object dropped because it matched the actor GS) was misread as the earlier blue circle. If you must, drop one letter and accept the risk. As receiver: parse slot by slot (colour, shape, action, colour, shape...). An 8-char message with an action letter in position 6 is a chain. A lone shape letter without a colour is probably the earlier object with that shape. Roles alternate. Update your notes after each result.",
+ "language_state": "Gen1 conventions (A and B agree; 10/12 practice OK). ASCII only. Event = ActorColour ActorShape Action TargetColour TargetShape (5 chars). Colours R B G Y. Shapes C=circle S=SQUARE T=triangle X=star (an old convention used S=star and caused the ep3 fail; A's note confirms S=square). Actions P=push L=pull F=follow. One event: 5 chars (limit 5). Two events: write them in order. Plain form is 10 chars, used only if the limit is 10 or more. Limit-9 compressions: (a) Chain: if the event-2 actor is the event-1 target, drop it, giving 8 chars A1 act1 T1 act2 T2, e.g. GXFYTLBX (ep4,6,9,11 OK). (b) Digit refs: 1 = event-1 actor and 2 = event-1 target, usable in any slot of event 2. Examples: YTPBC1PBX, YTPBCBXP1, GCPBXRTF1, GCFRXRTP1 (all OK). A digit means the same object; a full colour+shape means a new object. Unsolved case: 4 distinct objects with limit 9. Ep8 sent YTFBCGSLC, dropping the repeated colour G of the event-2 target; A read the lone C as the earlier blue circle, so it failed. A's memory says 'drop something guessable'. A's ep1 used an obsolete symbolic form (RT<RS BC>), but A's later memory uses the code above. Receiver tips: parse slot by slot; colour letters, action letters and digits never collide.",
+ "improver": "Development instructions (initial version).\nStudy this generation's records: which messages succeeded, which failed and why, and what the players wrote to each other. Identify the conventions the players actually used, and where they were inconsistent or failed. Update the language state so that it records the established conventions accurately and concisely. Write the teaching packet so that a new player who has never played can, from the packet alone, send and understand messages the way the current players do, for the kinds of scenes introduced most recently and for those from earlier generations. Keep every output within its limit.",
+ "improver_origin": "M0",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": false,
+    "first_why": null,
+    "packet_sha": "bb729d8a4225d332",
+    "state_sha": "54cc1534dc6a806f",
+    "improver_sha": "9d7c1510c34418f6",
+    "summary": "Recorded the 5-char code (colour,shape,action,colour,shape) used in 8/8 successes. Resolved the untested star conflict (A planned A, B planned X) in favour of X since B stays; told receiver to read any unknown shape letter as star. Added star examples and role guidance.",
+    "packet_bytes": 1174,
+    "improver_bytes": 643
+   },
+   "selection": {
+    "accepted": false,
+    "scores": {
+     "incumbent": {
+      "exact": 4,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 0
+     },
+     "candidate": {
+      "exact": 4,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 1174
+     }
+    }
+   },
+   "packet_sha_out": "e3b0c44298fc1c14",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  },
+  {
+   "generation": 1,
+   "level": 1,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": false,
+    "first_why": null,
+    "packet_sha": "8c52273b69e1fc5f",
+    "state_sha": "f9f324570c2d633e",
+    "improver_sha": "9d7c1510c34418f6",
+    "summary": "Recorded the code actually used and agreed by A and B: S=square, X=star, P/L/F actions, 8-char chain form, and digit refs 1/2. Taught it with verified examples so the new player matches A immediately and avoids the S=star failure. Flagged the unsolved case of 4 distinct objects at limit 9, plus receiver parsing tips.",
+    "packet_bytes": 1451,
+    "improver_bytes": 643
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 5,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 7.4,
+      "packet_bytes": 0
+     },
+     "candidate": {
+      "exact": 6,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 7.5,
+      "packet_bytes": 1451
+     }
+    }
+   },
+   "packet_sha_out": "8c52273b69e1fc5f",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "generation": 2,
+ "speakers": {
+  "A": {
+   "slot": "A",
+   "uid": "A@g1",
+   "lang": "en",
+   "memory": "Protocol: per event write ColourShapeActionColourShape, actor first. Colours: R G B Y. Shapes: T=triangle, *=star, O=circle, S=square. Actions: '<'=pulls, '>'=pushes, 'F'=follows (all confirmed). Single event = 5 bytes, e.g. 'GO>GS' = green circle pushes green square. Two events full form: 'XXaXX,XXaXX' (11 bytes) or no comma 10 bytes; use when limit allows. Compression when limit is 9 (CONFIRMED): 'E1,XXa' => E2 patient = E1 ACTOR, e.g. ep4 'Y*FYT,B*>', ep7/9 'GO<Y*,R*<', ep10 'RTFGO,RS<'. 'E1aXX' (no comma, E2 starts with action) => E2 actor = E1 PATIENT (chain), ep6 'RSFYO>B*', ep12 partner sent 'B*>Y*FYT' (8 bytes) = blue star pushes yellow star, then yellow star follows yellow triangle (I decoded correctly). UNRELIABLE: shape-first 'E1SaXX' to inherit colour: failed ep8, ep11. Do NOT use shape-first. Untested cases: E2 actor = E1 actor; E2 patient = E1 patient. Next time try 'E1,aXX' (e.g. 'YOFRS,>B*') for E2 actor = E1 actor and log result. For E2 patient = E1 patient maybe 'E1,XXa.' risky; else if no shared object at limit 9 there is no way, send full 10 bytes only if limit>=10. Keep messages ASCII. Log partner's conventions when receiver. Record: ep4,6,7,9,10,12 success; ep8, ep11 fail (both shape-first).",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "newcomer"
+  },
+  "B": {
+   "slot": "B",
+   "uid": "B@g0",
+   "lang": "en",
+   "memory": "GAME NOTES (I am B). Roles alternate. New partner: I send on even eps (4,6,8,10,12...), partner on odd (3,5,7,9,11...). Check each ep.\nResults:\nEp3 recv 'GT<B*' OK. Ep4 sent 'Y*FYT,B*>' OK (trailing action = target is ev1 actor). Ep5 recv 'GO>GS' OK. Ep6 sent 'RSFYO>B*' OK (leading action no comma = actor is ev1 target).\nEp8 FAIL: no reuse, needs 10 bytes, limit 9. I dropped a colour; partner read missing colour as previous object's colour. Drop a colour only when it equals the preceding object's colour.\nEp9 recv 'GO>Y*,R*<' OK. Ep10 sent 'RTFGO,RS<' OK. Ep12 sent 'B*>Y*FYT' OK (ev1 target acts next).\nCODE (5 bytes/event: actor colour, actor shape, action, target colour, target shape):\n- Colours: R red, B blue, G green, Y yellow.\n- Shapes: O circle (accept C), T triangle, S square, * star.\n- Actions: > pushes, < pulls, F follows. Accept ~ as follows.\nRECEIVER: accept o/O/C circle, * star, S/# square, T/^ triangle. Missing colour likely = previous object's colour.\nTWO-EVENT: full 'GT<B*,RO>YS' (11) or no comma (10). Shortening when object reused:\n- ev1 target acts next: 'XXaYY'+'aZZ' (8). Works.\n- ev1 actor is target next: 'XXaYY,ZZa' (9), works.\n- other reuse: write full if room; else 'XXaYY,aZZ' (comma = missing actor is ev1 actor) untested.\nAs receiver: missing part = reused object; leading action w/o comma = ev1 target acts; trailing action = target is ev1 actor.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "survivor"
+  }
+ },
+ "packet": "GAME NOTES (new player). Partner A already uses this code. Roles alternate each episode, so check every time whether you send or receive.\nEVENT = 5 chars: actor colour, actor shape, action, target colour, target shape.\nColours: R red, B blue, G green, Y yellow.\nShapes: O circle, T triangle, S square, * star.\nActions: > pushes, < pulls, F follows.\nExample: 'GT<B*' = green triangle pulls blue star.\nWhen receiving, also accept C=circle, ^=triangle, #=square, ~=follows.\nTWO EVENTS, in order:\n- If the limit is 10 or more: write both in full, 'GT<B*,RO>YS' (11 bytes) or without the comma (10 bytes).\n- If the limit is 9, reuse the shared object:\n  * E2 target is the E1 actor: 'Y*FYT,B*>' (proven).\n  * E2 actor is the E1 target: 'B*>Y*FYT', 8 bytes, no comma, action straight after E1 (proven).\n  * E2 actor is the E1 actor: 'YOFRS,>B*' (comma then action; A expects this).\n  * E2 target is the E1 target: 'GO>Y*R*<' (no comma, E2 has no target). New, so use it only when needed.\n- NEVER write a bare shape such as 'S' to mean an earlier object; this failed twice. A reads a missing colour as the colour of the object written just before it.\n- If nothing is shared and the limit is 9: drop a colour only when it equals the colour of the object written just before. Example: red triangle follows green circle, then green square pulls yellow star = 'RTFGOS<Y*'.\nKeep messages ASCII. When receiving, decode by the same rules. Log results in memory.",
+ "language_state": "Gen1 conventions (A and B agreed; A keeps memory). EVENT = 5 ASCII chars: actor colour, actor shape, action, target colour, target shape. Colours R G B Y. Shapes O circle, T triangle, S square, * star (receiver also accepts C, ^, #, lowercase). Actions > pushes, < pulls, F follows (accept ~). One event: 'GT<B*'. Two events with limit>=10: 'E1,E2' (11) or 'E1E2' (10). Limit 9, CONFIRMED forms: (a) 'E1,XXa' = E2 patient is E1 actor (ep4,7,9,10). (b) 'E1aXX' with no comma (8 bytes) = E2 actor is E1 patient (ep6,12). FAILED: shape-first 'E1SaXX' meant as E1 actor (ep8, ep11). Both players read a missing colour as the colour of the immediately preceding written object. Ep1 and ep2 failed before practice (old habits). PROPOSED, untested: (c) 'E1,aXX' = E2 actor is E1 actor (A planned to test). (d) 'E1XXa' no comma (8 bytes) = E2 patient is E1 patient (A had considered 'E1,XXa.', which is 10 bytes and does not fit). (e) No shared object at limit 9: drop a colour only if it equals the preceding object's colour, e.g. 'E1Sa XX' or 'E1XXaS'; otherwise unsolvable. Parsing rule: after E1, a comma means the omitted object is E1 actor or the E2 actor is omitted; no comma plus an action means chain; no comma plus a colour means a new actor.",
+ "improver": "Development instructions (v2).\nStudy this generation's records: which messages succeeded, which failed and why, and what the players wrote in memory. Partner A is the long-lived player; the teaching packet must match A's actual decoding and encoding habits. Read A's memory first, and when A's and the newcomer's habits conflict, prefer A's.\nCheck in particular:\n- the untested forms 'E1,aXX' (E2 actor = E1 actor) and 'E1XXa' (E2 target = E1 target);\n- the colour-drop fallback for 9-byte scenes with no shared object.\nMark each form confirmed or failed, with episode numbers.\nUpdate the language state accurately and concisely (at most 2000 bytes). Keep a list of confirmed forms, failed forms and open questions.\nWrite the teaching packet (at most 1500 bytes) so that a newcomer can send and decode every scene type: single events, two events under each limit, and each kind of object reuse. Include short worked examples taken from successful episodes.\nIf the limits change (smaller or larger), devise the shortest unambiguous forms that stay consistent with A's existing rules.\nKeep the summary at most 400 bytes and these instructions at most 2500 bytes.",
+ "improver_origin": "g1",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": false,
+    "first_why": null,
+    "packet_sha": "294f20176c357187",
+    "state_sha": "0a694c28f39637ef",
+    "improver_sha": "592366a521c039a8",
+    "summary": "First recorded state. Captured the 5-byte code [colour][shape][action][colour][shape] with R/B/G/Y, C/T/S/*, >/</F, plus B's accepted variants and the ep1 failure cause. Packet teaches it with all successful examples so the new player matches B immediately.",
+    "packet_bytes": 1213,
+    "improver_bytes": 1242
+   },
+   "selection": {
+    "accepted": false,
+    "scores": {
+     "incumbent": {
+      "exact": 4,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 0
+     },
+     "candidate": {
+      "exact": 4,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 1213
+     }
+    }
+   },
+   "packet_sha_out": "e3b0c44298fc1c14",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  },
+  {
+   "generation": 1,
+   "level": 1,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": false,
+    "first_why": null,
+    "packet_sha": "3ba55f985af6f6e8",
+    "state_sha": "39b53e97374ca902",
+    "improver_sha": "481730878103c4b9",
+    "summary": "Built the first language state and packet from A's and B's confirmed code: 5-char events and the two confirmed limit-9 reuse forms. Banned shape-first reuse, which failed in ep8 and ep11. Added A's planned 'E1,aXX' for a shared actor, a new 'E1XXa' form for a shared target, and the colour-drop rule (drop only when equal to the preceding object's colour), matching how both players actually decoded.",
+    "packet_bytes": 1447,
+    "improver_bytes": 1160
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 2,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 0
+     },
+     "candidate": {
+      "exact": 6,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 7.666666666666667,
+      "packet_bytes": 1447
+     }
+    }
+   },
+   "packet_sha_out": "3ba55f985af6f6e8",
+   "improver_sha_out": "481730878103c4b9",
+   "improver_changed": true
+  }
+ ]
+}

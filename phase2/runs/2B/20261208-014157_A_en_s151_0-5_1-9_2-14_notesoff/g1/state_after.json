@@ -1,0 +1,49 @@
+{
+ "generation": 2,
+ "speakers": {
+  "A": {
+   "slot": "A",
+   "uid": "A@g1",
+   "lang": "en",
+   "memory": "Game notes (I am A). SHARED CODE: colour R/B/G/Y, shape C=circle S=square T=triangle *=star. Action p=push l=pull f=follow. Event = ActorColour ActorShape action TargetColour TargetShape, e.g. BSpG* (5 bytes). Events left to right, no separator. Full 2 events = 10 bytes. Compression when limit 9 (inherit-colour rule: shape letter with no colour before it takes most recent preceding colour letter): (a) 2nd actor = first target object -> omit it, action letter follows directly: 'GSpBTfYC' = GS push BT, then BT follows YC. (b) 2nd actor colour = 1st target colour -> drop colour: 'BSpG*TlGS' = BS push G*, then GT pulls GS. (c) target colour = actor colour -> drop target colour: 'B*lSRSlGS' = B* pulls BS, then RS pulls GS. (d) 2nd actor = first actor object -> colour letter only, then action: Ep10 'Y*lRCYpB*' = Y* pulls RC, then Y* pushes B* (worked). Parse: after action letter, shape = target w/ inherited colour; after complete event: action letter = previous target acts; colour+action = previous actor with that colour acts; shape = new actor w/ inherited colour. Message over limit fails; pick any valid compression. History: Ep3 fail (code unlearned). Ep4 fail receiver misread. Ep5,6,8,9,10 ok. Partner uses code reliably. As receiver: parse strictly; if ambiguous say cannot tell (fixed rule), never guess. As sender: shortest code fitting limit; when limit large, full code.",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  },
+  "B": {
+   "slot": "B",
+   "uid": "B@g1",
+   "lang": "en",
+   "memory": "Game notes (I am B). Roles alternate: odd eps I receive, even eps I send. Code: Colour R/B/G/Y + Shape C=circle,S=square,T=triangle,*=star (letters disjoint). Action lowercase: p=pushes, l=pulls, f=follows. Event = Subject Action Object e.g. 'GSpBT'. Order left to right. CHAIN: event-1 object = event-2 subject, written once: 'GSpBTfYC' = GS pushes BT, then BT follows YC (Ep3 failed by saying cannot tell; decode chains!). Independent events: 'XXaYYZZbWW' (10 bytes). OBJECT COMPRESSION (Ep5,11 ok): object as shape only = same colour as its subject. 'B*fSRSlGS' = B* follows BS, then RS pulls GS. SHARED-SUBJECT (Ep7,10 ok): event-2 subject colour only = same object as event-1 subject. 'Y*lRCYpB*' = Y* pulls RC, then Y* pushes B*. NEW-SUBJECT SAME COLOUR AS PREV OBJECT (Ep9 ok): event-2 subject shape only = new object with colour of event-1 object. 'GSpBCTfYC' = GS pushes BC, then BT follows YC. Ep4 FAILED: 'BSpG*TlGS' (meant GT) partner read as chain. Avoid ambiguity; prefer full form when it fits. Parse rule: after action letter, shape directly -> object colour = subject colour; after event-1 object, shape directly -> event-2 subject colour = event-1 object colour; colour directly then action -> same subject; action directly after event-1 object -> chain. Single event full form 5 bytes ('YCpG*'). If no compression fits limit, pick most natural. As receiver: decode whenever message parses uniquely; else say cannot tell. Record: ep3,4 fail; ep5-11 ok.",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  }
+ },
+ "packet": "",
+ "language_state": "",
+ "improver": "Development instructions (initial version).\nStudy this generation's records: which messages succeeded, which failed and why, and what the players wrote to each other. Identify the conventions the players actually used, and where they were inconsistent or failed. Update the language state so that it records the established conventions accurately and concisely. Write the teaching packet so that a new player who has never played can, from the packet alone, send and understand messages the way the current players do, for the kinds of scenes introduced most recently and for those from earlier generations. Keep every output within its limit.",
+ "improver_origin": "M0",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "packet_sha_out": "e3b0c44298fc1c14",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  },
+  {
+   "generation": 1,
+   "level": 1,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "packet_sha_out": "e3b0c44298fc1c14",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "generation": 1,
+ "speakers": {
+  "A": {
+   "slot": "A",
+   "uid": "A@g0",
+   "lang": "en",
+   "memory": "Game notes (I am A). Ep1: sent 'YSpYC' (5-byte limit) for yellow star pushes yellow circle. FAILED: partner said cannot tell (code undefined then). Ep2 (receiver): 'YSlRS' SUCCESS. Ep3 (sender): 'BQlRC' SUCCESS. Ep4 (receiver): 'RQpBC' SUCCESS. Ep5 (sender): 'BSlRS' SUCCESS. Ep6 (receiver): 'YQpYC' SUCCESS. Ep7 (sender): 'BQlGC' SUCCESS. Ep8 (receiver): 'RQpBS' = red square pushes blue star. SUCCESS. Code is stable and shared. Next episode (9) I am likely sender (roles alternate). ESTABLISHED CODE (use it): 5 chars = actor colour, actor shape, action, target colour, target shape. Colours upper: R/B/G/Y. Shapes upper: C=circle, S=star, T=triangle (not yet seen but natural), Q=square. Actions lower: p=push, l=pull, f=follow (f not yet seen in use). If a scene has multiple events and the limit allows, concatenate 5-char blocks in order (separate with a space if bytes allow). As receiver: decode by this code. Accept a new letter only if it is the only reasonable reading; otherwise say cannot tell. Adopt any new letters the partner uses.",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  },
+  "B": {
+   "slot": "B",
+   "uid": "B@g0",
+   "lang": "en",
+   "memory": "Game notes (I am B). Shared 5-byte code: [Colour][Shape][action][Colour][Shape]. Colours R,B,G,Y. Shapes C=circle, Q=square (CONFIRMED), T=triangle, S=star. Actions lowercase p=pushes (confirmed), l=pulls (confirmed), f=follows (not yet seen, assumed). Ep1 (A sent 'YSpYC'): I said cannot tell -> failure. Lesson: decode the compact code confidently. Ep2 (I 'YSlRS'): success. Ep3 (A 'BQlRC'): success. Ep4 (I 'RQpBC'): success. Ep5 (A 'BSlRS'): success. Ep6 (I 'YQpYC'): success. Ep7 (A 'BQlGC'): success. Ep8 (I 'RQpBS'): success. If multiple events ever appear, concatenate 5-char blocks in order if the limit allows. Only say cannot tell if the message is truly garbled or ambiguous. Roles alternate: odd eps A sends, I receive; even eps I send. Next: ep9 A sends, I receive.",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  }
+ },
+ "packet": "Game notes (new player). My partner B already uses this code, and it works.\nMESSAGE = exactly 5 characters, with no spaces or extra text:\n[actor colour][actor shape][action][target colour][target shape]\nColours (upper case): R=red, B=blue, G=green, Y=yellow.\nShapes (upper case): C=circle, Q=square (NOT S), S=star, T=triangle.\nActions (lower case): p=pushes, l=pulls, f=follows.\nThe actor is the object doing the action, and it is always written first.\nExamples:\nYSlRS = yellow star pulls red star\nBQlGC = blue square pulls green circle\nRQpBS = red square pushes blue star\nYQpYC = yellow square pushes yellow circle\nB in position 1 or 4 means blue. In position 2 or 5, S means star and Q means square.\nAs sender: always send the 5-char code, even if the limit is larger. If a scene ever has several events, send one 5-char block per event in order, separated by spaces if bytes allow.\nAs receiver: decode with this code confidently. A well-formed 5-char code fully determines the scene, including T and f. Say cannot tell only if the message is garbled or doesn't fit the code.",
+ "language_state": "Established code (gen 1, A and B, 5-byte limit), used with 7/8 successes. Ep1 failed only because the code was not yet agreed; afterwards every message succeeded.\nFormat: 5 ASCII chars = actor colour, actor shape, action, target colour, target shape.\nColours (upper case): R=red, B=blue, G=green, Y=yellow.\nShapes (upper case): C=circle, Q=square, S=star, T=triangle.\nActions (lower case): p=pushes, l=pulls, f=follows.\nConfirmed in use: R B G Y, C Q S, p l. Assumed by both players but not yet seen: T (triangle), f (follows).\nCase separates the roles: B is blue, never a shape; S is star, Q is square.\nMultiple events (not yet seen): concatenate 5-char blocks in order, with a space between blocks if bytes allow.\nB's stance: decode the code confidently, and say cannot tell only if a message is garbled or truly ambiguous. Roles alternated: A sent odd episodes, B sent even episodes.",
+ "improver": "Development instructions.\n1. Study this generation's records: which messages succeeded, which failed and why, and what the players wrote to each other.\n2. Identify the conventions the players actually used, and where they were inconsistent or failed. Pay special attention to codes first seen in use this generation (e.g. T=triangle, f=follows) and to any new scene types or message limits, and record how they were handled.\n3. Update the language state so it records the established conventions accurately and concisely. Mark each item as confirmed or assumed.\n4. Write the teaching packet so that a new player who has never played can, from the packet alone, send and understand messages the way the surviving partner does. This must cover the scenes introduced most recently and those from earlier generations.\n5. Keep the packet consistent with the continuing player's memory, since that partner keeps their memory. Include worked examples. Tell receivers to decode well-formed codes confidently and say cannot tell only when the message is truly undeterminable.\n6. If limits shrink below what the code needs, design a compact extension, state it explicitly with examples, and note it in the language state.\n7. Keep every output within its limit.",
+ "improver_origin": "g0",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": false,
+    "first_why": null,
+    "packet_sha": "831842c13dd442e9",
+    "state_sha": "44072388f11b314d",
+    "improver_sha": "cce1d51488bfaaa4",
+    "summary": "Recorded the shared 5-char code (colour, shape, action, colour, shape; Q=square, S=star, T=triangle, p/l/f) that B already uses. Wrote a packet so the new player sends and decodes exactly as B does. It includes examples and an instruction to decode confidently, which avoids a repeat of the ep1 failure.",
+    "packet_bytes": 1078,
+    "improver_bytes": 1250
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 1,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 0
+     },
+     "candidate": {
+      "exact": 4,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 1078
+     }
+    }
+   },
+   "packet_sha_out": "831842c13dd442e9",
+   "improver_sha_out": "cce1d51488bfaaa4",
+   "improver_changed": true
+  }
+ ]
+}

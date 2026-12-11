@@ -1,0 +1,19 @@
+{
+ "deferred": true,
+ "why": {
+  "haiku": {
+   "gains": {
+    "C1": 0,
+    "C2": 0
+   },
+   "with_packet": 0
+  },
+  "sonnet": {
+   "gains": {
+    "C1": 0,
+    "C2": 0
+   },
+   "with_packet": 0
+  }
+ }
+}

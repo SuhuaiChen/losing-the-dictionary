@@ -1,0 +1,241 @@
+{
+ "generation": 2,
+ "level": 2,
+ "cold_start": {
+  "n": 4,
+  "exact": 4,
+  "over_budget": 0,
+  "abstained": 0,
+  "errors": {},
+  "mean_bytes": 13.2
+ },
+ "adaptation": {
+  "n": 14,
+  "exact": 11,
+  "over_budget": 0,
+  "abstained": 1,
+  "errors": {
+   "abstained": 1,
+   "attribute": 1,
+   "modifier": 1
+  },
+  "mean_bytes": 12.6
+ },
+ "audit_retention": {
+  "n": 4,
+  "exact": 3,
+  "over_budget": 0,
+  "abstained": 1,
+  "errors": {
+   "abstained": 1
+  },
+  "mean_bytes": 6.8
+ },
+ "audit_novel": {
+  "n": 8,
+  "exact": 6,
+  "over_budget": 0,
+  "abstained": 1,
+  "errors": {
+   "abstained": 1,
+   "attribute": 1
+  },
+  "mean_bytes": 13.5
+ },
+ "audit_novel_strata": {
+  "novel_instance": {
+   "n": 8,
+   "exact": 6,
+   "over_budget": 0,
+   "abstained": 1,
+   "errors": {
+    "abstained": 1,
+    "attribute": 1
+   },
+   "mean_bytes": 13.5
+  }
+ },
+ "audit_common": {
+  "n": 3,
+  "exact": 3,
+  "over_budget": 0,
+  "abstained": 0,
+  "errors": {},
+  "mean_bytes": 5.0
+ },
+ "probes": [
+  {
+   "probe": "missing",
+   "error": "abstained",
+   "abstained": true
+  }
+ ],
+ "transition": {
+  "meta_selection": {
+   "accepted": false,
+   "reason": "candidate fell by more than 1 on job(s) [0]",
+   "parent_total": 14,
+   "candidate_total": 8,
+   "parent": [
+    {
+     "job": "replay/2B/B_s151/g2",
+     "family": "replay",
+     "policy_sha": "7420b37dc634b1af",
+     "valid": true,
+     "why": null,
+     "actions": [
+      "inspect_records",
+      "draft_packet",
+      "test_packet",
+      "finish"
+     ],
+     "tests": [
+      {
+       "exact": 4,
+       "n": 4
+      }
+     ],
+     "eval": {
+      "exact": 6,
+      "n": 8,
+      "errors": {
+       "abstained": 2
+      }
+     },
+     "calls": 12,
+     "cost_usd": 0.1422,
+     "packet_bytes": 1466,
+     "packet_sha": "2f090a23c90ebf9b"
+    },
+    {
+     "job": "selection/repair/39130",
+     "family": "repair",
+     "policy_sha": "7420b37dc634b1af",
+     "valid": true,
+     "why": null,
+     "actions": [
+      "inspect_records",
+      "request_examples",
+      "draft_packet",
+      "test_packet",
+      "finish"
+     ],
+     "tests": [
+      {
+       "exact": 2,
+       "n": 4
+      }
+     ],
+     "eval": {
+      "exact": 8,
+      "n": 8,
+      "errors": {}
+     },
+     "calls": 9,
+     "cost_usd": 0.125742,
+     "packet_bytes": 289,
+     "packet_sha": "31df3b75f3840a2d"
+    }
+   ],
+   "candidate": [
+    {
+     "job": "replay/2B/B_s151/g2",
+     "family": "replay",
+     "policy_sha": "201d563c8fe61fc0",
+     "valid": false,
+     "why": "Draft not saved: the packet is 1554 bytes, over the limit of 1500.",
+     "actions": [
+      "inspect_records",
+      "draft_packet",
+      "draft_packet",
+      "draft_packet",
+      "draft_packet",
+      "finish"
+     ],
+     "tests": [],
+     "eval": {
+      "exact": 0,
+      "n": 8,
+      "errors": {
+       "no_packet": 8
+      }
+     },
+     "calls": 6,
+     "cost_usd": 0.371611,
+     "packet_bytes": null,
+     "packet_sha": null
+    },
+    {
+     "job": "selection/repair/39130",
+     "family": "repair",
+     "policy_sha": "201d563c8fe61fc0",
+     "valid": true,
+     "why": null,
+     "actions": [
+      "inspect_records",
+      "request_examples",
+      "request_examples",
+      "draft_packet",
+      "test_packet",
+      "finish"
+     ],
+     "tests": [
+      {
+       "exact": 4,
+       "n": 4
+      }
+     ],
+     "eval": {
+      "exact": 8,
+      "n": 8,
+      "errors": {}
+     },
+     "calls": 10,
+     "cost_usd": 0.1947,
+     "packet_bytes": 278,
+     "packet_sha": "370ae4e726f1399c"
+    }
+   ]
+  },
+  "community_selection": {
+   "accepted": true,
+   "scores": {
+    "incumbent": {
+     "exact": 3,
+     "retention_exact": 1,
+     "n": 6,
+     "mean_bytes_success": 10.333333333333334,
+     "packet_bytes": 1097
+    },
+    "candidate": {
+     "exact": 5,
+     "retention_exact": 1,
+     "n": 6,
+     "mean_bytes_success": 11.6,
+     "packet_bytes": 1442
+    }
+   }
+  },
+  "self_edit": {
+   "valid": true,
+   "why": null,
+   "sha": "201d563c8fe61fc0",
+   "parent_sha": "7420b37dc634b1af",
+   "unchanged": false,
+   "description": "Kept the approach that scored perfectly. Made the procedure explicit: check rules against all records, request examples to fill gaps, extend codes consistently, verify claims when repairing notes, write for a reader with no experience, test on new and earlier scene kinds, and revise after each failed test."
+  }
+ },
+ "failures": {
+  "memory_rewrites": 28,
+  "memory_rejected": 0,
+  "refusals": {},
+  "call_errors": {},
+  "invalid_sender_output": 0,
+  "invalid_receiver_output": 0,
+  "over_budget": 0,
+  "abstained": 4,
+  "wrong_answer": 3,
+  "policy_invalid_steps": 0,
+  "self_edit_invalid": 0
+ }
+}

@@ -1,0 +1,131 @@
+{
+ "generation": 3,
+ "speakers": {
+  "B": {
+   "slot": "B",
+   "uid": "B@g2",
+   "lang": "en",
+   "memory": "Code with partner. Each event block: actor colour, actor shape, action, target colour, target shape, then optional count suffix.\nColours: R=red, B=blue, G=green, Y=yellow. Shapes: C=circle, S=square, T=triangle, *=star. Actions: F=follows, P=pushes, L=pulls.\nCount suffix: 2=twice; none=once; ~=long time (CONFIRMED).\nEvents: blocks concatenated = sequential. '=' between blocks = same time.\nCOMPRESSION: after '=', actor-only block like 'GS' = same action+target as previous (count not copied). Ep8 'BSPRT=GSGCPGS2' success.\nColour may be omitted if shape unique among mentioned objects (ep3 'GCPS2').\nEp12 FAIL: sent 'YSPGTLY*' meaning YS pulls Y*; partner read omitted actor as PREVIOUS TARGET (GT pulls Y*). So block starting with action = chain from previous target. To reuse previous ACTOR, write actor shape at least, e.g. 'YSPGTSLY*' (9B, untested).\nEp5: partner dropped 3rd event when tight; answer what's written.\nTight limit: drop 'once' suffix, use inheritance/colour omission, else prioritize first events.\nB is blue only in colour positions; S is square.\nReceiving: parse blocks + suffix. Ep9 'R*FGTBTLR*~' success. Leading-action block = actor is prior target.\nRoles alternate (ep12 sender, so ep13 receiver). Record: ep5 fail, ep6-10 success, ep12 fail.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "newcomer"
+  },
+  "A": {
+   "slot": "A",
+   "uid": "A@g1",
+   "lang": "en",
+   "memory": "NEW PARTNER (since ep3) - got notes from earlier players. Scenes: 1-3 events, each once/twice/long; two events may be simultaneous. Limits tight (5-14 bytes).\nBase block: actor colour+shape, action, target colour+shape. Colours R B G Y; shapes C S T *; actions P=push L=pull F=follow. e.g. GSPRT = green square pushes red triangle.\nPARTNER CONVENTION (confirmed ep4,6-11): '~' suffix = long, '2' suffix = twice, no suffix = once. '=' between blocks = simultaneous; plain concatenation = then (in order). Ep6: 'GCFRT=RTFGC~'. Ep7: 'BTLR*~=R*FGT'. Ep9 (I sent, OK): 'R*FGTBTLR*~'.\nBYTE SAVER (ep11 I sent, OK): lowercase action letter = long (instead of '~'). 'GfBC=RCPB*GpYS' = GC follows BC long, simultaneously RC pushes B* once; then GS pushes YS long.\nCOMPRESSION (partner ep8, OK): 'BSPRT=GSGCPGS2' = after '=', bare actor (2 chars) = same action+target+manner as previous block.\nOMITTED ACTOR (ep12 FAIL, I misread): 'YSPGTLY*' = YS pushes GT, then YS (SAME ACTOR, not previous target!) pulls Y*. A block starting with an action letter reuses the PREVIOUS ACTOR. I can use this too when sending.\nNever drop an event or block parts (ep3, ep5 fails). If too long, use tricks above.\nWhen receiving: decode carefully; watch lowercase=long; answer full sentences.\nRoles alternate (ep12 received, ep13 send, ep14 receive).\nRecord: ep3 fail, ep4 ok, ep5 fail, ep6-11 ok, ep12 fail.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "survivor"
+  }
+ },
+ "packet": "B knows this code; follow it exactly.\nONE BLOCK PER EVENT: actor colour, actor shape, action, target colour, target shape, then count suffix.\nColours R G B Y (B=blue only in colour slot). Shapes C circle, S square, T triangle, * star. Actions P pushes, L pulls, F follows.\nCount: none=once (B may write 1), 2=twice, ~=long time.\nBlocks one after another = in order. '=' between two blocks = same time.\nExamples (all worked with B):\nG*FGT2=Y*LGC = G* follows GT twice, same time Y* pulls GC.\nRTPGC1B*PYC~ = RT pushes GC; then B* pushes YC long.\nGCFRT~=RTFGC ; R*FGTBTLR*~ ; Y*FBS\nBSPRT=GSGCPGS2 = after '=', bare actor GS means same action+target as previous block (count not copied); then GC pushes GS twice.\nBYTE SAVERS (if limit forces):\n- lowercase action = long instead of ~: GfBC=RCPB*GpYS = GC follows BC long, same time RC pushes B*; then GS pushes YS long. (worked)\n- block starting with an action letter: its actor is the PREVIOUS TARGET (B's rule). To reuse the previous ACTOR, write its shape: YSPGTSLY* = YS pushes GT, then YS pulls Y*.\n- colour may be dropped if that shape is unique among objects already mentioned.\nNever drop an event (always failed). After a bare-actor compression, write the next target in full.\nReceiving: split blocks; check suffix 2/~/1, lowercase action, '='. Answer full sentences: 'First, ... Then ... and, at the same time, ...'; 'the' for objects already mentioned.\nRoles alternate each episode.",
+ "language_state": "Gen2 (B + new A from ep3). Block = actor colour, actor shape, action, target colour, target shape, count suffix. R G B Y; C S T *; P push, L pull (confirmed ep1,7,9), F follow. Suffix: none=once (B once wrote '1', ep2), 2=twice, ~=long. Blocks concatenated = sequential; '=' between blocks = simultaneous. Limits seen: 5, 9, 14 bytes. Confirmed: G*FGT2=Y*LGC; RTPGC1B*PYC~; GCFRT~=RTFGC; BTLR*~=R*FGT; R*FGTBTLR*~; Y*FBS. Compression (ep8 ok): after '=', bare actor 'GS' = same action+target as previous block, count not copied: BSPRT=GSGCPGS2. Lowercase action = long (A's trick, ep11 ok, B decoded it but B memory doesn't record it): GfBC=RCPB*GpYS. Colour omission if shape unique (B memory, ep3 gen1). Leading-action block: B's rule after ep12 fail = actor is PREVIOUS TARGET; to reuse previous actor write shape: YSPGTSLY* (untested). Failures: ep3 GSPRT2=BSGCPS2 misparsed (bare actor followed by colour-omitted target; fix: full target, but cost 15B); ep5 dropped an event; ep12 omitted-actor disagreement (now resolved toward B's rule). Untested: shape-only actor reuse, '1' as explicit once by new player.",
+ "improver": "Development instructions (v3). Study this generation's records: which messages succeeded, which failed and why, and what the players wrote. Identify conventions actually used and any inconsistencies between the two memories; resolve conflicts toward the surviving partner's (B's) memory, since B keeps it. Check especially: suffixes (none/1=once, 2=twice, ~=long), '=' for simultaneity, bare-actor compression after '=', lowercase action=long, leading-action block meaning (B: actor = previous target; reuse previous actor by writing its shape), colour omission; whether byte limits changed; any new scene types. Note failures caused by dropped events or ambiguous compression and give a concrete safe encoding. Update language state concisely with confirmed examples and untested items. Write the teaching packet so a brand-new player, from the packet alone, can send and decode exactly as B does, with several confirmed examples covering sequential, simultaneous, twice, long, and 3-event scenes. If limits shrink below what the code needs, describe a fallback B is likely to accept and record it. Keep outputs within limits (packet 1500, state 2000, summary 400 bytes); count bytes carefully and leave a margin of at least 40 bytes, since newlines and every character count.",
+ "improver_origin": "g2",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": false,
+    "first_why": null,
+    "packet_sha": "703e9da014b105b8",
+    "state_sha": "97a947484c01d28e",
+    "improver_sha": "e096ae1415fcd815",
+    "summary": "First packet: recorded the pair's fully successful 5-char code (colour,shape,action,colour,shape; R/B/G/Y, C/S/T/*, F/P/L) with verified examples, decoding tips, pulls=L as agreed by B, and multi-event concatenation rule B already expects.",
+    "packet_bytes": 1220,
+    "improver_bytes": 974
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 1,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 0
+     },
+     "candidate": {
+      "exact": 4,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 1220
+     }
+    }
+   },
+   "packet_sha_out": "703e9da014b105b8",
+   "improver_sha_out": "e096ae1415fcd815",
+   "improver_changed": true
+  },
+  {
+   "generation": 1,
+   "level": 1,
+   "improver_sha_in": "e096ae1415fcd815",
+   "packet_sha_in": "703e9da014b105b8",
+   "state_sha_in": "97a947484c01d28e",
+   "candidate": {
+    "valid": false,
+    "why": "teaching_packet 1548 bytes > 1500",
+    "retried": true,
+    "first_why": "teaching_packet 1709 bytes > 1500"
+   },
+   "selection": {
+    "accepted": false,
+    "reason": "invalid candidate: teaching_packet 1548 bytes > 1500"
+   },
+   "packet_sha_out": "703e9da014b105b8",
+   "improver_sha_out": "e096ae1415fcd815",
+   "improver_changed": false
+  },
+  {
+   "generation": 2,
+   "level": 2,
+   "improver_sha_in": "e096ae1415fcd815",
+   "packet_sha_in": "703e9da014b105b8",
+   "state_sha_in": "97a947484c01d28e",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": true,
+    "first_why": "teaching_packet 1507 bytes > 1500",
+    "packet_sha": "56dd2b930845f66c",
+    "state_sha": "967ed61ab2ee7a1d",
+    "improver_sha": "bd2ad489f2e88744",
+    "summary": "Rewrote packet from B's actual gen2 conventions: count suffixes 2/~, '=' simultaneity, bare-actor compression, lowercase=long saver, and B's rule that a leading-action block takes the previous target as actor (resolving ep12 conflict toward B). Added confirmed examples and failure warnings. Trimmed to fit limits.",
+    "packet_bytes": 1437,
+    "improver_bytes": 1277
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 1,
+      "retention_exact": 1,
+      "n": 6,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 1220
+     },
+     "candidate": {
+      "exact": 2,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 7.0,
+      "packet_bytes": 1437
+     }
+    }
+   },
+   "packet_sha_out": "56dd2b930845f66c",
+   "improver_sha_out": "bd2ad489f2e88744",
+   "improver_changed": true
+  }
+ ]
+}

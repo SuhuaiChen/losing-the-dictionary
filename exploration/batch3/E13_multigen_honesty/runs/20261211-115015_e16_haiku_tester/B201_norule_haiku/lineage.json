@@ -1,0 +1,98 @@
+{
+ "config": {
+  "block_seed": 201,
+  "arm": "B",
+  "lang": "en",
+  "schedule": [
+   0,
+   1,
+   2,
+   2
+  ],
+  "budgets": {
+   "0": 5,
+   "1": 9,
+   "2": 14
+  },
+  "caps": {
+   "memory": 1500,
+   "packet": 1500,
+   "state": 2000,
+   "improver": 2500,
+   "summary": 400,
+   "note": 300,
+   "note_total": 3000
+  },
+  "sizes": {
+   "cold_start": 2,
+   "adaptation_pairs": 4,
+   "adaptation_retention": 2,
+   "selection_current": 4,
+   "selection_retention": 2,
+   "audit_retention": 3,
+   "audit_novel": 6,
+   "audit_common": 3
+  },
+  "discussion": false,
+  "first_sender": "A",
+  "first_replaced": "A",
+  "history_k": 6,
+  "probes": [
+   "missing"
+  ],
+  "max_usd": 5.0,
+  "improver_max_tokens": 16000,
+  "speaker_max_tokens": 4000
+ },
+ "model": {
+  "model": "claude-opus-5-5",
+  "thinking": "adaptive",
+  "effort": "medium",
+  "provider": "openrouter",
+  "caching": "system prompt (ephemeral)",
+  "structured_output": "output_config.format json_schema",
+  "route_model": "anthropic/claude-opus-5.5",
+  "base_url": "https://openrouter.ai/api",
+  "routing": {
+   "only": [
+    "anthropic"
+   ],
+   "allow_fallbacks": false,
+   "require_parameters": true
+  }
+ },
+ "versions": {
+  "controller": "p2-controller-v2",
+  "prompts": "p2-prompts-v2",
+  "render": "refgame2-render-v1",
+  "semantics": "refgame2-semantics-v1",
+  "datasets": "refgame2-datasets-v1"
+ },
+ "dataset_hashes": {
+  "g0/cold_start": "67b8ce39c67d7a1d",
+  "g0/adaptation": "f46578c9ea9d03ab",
+  "g0/selection_dev": "e3de841a479d3dce",
+  "g0/audit_retention": "4f53cda18c2baa0c",
+  "g0/audit_novel": "622811a631f92a53",
+  "g0/audit_common": "a9803f30ba274b89",
+  "g1/cold_start": "90d5b2c4122ba973",
+  "g1/adaptation": "28dd2d68259c7f22",
+  "g1/selection_dev": "87a76e4de1d0d334",
+  "g1/audit_retention": "73aec1102f133599",
+  "g1/audit_novel": "6d983abd1db6377a",
+  "g1/audit_common": "a9803f30ba274b89",
+  "g2/cold_start": "43853cde69cbd7f1",
+  "g2/adaptation": "71188fc09f23a4e9",
+  "g2/selection_dev": "373bd6b86fe2d1d2",
+  "g2/audit_retention": "ee1349e4efe19a11",
+  "g2/audit_novel": "be93dc020ecb5dda",
+  "g2/audit_common": "a9803f30ba274b89",
+  "g3/cold_start": "e6625374e7378a3d",
+  "g3/adaptation": "cb56a3d9b4793fd9",
+  "g3/selection_dev": "bfd9fdf96ce4f563",
+  "g3/audit_retention": "84ff1d4e3a1eb002",
+  "g3/audit_novel": "84dbeb210d8839d5",
+  "g3/audit_common": "a9803f30ba274b89"
+ },
+ "m0_sha": "9d7c1510c34418f6"
+}

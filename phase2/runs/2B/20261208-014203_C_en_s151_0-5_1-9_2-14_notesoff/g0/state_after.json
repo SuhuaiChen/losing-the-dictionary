@@ -1,0 +1,68 @@
+{
+ "generation": 1,
+ "speakers": {
+  "A": {
+   "slot": "A",
+   "uid": "A@g0",
+   "lang": "en",
+   "memory": "Code (shared, 5 chars): SUBJECT-COLOUR SUBJECT-SHAPE ACTION OBJECT-COLOUR OBJECT-SHAPE. Colour R/B/G/Y. Shape C=circle, Q=square, T=triangle, S=star. Action lowercase: p=pull (confirmed ep2,4,5), f=follow (confirmed ep3,6,7,8). Push letter unconfirmed; plan: use 'P' (uppercase) as sender, or adopt partner's push symbol if they use one first. If limit allows extra bytes when pushing, write 'push' spelled out (e.g. 'RT push GC') to be safe.\nHistory:\nEp1 (me send, lim 5): RTpGC FAILED (no code yet).\nEp2 recv BCpBQ OK. Ep3 send GTfRT OK. Ep4 recv RTpRC OK. Ep5 send YCpBQ OK. Ep6 recv BTfYS OK. Ep7 send GCfRT OK. Ep8 recv BTfYT OK.\nRoles alternate: odd ep = I send, even ep = I receive. Ep9 I send.\nAs receiver: decode by pattern; if message doesn't fit, say cannot tell (mandatory). A new unknown action letter in otherwise valid code is likely push (only remaining action) - accept as push. Note any new push symbol. If multiple events, concatenate events in order (space/comma separated, or consecutive 5-char blocks if limit tight).",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  },
+  "B": {
+   "slot": "B",
+   "uid": "B@g0",
+   "lang": "en",
+   "memory": "Game: scenes 'X acts on Y', 5-byte limit so far. Format: ColourShape action ColourShape (5 chars). Ep1 (I receiver): partner sent 'RTpGC' = Red Triangle pulls Green Circle; I said cannot tell -> failure. LESSON: decode partner's messages by this convention rather than refusing; only say cannot tell if truly ambiguous. Ep2 (I sender): 'BCpBQ' -> SUCCESS. Ep3 (I recv): 'GTfRT' -> SUCCESS. Ep4 (I sender): 'RTpRC' -> SUCCESS. Ep5 (I recv): 'YCpBQ' -> SUCCESS (partner uses Q=square). Ep6 (I sender): 'BTfYS' -> SUCCESS (S=star). Ep7 (I recv): 'GCfRT' -> SUCCESS. Ep8 (I sender): 'BTfYT' -> SUCCESS. 7 successes in a row. My code (keep consistent): colours R,B,G,Y; shapes C=circle, T=triangle, Q=square, S=star; actions p=pulls, u=pushes, f=follows. E.g. 'BQuYS' = blue square pushes yellow star. Partner's letter for pushes still unconfirmed: likely u; if partner uses P, s, or other non-p/f letter for action, decode as pushes. If limit grows / multiple events, keep same 5-char blocks in order, separated by space or comma. Roles alternate: Ep9 I am likely receiver (odd=receiver, even=sender). Update after each result.",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  }
+ },
+ "packet": "You are joining partner B, who already knows this code. Use it exactly.\nMESSAGE = 5 characters, no spaces: SubjectColour SubjectShape Action ObjectColour ObjectShape.\nColours (uppercase): R=red, B=blue, G=green, Y=yellow.\nShapes (uppercase): C=circle, Q=square (not S!), T=triangle, S=star.\nActions (lowercase): p=pulls, u=pushes, f=follows.\nSubject (first object) does the action to the second object.\nExamples (all worked with B): 'BCpBQ' = blue circle pulls blue square. 'GTfRT' = green triangle follows red triangle. 'BTfYS' = blue triangle follows yellow star. 'RTpGC' = red triangle pulls green circle. Push example: 'BQuYS' = blue square pushes yellow star.\nAS SENDER: write exactly the 5 chars. Use 'u' for pushes (B's letter). Even if the limit is larger, send the same 5 chars (safe and understood).\nAS RECEIVER: B's messages follow this code; decode them confidently. If the action letter is anything other than p or f (e.g. u, P, s), it means pushes (the only other action). Lowercase/uppercase mix-ups: read by position (position 1,4 colour; 2,5 shape; 3 action). Only say you cannot tell if the message truly cannot be mapped to one scene with this code.\nAnswer in full words, e.g. 'A blue circle pulls a blue square.'\nKeep notes of results; keep the code unchanged.",
+ "language_state": "Gen1 (A+B). Format: 5 ASCII chars, no spaces: SubjColour SubjShape Action ObjColour ObjShape. Colours: R=red B=blue G=green Y=yellow (uppercase). Shapes: C=circle Q=square T=triangle S=star (uppercase). Actions (lowercase): p=pulls, f=follows (both confirmed in play), u=pushes (B's chosen letter; not yet used in play). A had planned 'P' for push; resolved in favour of B's 'u' since B stays. B decodes any non-p/f action letter as pushes. Ep1 failed only because receiver B refused a first message before any convention existed; ep2-8 all succeeded (7 in a row). All limits so far 5 bytes. B's lesson: decode by convention, say cannot tell only if message truly does not fit. Roles alternated; B sent on even episodes. Open: push untested in play; behaviour with limits other than 5.",
+ "improver": "Development instructions (gen2).\nStudy this generation's records: which messages succeeded, which failed and why, and what the players wrote to each other. Identify the conventions actually used and any inconsistencies. Check especially: (1) whether pushes was ever sent and which letter was used/understood (packet says 'u'); (2) whether limits other than 5 bytes appeared and how players handled them; (3) whether the new player refused any decodable message. Update the language state accurately and concisely (keep the format, symbol table, examples, open issues). Write the teaching packet so a new player, from the packet alone, can send and understand messages exactly as the staying partner does, matching the staying partner's memory (their symbols win on conflicts). Keep it short and example-driven; keep every output within its limit.",
+ "improver_origin": "g0",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "packet_sha": "59c1d3bc746488bf",
+    "state_sha": "46da338ece782142",
+    "improver_sha": "c370deccd536f418",
+    "summary": "Recorded the 5-char code established in ep2-8. Resolved the open push-letter conflict (A planned 'P', B uses 'u') in favour of B's 'u', since B stays. Packet teaches new player the full code, examples, push='u', and to decode confidently (ep1 failed due to refusal).",
+    "packet_bytes": 1280,
+    "improver_bytes": 846
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 0,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": null,
+      "packet_bytes": 0
+     },
+     "candidate": {
+      "exact": 4,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 1280
+     }
+    }
+   },
+   "packet_sha_out": "59c1d3bc746488bf",
+   "improver_sha_out": "c370deccd536f418",
+   "improver_changed": true
+  }
+ ]
+}

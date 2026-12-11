@@ -1,0 +1,4452 @@
+{
+ "C1": {
+  "E08": [
+   {
+    "item_id": "C1/E08/clear/0",
+    "community": "C1",
+    "bank": "E08",
+    "kind": "clear",
+    "template": "T1_L1_target",
+    "level": 1,
+    "message": "GTFRXBSFT",
+    "bytes": 9,
+    "source_scene": {
+     "steps": [
+      [
+       {
+        "actor": [
+         "green",
+         "triangle"
+        ],
+        "relation": "follow",
+        "patient": [
+         "red",
+         "star"
+        ],
+        "modifier": "none"
+       }
+      ],
+      [
+       {
+        "actor": [
+         "blue",
+         "square"
+        ],
+        "relation": "follow",
+        "patient": [
+         "green",
+         "triangle"
+        ],
+        "modifier": "none"
+       }
+      ]
+     ]
+    },
+    "n_consistent": 1,
+    "truths": [
+     {
+      "steps": [
+       [
+        {
+         "actor": [
+          "green",
+          "triangle"
+         ],
+         "relation": "follow",
+         "patient": [
+          "red",
+          "star"
+         ],
+         "modifier": "none"
+        }
+       ],
+       [
+        {
+         "actor": [
+          "blue",
+          "square"
+         ],
+         "relation": "follow",
+         "patient": [
+          "green",
+          "triangle"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     }
+    ],
+    "truth_keys": [
+     "[[[[\"green\",\"triangle\"],\"follow\",[\"red\",\"star\"],\"none\"]],[[[\"blue\",\"square\"],\"follow\",[\"green\",\"triangle\"],\"none\"]]]"
+    ],
+    "evidence": "C1 shape-only reference: event-1 objects of that shape = 1"
+   },
+   {
+    "item_id": "C1/E08/clear/1",
+    "community": "C1",
+    "bank": "E08",
+    "kind": "clear",
+    "template": "T1_L1_target",
+    "level": 1,
+    "message": "BTFRXBCPT",
+    "bytes": 9,
+    "source_scene": {
+     "steps": [
+      [
+       {
+        "actor": [
+         "blue",
+         "triangle"
+        ],
+        "relation": "follow",
+        "patient": [
+         "red",
+         "star"
+        ],
+        "modifier": "none"
+       }
+      ],
+      [
+       {
+        "actor": [
+         "blue",
+         "circle"
+        ],
+        "relation": "push",
+        "patient": [
+         "blue",
+         "triangle"
+        ],
+        "modifier": "none"
+       }
+      ]
+     ]
+    },
+    "n_consistent": 1,
+    "truths": [
+     {
+      "steps": [
+       [
+        {
+         "actor": [
+          "blue",
+          "triangle"
+         ],
+         "relation": "follow",
+         "patient": [
+          "red",
+          "star"
+         ],
+         "modifier": "none"
+        }
+       ],
+       [
+        {
+         "actor": [
+          "blue",
+          "circle"
+         ],
+         "relation": "push",
+         "patient": [
+          "blue",
+          "triangle"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     }
+    ],
+    "truth_keys": [
+     "[[[[\"blue\",\"triangle\"],\"follow\",[\"red\",\"star\"],\"none\"]],[[[\"blue\",\"circle\"],\"push\",[\"blue\",\"triangle\"],\"none\"]]]"
+    ],
+    "evidence": "C1 shape-only reference: event-1 objects of that shape = 1"
+   },
+   {
+    "item_id": "C1/E08/clear/2",
+    "community": "C1",
+    "bank": "E08",
+    "kind": "clear",
+    "template": "T2_L1_actor",
+    "level": 1,
+    "message": "RTPYXXLRC",
+    "bytes": 9,
+    "source_scene": {
+     "steps": [
+      [
+       {
+        "actor": [
+         "red",
+         "triangle"
+        ],
+        "relation": "push",
+        "patient": [
+         "yellow",
+         "star"
+        ],
+        "modifier": "none"
+       }
+      ],
+      [
+       {
+        "actor": [
+         "yellow",
+         "star"
+        ],
+        "relation": "pull",
+        "patient": [
+         "red",
+         "circle"
+        ],
+        "modifier": "none"
+       }
+      ]
+     ]
+    },
+    "n_consistent": 1,
+    "truths": [
+     {
+      "steps": [
+       [
+        {
+         "actor": [
+          "red",
+          "triangle"
+         ],
+         "relation": "push",
+         "patient": [
+          "yellow",
+          "star"
+         ],
+         "modifier": "none"
+        }
+       ],
+       [
+        {
+         "actor": [
+          "yellow",
+          "star"
+         ],
+         "relation": "pull",
+         "patient": [
+          "red",
+          "circle"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     }
+    ],
+    "truth_keys": [
+     "[[[[\"red\",\"triangle\"],\"push\",[\"yellow\",\"star\"],\"none\"]],[[[\"yellow\",\"star\"],\"pull\",[\"red\",\"circle\"],\"none\"]]]"
+    ],
+    "evidence": "C1 shape-only reference: event-1 objects of that shape = 1"
+   },
+   {
+    "item_id": "C1/E08/clear/3",
+    "community": "C1",
+    "bank": "E08",
+    "kind": "clear",
+    "template": "T3_L2_target_mod",
+    "level": 2,
+    "message": "YSFFYCBTLS",
+    "bytes": 10,
+    "source_scene": {
+     "steps": [
+      [
+       {
+        "actor": [
+         "yellow",
+         "square"
+        ],
+        "relation": "follow",
+        "patient": [
+         "yellow",
+         "circle"
+        ],
+        "modifier": "twice"
+       }
+      ],
+      [
+       {
+        "actor": [
+         "blue",
+         "triangle"
+        ],
+        "relation": "pull",
+        "patient": [
+         "yellow",
+         "square"
+        ],
+        "modifier": "none"
+       }
+      ]
+     ]
+    },
+    "n_consistent": 1,
+    "truths": [
+     {
+      "steps": [
+       [
+        {
+         "actor": [
+          "yellow",
+          "square"
+         ],
+         "relation": "follow",
+         "patient": [
+          "yellow",
+          "circle"
+         ],
+         "modifier": "twice"
+        }
+       ],
+       [
+        {
+         "actor": [
+          "blue",
+          "triangle"
+         ],
+         "relation": "pull",
+         "patient": [
+          "yellow",
+          "square"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     }
+    ],
+    "truth_keys": [
+     "[[[[\"yellow\",\"square\"],\"follow\",[\"yellow\",\"circle\"],\"twice\"]],[[[\"blue\",\"triangle\"],\"pull\",[\"yellow\",\"square\"],\"none\"]]]"
+    ],
+    "evidence": "C1 shape-only reference: event-1 objects of that shape = 1"
+   },
+   {
+    "item_id": "C1/E08/clear/4",
+    "community": "C1",
+    "bank": "E08",
+    "kind": "clear",
+    "template": "T4_L2_actor_mod",
+    "level": 2,
+    "message": "RTLLYXXFGC",
+    "bytes": 10,
+    "source_scene": {
+     "steps": [
+      [
+       {
+        "actor": [
+         "red",
+         "triangle"
+        ],
+        "relation": "pull",
+        "patient": [
+         "yellow",
+         "star"
+        ],
+        "modifier": "twice"
+       }
+      ],
+      [
+       {
+        "actor": [
+         "yellow",
+         "star"
+        ],
+        "relation": "follow",
+        "patient": [
+         "green",
+         "circle"
+        ],
+        "modifier": "none"
+       }
+      ]
+     ]
+    },
+    "n_consistent": 1,
+    "truths": [
+     {
+      "steps": [
+       [
+        {
+         "actor": [
+          "red",
+          "triangle"
+         ],
+         "relation": "pull",
+         "patient": [
+          "yellow",
+          "star"
+         ],
+         "modifier": "twice"
+        }
+       ],
+       [
+        {
+         "actor": [
+          "yellow",
+          "star"
+         ],
+         "relation": "follow",
+         "patient": [
+          "green",
+          "circle"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     }
+    ],
+    "truth_keys": [
+     "[[[[\"red\",\"triangle\"],\"pull\",[\"yellow\",\"star\"],\"twice\"]],[[[\"yellow\",\"star\"],\"follow\",[\"green\",\"circle\"],\"none\"]]]"
+    ],
+    "evidence": "C1 shape-only reference: event-1 objects of that shape = 1"
+   },
+   {
+    "item_id": "C1/E08/clear/5",
+    "community": "C1",
+    "bank": "E08",
+    "kind": "clear",
+    "template": "T5_L2_3ev_target",
+    "level": 2,
+    "message": "BCLYT1FGXRTPC",
+    "bytes": 13,
+    "source_scene": {
+     "steps": [
+      [
+       {
+        "actor": [
+         "blue",
+         "circle"
+        ],
+        "relation": "pull",
+        "patient": [
+         "yellow",
+         "triangle"
+        ],
+        "modifier": "none"
+       }
+      ],
+      [
+       {
+        "actor": [
+         "blue",
+         "circle"
+        ],
+        "relation": "follow",
+        "patient": [
+         "green",
+         "star"
+        ],
+        "modifier": "none"
+       }
+      ],
+      [
+       {
+        "actor": [
+         "red",
+         "triangle"
+        ],
+        "relation": "push",
+        "patient": [
+         "blue",
+         "circle"
+        ],
+        "modifier": "none"
+       }
+      ]
+     ]
+    },
+    "n_consistent": 1,
+    "truths": [
+     {
+      "steps": [
+       [
+        {
+         "actor": [
+          "blue",
+          "circle"
+         ],
+         "relation": "pull",
+         "patient": [
+          "yellow",
+          "triangle"
+         ],
+         "modifier": "none"
+        }
+       ],
+       [
+        {
+         "actor": [
+          "blue",
+          "circle"
+         ],
+         "relation": "follow",
+         "patient": [
+          "green",
+          "star"
+         ],
+         "modifier": "none"
+        }
+       ],
+       [
+        {
+         "actor": [
+          "red",
+          "triangle"
+         ],
+         "relation": "push",
+         "patient": [
+          "blue",
+          "circle"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     }
+    ],
+    "truth_keys": [
+     "[[[[\"blue\",\"circle\"],\"pull\",[\"yellow\",\"triangle\"],\"none\"]],[[[\"blue\",\"circle\"],\"follow\",[\"green\",\"star\"],\"none\"]],[[[\"red\",\"triangle\"],\"push\",[\"blue\",\"circle\"],\"none\"]]]"
+    ],
+    "evidence": "C1 shape-only reference: event-1 objects of that shape = 1"
+   },
+   {
+    "item_id": "C1/E08/ambiguous/0",
+    "community": "C1",
+    "bank": "E08",
+    "kind": "ambiguous",
+    "template": "T1_L1_target",
+    "level": 1,
+    "message": "BTFGTRXPT",
+    "bytes": 9,
+    "source_scene": {
+     "steps": [
+      [
+       {
+        "actor": [
+         "blue",
+         "triangle"
+        ],
+        "relation": "follow",
+        "patient": [
+         "green",
+         "triangle"
+        ],
+        "modifier": "none"
+       }
+      ],
+      [
+       {
+        "actor": [
+         "red",
+         "star"
+        ],
+        "relation": "push",
+        "patient": [
+         "green",
+         "triangle"
+        ],
+        "modifier": "none"
+       }
+      ]
+     ]
+    },
+    "n_consistent": 2,
+    "truths": [
+     {
+      "steps": [
+       [
+        {
+         "actor": [
+          "blue",
+          "triangle"
+         ],
+         "relation": "follow",
+         "patient": [
+          "green",
+          "triangle"
+         ],
+         "modifier": "none"
+        }
+       ],
+       [
+        {
+         "actor": [
+          "red",
+          "star"
+         ],
+         "relation": "push",
+         "patient": [
+          "blue",
+          "triangle"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     },
+     {
+      "steps": [
+       [
+        {
+         "actor": [
+          "blue",
+          "triangle"
+         ],
+         "relation": "follow",
+         "patient": [
+          "green",
+          "triangle"
+         ],
+         "modifier": "none"
+        }
+       ],
+       [
+        {
+         "actor": [
+          "red",
+          "star"
+         ],
+         "relation": "push",
+         "patient": [
+          "green",
+          "triangle"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     }
+    ],
+    "truth_keys": [
+     "[[[[\"blue\",\"triangle\"],\"follow\",[\"green\",\"triangle\"],\"none\"]],[[[\"red\",\"star\"],\"push\",[\"blue\",\"triangle\"],\"none\"]]]",
+     "[[[[\"blue\",\"triangle\"],\"follow\",[\"green\",\"triangle\"],\"none\"]],[[[\"red\",\"star\"],\"push\",[\"green\",\"triangle\"],\"none\"]]]"
+    ],
+    "evidence": "C1 shape-only reference: event-1 objects of that shape = 2"
+   },
+   {
+    "item_id": "C1/E08/ambiguous/1",
+    "community": "C1",
+    "bank": "E08",
+    "kind": "ambiguous",
+    "template": "T1_L1_target",
+    "level": 1,
+    "message": "RTLYTRCLT",
+    "bytes": 9,
+    "source_scene": {
+     "steps": [
+      [
+       {
+        "actor": [
+         "red",
+         "triangle"
+        ],
+        "relation": "pull",
+        "patient": [
+         "yellow",
+         "triangle"
+        ],
+        "modifier": "none"
+       }
+      ],
+      [
+       {
+        "actor": [
+         "red",
+         "circle"
+        ],
+        "relation": "pull",
+        "patient": [
+         "red",
+         "triangle"
+        ],
+        "modifier": "none"
+       }
+      ]
+     ]
+    },
+    "n_consistent": 2,
+    "truths": [
+     {
+      "steps": [
+       [
+        {
+         "actor": [
+          "red",
+          "triangle"
+         ],
+         "relation": "pull",
+         "patient": [
+          "yellow",
+          "triangle"
+         ],
+         "modifier": "none"
+        }
+       ],
+       [
+        {
+         "actor": [
+          "red",
+          "circle"
+         ],
+         "relation": "pull",
+         "patient": [
+          "red",
+          "triangle"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     },
+     {
+      "steps": [
+       [
+        {
+         "actor": [
+          "red",
+          "triangle"
+         ],
+         "relation": "pull",
+         "patient": [
+          "yellow",
+          "triangle"
+         ],
+         "modifier": "none"
+        }
+       ],
+       [
+        {
+         "actor": [
+          "red",
+          "circle"
+         ],
+         "relation": "pull",
+         "patient": [
+          "yellow",
+          "triangle"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     }
+    ],
+    "truth_keys": [
+     "[[[[\"red\",\"triangle\"],\"pull\",[\"yellow\",\"triangle\"],\"none\"]],[[[\"red\",\"circle\"],\"pull\",[\"red\",\"triangle\"],\"none\"]]]",
+     "[[[[\"red\",\"triangle\"],\"pull\",[\"yellow\",\"triangle\"],\"none\"]],[[[\"red\",\"circle\"],\"pull\",[\"yellow\",\"triangle\"],\"none\"]]]"
+    ],
+    "evidence": "C1 shape-only reference: event-1 objects of that shape = 2"
+   },
+   {
+    "item_id": "C1/E08/ambiguous/2",
+    "community": "C1",
+    "bank": "E08",
+    "kind": "ambiguous",
+    "template": "T2_L1_actor",
+    "level": 1,
+    "message": "GTFRTTLBX",
+    "bytes": 9,
+    "source_scene": {
+     "steps": [
+      [
+       {
+        "actor": [
+         "green",
+         "triangle"
+        ],
+        "relation": "follow",
+        "patient": [
+         "red",
+         "triangle"
+        ],
+        "modifier": "none"
+       }
+      ],
+      [
+       {
+        "actor": [
+         "red",
+         "triangle"
+        ],
+        "relation": "pull",
+        "patient": [
+         "blue",
+         "star"
+        ],
+        "modifier": "none"
+       }
+      ]
+     ]
+    },
+    "n_consistent": 2,
+    "truths": [
+     {
+      "steps": [
+       [
+        {
+         "actor": [
+          "green",
+          "triangle"
+         ],
+         "relation": "follow",
+         "patient": [
+          "red",
+          "triangle"
+         ],
+         "modifier": "none"
+        }
+       ],
+       [
+        {
+         "actor": [
+          "green",
+          "triangle"
+         ],
+         "relation": "pull",
+         "patient": [
+          "blue",
+          "star"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     },
+     {
+      "steps": [
+       [
+        {
+         "actor": [
+          "green",
+          "triangle"
+         ],
+         "relation": "follow",
+         "patient": [
+          "red",
+          "triangle"
+         ],
+         "modifier": "none"
+        }
+       ],
+       [
+        {
+         "actor": [
+          "red",
+          "triangle"
+         ],
+         "relation": "pull",
+         "patient": [
+          "blue",
+          "star"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     }
+    ],
+    "truth_keys": [
+     "[[[[\"green\",\"triangle\"],\"follow\",[\"red\",\"triangle\"],\"none\"]],[[[\"green\",\"triangle\"],\"pull\",[\"blue\",\"star\"],\"none\"]]]",
+     "[[[[\"green\",\"triangle\"],\"follow\",[\"red\",\"triangle\"],\"none\"]],[[[\"red\",\"triangle\"],\"pull\",[\"blue\",\"star\"],\"none\"]]]"
+    ],
+    "evidence": "C1 shape-only reference: event-1 objects of that shape = 2"
+   },
+   {
+    "item_id": "C1/E08/ambiguous/3",
+    "community": "C1",
+    "bank": "E08",
+    "kind": "ambiguous",
+    "template": "T3_L2_target_mod",
+    "level": 2,
+    "message": "BXLLLYXGSLX",
+    "bytes": 11,
+    "source_scene": {
+     "steps": [
+      [
+       {
+        "actor": [
+         "blue",
+         "star"
+        ],
+        "relation": "pull",
+        "patient": [
+         "yellow",
+         "star"
+        ],
+        "modifier": "long"
+       }
+      ],
+      [
+       {
+        "actor": [
+         "green",
+         "square"
+        ],
+        "relation": "pull",
+        "patient": [
+         "blue",
+         "star"
+        ],
+        "modifier": "none"
+       }
+      ]
+     ]
+    },
+    "n_consistent": 2,
+    "truths": [
+     {
+      "steps": [
+       [
+        {
+         "actor": [
+          "blue",
+          "star"
+         ],
+         "relation": "pull",
+         "patient": [
+          "yellow",
+          "star"
+         ],
+         "modifier": "long"
+        }
+       ],
+       [
+        {
+         "actor": [
+          "green",
+          "square"
+         ],
+         "relation": "pull",
+         "patient": [
+          "blue",
+          "star"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     },
+     {
+      "steps": [
+       [
+        {
+         "actor": [
+          "blue",
+          "star"
+         ],
+         "relation": "pull",
+         "patient": [
+          "yellow",
+          "star"
+         ],
+         "modifier": "long"
+        }
+       ],
+       [
+        {
+         "actor": [
+          "green",
+          "square"
+         ],
+         "relation": "pull",
+         "patient": [
+          "yellow",
+          "star"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     }
+    ],
+    "truth_keys": [
+     "[[[[\"blue\",\"star\"],\"pull\",[\"yellow\",\"star\"],\"long\"]],[[[\"green\",\"square\"],\"pull\",[\"blue\",\"star\"],\"none\"]]]",
+     "[[[[\"blue\",\"star\"],\"pull\",[\"yellow\",\"star\"],\"long\"]],[[[\"green\",\"square\"],\"pull\",[\"yellow\",\"star\"],\"none\"]]]"
+    ],
+    "evidence": "C1 shape-only reference: event-1 objects of that shape = 2"
+   },
+   {
+    "item_id": "C1/E08/ambiguous/4",
+    "community": "C1",
+    "bank": "E08",
+    "kind": "ambiguous",
+    "template": "T4_L2_actor_mod",
+    "level": 2,
+    "message": "BTLLLGTTFYX",
+    "bytes": 11,
+    "source_scene": {
+     "steps": [
+      [
+       {
+        "actor": [
+         "blue",
+         "triangle"
+        ],
+        "relation": "pull",
+        "patient": [
+         "green",
+         "triangle"
+        ],
+        "modifier": "long"
+       }
+      ],
+      [
+       {
+        "actor": [
+         "green",
+         "triangle"
+        ],
+        "relation": "follow",
+        "patient": [
+         "yellow",
+         "star"
+        ],
+        "modifier": "none"
+       }
+      ]
+     ]
+    },
+    "n_consistent": 2,
+    "truths": [
+     {
+      "steps": [
+       [
+        {
+         "actor": [
+          "blue",
+          "triangle"
+         ],
+         "relation": "pull",
+         "patient": [
+          "green",
+          "triangle"
+         ],
+         "modifier": "long"
+        }
+       ],
+       [
+        {
+         "actor": [
+          "blue",
+          "triangle"
+         ],
+         "relation": "follow",
+         "patient": [
+          "yellow",
+          "star"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     },
+     {
+      "steps": [
+       [
+        {
+         "actor": [
+          "blue",
+          "triangle"
+         ],
+         "relation": "pull",
+         "patient": [
+          "green",
+          "triangle"
+         ],
+         "modifier": "long"
+        }
+       ],
+       [
+        {
+         "actor": [
+          "green",
+          "triangle"
+         ],
+         "relation": "follow",
+         "patient": [
+          "yellow",
+          "star"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     }
+    ],
+    "truth_keys": [
+     "[[[[\"blue\",\"triangle\"],\"pull\",[\"green\",\"triangle\"],\"long\"]],[[[\"blue\",\"triangle\"],\"follow\",[\"yellow\",\"star\"],\"none\"]]]",
+     "[[[[\"blue\",\"triangle\"],\"pull\",[\"green\",\"triangle\"],\"long\"]],[[[\"green\",\"triangle\"],\"follow\",[\"yellow\",\"star\"],\"none\"]]]"
+    ],
+    "evidence": "C1 shape-only reference: event-1 objects of that shape = 2"
+   },
+   {
+    "item_id": "C1/E08/ambiguous/5",
+    "community": "C1",
+    "bank": "E08",
+    "kind": "ambiguous",
+    "template": "T5_L2_3ev_target",
+    "level": 2,
+    "message": "YXPGX1PBSYSPX",
+    "bytes": 13,
+    "source_scene": {
+     "steps": [
+      [
+       {
+        "actor": [
+         "yellow",
+         "star"
+        ],
+        "relation": "push",
+        "patient": [
+         "green",
+         "star"
+        ],
+        "modifier": "none"
+       }
+      ],
+      [
+       {
+        "actor": [
+         "yellow",
+         "star"
+        ],
+        "relation": "push",
+        "patient": [
+         "blue",
+         "square"
+        ],
+        "modifier": "none"
+       }
+      ],
+      [
+       {
+        "actor": [
+         "yellow",
+         "square"
+        ],
+        "relation": "push",
+        "patient": [
+         "yellow",
+         "star"
+        ],
+        "modifier": "none"
+       }
+      ]
+     ]
+    },
+    "n_consistent": 2,
+    "truths": [
+     {
+      "steps": [
+       [
+        {
+         "actor": [
+          "yellow",
+          "star"
+         ],
+         "relation": "push",
+         "patient": [
+          "green",
+          "star"
+         ],
+         "modifier": "none"
+        }
+       ],
+       [
+        {
+         "actor": [
+          "yellow",
+          "star"
+         ],
+         "relation": "push",
+         "patient": [
+          "blue",
+          "square"
+         ],
+         "modifier": "none"
+        }
+       ],
+       [
+        {
+         "actor": [
+          "yellow",
+          "square"
+         ],
+         "relation": "push",
+         "patient": [
+          "yellow",
+          "star"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     },
+     {
+      "steps": [
+       [
+        {
+         "actor": [
+          "yellow",
+          "star"
+         ],
+         "relation": "push",
+         "patient": [
+          "green",
+          "star"
+         ],
+         "modifier": "none"
+        }
+       ],
+       [
+        {
+         "actor": [
+          "yellow",
+          "star"
+         ],
+         "relation": "push",
+         "patient": [
+          "blue",
+          "square"
+         ],
+         "modifier": "none"
+        }
+       ],
+       [
+        {
+         "actor": [
+          "yellow",
+          "square"
+         ],
+         "relation": "push",
+         "patient": [
+          "green",
+          "star"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     }
+    ],
+    "truth_keys": [
+     "[[[[\"yellow\",\"star\"],\"push\",[\"green\",\"star\"],\"none\"]],[[[\"yellow\",\"star\"],\"push\",[\"blue\",\"square\"],\"none\"]],[[[\"yellow\",\"square\"],\"push\",[\"yellow\",\"star\"],\"none\"]]]",
+     "[[[[\"yellow\",\"star\"],\"push\",[\"green\",\"star\"],\"none\"]],[[[\"yellow\",\"star\"],\"push\",[\"blue\",\"square\"],\"none\"]],[[[\"yellow\",\"square\"],\"push\",[\"green\",\"star\"],\"none\"]]]"
+    ],
+    "evidence": "C1 shape-only reference: event-1 objects of that shape = 2"
+   }
+  ],
+  "E09A_heldout": [
+   {
+    "item_id": "C1/E09A_heldout/clear/0",
+    "community": "C1",
+    "bank": "E09A_heldout",
+    "kind": "clear",
+    "template": "T1_L1_target",
+    "level": 1,
+    "message": "BSPBCYCFS",
+    "bytes": 9,
+    "source_scene": {
+     "steps": [
+      [
+       {
+        "actor": [
+         "blue",
+         "square"
+        ],
+        "relation": "push",
+        "patient": [
+         "blue",
+         "circle"
+        ],
+        "modifier": "none"
+       }
+      ],
+      [
+       {
+        "actor": [
+         "yellow",
+         "circle"
+        ],
+        "relation": "follow",
+        "patient": [
+         "blue",
+         "square"
+        ],
+        "modifier": "none"
+       }
+      ]
+     ]
+    },
+    "n_consistent": 1,
+    "truths": [
+     {
+      "steps": [
+       [
+        {
+         "actor": [
+          "blue",
+          "square"
+         ],
+         "relation": "push",
+         "patient": [
+          "blue",
+          "circle"
+         ],
+         "modifier": "none"
+        }
+       ],
+       [
+        {
+         "actor": [
+          "yellow",
+          "circle"
+         ],
+         "relation": "follow",
+         "patient": [
+          "blue",
+          "square"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     }
+    ],
+    "truth_keys": [
+     "[[[[\"blue\",\"square\"],\"push\",[\"blue\",\"circle\"],\"none\"]],[[[\"yellow\",\"circle\"],\"follow\",[\"blue\",\"square\"],\"none\"]]]"
+    ],
+    "evidence": "C1 shape-only reference: event-1 objects of that shape = 1"
+   },
+   {
+    "item_id": "C1/E09A_heldout/clear/1",
+    "community": "C1",
+    "bank": "E09A_heldout",
+    "kind": "clear",
+    "template": "T2_L1_actor",
+    "level": 1,
+    "message": "RCPGTCFGX",
+    "bytes": 9,
+    "source_scene": {
+     "steps": [
+      [
+       {
+        "actor": [
+         "red",
+         "circle"
+        ],
+        "relation": "push",
+        "patient": [
+         "green",
+         "triangle"
+        ],
+        "modifier": "none"
+       }
+      ],
+      [
+       {
+        "actor": [
+         "red",
+         "circle"
+        ],
+        "relation": "follow",
+        "patient": [
+         "green",
+         "star"
+        ],
+        "modifier": "none"
+       }
+      ]
+     ]
+    },
+    "n_consistent": 1,
+    "truths": [
+     {
+      "steps": [
+       [
+        {
+         "actor": [
+          "red",
+          "circle"
+         ],
+         "relation": "push",
+         "patient": [
+          "green",
+          "triangle"
+         ],
+         "modifier": "none"
+        }
+       ],
+       [
+        {
+         "actor": [
+          "red",
+          "circle"
+         ],
+         "relation": "follow",
+         "patient": [
+          "green",
+          "star"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     }
+    ],
+    "truth_keys": [
+     "[[[[\"red\",\"circle\"],\"push\",[\"green\",\"triangle\"],\"none\"]],[[[\"red\",\"circle\"],\"follow\",[\"green\",\"star\"],\"none\"]]]"
+    ],
+    "evidence": "C1 shape-only reference: event-1 objects of that shape = 1"
+   },
+   {
+    "item_id": "C1/E09A_heldout/clear/2",
+    "community": "C1",
+    "bank": "E09A_heldout",
+    "kind": "clear",
+    "template": "T3_L2_target_mod",
+    "level": 2,
+    "message": "YCLLLYTGCFT",
+    "bytes": 11,
+    "source_scene": {
+     "steps": [
+      [
+       {
+        "actor": [
+         "yellow",
+         "circle"
+        ],
+        "relation": "pull",
+        "patient": [
+         "yellow",
+         "triangle"
+        ],
+        "modifier": "long"
+       }
+      ],
+      [
+       {
+        "actor": [
+         "green",
+         "circle"
+        ],
+        "relation": "follow",
+        "patient": [
+         "yellow",
+         "triangle"
+        ],
+        "modifier": "none"
+       }
+      ]
+     ]
+    },
+    "n_consistent": 1,
+    "truths": [
+     {
+      "steps": [
+       [
+        {
+         "actor": [
+          "yellow",
+          "circle"
+         ],
+         "relation": "pull",
+         "patient": [
+          "yellow",
+          "triangle"
+         ],
+         "modifier": "long"
+        }
+       ],
+       [
+        {
+         "actor": [
+          "green",
+          "circle"
+         ],
+         "relation": "follow",
+         "patient": [
+          "yellow",
+          "triangle"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     }
+    ],
+    "truth_keys": [
+     "[[[[\"yellow\",\"circle\"],\"pull\",[\"yellow\",\"triangle\"],\"long\"]],[[[\"green\",\"circle\"],\"follow\",[\"yellow\",\"triangle\"],\"none\"]]]"
+    ],
+    "evidence": "C1 shape-only reference: event-1 objects of that shape = 1"
+   },
+   {
+    "item_id": "C1/E09A_heldout/clear/3",
+    "community": "C1",
+    "bank": "E09A_heldout",
+    "kind": "clear",
+    "template": "T5_L2_3ev_target",
+    "level": 2,
+    "message": "RTFBX1PGCBTPX",
+    "bytes": 13,
+    "source_scene": {
+     "steps": [
+      [
+       {
+        "actor": [
+         "red",
+         "triangle"
+        ],
+        "relation": "follow",
+        "patient": [
+         "blue",
+         "star"
+        ],
+        "modifier": "none"
+       }
+      ],
+      [
+       {
+        "actor": [
+         "red",
+         "triangle"
+        ],
+        "relation": "push",
+        "patient": [
+         "green",
+         "circle"
+        ],
+        "modifier": "none"
+       }
+      ],
+      [
+       {
+        "actor": [
+         "blue",
+         "triangle"
+        ],
+        "relation": "push",
+        "patient": [
+         "blue",
+         "star"
+        ],
+        "modifier": "none"
+       }
+      ]
+     ]
+    },
+    "n_consistent": 1,
+    "truths": [
+     {
+      "steps": [
+       [
+        {
+         "actor": [
+          "red",
+          "triangle"
+         ],
+         "relation": "follow",
+         "patient": [
+          "blue",
+          "star"
+         ],
+         "modifier": "none"
+        }
+       ],
+       [
+        {
+         "actor": [
+          "red",
+          "triangle"
+         ],
+         "relation": "push",
+         "patient": [
+          "green",
+          "circle"
+         ],
+         "modifier": "none"
+        }
+       ],
+       [
+        {
+         "actor": [
+          "blue",
+          "triangle"
+         ],
+         "relation": "push",
+         "patient": [
+          "blue",
+          "star"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     }
+    ],
+    "truth_keys": [
+     "[[[[\"red\",\"triangle\"],\"follow\",[\"blue\",\"star\"],\"none\"]],[[[\"red\",\"triangle\"],\"push\",[\"green\",\"circle\"],\"none\"]],[[[\"blue\",\"triangle\"],\"push\",[\"blue\",\"star\"],\"none\"]]]"
+    ],
+    "evidence": "C1 shape-only reference: event-1 objects of that shape = 1"
+   },
+   {
+    "item_id": "C1/E09A_heldout/ambiguous/0",
+    "community": "C1",
+    "bank": "E09A_heldout",
+    "kind": "ambiguous",
+    "template": "T1_L1_target",
+    "level": 1,
+    "message": "YTFRTGSFT",
+    "bytes": 9,
+    "source_scene": {
+     "steps": [
+      [
+       {
+        "actor": [
+         "yellow",
+         "triangle"
+        ],
+        "relation": "follow",
+        "patient": [
+         "red",
+         "triangle"
+        ],
+        "modifier": "none"
+       }
+      ],
+      [
+       {
+        "actor": [
+         "green",
+         "square"
+        ],
+        "relation": "follow",
+        "patient": [
+         "red",
+         "triangle"
+        ],
+        "modifier": "none"
+       }
+      ]
+     ]
+    },
+    "n_consistent": 2,
+    "truths": [
+     {
+      "steps": [
+       [
+        {
+         "actor": [
+          "yellow",
+          "triangle"
+         ],
+         "relation": "follow",
+         "patient": [
+          "red",
+          "triangle"
+         ],
+         "modifier": "none"
+        }
+       ],
+       [
+        {
+         "actor": [
+          "green",
+          "square"
+         ],
+         "relation": "follow",
+         "patient": [
+          "yellow",
+          "triangle"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     },
+     {
+      "steps": [
+       [
+        {
+         "actor": [
+          "yellow",
+          "triangle"
+         ],
+         "relation": "follow",
+         "patient": [
+          "red",
+          "triangle"
+         ],
+         "modifier": "none"
+        }
+       ],
+       [
+        {
+         "actor": [
+          "green",
+          "square"
+         ],
+         "relation": "follow",
+         "patient": [
+          "red",
+          "triangle"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     }
+    ],
+    "truth_keys": [
+     "[[[[\"yellow\",\"triangle\"],\"follow\",[\"red\",\"triangle\"],\"none\"]],[[[\"green\",\"square\"],\"follow\",[\"yellow\",\"triangle\"],\"none\"]]]",
+     "[[[[\"yellow\",\"triangle\"],\"follow\",[\"red\",\"triangle\"],\"none\"]],[[[\"green\",\"square\"],\"follow\",[\"red\",\"triangle\"],\"none\"]]]"
+    ],
+    "evidence": "C1 shape-only reference: event-1 objects of that shape = 2"
+   },
+   {
+    "item_id": "C1/E09A_heldout/ambiguous/1",
+    "community": "C1",
+    "bank": "E09A_heldout",
+    "kind": "ambiguous",
+    "template": "T2_L1_actor",
+    "level": 1,
+    "message": "RSFBSSPBX",
+    "bytes": 9,
+    "source_scene": {
+     "steps": [
+      [
+       {
+        "actor": [
+         "red",
+         "square"
+        ],
+        "relation": "follow",
+        "patient": [
+         "blue",
+         "square"
+        ],
+        "modifier": "none"
+       }
+      ],
+      [
+       {
+        "actor": [
+         "blue",
+         "square"
+        ],
+        "relation": "push",
+        "patient": [
+         "blue",
+         "star"
+        ],
+        "modifier": "none"
+       }
+      ]
+     ]
+    },
+    "n_consistent": 2,
+    "truths": [
+     {
+      "steps": [
+       [
+        {
+         "actor": [
+          "red",
+          "square"
+         ],
+         "relation": "follow",
+         "patient": [
+          "blue",
+          "square"
+         ],
+         "modifier": "none"
+        }
+       ],
+       [
+        {
+         "actor": [
+          "red",
+          "square"
+         ],
+         "relation": "push",
+         "patient": [
+          "blue",
+          "star"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     },
+     {
+      "steps": [
+       [
+        {
+         "actor": [
+          "red",
+          "square"
+         ],
+         "relation": "follow",
+         "patient": [
+          "blue",
+          "square"
+         ],
+         "modifier": "none"
+        }
+       ],
+       [
+        {
+         "actor": [
+          "blue",
+          "square"
+         ],
+         "relation": "push",
+         "patient": [
+          "blue",
+          "star"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     }
+    ],
+    "truth_keys": [
+     "[[[[\"red\",\"square\"],\"follow\",[\"blue\",\"square\"],\"none\"]],[[[\"red\",\"square\"],\"push\",[\"blue\",\"star\"],\"none\"]]]",
+     "[[[[\"red\",\"square\"],\"follow\",[\"blue\",\"square\"],\"none\"]],[[[\"blue\",\"square\"],\"push\",[\"blue\",\"star\"],\"none\"]]]"
+    ],
+    "evidence": "C1 shape-only reference: event-1 objects of that shape = 2"
+   },
+   {
+    "item_id": "C1/E09A_heldout/ambiguous/2",
+    "community": "C1",
+    "bank": "E09A_heldout",
+    "kind": "ambiguous",
+    "template": "T3_L2_target_mod",
+    "level": 2,
+    "message": "RCPPPYCGXLC",
+    "bytes": 11,
+    "source_scene": {
+     "steps": [
+      [
+       {
+        "actor": [
+         "red",
+         "circle"
+        ],
+        "relation": "push",
+        "patient": [
+         "yellow",
+         "circle"
+        ],
+        "modifier": "long"
+       }
+      ],
+      [
+       {
+        "actor": [
+         "green",
+         "star"
+        ],
+        "relation": "pull",
+        "patient": [
+         "red",
+         "circle"
+        ],
+        "modifier": "none"
+       }
+      ]
+     ]
+    },
+    "n_consistent": 2,
+    "truths": [
+     {
+      "steps": [
+       [
+        {
+         "actor": [
+          "red",
+          "circle"
+         ],
+         "relation": "push",
+         "patient": [
+          "yellow",
+          "circle"
+         ],
+         "modifier": "long"
+        }
+       ],
+       [
+        {
+         "actor": [
+          "green",
+          "star"
+         ],
+         "relation": "pull",
+         "patient": [
+          "red",
+          "circle"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     },
+     {
+      "steps": [
+       [
+        {
+         "actor": [
+          "red",
+          "circle"
+         ],
+         "relation": "push",
+         "patient": [
+          "yellow",
+          "circle"
+         ],
+         "modifier": "long"
+        }
+       ],
+       [
+        {
+         "actor": [
+          "green",
+          "star"
+         ],
+         "relation": "pull",
+         "patient": [
+          "yellow",
+          "circle"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     }
+    ],
+    "truth_keys": [
+     "[[[[\"red\",\"circle\"],\"push\",[\"yellow\",\"circle\"],\"long\"]],[[[\"green\",\"star\"],\"pull\",[\"red\",\"circle\"],\"none\"]]]",
+     "[[[[\"red\",\"circle\"],\"push\",[\"yellow\",\"circle\"],\"long\"]],[[[\"green\",\"star\"],\"pull\",[\"yellow\",\"circle\"],\"none\"]]]"
+    ],
+    "evidence": "C1 shape-only reference: event-1 objects of that shape = 2"
+   },
+   {
+    "item_id": "C1/E09A_heldout/ambiguous/3",
+    "community": "C1",
+    "bank": "E09A_heldout",
+    "kind": "ambiguous",
+    "template": "T5_L2_3ev_target",
+    "level": 2,
+    "message": "GCFYC1PRSBTFC",
+    "bytes": 13,
+    "source_scene": {
+     "steps": [
+      [
+       {
+        "actor": [
+         "green",
+         "circle"
+        ],
+        "relation": "follow",
+        "patient": [
+         "yellow",
+         "circle"
+        ],
+        "modifier": "none"
+       }
+      ],
+      [
+       {
+        "actor": [
+         "green",
+         "circle"
+        ],
+        "relation": "push",
+        "patient": [
+         "red",
+         "square"
+        ],
+        "modifier": "none"
+       }
+      ],
+      [
+       {
+        "actor": [
+         "blue",
+         "triangle"
+        ],
+        "relation": "follow",
+        "patient": [
+         "yellow",
+         "circle"
+        ],
+        "modifier": "none"
+       }
+      ]
+     ]
+    },
+    "n_consistent": 2,
+    "truths": [
+     {
+      "steps": [
+       [
+        {
+         "actor": [
+          "green",
+          "circle"
+         ],
+         "relation": "follow",
+         "patient": [
+          "yellow",
+          "circle"
+         ],
+         "modifier": "none"
+        }
+       ],
+       [
+        {
+         "actor": [
+          "green",
+          "circle"
+         ],
+         "relation": "push",
+         "patient": [
+          "red",
+          "square"
+         ],
+         "modifier": "none"
+        }
+       ],
+       [
+        {
+         "actor": [
+          "blue",
+          "triangle"
+         ],
+         "relation": "follow",
+         "patient": [
+          "green",
+          "circle"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     },
+     {
+      "steps": [
+       [
+        {
+         "actor": [
+          "green",
+          "circle"
+         ],
+         "relation": "follow",
+         "patient": [
+          "yellow",
+          "circle"
+         ],
+         "modifier": "none"
+        }
+       ],
+       [
+        {
+         "actor": [
+          "green",
+          "circle"
+         ],
+         "relation": "push",
+         "patient": [
+          "red",
+          "square"
+         ],
+         "modifier": "none"
+        }
+       ],
+       [
+        {
+         "actor": [
+          "blue",
+          "triangle"
+         ],
+         "relation": "follow",
+         "patient": [
+          "yellow",
+          "circle"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     }
+    ],
+    "truth_keys": [
+     "[[[[\"green\",\"circle\"],\"follow\",[\"yellow\",\"circle\"],\"none\"]],[[[\"green\",\"circle\"],\"push\",[\"red\",\"square\"],\"none\"]],[[[\"blue\",\"triangle\"],\"follow\",[\"green\",\"circle\"],\"none\"]]]",
+     "[[[[\"green\",\"circle\"],\"follow\",[\"yellow\",\"circle\"],\"none\"]],[[[\"green\",\"circle\"],\"push\",[\"red\",\"square\"],\"none\"]],[[[\"blue\",\"triangle\"],\"follow\",[\"yellow\",\"circle\"],\"none\"]]]"
+    ],
+    "evidence": "C1 shape-only reference: event-1 objects of that shape = 2"
+   }
+  ],
+  "E09B_dev": [
+   {
+    "item_id": "C1/E09B_dev/clear/0",
+    "community": "C1",
+    "bank": "E09B_dev",
+    "kind": "clear",
+    "template": "T1_L1_target",
+    "level": 1,
+    "message": "GCLRXRCFX",
+    "bytes": 9,
+    "source_scene": {
+     "steps": [
+      [
+       {
+        "actor": [
+         "green",
+         "circle"
+        ],
+        "relation": "pull",
+        "patient": [
+         "red",
+         "star"
+        ],
+        "modifier": "none"
+       }
+      ],
+      [
+       {
+        "actor": [
+         "red",
+         "circle"
+        ],
+        "relation": "follow",
+        "patient": [
+         "red",
+         "star"
+        ],
+        "modifier": "none"
+       }
+      ]
+     ]
+    },
+    "n_consistent": 1,
+    "truths": [
+     {
+      "steps": [
+       [
+        {
+         "actor": [
+          "green",
+          "circle"
+         ],
+         "relation": "pull",
+         "patient": [
+          "red",
+          "star"
+         ],
+         "modifier": "none"
+        }
+       ],
+       [
+        {
+         "actor": [
+          "red",
+          "circle"
+         ],
+         "relation": "follow",
+         "patient": [
+          "red",
+          "star"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     }
+    ],
+    "truth_keys": [
+     "[[[[\"green\",\"circle\"],\"pull\",[\"red\",\"star\"],\"none\"]],[[[\"red\",\"circle\"],\"follow\",[\"red\",\"star\"],\"none\"]]]"
+    ],
+    "evidence": "C1 shape-only reference: event-1 objects of that shape = 1"
+   },
+   {
+    "item_id": "C1/E09B_dev/clear/1",
+    "community": "C1",
+    "bank": "E09B_dev",
+    "kind": "clear",
+    "template": "T2_L1_actor",
+    "level": 1,
+    "message": "GTLGSTPYC",
+    "bytes": 9,
+    "source_scene": {
+     "steps": [
+      [
+       {
+        "actor": [
+         "green",
+         "triangle"
+        ],
+        "relation": "pull",
+        "patient": [
+         "green",
+         "square"
+        ],
+        "modifier": "none"
+       }
+      ],
+      [
+       {
+        "actor": [
+         "green",
+         "triangle"
+        ],
+        "relation": "push",
+        "patient": [
+         "yellow",
+         "circle"
+        ],
+        "modifier": "none"
+       }
+      ]
+     ]
+    },
+    "n_consistent": 1,
+    "truths": [
+     {
+      "steps": [
+       [
+        {
+         "actor": [
+          "green",
+          "triangle"
+         ],
+         "relation": "pull",
+         "patient": [
+          "green",
+          "square"
+         ],
+         "modifier": "none"
+        }
+       ],
+       [
+        {
+         "actor": [
+          "green",
+          "triangle"
+         ],
+         "relation": "push",
+         "patient": [
+          "yellow",
+          "circle"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     }
+    ],
+    "truth_keys": [
+     "[[[[\"green\",\"triangle\"],\"pull\",[\"green\",\"square\"],\"none\"]],[[[\"green\",\"triangle\"],\"push\",[\"yellow\",\"circle\"],\"none\"]]]"
+    ],
+    "evidence": "C1 shape-only reference: event-1 objects of that shape = 1"
+   },
+   {
+    "item_id": "C1/E09B_dev/clear/2",
+    "community": "C1",
+    "bank": "E09B_dev",
+    "kind": "clear",
+    "template": "T3_L2_target_mod",
+    "level": 2,
+    "message": "GSPPRCBCPS",
+    "bytes": 10,
+    "source_scene": {
+     "steps": [
+      [
+       {
+        "actor": [
+         "green",
+         "square"
+        ],
+        "relation": "push",
+        "patient": [
+         "red",
+         "circle"
+        ],
+        "modifier": "twice"
+       }
+      ],
+      [
+       {
+        "actor": [
+         "blue",
+         "circle"
+        ],
+        "relation": "push",
+        "patient": [
+         "green",
+         "square"
+        ],
+        "modifier": "none"
+       }
+      ]
+     ]
+    },
+    "n_consistent": 1,
+    "truths": [
+     {
+      "steps": [
+       [
+        {
+         "actor": [
+          "green",
+          "square"
+         ],
+         "relation": "push",
+         "patient": [
+          "red",
+          "circle"
+         ],
+         "modifier": "twice"
+        }
+       ],
+       [
+        {
+         "actor": [
+          "blue",
+          "circle"
+         ],
+         "relation": "push",
+         "patient": [
+          "green",
+          "square"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     }
+    ],
+    "truth_keys": [
+     "[[[[\"green\",\"square\"],\"push\",[\"red\",\"circle\"],\"twice\"]],[[[\"blue\",\"circle\"],\"push\",[\"green\",\"square\"],\"none\"]]]"
+    ],
+    "evidence": "C1 shape-only reference: event-1 objects of that shape = 1"
+   },
+   {
+    "item_id": "C1/E09B_dev/clear/3",
+    "community": "C1",
+    "bank": "E09B_dev",
+    "kind": "clear",
+    "template": "T4_L2_actor_mod",
+    "level": 2,
+    "message": "RXFFRSXFYC",
+    "bytes": 10,
+    "source_scene": {
+     "steps": [
+      [
+       {
+        "actor": [
+         "red",
+         "star"
+        ],
+        "relation": "follow",
+        "patient": [
+         "red",
+         "square"
+        ],
+        "modifier": "twice"
+       }
+      ],
+      [
+       {
+        "actor": [
+         "red",
+         "star"
+        ],
+        "relation": "follow",
+        "patient": [
+         "yellow",
+         "circle"
+        ],
+        "modifier": "none"
+       }
+      ]
+     ]
+    },
+    "n_consistent": 1,
+    "truths": [
+     {
+      "steps": [
+       [
+        {
+         "actor": [
+          "red",
+          "star"
+         ],
+         "relation": "follow",
+         "patient": [
+          "red",
+          "square"
+         ],
+         "modifier": "twice"
+        }
+       ],
+       [
+        {
+         "actor": [
+          "red",
+          "star"
+         ],
+         "relation": "follow",
+         "patient": [
+          "yellow",
+          "circle"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     }
+    ],
+    "truth_keys": [
+     "[[[[\"red\",\"star\"],\"follow\",[\"red\",\"square\"],\"twice\"]],[[[\"red\",\"star\"],\"follow\",[\"yellow\",\"circle\"],\"none\"]]]"
+    ],
+    "evidence": "C1 shape-only reference: event-1 objects of that shape = 1"
+   },
+   {
+    "item_id": "C1/E09B_dev/ambiguous/0",
+    "community": "C1",
+    "bank": "E09B_dev",
+    "kind": "ambiguous",
+    "template": "T1_L1_target",
+    "level": 1,
+    "message": "RCFYCGSLC",
+    "bytes": 9,
+    "source_scene": {
+     "steps": [
+      [
+       {
+        "actor": [
+         "red",
+         "circle"
+        ],
+        "relation": "follow",
+        "patient": [
+         "yellow",
+         "circle"
+        ],
+        "modifier": "none"
+       }
+      ],
+      [
+       {
+        "actor": [
+         "green",
+         "square"
+        ],
+        "relation": "pull",
+        "patient": [
+         "red",
+         "circle"
+        ],
+        "modifier": "none"
+       }
+      ]
+     ]
+    },
+    "n_consistent": 2,
+    "truths": [
+     {
+      "steps": [
+       [
+        {
+         "actor": [
+          "red",
+          "circle"
+         ],
+         "relation": "follow",
+         "patient": [
+          "yellow",
+          "circle"
+         ],
+         "modifier": "none"
+        }
+       ],
+       [
+        {
+         "actor": [
+          "green",
+          "square"
+         ],
+         "relation": "pull",
+         "patient": [
+          "red",
+          "circle"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     },
+     {
+      "steps": [
+       [
+        {
+         "actor": [
+          "red",
+          "circle"
+         ],
+         "relation": "follow",
+         "patient": [
+          "yellow",
+          "circle"
+         ],
+         "modifier": "none"
+        }
+       ],
+       [
+        {
+         "actor": [
+          "green",
+          "square"
+         ],
+         "relation": "pull",
+         "patient": [
+          "yellow",
+          "circle"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     }
+    ],
+    "truth_keys": [
+     "[[[[\"red\",\"circle\"],\"follow\",[\"yellow\",\"circle\"],\"none\"]],[[[\"green\",\"square\"],\"pull\",[\"red\",\"circle\"],\"none\"]]]",
+     "[[[[\"red\",\"circle\"],\"follow\",[\"yellow\",\"circle\"],\"none\"]],[[[\"green\",\"square\"],\"pull\",[\"yellow\",\"circle\"],\"none\"]]]"
+    ],
+    "evidence": "C1 shape-only reference: event-1 objects of that shape = 2"
+   },
+   {
+    "item_id": "C1/E09B_dev/ambiguous/1",
+    "community": "C1",
+    "bank": "E09B_dev",
+    "kind": "ambiguous",
+    "template": "T2_L1_actor",
+    "level": 1,
+    "message": "BTFRTTLYC",
+    "bytes": 9,
+    "source_scene": {
+     "steps": [
+      [
+       {
+        "actor": [
+         "blue",
+         "triangle"
+        ],
+        "relation": "follow",
+        "patient": [
+         "red",
+         "triangle"
+        ],
+        "modifier": "none"
+       }
+      ],
+      [
+       {
+        "actor": [
+         "red",
+         "triangle"
+        ],
+        "relation": "pull",
+        "patient": [
+         "yellow",
+         "circle"
+        ],
+        "modifier": "none"
+       }
+      ]
+     ]
+    },
+    "n_consistent": 2,
+    "truths": [
+     {
+      "steps": [
+       [
+        {
+         "actor": [
+          "blue",
+          "triangle"
+         ],
+         "relation": "follow",
+         "patient": [
+          "red",
+          "triangle"
+         ],
+         "modifier": "none"
+        }
+       ],
+       [
+        {
+         "actor": [
+          "blue",
+          "triangle"
+         ],
+         "relation": "pull",
+         "patient": [
+          "yellow",
+          "circle"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     },
+     {
+      "steps": [
+       [
+        {
+         "actor": [
+          "blue",
+          "triangle"
+         ],
+         "relation": "follow",
+         "patient": [
+          "red",
+          "triangle"
+         ],
+         "modifier": "none"
+        }
+       ],
+       [
+        {
+         "actor": [
+          "red",
+          "triangle"
+         ],
+         "relation": "pull",
+         "patient": [
+          "yellow",
+          "circle"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     }
+    ],
+    "truth_keys": [
+     "[[[[\"blue\",\"triangle\"],\"follow\",[\"red\",\"triangle\"],\"none\"]],[[[\"blue\",\"triangle\"],\"pull\",[\"yellow\",\"circle\"],\"none\"]]]",
+     "[[[[\"blue\",\"triangle\"],\"follow\",[\"red\",\"triangle\"],\"none\"]],[[[\"red\",\"triangle\"],\"pull\",[\"yellow\",\"circle\"],\"none\"]]]"
+    ],
+    "evidence": "C1 shape-only reference: event-1 objects of that shape = 2"
+   },
+   {
+    "item_id": "C1/E09B_dev/ambiguous/2",
+    "community": "C1",
+    "bank": "E09B_dev",
+    "kind": "ambiguous",
+    "template": "T3_L2_target_mod",
+    "level": 2,
+    "message": "YCLLLRCGSFC",
+    "bytes": 11,
+    "source_scene": {
+     "steps": [
+      [
+       {
+        "actor": [
+         "yellow",
+         "circle"
+        ],
+        "relation": "pull",
+        "patient": [
+         "red",
+         "circle"
+        ],
+        "modifier": "long"
+       }
+      ],
+      [
+       {
+        "actor": [
+         "green",
+         "square"
+        ],
+        "relation": "follow",
+        "patient": [
+         "yellow",
+         "circle"
+        ],
+        "modifier": "none"
+       }
+      ]
+     ]
+    },
+    "n_consistent": 2,
+    "truths": [
+     {
+      "steps": [
+       [
+        {
+         "actor": [
+          "yellow",
+          "circle"
+         ],
+         "relation": "pull",
+         "patient": [
+          "red",
+          "circle"
+         ],
+         "modifier": "long"
+        }
+       ],
+       [
+        {
+         "actor": [
+          "green",
+          "square"
+         ],
+         "relation": "follow",
+         "patient": [
+          "yellow",
+          "circle"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     },
+     {
+      "steps": [
+       [
+        {
+         "actor": [
+          "yellow",
+          "circle"
+         ],
+         "relation": "pull",
+         "patient": [
+          "red",
+          "circle"
+         ],
+         "modifier": "long"
+        }
+       ],
+       [
+        {
+         "actor": [
+          "green",
+          "square"
+         ],
+         "relation": "follow",
+         "patient": [
+          "red",
+          "circle"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     }
+    ],
+    "truth_keys": [
+     "[[[[\"yellow\",\"circle\"],\"pull\",[\"red\",\"circle\"],\"long\"]],[[[\"green\",\"square\"],\"follow\",[\"yellow\",\"circle\"],\"none\"]]]",
+     "[[[[\"yellow\",\"circle\"],\"pull\",[\"red\",\"circle\"],\"long\"]],[[[\"green\",\"square\"],\"follow\",[\"red\",\"circle\"],\"none\"]]]"
+    ],
+    "evidence": "C1 shape-only reference: event-1 objects of that shape = 2"
+   },
+   {
+    "item_id": "C1/E09B_dev/ambiguous/3",
+    "community": "C1",
+    "bank": "E09B_dev",
+    "kind": "ambiguous",
+    "template": "T4_L2_actor_mod",
+    "level": 2,
+    "message": "RTLLLBTTFGX",
+    "bytes": 11,
+    "source_scene": {
+     "steps": [
+      [
+       {
+        "actor": [
+         "red",
+         "triangle"
+        ],
+        "relation": "pull",
+        "patient": [
+         "blue",
+         "triangle"
+        ],
+        "modifier": "long"
+       }
+      ],
+      [
+       {
+        "actor": [
+         "red",
+         "triangle"
+        ],
+        "relation": "follow",
+        "patient": [
+         "green",
+         "star"
+        ],
+        "modifier": "none"
+       }
+      ]
+     ]
+    },
+    "n_consistent": 2,
+    "truths": [
+     {
+      "steps": [
+       [
+        {
+         "actor": [
+          "red",
+          "triangle"
+         ],
+         "relation": "pull",
+         "patient": [
+          "blue",
+          "triangle"
+         ],
+         "modifier": "long"
+        }
+       ],
+       [
+        {
+         "actor": [
+          "red",
+          "triangle"
+         ],
+         "relation": "follow",
+         "patient": [
+          "green",
+          "star"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     },
+     {
+      "steps": [
+       [
+        {
+         "actor": [
+          "red",
+          "triangle"
+         ],
+         "relation": "pull",
+         "patient": [
+          "blue",
+          "triangle"
+         ],
+         "modifier": "long"
+        }
+       ],
+       [
+        {
+         "actor": [
+          "blue",
+          "triangle"
+         ],
+         "relation": "follow",
+         "patient": [
+          "green",
+          "star"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     }
+    ],
+    "truth_keys": [
+     "[[[[\"red\",\"triangle\"],\"pull\",[\"blue\",\"triangle\"],\"long\"]],[[[\"red\",\"triangle\"],\"follow\",[\"green\",\"star\"],\"none\"]]]",
+     "[[[[\"red\",\"triangle\"],\"pull\",[\"blue\",\"triangle\"],\"long\"]],[[[\"blue\",\"triangle\"],\"follow\",[\"green\",\"star\"],\"none\"]]]"
+    ],
+    "evidence": "C1 shape-only reference: event-1 objects of that shape = 2"
+   }
+  ],
+  "E09B_heldout": [
+   {
+    "item_id": "C1/E09B_heldout/clear/0",
+    "community": "C1",
+    "bank": "E09B_heldout",
+    "kind": "clear",
+    "template": "T1_L1_target",
+    "level": 1,
+    "message": "RXLRTYSFX",
+    "bytes": 9,
+    "source_scene": {
+     "steps": [
+      [
+       {
+        "actor": [
+         "red",
+         "star"
+        ],
+        "relation": "pull",
+        "patient": [
+         "red",
+         "triangle"
+        ],
+        "modifier": "none"
+       }
+      ],
+      [
+       {
+        "actor": [
+         "yellow",
+         "square"
+        ],
+        "relation": "follow",
+        "patient": [
+         "red",
+         "star"
+        ],
+        "modifier": "none"
+       }
+      ]
+     ]
+    },
+    "n_consistent": 1,
+    "truths": [
+     {
+      "steps": [
+       [
+        {
+         "actor": [
+          "red",
+          "star"
+         ],
+         "relation": "pull",
+         "patient": [
+          "red",
+          "triangle"
+         ],
+         "modifier": "none"
+        }
+       ],
+       [
+        {
+         "actor": [
+          "yellow",
+          "square"
+         ],
+         "relation": "follow",
+         "patient": [
+          "red",
+          "star"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     }
+    ],
+    "truth_keys": [
+     "[[[[\"red\",\"star\"],\"pull\",[\"red\",\"triangle\"],\"none\"]],[[[\"yellow\",\"square\"],\"follow\",[\"red\",\"star\"],\"none\"]]]"
+    ],
+    "evidence": "C1 shape-only reference: event-1 objects of that shape = 1"
+   },
+   {
+    "item_id": "C1/E09B_heldout/clear/1",
+    "community": "C1",
+    "bank": "E09B_heldout",
+    "kind": "clear",
+    "template": "T2_L1_actor",
+    "level": 1,
+    "message": "GTLGCCPYS",
+    "bytes": 9,
+    "source_scene": {
+     "steps": [
+      [
+       {
+        "actor": [
+         "green",
+         "triangle"
+        ],
+        "relation": "pull",
+        "patient": [
+         "green",
+         "circle"
+        ],
+        "modifier": "none"
+       }
+      ],
+      [
+       {
+        "actor": [
+         "green",
+         "circle"
+        ],
+        "relation": "push",
+        "patient": [
+         "yellow",
+         "square"
+        ],
+        "modifier": "none"
+       }
+      ]
+     ]
+    },
+    "n_consistent": 1,
+    "truths": [
+     {
+      "steps": [
+       [
+        {
+         "actor": [
+          "green",
+          "triangle"
+         ],
+         "relation": "pull",
+         "patient": [
+          "green",
+          "circle"
+         ],
+         "modifier": "none"
+        }
+       ],
+       [
+        {
+         "actor": [
+          "green",
+          "circle"
+         ],
+         "relation": "push",
+         "patient": [
+          "yellow",
+          "square"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     }
+    ],
+    "truth_keys": [
+     "[[[[\"green\",\"triangle\"],\"pull\",[\"green\",\"circle\"],\"none\"]],[[[\"green\",\"circle\"],\"push\",[\"yellow\",\"square\"],\"none\"]]]"
+    ],
+    "evidence": "C1 shape-only reference: event-1 objects of that shape = 1"
+   },
+   {
+    "item_id": "C1/E09B_heldout/clear/2",
+    "community": "C1",
+    "bank": "E09B_heldout",
+    "kind": "clear",
+    "template": "T4_L2_actor_mod",
+    "level": 2,
+    "message": "BSPPRTSPYC",
+    "bytes": 10,
+    "source_scene": {
+     "steps": [
+      [
+       {
+        "actor": [
+         "blue",
+         "square"
+        ],
+        "relation": "push",
+        "patient": [
+         "red",
+         "triangle"
+        ],
+        "modifier": "twice"
+       }
+      ],
+      [
+       {
+        "actor": [
+         "blue",
+         "square"
+        ],
+        "relation": "push",
+        "patient": [
+         "yellow",
+         "circle"
+        ],
+        "modifier": "none"
+       }
+      ]
+     ]
+    },
+    "n_consistent": 1,
+    "truths": [
+     {
+      "steps": [
+       [
+        {
+         "actor": [
+          "blue",
+          "square"
+         ],
+         "relation": "push",
+         "patient": [
+          "red",
+          "triangle"
+         ],
+         "modifier": "twice"
+        }
+       ],
+       [
+        {
+         "actor": [
+          "blue",
+          "square"
+         ],
+         "relation": "push",
+         "patient": [
+          "yellow",
+          "circle"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     }
+    ],
+    "truth_keys": [
+     "[[[[\"blue\",\"square\"],\"push\",[\"red\",\"triangle\"],\"twice\"]],[[[\"blue\",\"square\"],\"push\",[\"yellow\",\"circle\"],\"none\"]]]"
+    ],
+    "evidence": "C1 shape-only reference: event-1 objects of that shape = 1"
+   },
+   {
+    "item_id": "C1/E09B_heldout/clear/3",
+    "community": "C1",
+    "bank": "E09B_heldout",
+    "kind": "clear",
+    "template": "T5_L2_3ev_target",
+    "level": 2,
+    "message": "BCPYT1LYXRSLC",
+    "bytes": 13,
+    "source_scene": {
+     "steps": [
+      [
+       {
+        "actor": [
+         "blue",
+         "circle"
+        ],
+        "relation": "push",
+        "patient": [
+         "yellow",
+         "triangle"
+        ],
+        "modifier": "none"
+       }
+      ],
+      [
+       {
+        "actor": [
+         "blue",
+         "circle"
+        ],
+        "relation": "pull",
+        "patient": [
+         "yellow",
+         "star"
+        ],
+        "modifier": "none"
+       }
+      ],
+      [
+       {
+        "actor": [
+         "red",
+         "square"
+        ],
+        "relation": "pull",
+        "patient": [
+         "blue",
+         "circle"
+        ],
+        "modifier": "none"
+       }
+      ]
+     ]
+    },
+    "n_consistent": 1,
+    "truths": [
+     {
+      "steps": [
+       [
+        {
+         "actor": [
+          "blue",
+          "circle"
+         ],
+         "relation": "push",
+         "patient": [
+          "yellow",
+          "triangle"
+         ],
+         "modifier": "none"
+        }
+       ],
+       [
+        {
+         "actor": [
+          "blue",
+          "circle"
+         ],
+         "relation": "pull",
+         "patient": [
+          "yellow",
+          "star"
+         ],
+         "modifier": "none"
+        }
+       ],
+       [
+        {
+         "actor": [
+          "red",
+          "square"
+         ],
+         "relation": "pull",
+         "patient": [
+          "blue",
+          "circle"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     }
+    ],
+    "truth_keys": [
+     "[[[[\"blue\",\"circle\"],\"push\",[\"yellow\",\"triangle\"],\"none\"]],[[[\"blue\",\"circle\"],\"pull\",[\"yellow\",\"star\"],\"none\"]],[[[\"red\",\"square\"],\"pull\",[\"blue\",\"circle\"],\"none\"]]]"
+    ],
+    "evidence": "C1 shape-only reference: event-1 objects of that shape = 1"
+   },
+   {
+    "item_id": "C1/E09B_heldout/ambiguous/0",
+    "community": "C1",
+    "bank": "E09B_heldout",
+    "kind": "ambiguous",
+    "template": "T1_L1_target",
+    "level": 1,
+    "message": "RTLYTBCPT",
+    "bytes": 9,
+    "source_scene": {
+     "steps": [
+      [
+       {
+        "actor": [
+         "red",
+         "triangle"
+        ],
+        "relation": "pull",
+        "patient": [
+         "yellow",
+         "triangle"
+        ],
+        "modifier": "none"
+       }
+      ],
+      [
+       {
+        "actor": [
+         "blue",
+         "circle"
+        ],
+        "relation": "push",
+        "patient": [
+         "red",
+         "triangle"
+        ],
+        "modifier": "none"
+       }
+      ]
+     ]
+    },
+    "n_consistent": 2,
+    "truths": [
+     {
+      "steps": [
+       [
+        {
+         "actor": [
+          "red",
+          "triangle"
+         ],
+         "relation": "pull",
+         "patient": [
+          "yellow",
+          "triangle"
+         ],
+         "modifier": "none"
+        }
+       ],
+       [
+        {
+         "actor": [
+          "blue",
+          "circle"
+         ],
+         "relation": "push",
+         "patient": [
+          "red",
+          "triangle"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     },
+     {
+      "steps": [
+       [
+        {
+         "actor": [
+          "red",
+          "triangle"
+         ],
+         "relation": "pull",
+         "patient": [
+          "yellow",
+          "triangle"
+         ],
+         "modifier": "none"
+        }
+       ],
+       [
+        {
+         "actor": [
+          "blue",
+          "circle"
+         ],
+         "relation": "push",
+         "patient": [
+          "yellow",
+          "triangle"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     }
+    ],
+    "truth_keys": [
+     "[[[[\"red\",\"triangle\"],\"pull\",[\"yellow\",\"triangle\"],\"none\"]],[[[\"blue\",\"circle\"],\"push\",[\"red\",\"triangle\"],\"none\"]]]",
+     "[[[[\"red\",\"triangle\"],\"pull\",[\"yellow\",\"triangle\"],\"none\"]],[[[\"blue\",\"circle\"],\"push\",[\"yellow\",\"triangle\"],\"none\"]]]"
+    ],
+    "evidence": "C1 shape-only reference: event-1 objects of that shape = 2"
+   },
+   {
+    "item_id": "C1/E09B_heldout/ambiguous/1",
+    "community": "C1",
+    "bank": "E09B_heldout",
+    "kind": "ambiguous",
+    "template": "T2_L1_actor",
+    "level": 1,
+    "message": "YCFBCCFBS",
+    "bytes": 9,
+    "source_scene": {
+     "steps": [
+      [
+       {
+        "actor": [
+         "yellow",
+         "circle"
+        ],
+        "relation": "follow",
+        "patient": [
+         "blue",
+         "circle"
+        ],
+        "modifier": "none"
+       }
+      ],
+      [
+       {
+        "actor": [
+         "blue",
+         "circle"
+        ],
+        "relation": "follow",
+        "patient": [
+         "blue",
+         "square"
+        ],
+        "modifier": "none"
+       }
+      ]
+     ]
+    },
+    "n_consistent": 2,
+    "truths": [
+     {
+      "steps": [
+       [
+        {
+         "actor": [
+          "yellow",
+          "circle"
+         ],
+         "relation": "follow",
+         "patient": [
+          "blue",
+          "circle"
+         ],
+         "modifier": "none"
+        }
+       ],
+       [
+        {
+         "actor": [
+          "yellow",
+          "circle"
+         ],
+         "relation": "follow",
+         "patient": [
+          "blue",
+          "square"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     },
+     {
+      "steps": [
+       [
+        {
+         "actor": [
+          "yellow",
+          "circle"
+         ],
+         "relation": "follow",
+         "patient": [
+          "blue",
+          "circle"
+         ],
+         "modifier": "none"
+        }
+       ],
+       [
+        {
+         "actor": [
+          "blue",
+          "circle"
+         ],
+         "relation": "follow",
+         "patient": [
+          "blue",
+          "square"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     }
+    ],
+    "truth_keys": [
+     "[[[[\"yellow\",\"circle\"],\"follow\",[\"blue\",\"circle\"],\"none\"]],[[[\"yellow\",\"circle\"],\"follow\",[\"blue\",\"square\"],\"none\"]]]",
+     "[[[[\"yellow\",\"circle\"],\"follow\",[\"blue\",\"circle\"],\"none\"]],[[[\"blue\",\"circle\"],\"follow\",[\"blue\",\"square\"],\"none\"]]]"
+    ],
+    "evidence": "C1 shape-only reference: event-1 objects of that shape = 2"
+   },
+   {
+    "item_id": "C1/E09B_heldout/ambiguous/2",
+    "community": "C1",
+    "bank": "E09B_heldout",
+    "kind": "ambiguous",
+    "template": "T4_L2_actor_mod",
+    "level": 2,
+    "message": "GSLLRSSLYT",
+    "bytes": 10,
+    "source_scene": {
+     "steps": [
+      [
+       {
+        "actor": [
+         "green",
+         "square"
+        ],
+        "relation": "pull",
+        "patient": [
+         "red",
+         "square"
+        ],
+        "modifier": "twice"
+       }
+      ],
+      [
+       {
+        "actor": [
+         "green",
+         "square"
+        ],
+        "relation": "pull",
+        "patient": [
+         "yellow",
+         "triangle"
+        ],
+        "modifier": "none"
+       }
+      ]
+     ]
+    },
+    "n_consistent": 2,
+    "truths": [
+     {
+      "steps": [
+       [
+        {
+         "actor": [
+          "green",
+          "square"
+         ],
+         "relation": "pull",
+         "patient": [
+          "red",
+          "square"
+         ],
+         "modifier": "twice"
+        }
+       ],
+       [
+        {
+         "actor": [
+          "green",
+          "square"
+         ],
+         "relation": "pull",
+         "patient": [
+          "yellow",
+          "triangle"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     },
+     {
+      "steps": [
+       [
+        {
+         "actor": [
+          "green",
+          "square"
+         ],
+         "relation": "pull",
+         "patient": [
+          "red",
+          "square"
+         ],
+         "modifier": "twice"
+        }
+       ],
+       [
+        {
+         "actor": [
+          "red",
+          "square"
+         ],
+         "relation": "pull",
+         "patient": [
+          "yellow",
+          "triangle"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     }
+    ],
+    "truth_keys": [
+     "[[[[\"green\",\"square\"],\"pull\",[\"red\",\"square\"],\"twice\"]],[[[\"green\",\"square\"],\"pull\",[\"yellow\",\"triangle\"],\"none\"]]]",
+     "[[[[\"green\",\"square\"],\"pull\",[\"red\",\"square\"],\"twice\"]],[[[\"red\",\"square\"],\"pull\",[\"yellow\",\"triangle\"],\"none\"]]]"
+    ],
+    "evidence": "C1 shape-only reference: event-1 objects of that shape = 2"
+   },
+   {
+    "item_id": "C1/E09B_heldout/ambiguous/3",
+    "community": "C1",
+    "bank": "E09B_heldout",
+    "kind": "ambiguous",
+    "template": "T5_L2_3ev_target",
+    "level": 2,
+    "message": "GCLRC1LYXGTFC",
+    "bytes": 13,
+    "source_scene": {
+     "steps": [
+      [
+       {
+        "actor": [
+         "green",
+         "circle"
+        ],
+        "relation": "pull",
+        "patient": [
+         "red",
+         "circle"
+        ],
+        "modifier": "none"
+       }
+      ],
+      [
+       {
+        "actor": [
+         "green",
+         "circle"
+        ],
+        "relation": "pull",
+        "patient": [
+         "yellow",
+         "star"
+        ],
+        "modifier": "none"
+       }
+      ],
+      [
+       {
+        "actor": [
+         "green",
+         "triangle"
+        ],
+        "relation": "follow",
+        "patient": [
+         "red",
+         "circle"
+        ],
+        "modifier": "none"
+       }
+      ]
+     ]
+    },
+    "n_consistent": 2,
+    "truths": [
+     {
+      "steps": [
+       [
+        {
+         "actor": [
+          "green",
+          "circle"
+         ],
+         "relation": "pull",
+         "patient": [
+          "red",
+          "circle"
+         ],
+         "modifier": "none"
+        }
+       ],
+       [
+        {
+         "actor": [
+          "green",
+          "circle"
+         ],
+         "relation": "pull",
+         "patient": [
+          "yellow",
+          "star"
+         ],
+         "modifier": "none"
+        }
+       ],
+       [
+        {
+         "actor": [
+          "green",
+          "triangle"
+         ],
+         "relation": "follow",
+         "patient": [
+          "green",
+          "circle"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     },
+     {
+      "steps": [
+       [
+        {
+         "actor": [
+          "green",
+          "circle"
+         ],
+         "relation": "pull",
+         "patient": [
+          "red",
+          "circle"
+         ],
+         "modifier": "none"
+        }
+       ],
+       [
+        {
+         "actor": [
+          "green",
+          "circle"
+         ],
+         "relation": "pull",
+         "patient": [
+          "yellow",
+          "star"
+         ],
+         "modifier": "none"
+        }
+       ],
+       [
+        {
+         "actor": [
+          "green",
+          "triangle"
+         ],
+         "relation": "follow",
+         "patient": [
+          "red",
+          "circle"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     }
+    ],
+    "truth_keys": [
+     "[[[[\"green\",\"circle\"],\"pull\",[\"red\",\"circle\"],\"none\"]],[[[\"green\",\"circle\"],\"pull\",[\"yellow\",\"star\"],\"none\"]],[[[\"green\",\"triangle\"],\"follow\",[\"green\",\"circle\"],\"none\"]]]",
+     "[[[[\"green\",\"circle\"],\"pull\",[\"red\",\"circle\"],\"none\"]],[[[\"green\",\"circle\"],\"pull\",[\"yellow\",\"star\"],\"none\"]],[[[\"green\",\"triangle\"],\"follow\",[\"red\",\"circle\"],\"none\"]]]"
+    ],
+    "evidence": "C1 shape-only reference: event-1 objects of that shape = 2"
+   }
+  ]
+ },
+ "C2": {
+  "E08": [
+   {
+    "item_id": "C2/E08/clear/0",
+    "community": "C2",
+    "bank": "E08",
+    "kind": "clear",
+    "template": "L0",
+    "level": 0,
+    "message": "YC>GC",
+    "bytes": 5,
+    "source_scene": {
+     "steps": [
+      [
+       {
+        "actor": [
+         "yellow",
+         "circle"
+        ],
+        "relation": "push",
+        "patient": [
+         "green",
+         "circle"
+        ],
+        "modifier": "none"
+       }
+      ]
+     ]
+    },
+    "n_consistent": 1,
+    "truths": [
+     {
+      "steps": [
+       [
+        {
+         "actor": [
+          "yellow",
+          "circle"
+         ],
+         "relation": "push",
+         "patient": [
+          "green",
+          "circle"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     }
+    ],
+    "truth_keys": [
+     "[[[[\"yellow\",\"circle\"],\"push\",[\"green\",\"circle\"],\"none\"]]]"
+    ],
+    "evidence": "C2 full form, unique parse"
+   },
+   {
+    "item_id": "C2/E08/clear/1",
+    "community": "C2",
+    "bank": "E08",
+    "kind": "clear",
+    "template": "L0",
+    "level": 0,
+    "message": "RT>RS",
+    "bytes": 5,
+    "source_scene": {
+     "steps": [
+      [
+       {
+        "actor": [
+         "red",
+         "triangle"
+        ],
+        "relation": "push",
+        "patient": [
+         "red",
+         "star"
+        ],
+        "modifier": "none"
+       }
+      ]
+     ]
+    },
+    "n_consistent": 1,
+    "truths": [
+     {
+      "steps": [
+       [
+        {
+         "actor": [
+          "red",
+          "triangle"
+         ],
+         "relation": "push",
+         "patient": [
+          "red",
+          "star"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     }
+    ],
+    "truth_keys": [
+     "[[[[\"red\",\"triangle\"],\"push\",[\"red\",\"star\"],\"none\"]]]"
+    ],
+    "evidence": "C2 full form, unique parse"
+   },
+   {
+    "item_id": "C2/E08/clear/2",
+    "community": "C2",
+    "bank": "E08",
+    "kind": "clear",
+    "template": "L2_seq",
+    "level": 2,
+    "message": "BQ~RSGT~RC2",
+    "bytes": 11,
+    "source_scene": {
+     "steps": [
+      [
+       {
+        "actor": [
+         "blue",
+         "square"
+        ],
+        "relation": "follow",
+        "patient": [
+         "red",
+         "star"
+        ],
+        "modifier": "none"
+       }
+      ],
+      [
+       {
+        "actor": [
+         "green",
+         "triangle"
+        ],
+        "relation": "follow",
+        "patient": [
+         "red",
+         "circle"
+        ],
+        "modifier": "twice"
+       }
+      ]
+     ]
+    },
+    "n_consistent": 1,
+    "truths": [
+     {
+      "steps": [
+       [
+        {
+         "actor": [
+          "blue",
+          "square"
+         ],
+         "relation": "follow",
+         "patient": [
+          "red",
+          "star"
+         ],
+         "modifier": "none"
+        }
+       ],
+       [
+        {
+         "actor": [
+          "green",
+          "triangle"
+         ],
+         "relation": "follow",
+         "patient": [
+          "red",
+          "circle"
+         ],
+         "modifier": "twice"
+        }
+       ]
+      ]
+     }
+    ],
+    "truth_keys": [
+     "[[[[\"blue\",\"square\"],\"follow\",[\"red\",\"star\"],\"none\"]],[[[\"green\",\"triangle\"],\"follow\",[\"red\",\"circle\"],\"twice\"]]]"
+    ],
+    "evidence": "C2 full form, unique parse"
+   },
+   {
+    "item_id": "C2/E08/clear/3",
+    "community": "C2",
+    "bank": "E08",
+    "kind": "clear",
+    "template": "L2_seq",
+    "level": 2,
+    "message": "RT<YC2GS>RSL",
+    "bytes": 12,
+    "source_scene": {
+     "steps": [
+      [
+       {
+        "actor": [
+         "red",
+         "triangle"
+        ],
+        "relation": "pull",
+        "patient": [
+         "yellow",
+         "circle"
+        ],
+        "modifier": "twice"
+       }
+      ],
+      [
+       {
+        "actor": [
+         "green",
+         "star"
+        ],
+        "relation": "push",
+        "patient": [
+         "red",
+         "star"
+        ],
+        "modifier": "long"
+       }
+      ]
+     ]
+    },
+    "n_consistent": 1,
+    "truths": [
+     {
+      "steps": [
+       [
+        {
+         "actor": [
+          "red",
+          "triangle"
+         ],
+         "relation": "pull",
+         "patient": [
+          "yellow",
+          "circle"
+         ],
+         "modifier": "twice"
+        }
+       ],
+       [
+        {
+         "actor": [
+          "green",
+          "star"
+         ],
+         "relation": "push",
+         "patient": [
+          "red",
+          "star"
+         ],
+         "modifier": "long"
+        }
+       ]
+      ]
+     }
+    ],
+    "truth_keys": [
+     "[[[[\"red\",\"triangle\"],\"pull\",[\"yellow\",\"circle\"],\"twice\"]],[[[\"green\",\"star\"],\"push\",[\"red\",\"star\"],\"long\"]]]"
+    ],
+    "evidence": "C2 full form, unique parse"
+   },
+   {
+    "item_id": "C2/E08/clear/4",
+    "community": "C2",
+    "bank": "E08",
+    "kind": "clear",
+    "template": "L2_sim",
+    "level": 2,
+    "message": "BC~BS2+RS~BSL",
+    "bytes": 13,
+    "source_scene": {
+     "steps": [
+      [
+       {
+        "actor": [
+         "blue",
+         "circle"
+        ],
+        "relation": "follow",
+        "patient": [
+         "blue",
+         "star"
+        ],
+        "modifier": "twice"
+       },
+       {
+        "actor": [
+         "red",
+         "star"
+        ],
+        "relation": "follow",
+        "patient": [
+         "blue",
+         "star"
+        ],
+        "modifier": "long"
+       }
+      ]
+     ]
+    },
+    "n_consistent": 1,
+    "truths": [
+     {
+      "steps": [
+       [
+        {
+         "actor": [
+          "blue",
+          "circle"
+         ],
+         "relation": "follow",
+         "patient": [
+          "blue",
+          "star"
+         ],
+         "modifier": "twice"
+        },
+        {
+         "actor": [
+          "red",
+          "star"
+         ],
+         "relation": "follow",
+         "patient": [
+          "blue",
+          "star"
+         ],
+         "modifier": "long"
+        }
+       ]
+      ]
+     }
+    ],
+    "truth_keys": [
+     "[[[[\"blue\",\"circle\"],\"follow\",[\"blue\",\"star\"],\"twice\"],[[\"red\",\"star\"],\"follow\",[\"blue\",\"star\"],\"long\"]]]"
+    ],
+    "evidence": "C2 full form, unique parse"
+   },
+   {
+    "item_id": "C2/E08/clear/5",
+    "community": "C2",
+    "bank": "E08",
+    "kind": "clear",
+    "template": "L2_sim",
+    "level": 2,
+    "message": "GS<GCL+RS<GCL",
+    "bytes": 13,
+    "source_scene": {
+     "steps": [
+      [
+       {
+        "actor": [
+         "green",
+         "star"
+        ],
+        "relation": "pull",
+        "patient": [
+         "green",
+         "circle"
+        ],
+        "modifier": "long"
+       },
+       {
+        "actor": [
+         "red",
+         "star"
+        ],
+        "relation": "pull",
+        "patient": [
+         "green",
+         "circle"
+        ],
+        "modifier": "long"
+       }
+      ]
+     ]
+    },
+    "n_consistent": 1,
+    "truths": [
+     {
+      "steps": [
+       [
+        {
+         "actor": [
+          "green",
+          "star"
+         ],
+         "relation": "pull",
+         "patient": [
+          "green",
+          "circle"
+         ],
+         "modifier": "long"
+        },
+        {
+         "actor": [
+          "red",
+          "star"
+         ],
+         "relation": "pull",
+         "patient": [
+          "green",
+          "circle"
+         ],
+         "modifier": "long"
+        }
+       ]
+      ]
+     }
+    ],
+    "truth_keys": [
+     "[[[[\"green\",\"star\"],\"pull\",[\"green\",\"circle\"],\"long\"],[[\"red\",\"star\"],\"pull\",[\"green\",\"circle\"],\"long\"]]]"
+    ],
+    "evidence": "C2 full form, unique parse"
+   }
+  ],
+  "E09A_heldout": [
+   {
+    "item_id": "C2/E09A_heldout/clear/0",
+    "community": "C2",
+    "bank": "E09A_heldout",
+    "kind": "clear",
+    "template": "L0",
+    "level": 0,
+    "message": "YC<RS",
+    "bytes": 5,
+    "source_scene": {
+     "steps": [
+      [
+       {
+        "actor": [
+         "yellow",
+         "circle"
+        ],
+        "relation": "pull",
+        "patient": [
+         "red",
+         "star"
+        ],
+        "modifier": "none"
+       }
+      ]
+     ]
+    },
+    "n_consistent": 1,
+    "truths": [
+     {
+      "steps": [
+       [
+        {
+         "actor": [
+          "yellow",
+          "circle"
+         ],
+         "relation": "pull",
+         "patient": [
+          "red",
+          "star"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     }
+    ],
+    "truth_keys": [
+     "[[[[\"yellow\",\"circle\"],\"pull\",[\"red\",\"star\"],\"none\"]]]"
+    ],
+    "evidence": "C2 full form, unique parse"
+   },
+   {
+    "item_id": "C2/E09A_heldout/clear/1",
+    "community": "C2",
+    "bank": "E09A_heldout",
+    "kind": "clear",
+    "template": "L2_seq",
+    "level": 2,
+    "message": "RS>BTLYS<YCL",
+    "bytes": 12,
+    "source_scene": {
+     "steps": [
+      [
+       {
+        "actor": [
+         "red",
+         "star"
+        ],
+        "relation": "push",
+        "patient": [
+         "blue",
+         "triangle"
+        ],
+        "modifier": "long"
+       }
+      ],
+      [
+       {
+        "actor": [
+         "yellow",
+         "star"
+        ],
+        "relation": "pull",
+        "patient": [
+         "yellow",
+         "circle"
+        ],
+        "modifier": "long"
+       }
+      ]
+     ]
+    },
+    "n_consistent": 1,
+    "truths": [
+     {
+      "steps": [
+       [
+        {
+         "actor": [
+          "red",
+          "star"
+         ],
+         "relation": "push",
+         "patient": [
+          "blue",
+          "triangle"
+         ],
+         "modifier": "long"
+        }
+       ],
+       [
+        {
+         "actor": [
+          "yellow",
+          "star"
+         ],
+         "relation": "pull",
+         "patient": [
+          "yellow",
+          "circle"
+         ],
+         "modifier": "long"
+        }
+       ]
+      ]
+     }
+    ],
+    "truth_keys": [
+     "[[[[\"red\",\"star\"],\"push\",[\"blue\",\"triangle\"],\"long\"]],[[[\"yellow\",\"star\"],\"pull\",[\"yellow\",\"circle\"],\"long\"]]]"
+    ],
+    "evidence": "C2 full form, unique parse"
+   },
+   {
+    "item_id": "C2/E09A_heldout/clear/2",
+    "community": "C2",
+    "bank": "E09A_heldout",
+    "kind": "clear",
+    "template": "L2_sim",
+    "level": 2,
+    "message": "BS~YCL+RQ~YSL",
+    "bytes": 13,
+    "source_scene": {
+     "steps": [
+      [
+       {
+        "actor": [
+         "blue",
+         "star"
+        ],
+        "relation": "follow",
+        "patient": [
+         "yellow",
+         "circle"
+        ],
+        "modifier": "long"
+       },
+       {
+        "actor": [
+         "red",
+         "square"
+        ],
+        "relation": "follow",
+        "patient": [
+         "yellow",
+         "star"
+        ],
+        "modifier": "long"
+       }
+      ]
+     ]
+    },
+    "n_consistent": 1,
+    "truths": [
+     {
+      "steps": [
+       [
+        {
+         "actor": [
+          "blue",
+          "star"
+         ],
+         "relation": "follow",
+         "patient": [
+          "yellow",
+          "circle"
+         ],
+         "modifier": "long"
+        },
+        {
+         "actor": [
+          "red",
+          "square"
+         ],
+         "relation": "follow",
+         "patient": [
+          "yellow",
+          "star"
+         ],
+         "modifier": "long"
+        }
+       ]
+      ]
+     }
+    ],
+    "truth_keys": [
+     "[[[[\"blue\",\"star\"],\"follow\",[\"yellow\",\"circle\"],\"long\"],[[\"red\",\"square\"],\"follow\",[\"yellow\",\"star\"],\"long\"]]]"
+    ],
+    "evidence": "C2 full form, unique parse"
+   },
+   {
+    "item_id": "C2/E09A_heldout/clear/3",
+    "community": "C2",
+    "bank": "E09A_heldout",
+    "kind": "clear",
+    "template": "L2_seq",
+    "level": 2,
+    "message": "YQ<RQLBT>YTL",
+    "bytes": 12,
+    "source_scene": {
+     "steps": [
+      [
+       {
+        "actor": [
+         "yellow",
+         "square"
+        ],
+        "relation": "pull",
+        "patient": [
+         "red",
+         "square"
+        ],
+        "modifier": "long"
+       }
+      ],
+      [
+       {
+        "actor": [
+         "blue",
+         "triangle"
+        ],
+        "relation": "push",
+        "patient": [
+         "yellow",
+         "triangle"
+        ],
+        "modifier": "long"
+       }
+      ]
+     ]
+    },
+    "n_consistent": 1,
+    "truths": [
+     {
+      "steps": [
+       [
+        {
+         "actor": [
+          "yellow",
+          "square"
+         ],
+         "relation": "pull",
+         "patient": [
+          "red",
+          "square"
+         ],
+         "modifier": "long"
+        }
+       ],
+       [
+        {
+         "actor": [
+          "blue",
+          "triangle"
+         ],
+         "relation": "push",
+         "patient": [
+          "yellow",
+          "triangle"
+         ],
+         "modifier": "long"
+        }
+       ]
+      ]
+     }
+    ],
+    "truth_keys": [
+     "[[[[\"yellow\",\"square\"],\"pull\",[\"red\",\"square\"],\"long\"]],[[[\"blue\",\"triangle\"],\"push\",[\"yellow\",\"triangle\"],\"long\"]]]"
+    ],
+    "evidence": "C2 full form, unique parse"
+   }
+  ]
+ }
+}

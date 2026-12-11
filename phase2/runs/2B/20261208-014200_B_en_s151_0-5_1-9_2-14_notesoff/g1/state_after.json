@@ -1,0 +1,65 @@
+{
+ "generation": 2,
+ "speakers": {
+  "A": {
+   "slot": "A",
+   "uid": "A@g1",
+   "lang": "en",
+   "memory": "Code format: ColourShape action ColourShape. Colours R/B/G/Y; shapes C circle, S square, T triangle, * star; p=pushes, l=pulls, f=follows. Two events concatenated in order, e.g. GSpBT then event2.\nDitto mark \" is UNRELIABLE (Ep3, Ep7 misread both ways). AVOID \".\nRule 1 (Ep4, Ep5, Ep11 confirmed): OBJECT shape with no colour = same colour as actor in that event. E.g. B*lS = blue star pulls blue square. Ep11 sent B*fSRSlGS (9 bytes) SUCCESS.\nRule 2 (Ep10 recv SUCCESS): in event2, bare shape as ACTOR = the earlier-event object with that shape (same colour). Ep10: Y*lRC*pB* = Y star pulls R circle; then Y star pushes B star.\nRule 3 (Ep12, partner sent, I said cannot tell = FAIL): bare ACTOR in event1 = same colour as event2's actor. Ep12: *pBSGTlGS = G star pushes B square; then G triangle pulls G square. Next time DECODE this way, don't refuse. Partner uses this to save a byte when both actors share colour.\nEp9 (sent, FAIL): GSpBCTfYC - bare shape T did not match any earlier object.\nOther recv OK: Ep6 RClYC, Ep8 YCpG*.\nByte budget: full event 5; two events 10. Savings: omit object colour if same as actor (R1); omit ev2 actor colour if it reappears from ev1 with unique shape (R2); omit ev1 actor colour if same as ev2 actor colour (R3). If no saving possible, try new idea and note result.\nAs receiver: apply rules first; only if still ambiguous say cannot tell.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "newcomer"
+  },
+  "B": {
+   "slot": "B",
+   "uid": "B@g0",
+   "lang": "en",
+   "memory": "Game notes (I am B). NEW partner; scenes 1 or 2 events in order. Code per event: [ActorColour][ActorShape][action][TargetColour][TargetShape]. Colours R B G Y. Shapes C circle, S square, T triangle, * star. Actions p pushes, l pulls, f follows. Two events: blocks concatenated. Limits: 5 for 1 event, 9 for 2 events (one object in 2-event msg is 1 char). DITTO '\"' INCONSISTENT: ep3 'GSpBT\"fYC' = previous TARGET; ep7 'Y*pB*\"lRC' = previous ACTOR. Avoid '\"'. BARE SHAPE (no colour) rules: ep4 'BSpG*GTlS' -> S = earlier square BS. Ep5 'B*lSRSlGS' = B* pulls BS. Ep9 FAILURE (I refused): 'GSpBCTfYC' = GS pushes BC, then BLUE T follows YC. Ep11 success 'B*fSRSlGS' = B* follows BS (S takes preceding colour B), then RS pulls GS. So: bare shape = earlier object with that shape if one exists; otherwise takes the MOST RECENT colour letter before it. As receiver apply this and ANSWER, don't refuse. SENDER PLAN for shared object: write only its SHAPE when that shape is unique among earlier objects (ep10 'Y*lRC*pB*' success). For non-shared colourless object, ensure its colour equals the preceding colour letter. If both earlier objects share shape, ditto unavoidable (risky). Sender successes: ep6 'RClYC', ep8 'YCpG*', ep10 'Y*lRC*pB*'. Roles alternate: even eps me sender, odd partner. Next ep12: I send.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "survivor"
+  }
+ },
+ "packet": "",
+ "language_state": "",
+ "improver": "Development instructions (initial version).\nStudy this generation's records: which messages succeeded, which failed and why, and what the players wrote to each other. Identify the conventions the players actually used, and where they were inconsistent or failed. Update the language state so that it records the established conventions accurately and concisely. Write the teaching packet so that a new player who has never played can, from the packet alone, send and understand messages the way the current players do, for the kinds of scenes introduced most recently and for those from earlier generations. Keep every output within its limit.",
+ "improver_origin": "M0",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "candidate": {
+    "valid": false,
+    "why": "teaching_packet 1501 bytes > 1500"
+   },
+   "selection": {
+    "accepted": false,
+    "reason": "invalid candidate: teaching_packet 1501 bytes > 1500"
+   },
+   "packet_sha_out": "e3b0c44298fc1c14",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  },
+  {
+   "generation": 1,
+   "level": 1,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "candidate": {
+    "valid": false,
+    "why": "teaching_packet 1590 bytes > 1500"
+   },
+   "selection": {
+    "accepted": false,
+    "reason": "invalid candidate: teaching_packet 1590 bytes > 1500"
+   },
+   "packet_sha_out": "e3b0c44298fc1c14",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  }
+ ]
+}

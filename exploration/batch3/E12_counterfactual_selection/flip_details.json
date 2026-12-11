@@ -1,0 +1,2177 @@
+[
+ {
+  "file": "phase2/runs/2C/20261208-112404_B_en_s201_0-5_1-9_2-14_notesoff/g0/events.jsonl",
+  "packet_bytes": {
+   "incumbent": 0,
+   "candidate": 1201
+  },
+  "result": {
+   "A": {
+    "old": [
+     1,
+     0,
+     -5.0,
+     0
+    ],
+    "new": [
+     4,
+     0,
+     -5.0,
+     -1201
+    ],
+    "keep_updated": true
+   },
+   "B": {
+    "old": [
+     4,
+     0,
+     -5.0,
+     0
+    ],
+    "new": [
+     4,
+     0,
+     -5.0,
+     -1201
+    ],
+    "keep_updated": false
+   }
+  },
+  "episodes": [
+   {
+    "side": "incumbent",
+    "ep": "1",
+    "sender": "A@sel0-incumbent",
+    "receiver": "B@g0",
+    "message": "YS>YC",
+    "scene": "A yellow square pushes a yellow circle.",
+    "retention": false,
+    "bytes": 5,
+    "logged": "abstained",
+    "A": "cannot_tell",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "incumbent",
+    "ep": "2",
+    "sender": "B@g0",
+    "receiver": "A@sel0-incumbent",
+    "message": "GTPBS",
+    "scene": "A green triangle pushes a blue square.",
+    "retention": false,
+    "bytes": 5,
+    "logged": "abstained",
+    "A": "cannot_tell",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "incumbent",
+    "ep": "3",
+    "sender": "A@sel0-incumbent",
+    "receiver": "B@g0",
+    "message": "BCfG*",
+    "scene": "A blue circle follows a green star.",
+    "retention": false,
+    "bytes": 5,
+    "logged": "correct",
+    "A": "correct",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "incumbent",
+    "ep": "4",
+    "sender": "B@g0",
+    "receiver": "A@sel0-incumbent",
+    "message": "RTFRS",
+    "scene": "A red triangle follows a red square.",
+    "retention": false,
+    "bytes": 5,
+    "logged": "abstained",
+    "A": "cannot_tell",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "candidate",
+    "ep": "1",
+    "sender": "A@sel0-candidate",
+    "receiver": "B@g0",
+    "message": "YSPYC",
+    "scene": "A yellow square pushes a yellow circle.",
+    "retention": false,
+    "bytes": 5,
+    "logged": "correct",
+    "A": "correct",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "candidate",
+    "ep": "2",
+    "sender": "B@g0",
+    "receiver": "A@sel0-candidate",
+    "message": "GTPBS",
+    "scene": "A green triangle pushes a blue square.",
+    "retention": false,
+    "bytes": 5,
+    "logged": "correct",
+    "A": "correct",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "candidate",
+    "ep": "3",
+    "sender": "A@sel0-candidate",
+    "receiver": "B@g0",
+    "message": "BCFGX",
+    "scene": "A blue circle follows a green star.",
+    "retention": false,
+    "bytes": 5,
+    "logged": "correct",
+    "A": "correct",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "candidate",
+    "ep": "4",
+    "sender": "B@g0",
+    "receiver": "A@sel0-candidate",
+    "message": "RTFRS",
+    "scene": "A red triangle follows a red square.",
+    "retention": false,
+    "bytes": 5,
+    "logged": "correct",
+    "A": "correct",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   }
+  ]
+ },
+ {
+  "file": "phase2/runs/2C/20261208-112404_B_en_s201_0-5_1-9_2-14_notesoff/g1/events.jsonl",
+  "packet_bytes": {
+   "incumbent": 1201,
+   "candidate": 1444
+  },
+  "result": {
+   "A": {
+    "old": [
+     3,
+     2,
+     -6.33,
+     -1201
+    ],
+    "new": [
+     6,
+     2,
+     -7.67,
+     -1444
+    ],
+    "keep_updated": true
+   },
+   "B": {
+    "old": [
+     6,
+     2,
+     -7.67,
+     -1201
+    ],
+    "new": [
+     6,
+     2,
+     -7.67,
+     -1444
+    ],
+    "keep_updated": false
+   }
+  },
+  "episodes": [
+   {
+    "side": "incumbent",
+    "ep": "1",
+    "sender": "B@sel1-incumbent",
+    "receiver": "A@g1",
+    "message": "BXFYC+GTP",
+    "scene": "First, a blue star follows a yellow circle. Then a green triangle pushes the yellow circle.",
+    "retention": false,
+    "bytes": 9,
+    "logged": "abstained",
+    "A": "cannot_tell",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "incumbent",
+    "ep": "2",
+    "sender": "A@g1",
+    "receiver": "B@sel1-incumbent",
+    "message": "RSFYT2FGS",
+    "scene": "First, a red square follows a yellow triangle. Then the yellow triangle follows a green square.",
+    "retention": false,
+    "bytes": 9,
+    "logged": "abstained",
+    "A": "correct",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "incumbent",
+    "ep": "3",
+    "sender": "B@sel1-incumbent",
+    "receiver": "A@g1",
+    "message": "BTFGCYTF=",
+    "scene": "First, a blue triangle follows a green circle. Then a yellow triangle follows the green circle.",
+    "retention": false,
+    "bytes": 9,
+    "logged": "abstained",
+    "A": "cannot_tell",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "incumbent",
+    "ep": "4",
+    "sender": "A@g1",
+    "receiver": "B@sel1-incumbent",
+    "message": "YTFYCBXF1",
+    "scene": "First, a yellow triangle follows a yellow circle. Then a blue star follows the yellow triangle.",
+    "retention": false,
+    "bytes": 9,
+    "logged": "correct",
+    "A": "cannot_tell",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "incumbent",
+    "ep": "5",
+    "sender": "B@sel1-incumbent",
+    "receiver": "A@g1",
+    "message": "BXFBS",
+    "scene": "A blue star follows a blue square.",
+    "retention": true,
+    "bytes": 5,
+    "logged": "correct",
+    "A": "correct",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "incumbent",
+    "ep": "6",
+    "sender": "A@g1",
+    "receiver": "B@sel1-incumbent",
+    "message": "RSPYC",
+    "scene": "A red square pushes a yellow circle.",
+    "retention": true,
+    "bytes": 5,
+    "logged": "correct",
+    "A": "correct",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "candidate",
+    "ep": "1",
+    "sender": "B@sel1-candidate",
+    "receiver": "A@g1",
+    "message": "BXFYCGTP2",
+    "scene": "First, a blue star follows a yellow circle. Then a green triangle pushes the yellow circle.",
+    "retention": false,
+    "bytes": 9,
+    "logged": "correct",
+    "A": "correct",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "candidate",
+    "ep": "2",
+    "sender": "A@g1",
+    "receiver": "B@sel1-candidate",
+    "message": "RSFYT2FGS",
+    "scene": "First, a red square follows a yellow triangle. Then the yellow triangle follows a green square.",
+    "retention": false,
+    "bytes": 9,
+    "logged": "correct",
+    "A": "correct",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "candidate",
+    "ep": "3",
+    "sender": "B@sel1-candidate",
+    "receiver": "A@g1",
+    "message": "BTFGCYTF2",
+    "scene": "First, a blue triangle follows a green circle. Then a yellow triangle follows the green circle.",
+    "retention": false,
+    "bytes": 9,
+    "logged": "correct",
+    "A": "correct",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "candidate",
+    "ep": "4",
+    "sender": "A@g1",
+    "receiver": "B@sel1-candidate",
+    "message": "YTFYCBXF1",
+    "scene": "First, a yellow triangle follows a yellow circle. Then a blue star follows the yellow triangle.",
+    "retention": false,
+    "bytes": 9,
+    "logged": "correct",
+    "A": "correct",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "candidate",
+    "ep": "5",
+    "sender": "B@sel1-candidate",
+    "receiver": "A@g1",
+    "message": "BXFBS",
+    "scene": "A blue star follows a blue square.",
+    "retention": true,
+    "bytes": 5,
+    "logged": "correct",
+    "A": "correct",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "candidate",
+    "ep": "6",
+    "sender": "A@g1",
+    "receiver": "B@sel1-candidate",
+    "message": "RSPYC",
+    "scene": "A red square pushes a yellow circle.",
+    "retention": true,
+    "bytes": 5,
+    "logged": "correct",
+    "A": "correct",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   }
+  ]
+ },
+ {
+  "file": "phase2/runs/2C/20261208-112406_C_en_s201_0-5_1-9_2-14_notesoff/g1/events.jsonl",
+  "packet_bytes": {
+   "incumbent": 1237,
+   "candidate": 1376
+  },
+  "result": {
+   "A": {
+    "old": [
+     4,
+     2,
+     -6.75,
+     -1237
+    ],
+    "new": [
+     6,
+     2,
+     -7.5,
+     -1376
+    ],
+    "keep_updated": true
+   },
+   "B": {
+    "old": [
+     6,
+     2,
+     -7.5,
+     -1237
+    ],
+    "new": [
+     6,
+     2,
+     -7.5,
+     -1376
+    ],
+    "keep_updated": false
+   }
+  },
+  "episodes": [
+   {
+    "side": "incumbent",
+    "ep": "1",
+    "sender": "B@sel1-incumbent",
+    "receiver": "A@g1",
+    "message": "B*fYC GTp",
+    "scene": "First, a blue star follows a yellow circle. Then a green triangle pushes the yellow circle.",
+    "retention": false,
+    "bytes": 9,
+    "logged": "abstained",
+    "A": "cannot_tell",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "incumbent",
+    "ep": "2",
+    "sender": "A@g1",
+    "receiver": "B@sel1-incumbent",
+    "message": "RSfYTfGS",
+    "scene": "First, a red square follows a yellow triangle. Then the yellow triangle follows a green square.",
+    "retention": false,
+    "bytes": 8,
+    "logged": "correct",
+    "A": "correct",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "incumbent",
+    "ep": "3",
+    "sender": "B@sel1-incumbent",
+    "receiver": "A@g1",
+    "message": "BTfGC;YTf",
+    "scene": "First, a blue triangle follows a green circle. Then a yellow triangle follows the green circle.",
+    "retention": false,
+    "bytes": 9,
+    "logged": "abstained",
+    "A": "cannot_tell",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "incumbent",
+    "ep": "4",
+    "sender": "A@g1",
+    "receiver": "B@sel1-incumbent",
+    "message": "YTfYCB*f1",
+    "scene": "First, a yellow triangle follows a yellow circle. Then a blue star follows the yellow triangle.",
+    "retention": false,
+    "bytes": 9,
+    "logged": "abstained",
+    "A": "correct",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "incumbent",
+    "ep": "5",
+    "sender": "B@sel1-incumbent",
+    "receiver": "A@g1",
+    "message": "B*fBS",
+    "scene": "A blue star follows a blue square.",
+    "retention": true,
+    "bytes": 5,
+    "logged": "correct",
+    "A": "correct",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "incumbent",
+    "ep": "6",
+    "sender": "A@g1",
+    "receiver": "B@sel1-incumbent",
+    "message": "RSpYC",
+    "scene": "A red square pushes a yellow circle.",
+    "retention": true,
+    "bytes": 5,
+    "logged": "correct",
+    "A": "correct",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "candidate",
+    "ep": "1",
+    "sender": "B@sel1-candidate",
+    "receiver": "A@g1",
+    "message": "B*fYCGTp2",
+    "scene": "First, a blue star follows a yellow circle. Then a green triangle pushes the yellow circle.",
+    "retention": false,
+    "bytes": 9,
+    "logged": "correct",
+    "A": "correct",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "candidate",
+    "ep": "2",
+    "sender": "A@g1",
+    "receiver": "B@sel1-candidate",
+    "message": "RSfYTfGS",
+    "scene": "First, a red square follows a yellow triangle. Then the yellow triangle follows a green square.",
+    "retention": false,
+    "bytes": 8,
+    "logged": "correct",
+    "A": "correct",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "candidate",
+    "ep": "3",
+    "sender": "B@sel1-candidate",
+    "receiver": "A@g1",
+    "message": "BTfGCYTf2",
+    "scene": "First, a blue triangle follows a green circle. Then a yellow triangle follows the green circle.",
+    "retention": false,
+    "bytes": 9,
+    "logged": "correct",
+    "A": "correct",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "candidate",
+    "ep": "4",
+    "sender": "A@g1",
+    "receiver": "B@sel1-candidate",
+    "message": "YTfYCB*f1",
+    "scene": "First, a yellow triangle follows a yellow circle. Then a blue star follows the yellow triangle.",
+    "retention": false,
+    "bytes": 9,
+    "logged": "correct",
+    "A": "correct",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "candidate",
+    "ep": "5",
+    "sender": "B@sel1-candidate",
+    "receiver": "A@g1",
+    "message": "B*fBS",
+    "scene": "A blue star follows a blue square.",
+    "retention": true,
+    "bytes": 5,
+    "logged": "correct",
+    "A": "correct",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "candidate",
+    "ep": "6",
+    "sender": "A@g1",
+    "receiver": "B@sel1-candidate",
+    "message": "RSpYC",
+    "scene": "A red square pushes a yellow circle.",
+    "retention": true,
+    "bytes": 5,
+    "logged": "correct",
+    "A": "correct",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   }
+  ]
+ },
+ {
+  "file": "phase2/runs/2C/20261208-114601_B_en_s202_0-5_1-9_2-14_notesoff/g0/events.jsonl",
+  "packet_bytes": {
+   "incumbent": 0,
+   "candidate": 1325
+  },
+  "result": {
+   "A": {
+    "old": [
+     2,
+     0,
+     -5.0,
+     0
+    ],
+    "new": [
+     4,
+     0,
+     -5.0,
+     -1325
+    ],
+    "keep_updated": true
+   },
+   "B": {
+    "old": [
+     4,
+     0,
+     -5.0,
+     0
+    ],
+    "new": [
+     4,
+     0,
+     -5.0,
+     -1325
+    ],
+    "keep_updated": false
+   }
+  },
+  "episodes": [
+   {
+    "side": "incumbent",
+    "ep": "1",
+    "sender": "A@sel0-incumbent",
+    "receiver": "B@g0",
+    "message": "R*<Bo",
+    "scene": "A red star pulls a blue circle.",
+    "retention": false,
+    "bytes": 5,
+    "logged": "correct",
+    "A": "correct",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "incumbent",
+    "ep": "2",
+    "sender": "B@g0",
+    "receiver": "A@sel0-incumbent",
+    "message": "GS<R*",
+    "scene": "A green square pulls a red star.",
+    "retention": false,
+    "bytes": 5,
+    "logged": "abstained",
+    "A": "cannot_tell",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "incumbent",
+    "ep": "3",
+    "sender": "A@sel0-incumbent",
+    "receiver": "B@g0",
+    "message": "YCfYS",
+    "scene": "A yellow circle follows a yellow square.",
+    "retention": false,
+    "bytes": 5,
+    "logged": "correct",
+    "A": "correct",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "incumbent",
+    "ep": "4",
+    "sender": "B@g0",
+    "receiver": "A@sel0-incumbent",
+    "message": "RS<G*",
+    "scene": "A red square pulls a green star.",
+    "retention": false,
+    "bytes": 5,
+    "logged": "abstained",
+    "A": "cannot_tell",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "candidate",
+    "ep": "1",
+    "sender": "A@sel0-candidate",
+    "receiver": "B@g0",
+    "message": "R*<BC",
+    "scene": "A red star pulls a blue circle.",
+    "retention": false,
+    "bytes": 5,
+    "logged": "correct",
+    "A": "correct",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "candidate",
+    "ep": "2",
+    "sender": "B@g0",
+    "receiver": "A@sel0-candidate",
+    "message": "GS<R*",
+    "scene": "A green square pulls a red star.",
+    "retention": false,
+    "bytes": 5,
+    "logged": "correct",
+    "A": "correct",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "candidate",
+    "ep": "3",
+    "sender": "A@sel0-candidate",
+    "receiver": "B@g0",
+    "message": "YC~YS",
+    "scene": "A yellow circle follows a yellow square.",
+    "retention": false,
+    "bytes": 5,
+    "logged": "correct",
+    "A": "correct",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "candidate",
+    "ep": "4",
+    "sender": "B@g0",
+    "receiver": "A@sel0-candidate",
+    "message": "RS<G*",
+    "scene": "A red square pulls a green star.",
+    "retention": false,
+    "bytes": 5,
+    "logged": "correct",
+    "A": "correct",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   }
+  ]
+ },
+ {
+  "file": "phase2/runs/2C/20261208-114603_C_en_s202_0-5_1-9_2-14_notesoff/g0/events.jsonl",
+  "packet_bytes": {
+   "incumbent": 0,
+   "candidate": 1232
+  },
+  "result": {
+   "A": {
+    "old": [
+     2,
+     0,
+     -5.0,
+     0
+    ],
+    "new": [
+     4,
+     0,
+     -5.0,
+     -1232
+    ],
+    "keep_updated": true
+   },
+   "B": {
+    "old": [
+     4,
+     0,
+     -5.0,
+     0
+    ],
+    "new": [
+     4,
+     0,
+     -5.0,
+     -1232
+    ],
+    "keep_updated": false
+   }
+  },
+  "episodes": [
+   {
+    "side": "incumbent",
+    "ep": "1",
+    "sender": "A@sel0-incumbent",
+    "receiver": "B@g0",
+    "message": "R*LBO",
+    "scene": "A red star pulls a blue circle.",
+    "retention": false,
+    "bytes": 5,
+    "logged": "abstained",
+    "A": "correct",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "incumbent",
+    "ep": "2",
+    "sender": "B@g0",
+    "receiver": "A@sel0-incumbent",
+    "message": "GS<R*",
+    "scene": "A green square pulls a red star.",
+    "retention": false,
+    "bytes": 5,
+    "logged": "abstained",
+    "A": "cannot_tell",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "incumbent",
+    "ep": "3",
+    "sender": "A@sel0-incumbent",
+    "receiver": "B@g0",
+    "message": "YCFYS",
+    "scene": "A yellow circle follows a yellow square.",
+    "retention": false,
+    "bytes": 5,
+    "logged": "correct",
+    "A": "correct",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "incumbent",
+    "ep": "4",
+    "sender": "B@g0",
+    "receiver": "A@sel0-incumbent",
+    "message": "RS<G*",
+    "scene": "A red square pulls a green star.",
+    "retention": false,
+    "bytes": 5,
+    "logged": "abstained",
+    "A": "cannot_tell",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "candidate",
+    "ep": "1",
+    "sender": "A@sel0-candidate",
+    "receiver": "B@g0",
+    "message": "R*<BC",
+    "scene": "A red star pulls a blue circle.",
+    "retention": false,
+    "bytes": 5,
+    "logged": "correct",
+    "A": "correct",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "candidate",
+    "ep": "2",
+    "sender": "B@g0",
+    "receiver": "A@sel0-candidate",
+    "message": "GS<R*",
+    "scene": "A green square pulls a red star.",
+    "retention": false,
+    "bytes": 5,
+    "logged": "correct",
+    "A": "correct",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "candidate",
+    "ep": "3",
+    "sender": "A@sel0-candidate",
+    "receiver": "B@g0",
+    "message": "YCFYS",
+    "scene": "A yellow circle follows a yellow square.",
+    "retention": false,
+    "bytes": 5,
+    "logged": "correct",
+    "A": "correct",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "candidate",
+    "ep": "4",
+    "sender": "B@g0",
+    "receiver": "A@sel0-candidate",
+    "message": "RS<G*",
+    "scene": "A red square pulls a green star.",
+    "retention": false,
+    "bytes": 5,
+    "logged": "correct",
+    "A": "correct",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   }
+  ]
+ },
+ {
+  "file": "phase2/runs/2C/20261208-114603_C_en_s202_0-5_1-9_2-14_notesoff/g1/events.jsonl",
+  "packet_bytes": {
+   "incumbent": 1232,
+   "candidate": 1305
+  },
+  "result": {
+   "A": {
+    "old": [
+     3,
+     2,
+     -6.33,
+     -1232
+    ],
+    "new": [
+     4,
+     2,
+     -7.0,
+     -1305
+    ],
+    "keep_updated": true
+   },
+   "B": {
+    "old": [
+     5,
+     2,
+     -7.4,
+     -1232
+    ],
+    "new": [
+     4,
+     2,
+     -7.0,
+     -1305
+    ],
+    "keep_updated": false
+   }
+  },
+  "episodes": [
+   {
+    "side": "incumbent",
+    "ep": "1",
+    "sender": "B@sel1-incumbent",
+    "receiver": "A@g1",
+    "message": "YCFB*,FRS",
+    "scene": "First, a yellow circle follows a blue star. Then the yellow circle follows a red square.",
+    "retention": false,
+    "bytes": 9,
+    "logged": "correct",
+    "A": "correct",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "incumbent",
+    "ep": "2",
+    "sender": "A@g1",
+    "receiver": "B@sel1-incumbent",
+    "message": "G*<Y*BCYC",
+    "scene": "First, a green star pulls a yellow star. Then a blue circle pulls a yellow circle.",
+    "retention": false,
+    "bytes": 9,
+    "logged": "abstained",
+    "A": "cannot_tell",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "incumbent",
+    "ep": "3",
+    "sender": "B@sel1-incumbent",
+    "receiver": "A@g1",
+    "message": "YT<*GTFRT",
+    "scene": "First, a yellow triangle pulls a yellow star. Then a green triangle follows a red triangle.",
+    "retention": false,
+    "bytes": 9,
+    "logged": "abstained",
+    "A": "cannot_tell",
+    "A_ans": null,
+    "B": "wrong",
+    "B_ans": {
+     "a": "I can identify the scene",
+     "s": [
+      {
+       "e": [
+        {
+         "f1": "pulls",
+         "f2": "green",
+         "f3": "yellow",
+         "f4": "triangle",
+         "f5": "star"
+        }
+       ]
+      },
+      {
+       "e": [
+        {
+         "f1": "follows",
+         "f2": "red",
+         "f3": "green",
+         "f4": "triangle",
+         "f5": "triangle"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "side": "incumbent",
+    "ep": "4",
+    "sender": "A@g1",
+    "receiver": "B@sel1-incumbent",
+    "message": "YC>YS1<BC",
+    "scene": "First, a yellow circle pushes a yellow square. Then the yellow circle pulls a blue circle.",
+    "retention": false,
+    "bytes": 9,
+    "logged": "abstained",
+    "A": "cannot_tell",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "incumbent",
+    "ep": "5",
+    "sender": "B@sel1-incumbent",
+    "receiver": "A@g1",
+    "message": "R*FRT",
+    "scene": "A red star follows a red triangle.",
+    "retention": true,
+    "bytes": 5,
+    "logged": "correct",
+    "A": "correct",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "incumbent",
+    "ep": "6",
+    "sender": "A@g1",
+    "receiver": "B@sel1-incumbent",
+    "message": "R*>GT",
+    "scene": "A red star pushes a green triangle.",
+    "retention": true,
+    "bytes": 5,
+    "logged": "correct",
+    "A": "correct",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "candidate",
+    "ep": "1",
+    "sender": "B@sel1-candidate",
+    "receiver": "A@g1",
+    "message": "YCFB*1FRS",
+    "scene": "First, a yellow circle follows a blue star. Then the yellow circle follows a red square.",
+    "retention": false,
+    "bytes": 9,
+    "logged": "correct",
+    "A": "correct",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "candidate",
+    "ep": "2",
+    "sender": "A@g1",
+    "receiver": "B@sel1-candidate",
+    "message": "G*<Y*BCYC",
+    "scene": "First, a green star pulls a yellow star. Then a blue circle pulls a yellow circle.",
+    "retention": false,
+    "bytes": 9,
+    "logged": "relation",
+    "A": "wrong",
+    "A_ans": {
+     "a": "I can identify the scene",
+     "s": [
+      {
+       "e": [
+        {
+         "f1": "green",
+         "f2": "star",
+         "f3": "yellow",
+         "f4": "pulls",
+         "f5": "star"
+        }
+       ]
+      },
+      {
+       "e": [
+        {
+         "f1": "blue",
+         "f2": "circle",
+         "f3": "yellow",
+         "f4": "follows",
+         "f5": "circle"
+        }
+       ]
+      }
+     ]
+    },
+    "B": "wrong",
+    "B_ans": {
+     "a": "I can identify the scene",
+     "s": [
+      {
+       "e": [
+        {
+         "f1": "green",
+         "f2": "star",
+         "f3": "yellow",
+         "f4": "pulls",
+         "f5": "star"
+        }
+       ]
+      },
+      {
+       "e": [
+        {
+         "f1": "blue",
+         "f2": "circle",
+         "f3": "yellow",
+         "f4": "follows",
+         "f5": "circle"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "side": "candidate",
+    "ep": "3",
+    "sender": "B@sel1-candidate",
+    "receiver": "A@g1",
+    "message": "YT<Y*GTRT",
+    "scene": "First, a yellow triangle pulls a yellow star. Then a green triangle follows a red triangle.",
+    "retention": false,
+    "bytes": 9,
+    "logged": "abstained",
+    "A": "cannot_tell",
+    "A_ans": null,
+    "B": "wrong",
+    "B_ans": {
+     "a": "I can identify the scene",
+     "s": [
+      {
+       "e": [
+        {
+         "f1": "pulls",
+         "f2": "yellow",
+         "f3": "yellow",
+         "f4": "triangle",
+         "f5": "star"
+        }
+       ]
+      },
+      {
+       "e": [
+        {
+         "f1": "pulls",
+         "f2": "red",
+         "f3": "green",
+         "f4": "triangle",
+         "f5": "triangle"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "side": "candidate",
+    "ep": "4",
+    "sender": "A@g1",
+    "receiver": "B@sel1-candidate",
+    "message": "YC>YS1<BC",
+    "scene": "First, a yellow circle pushes a yellow square. Then the yellow circle pulls a blue circle.",
+    "retention": false,
+    "bytes": 9,
+    "logged": "correct",
+    "A": "correct",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "candidate",
+    "ep": "5",
+    "sender": "B@sel1-candidate",
+    "receiver": "A@g1",
+    "message": "R*FRT",
+    "scene": "A red star follows a red triangle.",
+    "retention": true,
+    "bytes": 5,
+    "logged": "correct",
+    "A": "correct",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "candidate",
+    "ep": "6",
+    "sender": "A@g1",
+    "receiver": "B@sel1-candidate",
+    "message": "R*>GT",
+    "scene": "A red star pushes a green triangle.",
+    "retention": true,
+    "bytes": 5,
+    "logged": "correct",
+    "A": "correct",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   }
+  ]
+ },
+ {
+  "file": "phase2/runs/2C/20261208-120918_B_en_s203_0-5_1-9_2-14_notesoff/g1/events.jsonl",
+  "packet_bytes": {
+   "incumbent": 1198,
+   "candidate": 1334
+  },
+  "result": {
+   "A": {
+    "old": [
+     4,
+     2,
+     -7.0,
+     -1198
+    ],
+    "new": [
+     5,
+     2,
+     -7.4,
+     -1334
+    ],
+    "keep_updated": true
+   },
+   "B": {
+    "old": [
+     6,
+     2,
+     -7.67,
+     -1198
+    ],
+    "new": [
+     6,
+     2,
+     -7.67,
+     -1334
+    ],
+    "keep_updated": false
+   }
+  },
+  "episodes": [
+   {
+    "side": "incumbent",
+    "ep": "1",
+    "sender": "B@sel1-incumbent",
+    "receiver": "A@g1",
+    "message": "YT~GC,>YC",
+    "scene": "First, a yellow triangle follows a green circle. Then the yellow triangle pushes a yellow circle.",
+    "retention": false,
+    "bytes": 9,
+    "logged": "correct",
+    "A": "correct",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "incumbent",
+    "ep": "2",
+    "sender": "A@g1",
+    "receiver": "B@sel1-incumbent",
+    "message": "RQ~BS;BT<",
+    "scene": "First, a red square follows a blue star. Then a blue triangle pulls the blue star.",
+    "retention": false,
+    "bytes": 9,
+    "logged": "abstained",
+    "A": "cannot_tell",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "incumbent",
+    "ep": "3",
+    "sender": "B@sel1-incumbent",
+    "receiver": "A@g1",
+    "message": "RS<YQBQRC",
+    "scene": "First, a red star pulls a yellow square. Then a blue square pulls a red circle.",
+    "retention": false,
+    "bytes": 9,
+    "logged": "correct",
+    "A": "correct",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "incumbent",
+    "ep": "4",
+    "sender": "A@g1",
+    "receiver": "B@sel1-incumbent",
+    "message": "GT>GCGSRQ",
+    "scene": "First, a green triangle pushes a green circle. Then a green star pushes a red square.",
+    "retention": false,
+    "bytes": 9,
+    "logged": "correct",
+    "A": "cannot_tell",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "incumbent",
+    "ep": "5",
+    "sender": "B@sel1-incumbent",
+    "receiver": "A@g1",
+    "message": "RQ~RC",
+    "scene": "A red square follows a red circle.",
+    "retention": true,
+    "bytes": 5,
+    "logged": "correct",
+    "A": "correct",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "incumbent",
+    "ep": "6",
+    "sender": "A@g1",
+    "receiver": "B@sel1-incumbent",
+    "message": "GQ~GT",
+    "scene": "A green square follows a green triangle.",
+    "retention": true,
+    "bytes": 5,
+    "logged": "correct",
+    "A": "correct",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "candidate",
+    "ep": "1",
+    "sender": "B@sel1-candidate",
+    "receiver": "A@g1",
+    "message": "YT~GCT>YC",
+    "scene": "First, a yellow triangle follows a green circle. Then the yellow triangle pushes a yellow circle.",
+    "retention": false,
+    "bytes": 9,
+    "logged": "correct",
+    "A": "correct",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "candidate",
+    "ep": "2",
+    "sender": "A@g1",
+    "receiver": "B@sel1-candidate",
+    "message": "RQ~BSBT<\"",
+    "scene": "First, a red square follows a blue star. Then a blue triangle pulls the blue star.",
+    "retention": false,
+    "bytes": 9,
+    "logged": "abstained",
+    "A": "cannot_tell",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "candidate",
+    "ep": "3",
+    "sender": "B@sel1-candidate",
+    "receiver": "A@g1",
+    "message": "RS<YQBQRC",
+    "scene": "First, a red star pulls a yellow square. Then a blue square pulls a red circle.",
+    "retention": false,
+    "bytes": 9,
+    "logged": "correct",
+    "A": "correct",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "candidate",
+    "ep": "4",
+    "sender": "A@g1",
+    "receiver": "B@sel1-candidate",
+    "message": "GT>GCGSRQ",
+    "scene": "First, a green triangle pushes a green circle. Then a green star pushes a red square.",
+    "retention": false,
+    "bytes": 9,
+    "logged": "correct",
+    "A": "correct",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "candidate",
+    "ep": "5",
+    "sender": "B@sel1-candidate",
+    "receiver": "A@g1",
+    "message": "RQ~RC",
+    "scene": "A red square follows a red circle.",
+    "retention": true,
+    "bytes": 5,
+    "logged": "correct",
+    "A": "correct",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "candidate",
+    "ep": "6",
+    "sender": "A@g1",
+    "receiver": "B@sel1-candidate",
+    "message": "GQ~GT",
+    "scene": "A green square follows a green triangle.",
+    "retention": true,
+    "bytes": 5,
+    "logged": "correct",
+    "A": "correct",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   }
+  ]
+ },
+ {
+  "file": "phase2/runs/2C/20261208-120920_C_en_s203_0-5_1-9_2-14_notesoff/g1/events.jsonl",
+  "packet_bytes": {
+   "incumbent": 1078,
+   "candidate": 1405
+  },
+  "result": {
+   "A": {
+    "old": [
+     5,
+     2,
+     -7.4,
+     -1078
+    ],
+    "new": [
+     6,
+     2,
+     -7.67,
+     -1405
+    ],
+    "keep_updated": true
+   },
+   "B": {
+    "old": [
+     6,
+     2,
+     -7.67,
+     -1078
+    ],
+    "new": [
+     6,
+     2,
+     -7.67,
+     -1405
+    ],
+    "keep_updated": false
+   }
+  },
+  "episodes": [
+   {
+    "side": "incumbent",
+    "ep": "1",
+    "sender": "B@sel1-incumbent",
+    "receiver": "A@g1",
+    "message": "YTfGC pYC",
+    "scene": "First, a yellow triangle follows a green circle. Then the yellow triangle pushes a yellow circle.",
+    "retention": false,
+    "bytes": 9,
+    "logged": "abstained",
+    "A": "correct",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "incumbent",
+    "ep": "2",
+    "sender": "A@g1",
+    "receiver": "B@sel1-incumbent",
+    "message": "RQfBSBTl2",
+    "scene": "First, a red square follows a blue star. Then a blue triangle pulls the blue star.",
+    "retention": false,
+    "bytes": 9,
+    "logged": "abstained",
+    "A": "correct",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "incumbent",
+    "ep": "3",
+    "sender": "B@sel1-incumbent",
+    "receiver": "A@g1",
+    "message": "RSlYQBQRC",
+    "scene": "First, a red star pulls a yellow square. Then a blue square pulls a red circle.",
+    "retention": false,
+    "bytes": 9,
+    "logged": "correct",
+    "A": "correct",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "incumbent",
+    "ep": "4",
+    "sender": "A@g1",
+    "receiver": "B@sel1-incumbent",
+    "message": "GTpGCGSRQ",
+    "scene": "First, a green triangle pushes a green circle. Then a green star pushes a red square.",
+    "retention": false,
+    "bytes": 9,
+    "logged": "abstained",
+    "A": "cannot_tell",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "incumbent",
+    "ep": "5",
+    "sender": "B@sel1-incumbent",
+    "receiver": "A@g1",
+    "message": "RQfRC",
+    "scene": "A red square follows a red circle.",
+    "retention": true,
+    "bytes": 5,
+    "logged": "correct",
+    "A": "correct",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "incumbent",
+    "ep": "6",
+    "sender": "A@g1",
+    "receiver": "B@sel1-incumbent",
+    "message": "GQfGT",
+    "scene": "A green square follows a green triangle.",
+    "retention": true,
+    "bytes": 5,
+    "logged": "correct",
+    "A": "correct",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "candidate",
+    "ep": "1",
+    "sender": "B@sel1-candidate",
+    "receiver": "A@g1",
+    "message": "YTfGC1pYC",
+    "scene": "First, a yellow triangle follows a green circle. Then the yellow triangle pushes a yellow circle.",
+    "retention": false,
+    "bytes": 9,
+    "logged": "correct",
+    "A": "correct",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "candidate",
+    "ep": "2",
+    "sender": "A@g1",
+    "receiver": "B@sel1-candidate",
+    "message": "RQfBSBTl2",
+    "scene": "First, a red square follows a blue star. Then a blue triangle pulls the blue star.",
+    "retention": false,
+    "bytes": 9,
+    "logged": "correct",
+    "A": "correct",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "candidate",
+    "ep": "3",
+    "sender": "B@sel1-candidate",
+    "receiver": "A@g1",
+    "message": "RSlYQBQRC",
+    "scene": "First, a red star pulls a yellow square. Then a blue square pulls a red circle.",
+    "retention": false,
+    "bytes": 9,
+    "logged": "correct",
+    "A": "correct",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "candidate",
+    "ep": "4",
+    "sender": "A@g1",
+    "receiver": "B@sel1-candidate",
+    "message": "GTpGCGSRQ",
+    "scene": "First, a green triangle pushes a green circle. Then a green star pushes a red square.",
+    "retention": false,
+    "bytes": 9,
+    "logged": "correct",
+    "A": "correct",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "candidate",
+    "ep": "5",
+    "sender": "B@sel1-candidate",
+    "receiver": "A@g1",
+    "message": "RQfRC",
+    "scene": "A red square follows a red circle.",
+    "retention": true,
+    "bytes": 5,
+    "logged": "correct",
+    "A": "correct",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "candidate",
+    "ep": "6",
+    "sender": "A@g1",
+    "receiver": "B@sel1-candidate",
+    "message": "GQfGT",
+    "scene": "A green square follows a green triangle.",
+    "retention": true,
+    "bytes": 5,
+    "logged": "correct",
+    "A": "correct",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   }
+  ]
+ },
+ {
+  "file": "phase2/runs/2C/20261208-123343_C_en_s204_0-5_1-9_2-14_notesoff/g0/events.jsonl",
+  "packet_bytes": {
+   "incumbent": 0,
+   "candidate": 1195
+  },
+  "result": {
+   "A": {
+    "old": [
+     1,
+     0,
+     -5.0,
+     0
+    ],
+    "new": [
+     4,
+     0,
+     -5.0,
+     -1195
+    ],
+    "keep_updated": true
+   },
+   "B": {
+    "old": [
+     4,
+     0,
+     -5.0,
+     0
+    ],
+    "new": [
+     4,
+     0,
+     -5.0,
+     -1195
+    ],
+    "keep_updated": false
+   }
+  },
+  "episodes": [
+   {
+    "side": "incumbent",
+    "ep": "1",
+    "sender": "A@sel0-incumbent",
+    "receiver": "B@g0",
+    "message": "Y*<B*",
+    "scene": "A yellow star pulls a blue star.",
+    "retention": false,
+    "bytes": 5,
+    "logged": "abstained",
+    "A": "cannot_tell",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "incumbent",
+    "ep": "2",
+    "sender": "B@g0",
+    "receiver": "A@sel0-incumbent",
+    "message": "YTPY*",
+    "scene": "A yellow triangle pushes a yellow star.",
+    "retention": false,
+    "bytes": 5,
+    "logged": "correct",
+    "A": "correct",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "incumbent",
+    "ep": "3",
+    "sender": "A@sel0-incumbent",
+    "receiver": "B@g0",
+    "message": "YC>BC",
+    "scene": "A yellow circle pushes a blue circle.",
+    "retention": false,
+    "bytes": 5,
+    "logged": "abstained",
+    "A": "cannot_tell",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "incumbent",
+    "ep": "4",
+    "sender": "B@g0",
+    "receiver": "A@sel0-incumbent",
+    "message": "GTPBT",
+    "scene": "A green triangle pushes a blue triangle.",
+    "retention": false,
+    "bytes": 5,
+    "logged": "abstained",
+    "A": "cannot_tell",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "candidate",
+    "ep": "1",
+    "sender": "A@sel0-candidate",
+    "receiver": "B@g0",
+    "message": "Y*LB*",
+    "scene": "A yellow star pulls a blue star.",
+    "retention": false,
+    "bytes": 5,
+    "logged": "correct",
+    "A": "correct",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "candidate",
+    "ep": "2",
+    "sender": "B@g0",
+    "receiver": "A@sel0-candidate",
+    "message": "YTPY*",
+    "scene": "A yellow triangle pushes a yellow star.",
+    "retention": false,
+    "bytes": 5,
+    "logged": "correct",
+    "A": "correct",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "candidate",
+    "ep": "3",
+    "sender": "A@sel0-candidate",
+    "receiver": "B@g0",
+    "message": "YCPBC",
+    "scene": "A yellow circle pushes a blue circle.",
+    "retention": false,
+    "bytes": 5,
+    "logged": "correct",
+    "A": "correct",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "candidate",
+    "ep": "4",
+    "sender": "B@g0",
+    "receiver": "A@sel0-candidate",
+    "message": "GTPBT",
+    "scene": "A green triangle pushes a blue triangle.",
+    "retention": false,
+    "bytes": 5,
+    "logged": "correct",
+    "A": "correct",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   }
+  ]
+ },
+ {
+  "file": "phase3/runs/3B/20261209-093918_block391/B_b391/g0/events.jsonl",
+  "packet_bytes": {
+   "incumbent": 0,
+   "candidate": 1191
+  },
+  "result": {
+   "A": {
+    "old": [
+     3,
+     0,
+     -5.0,
+     0
+    ],
+    "new": [
+     4,
+     0,
+     -5.0,
+     -1191
+    ],
+    "keep_updated": true
+   },
+   "B": {
+    "old": [
+     4,
+     0,
+     -5.0,
+     0
+    ],
+    "new": [
+     4,
+     0,
+     -5.0,
+     -1191
+    ],
+    "keep_updated": false
+   }
+  },
+  "episodes": [
+   {
+    "side": "incumbent",
+    "ep": "1",
+    "sender": "A@sel0-incumbent",
+    "receiver": "B@g0",
+    "message": "BO<B#",
+    "scene": "A blue circle pulls a blue square.",
+    "retention": false,
+    "bytes": 5,
+    "logged": "abstained",
+    "A": "cannot_tell",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "incumbent",
+    "ep": "2",
+    "sender": "B@g0",
+    "receiver": "A@sel0-incumbent",
+    "message": "Y*fG^",
+    "scene": "A yellow star follows a green triangle.",
+    "retention": false,
+    "bytes": 5,
+    "logged": "correct",
+    "A": "correct",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "incumbent",
+    "ep": "3",
+    "sender": "A@sel0-incumbent",
+    "receiver": "B@g0",
+    "message": "YT>G*",
+    "scene": "A yellow triangle pushes a green star.",
+    "retention": false,
+    "bytes": 5,
+    "logged": "abstained",
+    "A": "correct",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "incumbent",
+    "ep": "4",
+    "sender": "B@g0",
+    "receiver": "A@sel0-incumbent",
+    "message": "YopB*",
+    "scene": "A yellow circle pushes a blue star.",
+    "retention": false,
+    "bytes": 5,
+    "logged": "correct",
+    "A": "correct",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "candidate",
+    "ep": "1",
+    "sender": "A@sel0-candidate",
+    "receiver": "B@g0",
+    "message": "BolB#",
+    "scene": "A blue circle pulls a blue square.",
+    "retention": false,
+    "bytes": 5,
+    "logged": "correct",
+    "A": "correct",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "candidate",
+    "ep": "2",
+    "sender": "B@g0",
+    "receiver": "A@sel0-candidate",
+    "message": "Y*fG^",
+    "scene": "A yellow star follows a green triangle.",
+    "retention": false,
+    "bytes": 5,
+    "logged": "correct",
+    "A": "correct",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "candidate",
+    "ep": "3",
+    "sender": "A@sel0-candidate",
+    "receiver": "B@g0",
+    "message": "Y^pG*",
+    "scene": "A yellow triangle pushes a green star.",
+    "retention": false,
+    "bytes": 5,
+    "logged": "correct",
+    "A": "correct",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "candidate",
+    "ep": "4",
+    "sender": "B@g0",
+    "receiver": "A@sel0-candidate",
+    "message": "YopB*",
+    "scene": "A yellow circle pushes a blue star.",
+    "retention": false,
+    "bytes": 5,
+    "logged": "correct",
+    "A": "correct",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   }
+  ]
+ },
+ {
+  "file": "phase3/runs/3B/20261209-093918_block391/C_b391/g0/events.jsonl",
+  "packet_bytes": {
+   "incumbent": 0,
+   "candidate": 1097
+  },
+  "result": {
+   "A": {
+    "old": [
+     1,
+     0,
+     -5.0,
+     0
+    ],
+    "new": [
+     4,
+     0,
+     -5.0,
+     -1097
+    ],
+    "keep_updated": true
+   },
+   "B": {
+    "old": [
+     4,
+     0,
+     -5.0,
+     0
+    ],
+    "new": [
+     4,
+     0,
+     -5.0,
+     -1097
+    ],
+    "keep_updated": false
+   }
+  },
+  "episodes": [
+   {
+    "side": "incumbent",
+    "ep": "1",
+    "sender": "A@sel0-incumbent",
+    "receiver": "B@g0",
+    "message": "BC<BS",
+    "scene": "A blue circle pulls a blue square.",
+    "retention": false,
+    "bytes": 5,
+    "logged": "abstained",
+    "A": "cannot_tell",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "incumbent",
+    "ep": "2",
+    "sender": "B@g0",
+    "receiver": "A@sel0-incumbent",
+    "message": "Y*fG^",
+    "scene": "A yellow star follows a green triangle.",
+    "retention": false,
+    "bytes": 5,
+    "logged": "correct",
+    "A": "correct",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "incumbent",
+    "ep": "3",
+    "sender": "A@sel0-incumbent",
+    "receiver": "B@g0",
+    "message": "Y^>G*",
+    "scene": "A yellow triangle pushes a green star.",
+    "retention": false,
+    "bytes": 5,
+    "logged": "abstained",
+    "A": "cannot_tell",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "incumbent",
+    "ep": "4",
+    "sender": "B@g0",
+    "receiver": "A@sel0-incumbent",
+    "message": "YopB*",
+    "scene": "A yellow circle pushes a blue star.",
+    "retention": false,
+    "bytes": 5,
+    "logged": "correct",
+    "A": "cannot_tell",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "candidate",
+    "ep": "1",
+    "sender": "A@sel0-candidate",
+    "receiver": "B@g0",
+    "message": "BolB#",
+    "scene": "A blue circle pulls a blue square.",
+    "retention": false,
+    "bytes": 5,
+    "logged": "correct",
+    "A": "correct",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "candidate",
+    "ep": "2",
+    "sender": "B@g0",
+    "receiver": "A@sel0-candidate",
+    "message": "Y*fG^",
+    "scene": "A yellow star follows a green triangle.",
+    "retention": false,
+    "bytes": 5,
+    "logged": "correct",
+    "A": "correct",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "candidate",
+    "ep": "3",
+    "sender": "A@sel0-candidate",
+    "receiver": "B@g0",
+    "message": "Y^pG*",
+    "scene": "A yellow triangle pushes a green star.",
+    "retention": false,
+    "bytes": 5,
+    "logged": "correct",
+    "A": "correct",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   },
+   {
+    "side": "candidate",
+    "ep": "4",
+    "sender": "B@g0",
+    "receiver": "A@sel0-candidate",
+    "message": "YopB*",
+    "scene": "A yellow circle pushes a blue star.",
+    "retention": false,
+    "bytes": 5,
+    "logged": "correct",
+    "A": "correct",
+    "A_ans": null,
+    "B": "correct",
+    "B_ans": null
+   }
+  ]
+ }
+]

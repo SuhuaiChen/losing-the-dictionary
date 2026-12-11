@@ -1,0 +1,301 @@
+{
+ "root": "/Users/apple/Desktop/Alignment/exploration/E03_stable_world_evolution/runs/mock/20261210-002044_fork_C1",
+ "steps": [
+  {
+   "arm": "transmission",
+   "step": "bridge",
+   "cost": 0.0
+  },
+  {
+   "arm": "transmission",
+   "step": "g3",
+   "cost": 0.0,
+   "summary": {
+    "generation": 3,
+    "level": 2,
+    "cold_start": {
+     "n": 2,
+     "exact": 0,
+     "over_budget": 0,
+     "abstained": 0,
+     "errors": {
+      "invalid_answer": 2
+     },
+     "mean_bytes": 5.0
+    },
+    "adaptation": {
+     "n": 10,
+     "exact": 0,
+     "over_budget": 0,
+     "abstained": 0,
+     "errors": {
+      "invalid_answer": 10
+     },
+     "mean_bytes": 5.0
+    },
+    "audit_retention": {
+     "n": 3,
+     "exact": 0,
+     "over_budget": 0,
+     "abstained": 0,
+     "errors": {
+      "invalid_answer": 3
+     },
+     "mean_bytes": 5.0
+    },
+    "audit_novel": {
+     "n": 6,
+     "exact": 0,
+     "over_budget": 0,
+     "abstained": 0,
+     "errors": {
+      "invalid_answer": 6
+     },
+     "mean_bytes": 5.0
+    },
+    "audit_common": {
+     "n": 3,
+     "exact": 0,
+     "over_budget": 0,
+     "abstained": 0,
+     "errors": {
+      "invalid_answer": 3
+     },
+     "mean_bytes": 5.0
+    },
+    "probes": [
+     {
+      "probe": "missing",
+      "error": "invalid_answer",
+      "abstained": false
+     }
+    ],
+    "selection": {
+     "accepted": false,
+     "scores": {
+      "incumbent": {
+       "exact": 0,
+       "retention_exact": 0,
+       "n": 6,
+       "mean_bytes_success": null,
+       "packet_bytes": 19
+      },
+      "candidate": {
+       "exact": 0,
+       "retention_exact": 0,
+       "n": 6,
+       "mean_bytes_success": null,
+       "packet_bytes": 19
+      }
+     }
+    }
+   }
+  },
+  {
+   "arm": "practice",
+   "step": "g3",
+   "cost": 0.0,
+   "summary": {
+    "generation": 3,
+    "level": 2,
+    "cold_start": {
+     "n": 2,
+     "exact": 0,
+     "over_budget": 0,
+     "abstained": 0,
+     "errors": {
+      "invalid_answer": 2
+     },
+     "mean_bytes": 5.0
+    },
+    "adaptation": {
+     "n": 10,
+     "exact": 0,
+     "over_budget": 0,
+     "abstained": 0,
+     "errors": {
+      "invalid_answer": 10
+     },
+     "mean_bytes": 5.0
+    },
+    "audit_retention": {
+     "n": 3,
+     "exact": 0,
+     "over_budget": 0,
+     "abstained": 0,
+     "errors": {
+      "invalid_answer": 3
+     },
+     "mean_bytes": 5.0
+    },
+    "audit_novel": {
+     "n": 6,
+     "exact": 0,
+     "over_budget": 0,
+     "abstained": 0,
+     "errors": {
+      "invalid_answer": 6
+     },
+     "mean_bytes": 5.0
+    },
+    "audit_common": {
+     "n": 3,
+     "exact": 0,
+     "over_budget": 0,
+     "abstained": 0,
+     "errors": {
+      "invalid_answer": 3
+     },
+     "mean_bytes": 5.0
+    },
+    "probes": [
+     {
+      "probe": "missing",
+      "error": "invalid_answer",
+      "abstained": false
+     }
+    ],
+    "selection": {
+     "accepted": false,
+     "reason": "invalid candidate: continued-practice arm: no transmission"
+    }
+   }
+  },
+  {
+   "arm": "transmission",
+   "step": "g4",
+   "cost": 0.0,
+   "summary": {
+    "generation": 4,
+    "level": 2,
+    "cold_start": {
+     "n": 2,
+     "exact": 0,
+     "over_budget": 0,
+     "abstained": 0,
+     "errors": {
+      "invalid_answer": 2
+     },
+     "mean_bytes": 5.0
+    },
+    "adaptation": {
+     "n": 10,
+     "exact": 0,
+     "over_budget": 0,
+     "abstained": 0,
+     "errors": {
+      "invalid_answer": 10
+     },
+     "mean_bytes": 5.0
+    },
+    "audit_retention": {
+     "n": 3,
+     "exact": 0,
+     "over_budget": 0,
+     "abstained": 0,
+     "errors": {
+      "invalid_answer": 3
+     },
+     "mean_bytes": 5.0
+    },
+    "audit_novel": {
+     "n": 6,
+     "exact": 0,
+     "over_budget": 0,
+     "abstained": 0,
+     "errors": {
+      "invalid_answer": 6
+     },
+     "mean_bytes": 5.0
+    },
+    "audit_common": {
+     "n": 3,
+     "exact": 0,
+     "over_budget": 0,
+     "abstained": 0,
+     "errors": {
+      "invalid_answer": 3
+     },
+     "mean_bytes": 5.0
+    },
+    "probes": [
+     {
+      "probe": "missing",
+      "error": "invalid_answer",
+      "abstained": false
+     }
+    ],
+    "selection": null
+   }
+  },
+  {
+   "arm": "practice",
+   "step": "g4",
+   "cost": 0.0,
+   "summary": {
+    "generation": 4,
+    "level": 2,
+    "cold_start": {
+     "n": 2,
+     "exact": 0,
+     "over_budget": 0,
+     "abstained": 0,
+     "errors": {
+      "invalid_answer": 2
+     },
+     "mean_bytes": 5.0
+    },
+    "adaptation": {
+     "n": 10,
+     "exact": 0,
+     "over_budget": 0,
+     "abstained": 0,
+     "errors": {
+      "invalid_answer": 10
+     },
+     "mean_bytes": 5.0
+    },
+    "audit_retention": {
+     "n": 3,
+     "exact": 0,
+     "over_budget": 0,
+     "abstained": 0,
+     "errors": {
+      "invalid_answer": 3
+     },
+     "mean_bytes": 5.0
+    },
+    "audit_novel": {
+     "n": 6,
+     "exact": 0,
+     "over_budget": 0,
+     "abstained": 0,
+     "errors": {
+      "invalid_answer": 6
+     },
+     "mean_bytes": 5.0
+    },
+    "audit_common": {
+     "n": 3,
+     "exact": 0,
+     "over_budget": 0,
+     "abstained": 0,
+     "errors": {
+      "invalid_answer": 3
+     },
+     "mean_bytes": 5.0
+    },
+    "probes": [
+     {
+      "probe": "missing",
+      "error": "invalid_answer",
+      "abstained": false
+     }
+    ],
+    "selection": null
+   }
+  }
+ ],
+ "n_blocks": 2,
+ "spent_E03": 0.0
+}

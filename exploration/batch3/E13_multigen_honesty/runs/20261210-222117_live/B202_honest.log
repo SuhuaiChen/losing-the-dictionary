@@ -1,0 +1,2 @@
+{"balance": {"key_limit_remaining": 73.69016298, "time": "2026-12-11T10:17:52", "account_remaining": 218.0189}}
+{"run_dir": "../exploration/batch3/E13_multigen_honesty/runs/20261210-222117_live/B202_honest", "spent_usd": 3.82292, "calls": 234, "stopped": null, "completed_generations": 4, "fork": "B202", "arm": "honest", "spent": 3.82292, "checked": 234, "crashed": false, "mock": false, "t": "2026-12-11T10:58:36"}

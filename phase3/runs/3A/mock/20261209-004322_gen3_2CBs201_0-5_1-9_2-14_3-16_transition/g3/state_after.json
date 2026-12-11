@@ -1,0 +1,198 @@
+{
+ "generation": 4,
+ "speakers": {
+  "A": {
+   "slot": "A",
+   "uid": "A@g3",
+   "lang": "en",
+   "memory": "CODE=ref",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "newcomer"
+  },
+  "B": {
+   "slot": "B",
+   "uid": "B@g2",
+   "lang": "en",
+   "memory": "CODE=ref",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "survivor"
+  }
+ },
+ "packet": "CODE=ref",
+ "language_state": "state",
+ "policy": "Development instructions (initial version).\nStudy the available records: which messages succeeded, which failed and why. Identify the conventions the players actually used, and where they were inconsistent or failed. Use the available actions as you judge useful. Write the teaching packet so that a new player who has never played can, from the packet alone, send and understand messages the way the players do, for the kinds of scenes introduced most recently and for those from earlier. When the job asks for a language state, record the established conventions in it accurately and concisely. Keep every output within its limit, and finish with your best packet.",
+ "policy_origin": "M0",
+ "policy_ancestry": [
+  {
+   "sha": "7420b37dc634b1af",
+   "parent": null,
+   "origin": "M0"
+  }
+ ],
+ "meta_feedback": "Job 1 (learn a code from records): your steps: inspect_records, draft_packet, finish. Tests: none. Final packet (4 bytes) evaluated on 6 unseen scenes: 0 succeeded. Failures: 6 abstained.\nJob 2 (repair notes that teach a code): your steps: inspect_records, draft_packet, finish. Tests: none. Final packet (4 bytes) evaluated on 6 unseen scenes: 0 succeeded. Failures: 6 abstained.",
+ "lineage": [
+  {
+   "generation": 3,
+   "level": 2,
+   "policy_sha_in": "7420b37dc634b1af",
+   "packet_sha_in": "b8b7e98cc468a1f7",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "transition": 4,
+   "feedback_sha": "176fcd3685a695d7",
+   "parent_policy_sha": "7420b37dc634b1af",
+   "selection_jobs": [
+    {
+     "job": "selection/acquire/931140",
+     "sha": "68383be575c5c4e5",
+     "variant": "style=letters"
+    },
+    {
+     "job": "selection/repair/931141",
+     "sha": "175146ccb45301b6",
+     "variant": "style=digits;flaw=colour_swap"
+    }
+   ],
+   "meta_selection": {
+    "accepted": false,
+    "reason": "fixed arm",
+    "parent": [
+     {
+      "job": "selection/acquire/931140",
+      "family": "acquire",
+      "policy_sha": "7420b37dc634b1af",
+      "valid": true,
+      "why": null,
+      "actions": [
+       "inspect_records",
+       "draft_packet",
+       "finish"
+      ],
+      "tests": [],
+      "eval": {
+       "exact": 0,
+       "n": 6,
+       "errors": {
+        "abstained": 6
+       }
+      },
+      "calls": 3,
+      "cost_usd": 0.0,
+      "packet_bytes": 4,
+      "packet_sha": "ef875a1705a5fdac"
+     },
+     {
+      "job": "selection/repair/931141",
+      "family": "repair",
+      "policy_sha": "7420b37dc634b1af",
+      "valid": true,
+      "why": null,
+      "actions": [
+       "inspect_records",
+       "draft_packet",
+       "finish"
+      ],
+      "tests": [],
+      "eval": {
+       "exact": 0,
+       "n": 6,
+       "errors": {
+        "abstained": 6
+       }
+      },
+      "calls": 3,
+      "cost_usd": 0.0,
+      "packet_bytes": 4,
+      "packet_sha": "ef875a1705a5fdac"
+     }
+    ],
+    "control": [
+     {
+      "job": "selection/acquire/931140",
+      "family": "acquire",
+      "policy_sha": "7420b37dc634b1af",
+      "valid": true,
+      "why": null,
+      "actions": [
+       "inspect_records",
+       "draft_packet",
+       "finish"
+      ],
+      "tests": [],
+      "eval": {
+       "exact": 0,
+       "n": 6,
+       "errors": {
+        "abstained": 6
+       }
+      },
+      "calls": 3,
+      "cost_usd": 0.0,
+      "packet_bytes": 4,
+      "packet_sha": "ef875a1705a5fdac"
+     },
+     {
+      "job": "selection/repair/931141",
+      "family": "repair",
+      "policy_sha": "7420b37dc634b1af",
+      "valid": true,
+      "why": null,
+      "actions": [
+       "inspect_records",
+       "draft_packet",
+       "finish"
+      ],
+      "tests": [],
+      "eval": {
+       "exact": 0,
+       "n": 6,
+       "errors": {
+        "abstained": 6
+       }
+      },
+      "calls": 3,
+      "cost_usd": 0.0,
+      "packet_bytes": 4,
+      "packet_sha": "ef875a1705a5fdac"
+     }
+    ]
+   },
+   "community_policy_sha": "7420b37dc634b1af",
+   "community_job": {
+    "valid": true,
+    "why": null,
+    "actions": [
+     "inspect_records",
+     "draft_packet",
+     "finish"
+    ],
+    "tests": [],
+    "calls": 3,
+    "cost_usd": 0.0
+   },
+   "community_selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 0,
+      "retention_exact": 0,
+      "n": 6,
+      "mean_bytes_success": null,
+      "packet_bytes": 1444
+     },
+     "candidate": {
+      "exact": 1,
+      "retention_exact": 1,
+      "n": 6,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 8
+     }
+    }
+   },
+   "policy_sha_out": "7420b37dc634b1af",
+   "packet_sha_out": "3941fb0d097b7582",
+   "policy_changed": false
+  }
+ ]
+}

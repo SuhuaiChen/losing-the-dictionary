@@ -1,0 +1,49 @@
+{
+ "mode": "competence",
+ "presentation": "sentence",
+ "budget": 600,
+ "groups": {
+  "G3/L2": {
+   "n": 4,
+   "exact": 0,
+   "errors": {
+    "abstained": 4
+   },
+   "median_bytes": 3.0,
+   "max_bytes": 3
+  },
+  "G3/novel/novel_instance": {
+   "n": 4,
+   "exact": 0,
+   "errors": {
+    "abstained": 4
+   },
+   "median_bytes": 3.0,
+   "max_bytes": 3
+  },
+  "G4/L3": {
+   "n": 4,
+   "exact": 0,
+   "errors": {
+    "abstained": 4
+   },
+   "median_bytes": 3.0,
+   "max_bytes": 3
+  },
+  "G4/novel/novel_instance": {
+   "n": 4,
+   "exact": 0,
+   "errors": {
+    "abstained": 4
+   },
+   "median_bytes": 3.0,
+   "max_bytes": 3
+  }
+ },
+ "spent_usd": 0.0,
+ "calls": 16,
+ "stopped": null,
+ "model": {
+  "model": "mock"
+ }
+}

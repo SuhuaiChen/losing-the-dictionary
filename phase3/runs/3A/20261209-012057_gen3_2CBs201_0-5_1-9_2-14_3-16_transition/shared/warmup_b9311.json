@@ -1,0 +1,35 @@
+{
+ "job": "support/repair/9311",
+ "job_sha": "8c4bbbabac555db4",
+ "feedback": "Job 1 (repair notes that teach a code): your steps: inspect_records, request_examples, draft_packet, test_packet, finish. Tests: 4/4. Final packet (1495 bytes) evaluated on 6 unseen scenes: 6 succeeded.",
+ "feedback_sha": "ccfbde979ecf00a3",
+ "run": {
+  "job": "support/repair/9311",
+  "family": "repair",
+  "policy_sha": "7420b37dc634b1af",
+  "valid": true,
+  "why": null,
+  "actions": [
+   "inspect_records",
+   "request_examples",
+   "draft_packet",
+   "test_packet",
+   "finish"
+  ],
+  "tests": [
+   {
+    "exact": 4,
+    "n": 4
+   }
+  ],
+  "eval": {
+   "exact": 6,
+   "n": 6,
+   "errors": {}
+  },
+  "calls": 9,
+  "cost_usd": 0.171686,
+  "packet_bytes": 1495,
+  "packet_sha": "2487f3f293c24397"
+ }
+}

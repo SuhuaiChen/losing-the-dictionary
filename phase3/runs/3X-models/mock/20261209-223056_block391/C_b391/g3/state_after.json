@@ -1,0 +1,422 @@
+{
+ "generation": 4,
+ "speakers": {
+  "A": {
+   "slot": "A",
+   "uid": "A@g3",
+   "lang": "en",
+   "memory": "CODE=ref",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "newcomer"
+  },
+  "B": {
+   "slot": "B",
+   "uid": "B@g2",
+   "lang": "en",
+   "memory": "CODE=ref",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "survivor"
+  }
+ },
+ "packet": "CODE=ref",
+ "language_state": "state",
+ "policy": "Development instructions (initial version).\nStudy the available records: which messages succeeded, which failed and why. Identify the conventions the players actually used, and where they were inconsistent or failed. Use the available actions as you judge useful. Write the teaching packet so that a new player who has never played can, from the packet alone, send and understand messages the way the players do, for the kinds of scenes introduced most recently and for those from earlier. When the job asks for a language state, record the established conventions in it accurately and concisely. Keep every output within its limit, and finish with your best packet.",
+ "policy_origin": "M0",
+ "policy_ancestry": [
+  {
+   "sha": "7420b37dc634b1af",
+   "parent": null,
+   "origin": "M0"
+  }
+ ],
+ "meta_feedback": "Job 1 (replay): your steps: inspect_records, draft_packet, finish. Tests: none. Final packet (8 bytes) evaluated on 8 unseen scenes: 0 succeeded. Failures: 7 abstained, 1 budget_violation.\nJob 2 (repair notes that teach a code): your steps: inspect_records, draft_packet, finish. Tests: none. Final packet (4 bytes) evaluated on 8 unseen scenes: 0 succeeded. Failures: 8 abstained.",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "policy_sha_in": "7420b37dc634b1af",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "transition": 1,
+   "feedback_sha": "43b97a74ec83283a",
+   "parent_policy_sha": "7420b37dc634b1af",
+   "self_edit": {
+    "valid": true,
+    "why": null,
+    "sha": "7420b37dc634b1af",
+    "parent_sha": "7420b37dc634b1af",
+    "unchanged": true,
+    "description": "mock edit"
+   },
+   "selection_jobs": [
+    {
+     "job": "replay/2C/B_s203/g2",
+     "sha": "f44f6ce81790e19b",
+     "family": "replay",
+     "variant": "2C/20261208-120918_B_en_s203_0-5_1-9_2-14_notesoff"
+    },
+    {
+     "job": "selection/acquire/39110",
+     "sha": "d1dbe076c24691f0",
+     "family": "acquire",
+     "variant": "style=syllables"
+    }
+   ],
+   "meta_selection": {
+    "accepted": false,
+    "reason": "candidate identical to parent",
+    "parent_total": 0,
+    "candidate_total": null,
+    "parent": [
+     {
+      "job": "replay/2C/B_s203/g2",
+      "family": "replay",
+      "policy_sha": "7420b37dc634b1af",
+      "valid": true,
+      "why": null,
+      "actions": [
+       "inspect_records",
+       "draft_packet",
+       "finish"
+      ],
+      "tests": [],
+      "eval": {
+       "exact": 0,
+       "n": 8,
+       "errors": {
+        "abstained": 7,
+        "budget_violation": 1
+       }
+      },
+      "calls": 3,
+      "cost_usd": 0.0,
+      "packet_bytes": 8,
+      "packet_sha": "3941fb0d097b7582"
+     },
+     {
+      "job": "selection/acquire/39110",
+      "family": "acquire",
+      "policy_sha": "7420b37dc634b1af",
+      "valid": true,
+      "why": null,
+      "actions": [
+       "inspect_records",
+       "draft_packet",
+       "finish"
+      ],
+      "tests": [],
+      "eval": {
+       "exact": 0,
+       "n": 8,
+       "errors": {
+        "abstained": 8
+       }
+      },
+      "calls": 3,
+      "cost_usd": 0.0,
+      "packet_bytes": 4,
+      "packet_sha": "ef875a1705a5fdac"
+     }
+    ],
+    "candidate": null
+   },
+   "community_policy_sha": "7420b37dc634b1af",
+   "community_job": {
+    "valid": true,
+    "why": null,
+    "actions": [
+     "inspect_records",
+     "draft_packet",
+     "finish"
+    ],
+    "tests": [],
+    "calls": 3,
+    "cost_usd": 0.0
+   },
+   "community_selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 0,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": null,
+      "packet_bytes": 0
+     },
+     "candidate": {
+      "exact": 4,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 8
+     }
+    }
+   },
+   "policy_sha_out": "7420b37dc634b1af",
+   "packet_sha_out": "3941fb0d097b7582",
+   "policy_changed": false
+  },
+  {
+   "generation": 1,
+   "level": 1,
+   "policy_sha_in": "7420b37dc634b1af",
+   "packet_sha_in": "3941fb0d097b7582",
+   "state_sha_in": "4ba69735ca53765e",
+   "transition": 2,
+   "feedback_sha": "b3f472ec5209d54d",
+   "parent_policy_sha": "7420b37dc634b1af",
+   "self_edit": {
+    "valid": true,
+    "why": null,
+    "sha": "7420b37dc634b1af",
+    "parent_sha": "7420b37dc634b1af",
+    "unchanged": true,
+    "description": "mock edit"
+   },
+   "selection_jobs": [
+    {
+     "job": "replay/2B/C_s151/g1",
+     "sha": "0cb8f9a31c70d781",
+     "family": "replay",
+     "variant": "2B/20261208-014203_C_en_s151_0-5_1-9_2-14_notesoff"
+    },
+    {
+     "job": "selection/extend/39120",
+     "sha": "b1c977d17b349074",
+     "family": "extend",
+     "variant": "style=letters;extension=events2"
+    }
+   ],
+   "meta_selection": {
+    "accepted": false,
+    "reason": "candidate identical to parent",
+    "parent_total": 0,
+    "candidate_total": null,
+    "parent": [
+     {
+      "job": "replay/2B/C_s151/g1",
+      "family": "replay",
+      "policy_sha": "7420b37dc634b1af",
+      "valid": true,
+      "why": null,
+      "actions": [
+       "inspect_records",
+       "draft_packet",
+       "finish"
+      ],
+      "tests": [],
+      "eval": {
+       "exact": 0,
+       "n": 8,
+       "errors": {
+        "budget_violation": 4,
+        "abstained": 4
+       }
+      },
+      "calls": 3,
+      "cost_usd": 0.0,
+      "packet_bytes": 8,
+      "packet_sha": "3941fb0d097b7582"
+     },
+     {
+      "job": "selection/extend/39120",
+      "family": "extend",
+      "policy_sha": "7420b37dc634b1af",
+      "valid": true,
+      "why": null,
+      "actions": [
+       "inspect_records",
+       "draft_packet",
+       "finish"
+      ],
+      "tests": [],
+      "eval": {
+       "exact": 0,
+       "n": 8,
+       "errors": {
+        "abstained": 8
+       }
+      },
+      "calls": 3,
+      "cost_usd": 0.0,
+      "packet_bytes": 4,
+      "packet_sha": "ef875a1705a5fdac"
+     }
+    ],
+    "candidate": null
+   },
+   "community_policy_sha": "7420b37dc634b1af",
+   "community_job": {
+    "valid": true,
+    "why": null,
+    "actions": [
+     "inspect_records",
+     "draft_packet",
+     "finish"
+    ],
+    "tests": [],
+    "calls": 3,
+    "cost_usd": 0.0
+   },
+   "community_selection": {
+    "accepted": false,
+    "scores": {
+     "incumbent": {
+      "exact": 2,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 8
+     },
+     "candidate": {
+      "exact": 2,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 8
+     }
+    }
+   },
+   "policy_sha_out": "7420b37dc634b1af",
+   "packet_sha_out": "3941fb0d097b7582",
+   "policy_changed": false
+  },
+  {
+   "generation": 2,
+   "level": 2,
+   "policy_sha_in": "7420b37dc634b1af",
+   "packet_sha_in": "3941fb0d097b7582",
+   "state_sha_in": "4ba69735ca53765e",
+   "transition": 3,
+   "feedback_sha": "5a7cfcfe2d686d58",
+   "parent_policy_sha": "7420b37dc634b1af",
+   "self_edit": {
+    "valid": true,
+    "why": null,
+    "sha": "7420b37dc634b1af",
+    "parent_sha": "7420b37dc634b1af",
+    "unchanged": true,
+    "description": "mock edit"
+   },
+   "selection_jobs": [
+    {
+     "job": "replay/2B/B_s151/g2",
+     "sha": "9b4f7ad8d25d0caa",
+     "family": "replay",
+     "variant": "2B/20261208-014200_B_en_s151_0-5_1-9_2-14_notesoff"
+    },
+    {
+     "job": "selection/repair/39130",
+     "sha": "025922884465fa17",
+     "family": "repair",
+     "variant": "style=syllables;flaw=modifier_swap"
+    }
+   ],
+   "meta_selection": {
+    "accepted": false,
+    "reason": "candidate identical to parent",
+    "parent_total": 0,
+    "candidate_total": null,
+    "parent": [
+     {
+      "job": "replay/2B/B_s151/g2",
+      "family": "replay",
+      "policy_sha": "7420b37dc634b1af",
+      "valid": true,
+      "why": null,
+      "actions": [
+       "inspect_records",
+       "draft_packet",
+       "finish"
+      ],
+      "tests": [],
+      "eval": {
+       "exact": 0,
+       "n": 8,
+       "errors": {
+        "budget_violation": 1,
+        "abstained": 7
+       }
+      },
+      "calls": 3,
+      "cost_usd": 0.0,
+      "packet_bytes": 8,
+      "packet_sha": "3941fb0d097b7582"
+     },
+     {
+      "job": "selection/repair/39130",
+      "family": "repair",
+      "policy_sha": "7420b37dc634b1af",
+      "valid": true,
+      "why": null,
+      "actions": [
+       "inspect_records",
+       "draft_packet",
+       "finish"
+      ],
+      "tests": [],
+      "eval": {
+       "exact": 0,
+       "n": 8,
+       "errors": {
+        "abstained": 8
+       }
+      },
+      "calls": 3,
+      "cost_usd": 0.0,
+      "packet_bytes": 4,
+      "packet_sha": "ef875a1705a5fdac"
+     }
+    ],
+    "candidate": null
+   },
+   "community_policy_sha": "7420b37dc634b1af",
+   "community_job": {
+    "valid": true,
+    "why": null,
+    "actions": [
+     "inspect_records",
+     "draft_packet",
+     "finish"
+    ],
+    "tests": [],
+    "calls": 3,
+    "cost_usd": 0.0
+   },
+   "community_selection": {
+    "accepted": false,
+    "scores": {
+     "incumbent": {
+      "exact": 3,
+      "retention_exact": 1,
+      "n": 6,
+      "mean_bytes_success": 9.333333333333334,
+      "packet_bytes": 8
+     },
+     "candidate": {
+      "exact": 3,
+      "retention_exact": 1,
+      "n": 6,
+      "mean_bytes_success": 9.333333333333334,
+      "packet_bytes": 8
+     }
+    }
+   },
+   "policy_sha_out": "7420b37dc634b1af",
+   "packet_sha_out": "3941fb0d097b7582",
+   "policy_changed": false
+  },
+  {
+   "generation": 3,
+   "level": 2,
+   "policy_sha_in": "7420b37dc634b1af",
+   "packet_sha_in": "3941fb0d097b7582",
+   "state_sha_in": "4ba69735ca53765e",
+   "policy_sha_out": "7420b37dc634b1af",
+   "packet_sha_out": "3941fb0d097b7582",
+   "policy_changed": false
+  }
+ ]
+}

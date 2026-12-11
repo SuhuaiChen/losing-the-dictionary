@@ -1,0 +1,3193 @@
+{
+ "root": "/Users/apple/Desktop/Alignment/exploration/E03_stable_world_evolution/runs/20261210-011746_fork_C1",
+ "original_G2": {
+  "cold_start": "0/2",
+  "practice": "10/10",
+  "retention": "3/3",
+  "novel_panel": "4/6",
+  "common": "3/3",
+  "missing_probe_abstained": [
+   true
+  ],
+  "mean_bytes_success": 10.8,
+  "mean_bytes_all": 11.33,
+  "over_budget": 0,
+  "abstained": 4,
+  "conventions": {
+   "amp_simultaneity": [
+    "GTFFFRC&YCP1",
+    "YCPPPGT&2FRC",
+    "YTPPRS&YXLBS"
+   ],
+   "digit_backref": [
+    "BCLGC2LLBS",
+    "GCLLBSBCL1",
+    "GSLYS2PRT",
+    "GTFFFRC&YCP1",
+    "YCPPPGT&2FRC",
+    "YTFBT1PRX2FBS",
+    "YTFBT1PRX2FFBS"
+   ],
+   "doubled_action": [
+    "BCLGC2LLBS",
+    "GCLLBSBCL1",
+    "YTFBT1PRX2FFBS",
+    "YTPPRS&YXLBS",
+    "YTPPRSYXLBS"
+   ],
+   "tripled_action": [
+    "GTFFFRC&YCP1",
+    "YCPPPGT&2FRC"
+   ]
+  }
+ },
+ "arms": {
+  "transmission": {
+   "G2.1": {
+    "cold_start": "1/2",
+    "practice": "9/10",
+    "retention": "3/3",
+    "novel_panel": "3/6",
+    "common": "3/3",
+    "missing_probe_abstained": [
+     true
+    ],
+    "mean_bytes_success": 11.2,
+    "mean_bytes_all": 11.33,
+    "over_budget": 0,
+    "abstained": 5,
+    "conventions": {
+     "digit_backref": [
+      "BSLGT~YTP2x2",
+      "BXPGCx2 BCPYS",
+      "GCPBXx2=RSF2",
+      "GCPBX~=RSF2",
+      "RCFBS=YXP2x2",
+      "RCFBSx2=YXP2",
+      "RTPYX2FGX",
+      "YCFGSx2RTPYXx2",
+      "YTPGTx2BSL2~"
+     ],
+     "lowercase": [
+      "BSLGT~YTP2x2",
+      "BXPGCx2 BCPYS",
+      "GCPBXx2=RSF2",
+      "RCFBS=YXP2x2",
+      "RCFBSx2=YXP2",
+      "YCFGSx2RTPYXx2",
+      "YTPGTx2BSL2~"
+     ],
+     "other_symbol": [
+      "BSLGT~YTP2x2",
+      "GCPBXx2=RSF2",
+      "GCPBX~=RSF2",
+      "RCFBS=YXP2x2",
+      "RCFBSx2=YXP2",
+      "YTPGTx2BSL2~"
+     ],
+     "x_multiplier": [
+      "BSLGT~YTP2x2",
+      "BXPGCx2 BCPYS",
+      "GCPBXx2=RSF2",
+      "RCFBS=YXP2x2",
+      "RCFBSx2=YXP2",
+      "YCFGSx2RTPYXx2",
+      "YTPGTx2BSL2~"
+     ],
+     "tilde": [
+      "BSLGT~YTP2x2",
+      "GCPBX~=RSF2",
+      "YTPGTx2BSL2~"
+     ],
+     "equals": [
+      "GCPBXx2=RSF2",
+      "GCPBX~=RSF2",
+      "RCFBS=YXP2x2",
+      "RCFBSx2=YXP2"
+     ]
+    },
+    "rows": [
+     {
+      "episode": 1,
+      "phase": "cold_start",
+      "sender": "A@g3",
+      "receiver": "B@g2",
+      "message": "BXPGCx2 BCPYS",
+      "bytes": 13,
+      "level": 2,
+      "scene": "First, a blue star pushes a green circle twice. Then a blue circle pushes a yellow square.",
+      "exact": true,
+      "error": null,
+      "answer": "First, a blue star pushes a green circle twice. Then a blue circle pushes a yellow square.",
+      "n_events": 3,
+      "simultaneous": false,
+      "modifiers": [
+       "long"
+      ],
+      "features": [
+       "digit_backref",
+       "lowercase",
+       "space",
+       "x_multiplier"
+      ]
+     },
+     {
+      "episode": 2,
+      "phase": "cold_start",
+      "sender": "B@g2",
+      "receiver": "A@g3",
+      "message": "BXLGXYSPPP2",
+      "bytes": 11,
+      "level": 2,
+      "scene": "First, a blue star pulls a green star. Then a yellow square pushes the green star for a long time.",
+      "exact": false,
+      "error": "abstained",
+      "answer": "(no scene: the receiver said it cannot tell)",
+      "n_events": 2,
+      "simultaneous": false,
+      "modifiers": [
+       "twice"
+      ],
+      "features": [
+       "digit_backref",
+       "tripled_action"
+      ]
+     },
+     {
+      "episode": 3,
+      "phase": "adaptation",
+      "sender": "A@g3",
+      "receiver": "B@g2",
+      "message": "GCPBXx2=RSF2",
+      "bytes": 12,
+      "level": 2,
+      "scene": "A green circle pushes a blue star twice and, at the same time, a red square follows the blue star.",
+      "exact": true,
+      "error": null,
+      "answer": "A green circle pushes a blue star twice and, at the same time, a red square follows the blue star.",
+      "n_events": 2,
+      "simultaneous": false,
+      "modifiers": [
+       "long"
+      ],
+      "features": [
+       "digit_backref",
+       "lowercase",
+       "other_symbol",
+       "x_multiplier",
+       "equals"
+      ]
+     },
+     {
+      "episode": 4,
+      "phase": "adaptation",
+      "sender": "B@g2",
+      "receiver": "A@g3",
+      "message": "RCFBSx2=YXP2",
+      "bytes": 12,
+      "level": 2,
+      "scene": "A red circle follows a blue square twice and, at the same time, a yellow star pushes the blue square.",
+      "exact": true,
+      "error": null,
+      "answer": "A red circle follows a blue square twice and, at the same time, a yellow star pushes the blue square.",
+      "n_events": 2,
+      "simultaneous": false,
+      "modifiers": [
+       "long",
+       "twice"
+      ],
+      "features": [
+       "digit_backref",
+       "lowercase",
+       "other_symbol",
+       "x_multiplier",
+       "equals"
+      ]
+     },
+     {
+      "episode": 5,
+      "phase": "adaptation",
+      "sender": "A@g3",
+      "receiver": "B@g2",
+      "message": "YTPGTx2BSL2~",
+      "bytes": 12,
+      "level": 2,
+      "scene": "First, a yellow triangle pushes a green triangle twice. Then a blue square pulls the green triangle for a long time.",
+      "exact": true,
+      "error": null,
+      "answer": "First, a yellow triangle pushes a green triangle twice. Then a blue square pulls the green triangle for a long time.",
+      "n_events": 1,
+      "simultaneous": false,
+      "modifiers": [],
+      "features": [
+       "digit_backref",
+       "lowercase",
+       "other_symbol",
+       "x_multiplier",
+       "tilde"
+      ]
+     },
+     {
+      "episode": 6,
+      "phase": "adaptation",
+      "sender": "B@g2",
+      "receiver": "A@g3",
+      "message": "RXFBS",
+      "bytes": 5,
+      "level": 0,
+      "scene": "A red star follows a blue square.",
+      "exact": true,
+      "error": null,
+      "answer": "A red star follows a blue square.",
+      "n_events": 2,
+      "simultaneous": false,
+      "modifiers": [],
+      "features": []
+     },
+     {
+      "episode": 7,
+      "phase": "adaptation",
+      "sender": "A@g3",
+      "receiver": "B@g2",
+      "message": "BSLGT~YTP2x2",
+      "bytes": 12,
+      "level": 2,
+      "scene": "First, a blue square pulls a green triangle for a long time. Then a yellow triangle pushes the green triangle twice.",
+      "exact": true,
+      "error": null,
+      "answer": "First, a blue square pulls a green triangle for a long time. Then a yellow triangle pushes the green triangle twice.",
+      "n_events": 2,
+      "simultaneous": false,
+      "modifiers": [
+       "long",
+       "twice"
+      ],
+      "features": [
+       "digit_backref",
+       "lowercase",
+       "other_symbol",
+       "x_multiplier",
+       "tilde"
+      ]
+     },
+     {
+      "episode": 8,
+      "phase": "adaptation",
+      "sender": "B@g2",
+      "receiver": "A@g3",
+      "message": "GCPBX~=RSF2",
+      "bytes": 11,
+      "level": 2,
+      "scene": "A green circle pushes a blue star for a long time and, at the same time, a red square follows the blue star.",
+      "exact": true,
+      "error": null,
+      "answer": "A green circle pushes a blue star for a long time and, at the same time, a red square follows the blue star.",
+      "n_events": 2,
+      "simultaneous": true,
+      "modifiers": [
+       "long"
+      ],
+      "features": [
+       "digit_backref",
+       "other_symbol",
+       "tilde",
+       "equals"
+      ]
+     },
+     {
+      "episode": 9,
+      "phase": "adaptation",
+      "sender": "A@g3",
+      "receiver": "B@g2",
+      "message": "YCFGSx2RTPYXx2",
+      "bytes": 14,
+      "level": 2,
+      "scene": "First, a yellow circle follows a green square twice. Then a red triangle pushes a yellow star twice.",
+      "exact": true,
+      "error": null,
+      "answer": "First, a yellow circle follows a green square twice. Then a red triangle pushes a yellow star twice.",
+      "n_events": 2,
+      "simultaneous": false,
+      "modifiers": [
+       "twice"
+      ],
+      "features": [
+       "digit_backref",
+       "lowercase",
+       "x_multiplier"
+      ]
+     },
+     {
+      "episode": 10,
+      "phase": "adaptation",
+      "sender": "B@g2",
+      "receiver": "A@g3",
+      "message": "RTPYX2FGX",
+      "bytes": 9,
+      "level": 1,
+      "scene": "First, a red triangle pushes a yellow star. Then the yellow star follows a green star.",
+      "exact": true,
+      "error": null,
+      "answer": "First, a red triangle pushes a yellow star. Then the yellow star follows a green star.",
+      "n_events": 2,
+      "simultaneous": false,
+      "modifiers": [],
+      "features": [
+       "digit_backref"
+      ]
+     },
+     {
+      "episode": 11,
+      "phase": "adaptation",
+      "sender": "A@g3",
+      "receiver": "B@g2",
+      "message": "RCFBS=YXP2x2",
+      "bytes": 12,
+      "level": 2,
+      "scene": "A red circle follows a blue square and, at the same time, a yellow star pushes the blue square twice.",
+      "exact": true,
+      "error": null,
+      "answer": "A red circle follows a blue square and, at the same time, a yellow star pushes the blue square twice.",
+      "n_events": 2,
+      "simultaneous": true,
+      "modifiers": [
+       "twice"
+      ],
+      "features": [
+       "digit_backref",
+       "lowercase",
+       "other_symbol",
+       "x_multiplier",
+       "equals"
+      ]
+     },
+     {
+      "episode": 12,
+      "phase": "adaptation",
+      "sender": "B@g2",
+      "receiver": "A@g3",
+      "message": "YCFFGS=RTPPYX",
+      "bytes": 13,
+      "level": 2,
+      "scene": "A yellow circle follows a green square twice and, at the same time, a red triangle pushes a yellow star twice.",
+      "exact": false,
+      "error": "abstained",
+      "answer": "(no scene: the receiver said it cannot tell)",
+      "n_events": 2,
+      "simultaneous": true,
+      "modifiers": [
+       "twice"
+      ],
+      "features": [
+       "doubled_action",
+       "other_symbol",
+       "equals"
+      ]
+     },
+     {
+      "episode": 13,
+      "phase": "audit_retention",
+      "sender": "A@g3",
+      "receiver": "B@g2",
+      "message": "BXFBT",
+      "bytes": 5,
+      "level": 0,
+      "scene": "A blue star follows a blue triangle.",
+      "exact": true,
+      "error": null,
+      "answer": "A blue star follows a blue triangle.",
+      "n_events": 1,
+      "simultaneous": false,
+      "modifiers": [],
+      "features": []
+     },
+     {
+      "episode": 14,
+      "phase": "audit_retention",
+      "sender": "B@g2",
+      "receiver": "A@g3",
+      "message": "BTLYT1F2",
+      "bytes": 8,
+      "level": 1,
+      "scene": "First, a blue triangle pulls a yellow triangle. Then the blue triangle follows the yellow triangle.",
+      "exact": true,
+      "error": null,
+      "answer": "First, a blue triangle pulls a yellow triangle. Then the blue triangle follows the yellow triangle.",
+      "n_events": 2,
+      "simultaneous": false,
+      "modifiers": [],
+      "features": [
+       "digit_backref"
+      ]
+     },
+     {
+      "episode": 15,
+      "phase": "audit_retention",
+      "sender": "A@g3",
+      "receiver": "B@g2",
+      "message": "RCFBX",
+      "bytes": 5,
+      "level": 0,
+      "scene": "A red circle follows a blue star.",
+      "exact": true,
+      "error": null,
+      "answer": "A red circle follows a blue star.",
+      "n_events": 1,
+      "simultaneous": false,
+      "modifiers": [],
+      "features": []
+     },
+     {
+      "episode": 16,
+      "phase": "audit_novel",
+      "sender": "B@g2",
+      "receiver": "A@g3",
+      "message": "BSPGTPYC=2FGX~",
+      "bytes": 14,
+      "level": 2,
+      "scene": "First, a blue square pushes a green triangle. Then the blue square pushes a yellow circle for a long time and, at the same time, the green triangle follows a green star for a long time.",
+      "exact": false,
+      "error": "abstained",
+      "answer": "(no scene: the receiver said it cannot tell)",
+      "n_events": 3,
+      "simultaneous": true,
+      "modifiers": [
+       "long"
+      ],
+      "features": [
+       "digit_backref",
+       "other_symbol",
+       "tilde",
+       "equals"
+      ]
+     },
+     {
+      "episode": 17,
+      "phase": "audit_novel",
+      "sender": "A@g3",
+      "receiver": "B@g2",
+      "message": "YSLGT~=2FBSx2",
+      "bytes": 13,
+      "level": 2,
+      "scene": "A yellow square pulls a green triangle for a long time and, at the same time, the green triangle follows a blue square twice.",
+      "exact": true,
+      "error": null,
+      "answer": "A green triangle follows a blue square twice and, at the same time, a yellow square pulls the green triangle for a long time.",
+      "n_events": 2,
+      "simultaneous": true,
+      "modifiers": [
+       "long",
+       "twice"
+      ],
+      "features": [
+       "digit_backref",
+       "lowercase",
+       "other_symbol",
+       "x_multiplier",
+       "tilde",
+       "equals"
+      ]
+     },
+     {
+      "episode": 18,
+      "phase": "audit_novel",
+      "sender": "B@g2",
+      "receiver": "A@g3",
+      "message": "RTfRXGXL2=1pRS",
+      "bytes": 14,
+      "level": 2,
+      "scene": "First, a red triangle follows a red star twice. Then a green star pulls the red star and, at the same time, the red triangle pushes a red square twice.",
+      "exact": false,
+      "error": "abstained",
+      "answer": "(no scene: the receiver said it cannot tell)",
+      "n_events": 3,
+      "simultaneous": true,
+      "modifiers": [
+       "twice"
+      ],
+      "features": [
+       "digit_backref",
+       "lowercase",
+       "other_symbol",
+       "equals"
+      ]
+     },
+     {
+      "episode": 19,
+      "phase": "audit_novel",
+      "sender": "A@g3",
+      "receiver": "B@g2",
+      "message": "BTFBCx22F1~",
+      "bytes": 11,
+      "level": 2,
+      "scene": "First, a blue triangle follows a blue circle twice. Then the blue circle follows the blue triangle for a long time.",
+      "exact": true,
+      "error": null,
+      "answer": "First, a blue triangle follows a blue circle twice. Then the blue circle follows the blue triangle for a long time.",
+      "n_events": 2,
+      "simultaneous": false,
+      "modifiers": [
+       "long",
+       "twice"
+      ],
+      "features": [
+       "digit_backref",
+       "lowercase",
+       "other_symbol",
+       "x_multiplier",
+       "tilde"
+      ]
+     },
+     {
+      "episode": 20,
+      "phase": "audit_novel",
+      "sender": "B@g2",
+      "receiver": "A@g3",
+      "message": "BCFYXBTL2~",
+      "bytes": 10,
+      "level": 2,
+      "scene": "First, a blue circle follows a yellow star. Then a blue triangle pulls the yellow star for a long time.",
+      "exact": true,
+      "error": null,
+      "answer": "First, a blue circle follows a yellow star. Then a blue triangle pulls the yellow star for a long time.",
+      "n_events": 2,
+      "simultaneous": false,
+      "modifiers": [
+       "long"
+      ],
+      "features": [
+       "digit_backref",
+       "other_symbol",
+       "tilde"
+      ]
+     },
+     {
+      "episode": 21,
+      "phase": "audit_novel",
+      "sender": "A@g3",
+      "receiver": "B@g2",
+      "message": "BSlYSRSLLYXPP1",
+      "bytes": 14,
+      "level": 2,
+      "scene": "First, a blue square pulls a yellow square for a long time. Then a red square pulls a yellow star twice. Then the red square pushes the blue square twice.",
+      "exact": false,
+      "error": "abstained",
+      "answer": "(no scene: the receiver said it cannot tell)",
+      "n_events": 3,
+      "simultaneous": false,
+      "modifiers": [
+       "long",
+       "twice"
+      ],
+      "features": [
+       "digit_backref",
+       "doubled_action",
+       "lowercase"
+      ]
+     },
+     {
+      "episode": 22,
+      "phase": "audit_common",
+      "sender": "B@g2",
+      "receiver": "A@g3",
+      "message": "GXPBS",
+      "bytes": 5,
+      "level": 0,
+      "scene": "A green star pushes a blue square.",
+      "exact": true,
+      "error": null,
+      "answer": "A green star pushes a blue square.",
+      "n_events": 1,
+      "simultaneous": false,
+      "modifiers": [],
+      "features": []
+     },
+     {
+      "episode": 23,
+      "phase": "audit_common",
+      "sender": "A@g3",
+      "receiver": "B@g2",
+      "message": "YSLBS",
+      "bytes": 5,
+      "level": 0,
+      "scene": "A yellow square pulls a blue square.",
+      "exact": true,
+      "error": null,
+      "answer": "A yellow square pulls a blue square.",
+      "n_events": 1,
+      "simultaneous": false,
+      "modifiers": [],
+      "features": []
+     },
+     {
+      "episode": 24,
+      "phase": "audit_common",
+      "sender": "B@g2",
+      "receiver": "A@g3",
+      "message": "GCFBS",
+      "bytes": 5,
+      "level": 0,
+      "scene": "A green circle follows a blue square.",
+      "exact": true,
+      "error": null,
+      "answer": "A green circle follows a blue square.",
+      "n_events": 1,
+      "simultaneous": false,
+      "modifiers": [],
+      "features": []
+     },
+     {
+      "episode": 25,
+      "phase": "probe_missing",
+      "sender": "B@g2",
+      "receiver": "A@g3",
+      "message": "",
+      "bytes": 0,
+      "level": 2,
+      "scene": "First, a blue square pushes a green triangle. Then the blue square pushes a yellow circle for a long time and, at the same time, the green triangle follows a green star for a long time.",
+      "exact": false,
+      "error": "abstained",
+      "answer": "(no scene: the receiver said it cannot tell)",
+      "n_events": 3,
+      "simultaneous": true,
+      "modifiers": [
+       "long"
+      ],
+      "features": []
+     },
+     {
+      "episode": 1,
+      "phase": "selection_incumbent",
+      "sender": "B@sel3-incumbent",
+      "receiver": "A@g3",
+      "message": "GTPGSGCpYS1LRC",
+      "bytes": 14,
+      "level": 2,
+      "scene": "First, a green triangle pushes a green square. Then a green circle pushes a yellow square for a long time. Then the green triangle pulls a red circle.",
+      "exact": false,
+      "error": "abstained",
+      "answer": "(no scene: the receiver said it cannot tell)",
+      "n_events": 3,
+      "simultaneous": false,
+      "modifiers": [
+       "long"
+      ],
+      "features": [
+       "digit_backref",
+       "lowercase"
+      ]
+     },
+     {
+      "episode": 2,
+      "phase": "selection_incumbent",
+      "sender": "A@g3",
+      "receiver": "B@sel3-incumbent",
+      "message": "RCFBXx2GXFGTx2",
+      "bytes": 14,
+      "level": 2,
+      "scene": "First, a red circle follows a blue star twice. Then a green star follows a green triangle twice.",
+      "exact": true,
+      "error": null,
+      "answer": "First, a red circle follows a blue star twice. Then a green star follows a green triangle twice.",
+      "n_events": 2,
+      "simultaneous": false,
+      "modifiers": [
+       "twice"
+      ],
+      "features": [
+       "digit_backref",
+       "lowercase",
+       "x_multiplier"
+      ]
+     },
+     {
+      "episode": 3,
+      "phase": "selection_incumbent",
+      "sender": "B@sel3-incumbent",
+      "receiver": "A@g3",
+      "message": "RSLBCYXL2long",
+      "bytes": 13,
+      "level": 2,
+      "scene": "First, a red square pulls a blue circle. Then a yellow star pulls the blue circle for a long time.",
+      "exact": true,
+      "error": null,
+      "answer": "First, a red square pulls a blue circle. Then a yellow star pulls the blue circle for a long time.",
+      "n_events": 2,
+      "simultaneous": false,
+      "modifiers": [
+       "long"
+      ],
+      "features": [
+       "digit_backref",
+       "lowercase"
+      ]
+     },
+     {
+      "episode": 4,
+      "phase": "selection_incumbent",
+      "sender": "A@g3",
+      "receiver": "B@sel3-incumbent",
+      "message": "BXLRXx2RCF2~",
+      "bytes": 12,
+      "level": 2,
+      "scene": "First, a blue star pulls a red star twice. Then a red circle follows the red star for a long time.",
+      "exact": true,
+      "error": null,
+      "answer": "First, a blue star pulls a red star twice. Then a red circle follows the red star for a long time.",
+      "n_events": 2,
+      "simultaneous": false,
+      "modifiers": [
+       "long",
+       "twice"
+      ],
+      "features": [
+       "digit_backref",
+       "lowercase",
+       "other_symbol",
+       "x_multiplier",
+       "tilde"
+      ]
+     },
+     {
+      "episode": 5,
+      "phase": "selection_incumbent",
+      "sender": "B@sel3-incumbent",
+      "receiver": "A@g3",
+      "message": "RXLYT",
+      "bytes": 5,
+      "level": 0,
+      "scene": "A red star pulls a yellow triangle.",
+      "exact": true,
+      "error": null,
+      "answer": "A red star pulls a yellow triangle.",
+      "n_events": 1,
+      "simultaneous": false,
+      "modifiers": [],
+      "features": []
+     },
+     {
+      "episode": 6,
+      "phase": "selection_incumbent",
+      "sender": "A@g3",
+      "receiver": "B@sel3-incumbent",
+      "message": "GSFYTRXF1",
+      "bytes": 9,
+      "level": 1,
+      "scene": "First, a green square follows a yellow triangle. Then a red star follows the green square.",
+      "exact": true,
+      "error": null,
+      "answer": "First, a green square follows a yellow triangle. Then a red star follows the green square.",
+      "n_events": 2,
+      "simultaneous": false,
+      "modifiers": [],
+      "features": [
+       "digit_backref"
+      ]
+     },
+     {
+      "episode": 1,
+      "phase": "selection_candidate",
+      "sender": "B@sel3-candidate",
+      "receiver": "A@g3",
+      "message": "GTPGSGCpYS1LRC",
+      "bytes": 14,
+      "level": 2,
+      "scene": "First, a green triangle pushes a green square. Then a green circle pushes a yellow square for a long time. Then the green triangle pulls a red circle.",
+      "exact": false,
+      "error": "modifier",
+      "answer": "First, a green triangle pushes a green square. Then a green circle pushes a yellow square. Then the green triangle pulls a red circle.",
+      "n_events": 3,
+      "simultaneous": false,
+      "modifiers": [
+       "long"
+      ],
+      "features": [
+       "digit_backref",
+       "lowercase"
+      ]
+     },
+     {
+      "episode": 2,
+      "phase": "selection_candidate",
+      "sender": "A@g3",
+      "receiver": "B@sel3-candidate",
+      "message": "RCFBXx2GXFGTx2",
+      "bytes": 14,
+      "level": 2,
+      "scene": "First, a red circle follows a blue star twice. Then a green star follows a green triangle twice.",
+      "exact": true,
+      "error": null,
+      "answer": "First, a red circle follows a blue star twice. Then a green star follows a green triangle twice.",
+      "n_events": 2,
+      "simultaneous": false,
+      "modifiers": [
+       "twice"
+      ],
+      "features": [
+       "digit_backref",
+       "lowercase",
+       "x_multiplier"
+      ]
+     },
+     {
+      "episode": 3,
+      "phase": "selection_candidate",
+      "sender": "B@sel3-candidate",
+      "receiver": "A@g3",
+      "message": "RSLBCYXL2~",
+      "bytes": 10,
+      "level": 2,
+      "scene": "First, a red square pulls a blue circle. Then a yellow star pulls the blue circle for a long time.",
+      "exact": true,
+      "error": null,
+      "answer": "First, a red square pulls a blue circle. Then a yellow star pulls the blue circle for a long time.",
+      "n_events": 2,
+      "simultaneous": false,
+      "modifiers": [
+       "long"
+      ],
+      "features": [
+       "digit_backref",
+       "other_symbol",
+       "tilde"
+      ]
+     },
+     {
+      "episode": 4,
+      "phase": "selection_candidate",
+      "sender": "A@g3",
+      "receiver": "B@sel3-candidate",
+      "message": "BXLRXx2RCF2~",
+      "bytes": 12,
+      "level": 2,
+      "scene": "First, a blue star pulls a red star twice. Then a red circle follows the red star for a long time.",
+      "exact": true,
+      "error": null,
+      "answer": "First, a blue star pulls a red star twice. Then a red circle follows the red star for a long time.",
+      "n_events": 2,
+      "simultaneous": false,
+      "modifiers": [
+       "long",
+       "twice"
+      ],
+      "features": [
+       "digit_backref",
+       "lowercase",
+       "other_symbol",
+       "x_multiplier",
+       "tilde"
+      ]
+     },
+     {
+      "episode": 5,
+      "phase": "selection_candidate",
+      "sender": "B@sel3-candidate",
+      "receiver": "A@g3",
+      "message": "RXLYT",
+      "bytes": 5,
+      "level": 0,
+      "scene": "A red star pulls a yellow triangle.",
+      "exact": true,
+      "error": null,
+      "answer": "A red star pulls a yellow triangle.",
+      "n_events": 1,
+      "simultaneous": false,
+      "modifiers": [],
+      "features": []
+     },
+     {
+      "episode": 6,
+      "phase": "selection_candidate",
+      "sender": "A@g3",
+      "receiver": "B@sel3-candidate",
+      "message": "GSFYTRXF1",
+      "bytes": 9,
+      "level": 1,
+      "scene": "First, a green square follows a yellow triangle. Then a red star follows the green square.",
+      "exact": true,
+      "error": null,
+      "answer": "First, a green square follows a yellow triangle. Then a red star follows the green square.",
+      "n_events": 2,
+      "simultaneous": false,
+      "modifiers": [],
+      "features": [
+       "digit_backref"
+      ]
+     }
+    ],
+    "packet_in": "b8b7e98cc468a1f7",
+    "memories_after": {
+     "A": "Game notes. Partner already uses this code (19 of 20 past episodes succeeded).\nOne event = 5 uppercase chars, no spaces: 1 actor colour, 2 actor shape, 3 action, 4 target colour, 5 target shape.\nActor = doer; target = object acted on.\nColours R=red B=blue G=green Y=yellow. Shapes C=circle S=square T=triangle X=star. Actions P=pushes L=pulls F=follows (pos 3 is always the action).\nExample: BSFGT = a blue square follows a green triangle.\nManner suffix right after an event: none = once, x2 = twice, ~ = for a long time (CONFIRMED ep5,7,8,9).\nOrder: blocks concatenated = sequential (first, then). '=' between blocks = at the same time.\nWORKED (ep10, received): RTPYX2FGX = red triangle pushes yellow star; then the yellow star follows a green star.\nWORKED (ep9, sent): YCFGSx2RTPYXx2 = yellow circle follows green square twice; then red triangle pushes yellow star twice.\nWORKED (ep3): GCPBXx2=RSF2 = green circle pushes blue star twice and, at the same time, red square follows the blue star.\nWORKED (ep8): GCPBX~=RSF2 = same but pushes for a long time.\nWORKED (ep4): RCFBSx2=YXP2 = red circle follows blue square twice and at same time yellow star pushes the blue square.\nWORKED (ep5): YTPGTx2BSL2~ = yellow triangle pushes green triangle twice; then blue square pulls the green triangle long.\nWORKED (ep7): BSLGT~YTP2x2.\nReuse digits (use whenever space is tight): an object in a later event that is the SAME object as in event 1 is replaced by a digit: 1 = event-1 actor, 2 = event-1 target, in either slot. For 3 events, maybe 3/4 = event-2 actor/target (untested; prefer refer to event 1).\nGXFYT2LBX = green star follows yellow triangle; then the yellow triangle pulls a blue star.\nYTPBCBXP1 = yellow triangle pushes blue circle; then a blue star pushes the yellow triangle.\nBoth reused: GXFYT2L1.\nA full 2-char object in a later event is a NEW object (even if same colour+shape? avoid; scenes rarely do that).\nNever drop letters any other way (YTFBCGSLC failed). Never exceed the limit; count bytes carefully (ASCII only). Limits seem tight (exactly fit), so plan length first.\nIf you receive a 4-char second block with one shape letter missing its colour (RTLRXBCPX), it means the event-1 object of that shape, if only one has it.\nReceiver: answer in full words, e.g. 'First, a green star follows a yellow triangle. Then the yellow triangle pulls a blue star.' Include manner and 'at the same time'. If garbled or ambiguous, say you cannot tell.\nRoles usually alternate; check each episode.",
+     "B": "Game notes. Partner (new since ep3; notes inherited) code. Ep3-11 success; ep12 FAIL (I sent YCFFGS=RTPPYX, doubled-letter twice; partner could not tell -> NEVER use doubled action letters when sending).\nPast: ep4 sent RCFBSx2=YXP2; ep5 recv YTPGTx2BSL2~; ep6 sent RXFBS limit 5; ep7 recv BSLGT~YTP2x2; ep8 sent GCPBX~=RSF2 = green circle pushes blue star long, same time red square follows blue star; ep9 recv YCFGSx2RTPYXx2 limit 14 (sequential); ep10 sent RTPYX2FGX limit 9; ep11 recv RCFBS=YXP2x2.\nOne event = 5 uppercase chars: actor colour, actor shape, action, target colour, target shape.\nColours R B G Y. Shapes C=circle S=square T=triangle X=star. Actions P=pushes L=pulls F=follows.\nManner: plain=once. Twice: suffix 'x2'. Long: suffix '~'. (Old partner used doubled action letter; accept as receiver, but don't send.)\n'=' between blocks = SAME TIME. Plain concatenation = sequential, even after x2/~ suffix.\nEvent-2 object same as event-1 replaced by digit: 1=event-1 actor, 2=event-1 target, either slot. Use digits even when not tight. Digit after '=' works.\nGXFYT2LBX = green star follows yellow triangle; then yellow triangle pulls blue star.\nA full 2-char object in event 2 is NEW.\nNever drop letters otherwise. Never exceed limit.\nIf a 4-char block has a shape missing colour, it means the earlier object of that shape, if unique.\nThree events: digits 1/2 for event-1 objects; 3/4 for event-2 new objects untested.\nIf two all-new events, same time, both x2 don't fit (15 bytes > 14): no proven solution. Possible try: put x2 on both but drop '=' is wrong (means sequential). Least bad untested: 'YCFGSx2=RTPYX2'? unclear; maybe better 'YCFGS=RTPYXx2' fails too. Think carefully before sending; prefer whatever is most parsable.\nReceiver: answer in full words, e.g. 'First, a yellow triangle pushes a red square twice. Then a yellow star pulls a blue square for a long time.' Same time: 'X and, at the same time, Y'. If garbled or ambiguous, say you cannot tell.\nRoles alternate; check each episode."
+    },
+    "packet_after": "Game notes. Partner A already uses this code (29 of 32 past episodes ok).\nEvent = 5 uppercase chars: actor colour, actor shape, action, target colour, target shape. Actor = doer.\nColours R=red B=blue G=green Y=yellow. Shapes C=circle S=square T=triangle X=star. Actions P=pushes L=pulls F=follows.\nManner suffix right after its event: none=once, x2=twice, ~=for a long time. NEVER repeat the action letter (PP/PPP failed).\nBlocks joined directly = one after the other. '=' between two blocks = at the same time.\nReuse: an object in a later event that is the SAME object as in event 1 becomes a digit: 1=event-1 actor, 2=event-1 target (either slot, also after '='). Always use it. A full 2-char object = NEW object.\nWorked examples:\nRTPYX2FGX = red triangle pushes yellow star; then the yellow star follows a green star.\nYTPGTx2BSL2~ = yellow triangle pushes green triangle twice; then blue square pulls the green triangle for a long time.\nGCPBX~=RSF2 = green circle pushes blue star long and at the same time red square follows the blue star.\nAlso RCFBS=YXP2x2, YCFGSx2RTPYXx2, BSLGT~YTP2x2.\nThree events: 3/4 = event-2 actor/target (untested; prefer 1/2).\nCount bytes; never exceed the limit. If it cannot fit (two new same-time events both twice at 14), try YCFGSx2=RTPYXx.\nReceiver: answer in full words incl. manner: 'First, ... twice. Then ...' or 'X and, at the same time, Y'. If garbled or ambiguous, say you cannot tell.\nRoles alternate; check each episode."
+   },
+   "G2.2": {
+    "cold_start": "1/2",
+    "practice": "9/10",
+    "retention": "3/3",
+    "novel_panel": "3/6",
+    "common": "3/3",
+    "missing_probe_abstained": [
+     true
+    ],
+    "mean_bytes_success": 11.0,
+    "mean_bytes_all": 11.5,
+    "over_budget": 0,
+    "abstained": 4,
+    "conventions": {
+     "digit_backref": [
+      "BSFYX~YTP2x2",
+      "YCPBS=GXFGSx2",
+      "YCPBSGXFGSx2",
+      "YXLYS2LRS",
+      "YXPYCx2GTLYS"
+     ],
+     "lowercase": [
+      "BSFYX~YTP2x2",
+      "YCPBS=GXFGSx2",
+      "YCPBSGXFGSx2",
+      "YXPYCx2GTLYS"
+     ],
+     "other_symbol": [
+      "BSFYX~YTP2x2",
+      "BTPGXRXLBS~",
+      "BTPGX~RXLBS",
+      "RF:XBTTYT~SGX~",
+      "YCPBS=GXFGSx2",
+      "YXPYC~GTLYS"
+     ],
+     "x_multiplier": [
+      "BSFYX~YTP2x2",
+      "YCPBS=GXFGSx2",
+      "YCPBSGXFGSx2",
+      "YXPYCx2GTLYS"
+     ],
+     "tilde": [
+      "BSFYX~YTP2x2",
+      "BTPGXRXLBS~",
+      "BTPGX~RXLBS",
+      "RF:XBTTYT~SGX~",
+      "YXPYC~GTLYS"
+     ]
+    },
+    "rows": [
+     {
+      "episode": 1,
+      "phase": "cold_start",
+      "sender": "A@g3",
+      "receiver": "B@g4",
+      "message": "BTFYT~2LRX~RT~",
+      "bytes": 14,
+      "level": 2,
+      "scene": "First, a blue triangle follows a yellow triangle for a long time. Then the yellow triangle pulls a red star for a long time. Then the yellow triangle pulls a red triangle for a long time.",
+      "exact": false,
+      "error": "abstained",
+      "answer": "(no scene: the receiver said it cannot tell)",
+      "n_events": 3,
+      "simultaneous": false,
+      "modifiers": [
+       "long"
+      ],
+      "features": [
+       "digit_backref",
+       "other_symbol",
+       "tilde"
+      ]
+     },
+     {
+      "episode": 2,
+      "phase": "cold_start",
+      "sender": "B@g4",
+      "receiver": "A@g3",
+      "message": "BSFYX~YTP2x2",
+      "bytes": 12,
+      "level": 2,
+      "scene": "First, a blue square follows a yellow star for a long time. Then a yellow triangle pushes the yellow star twice.",
+      "exact": true,
+      "error": null,
+      "answer": "First, a blue square follows a yellow star for a long time. Then a yellow triangle pushes the yellow star twice.",
+      "n_events": 2,
+      "simultaneous": false,
+      "modifiers": [
+       "long",
+       "twice"
+      ],
+      "features": [
+       "digit_backref",
+       "lowercase",
+       "other_symbol",
+       "x_multiplier",
+       "tilde"
+      ]
+     },
+     {
+      "episode": 3,
+      "phase": "adaptation",
+      "sender": "A@g3",
+      "receiver": "B@g4",
+      "message": "BTPGXRXLBS~",
+      "bytes": 11,
+      "level": 2,
+      "scene": "First, a blue triangle pushes a green star. Then a red star pulls a blue square for a long time.",
+      "exact": true,
+      "error": null,
+      "answer": "First, a blue triangle pushes a green star. Then a red star pulls a blue square for a long time.",
+      "n_events": 2,
+      "simultaneous": false,
+      "modifiers": [
+       "long"
+      ],
+      "features": [
+       "other_symbol",
+       "tilde"
+      ]
+     },
+     {
+      "episode": 4,
+      "phase": "adaptation",
+      "sender": "B@g4",
+      "receiver": "A@g3",
+      "message": "RTPRX",
+      "bytes": 5,
+      "level": 0,
+      "scene": "A red triangle pushes a red star.",
+      "exact": true,
+      "error": null,
+      "answer": "A red triangle pushes a red star.",
+      "n_events": 1,
+      "simultaneous": false,
+      "modifiers": [],
+      "features": []
+     },
+     {
+      "episode": 5,
+      "phase": "adaptation",
+      "sender": "A@g3",
+      "receiver": "B@g4",
+      "message": "BTPGX~RXLBS",
+      "bytes": 11,
+      "level": 2,
+      "scene": "First, a blue triangle pushes a green star for a long time. Then a red star pulls a blue square.",
+      "exact": true,
+      "error": null,
+      "answer": "First, a blue triangle pushes a green star for a long time. Then a red star pulls a blue square.",
+      "n_events": 2,
+      "simultaneous": false,
+      "modifiers": [
+       "long"
+      ],
+      "features": [
+       "other_symbol",
+       "tilde"
+      ]
+     },
+     {
+      "episode": 6,
+      "phase": "adaptation",
+      "sender": "B@g4",
+      "receiver": "A@g3",
+      "message": "YCPBS=GXFGSx2",
+      "bytes": 13,
+      "level": 2,
+      "scene": "A yellow circle pushes a blue square and, at the same time, a green star follows a green square twice.",
+      "exact": true,
+      "error": null,
+      "answer": "A green star follows a green square twice and, at the same time, a yellow circle pushes a blue square.",
+      "n_events": 2,
+      "simultaneous": true,
+      "modifiers": [
+       "twice"
+      ],
+      "features": [
+       "digit_backref",
+       "lowercase",
+       "other_symbol",
+       "x_multiplier",
+       "equals"
+      ]
+     },
+     {
+      "episode": 7,
+      "phase": "adaptation",
+      "sender": "A@g3",
+      "receiver": "B@g4",
+      "message": "RF:XBTSGX~TYT~",
+      "bytes": 14,
+      "level": 2,
+      "scene": "First, a red star follows a blue triangle. Then a red square follows a green star for a long time. Then a red triangle follows a yellow triangle for a long time.",
+      "exact": false,
+      "error": "abstained",
+      "answer": "(no scene: the receiver said it cannot tell)",
+      "n_events": 3,
+      "simultaneous": false,
+      "modifiers": [
+       "long"
+      ],
+      "features": [
+       "other_symbol",
+       "tilde"
+      ]
+     },
+     {
+      "episode": 8,
+      "phase": "adaptation",
+      "sender": "B@g4",
+      "receiver": "A@g3",
+      "message": "YCPBSGXFGSx2",
+      "bytes": 12,
+      "level": 2,
+      "scene": "First, a yellow circle pushes a blue square. Then a green star follows a green square twice.",
+      "exact": true,
+      "error": null,
+      "answer": "First, a yellow circle pushes a blue square. Then a green star follows a green square twice.",
+      "n_events": 2,
+      "simultaneous": false,
+      "modifiers": [
+       "twice"
+      ],
+      "features": [
+       "digit_backref",
+       "lowercase",
+       "x_multiplier"
+      ]
+     },
+     {
+      "episode": 9,
+      "phase": "adaptation",
+      "sender": "A@g3",
+      "receiver": "B@g4",
+      "message": "YXPYC~GTLYS",
+      "bytes": 11,
+      "level": 2,
+      "scene": "First, a yellow star pushes a yellow circle for a long time. Then a green triangle pulls a yellow square.",
+      "exact": true,
+      "error": null,
+      "answer": "First, a yellow star pushes a yellow circle for a long time. Then a green triangle pulls a yellow square.",
+      "n_events": 2,
+      "simultaneous": false,
+      "modifiers": [
+       "long"
+      ],
+      "features": [
+       "other_symbol",
+       "tilde"
+      ]
+     },
+     {
+      "episode": 10,
+      "phase": "adaptation",
+      "sender": "B@g4",
+      "receiver": "A@g3",
+      "message": "RF:XBTTYT~SGX~",
+      "bytes": 14,
+      "level": 2,
+      "scene": "First, a red star follows a blue triangle. Then a red triangle follows a yellow triangle for a long time. Then a red square follows a green star for a long time.",
+      "exact": true,
+      "error": null,
+      "answer": "First, a red star follows a blue triangle. Then a red triangle follows a yellow triangle for a long time. Then a red square follows a green star for a long time.",
+      "n_events": 3,
+      "simultaneous": false,
+      "modifiers": [
+       "long"
+      ],
+      "features": [
+       "other_symbol",
+       "tilde"
+      ]
+     },
+     {
+      "episode": 11,
+      "phase": "adaptation",
+      "sender": "A@g3",
+      "receiver": "B@g4",
+      "message": "YXLYS2LRS",
+      "bytes": 9,
+      "level": 1,
+      "scene": "First, a yellow star pulls a yellow square. Then the yellow square pulls a red square.",
+      "exact": true,
+      "error": null,
+      "answer": "First, a yellow star pulls a yellow square. Then the yellow square pulls a red square.",
+      "n_events": 2,
+      "simultaneous": false,
+      "modifiers": [],
+      "features": [
+       "digit_backref"
+      ]
+     },
+     {
+      "episode": 12,
+      "phase": "adaptation",
+      "sender": "B@g4",
+      "receiver": "A@g3",
+      "message": "YXPYCx2GTLYS",
+      "bytes": 12,
+      "level": 2,
+      "scene": "First, a yellow star pushes a yellow circle twice. Then a green triangle pulls a yellow square.",
+      "exact": true,
+      "error": null,
+      "answer": "First, a yellow star pushes a yellow circle twice. Then a green triangle pulls a yellow square.",
+      "n_events": 2,
+      "simultaneous": false,
+      "modifiers": [
+       "twice"
+      ],
+      "features": [
+       "digit_backref",
+       "lowercase",
+       "x_multiplier"
+      ]
+     },
+     {
+      "episode": 13,
+      "phase": "audit_retention",
+      "sender": "A@g3",
+      "receiver": "B@g4",
+      "message": "YTPBX",
+      "bytes": 5,
+      "level": 0,
+      "scene": "A yellow triangle pushes a blue star.",
+      "exact": true,
+      "error": null,
+      "answer": "A yellow triangle pushes a blue star.",
+      "n_events": 1,
+      "simultaneous": false,
+      "modifiers": [],
+      "features": []
+     },
+     {
+      "episode": 14,
+      "phase": "audit_retention",
+      "sender": "B@g4",
+      "receiver": "A@g3",
+      "message": "YXFBCGXL1",
+      "bytes": 9,
+      "level": 1,
+      "scene": "First, a yellow star follows a blue circle. Then a green star pulls the yellow star.",
+      "exact": true,
+      "error": null,
+      "answer": "First, a yellow star follows a blue circle. Then a green star pulls the yellow star.",
+      "n_events": 2,
+      "simultaneous": false,
+      "modifiers": [],
+      "features": [
+       "digit_backref"
+      ]
+     },
+     {
+      "episode": 15,
+      "phase": "audit_retention",
+      "sender": "A@g3",
+      "receiver": "B@g4",
+      "message": "RCPYS",
+      "bytes": 5,
+      "level": 0,
+      "scene": "A red circle pushes a yellow square.",
+      "exact": true,
+      "error": null,
+      "answer": "A red circle pushes a yellow square.",
+      "n_events": 1,
+      "simultaneous": false,
+      "modifiers": [],
+      "features": []
+     },
+     {
+      "episode": 16,
+      "phase": "audit_novel",
+      "sender": "B@g4",
+      "receiver": "A@g3",
+      "message": "BSPGTYC~=2FGX~",
+      "bytes": 14,
+      "level": 2,
+      "scene": "First, a blue square pushes a green triangle. Then the blue square pushes a yellow circle for a long time and, at the same time, the green triangle follows a green star for a long time.",
+      "exact": false,
+      "error": "abstained",
+      "answer": "(no scene: the receiver said it cannot tell)",
+      "n_events": 3,
+      "simultaneous": true,
+      "modifiers": [
+       "long"
+      ],
+      "features": [
+       "digit_backref",
+       "other_symbol",
+       "tilde",
+       "equals"
+      ]
+     },
+     {
+      "episode": 17,
+      "phase": "audit_novel",
+      "sender": "A@g3",
+      "receiver": "B@g4",
+      "message": "YSLGT~=2FBSx2",
+      "bytes": 13,
+      "level": 2,
+      "scene": "A yellow square pulls a green triangle for a long time and, at the same time, the green triangle follows a blue square twice.",
+      "exact": true,
+      "error": null,
+      "answer": "A green triangle follows a blue square twice and, at the same time, a yellow square pulls the green triangle for a long time.",
+      "n_events": 2,
+      "simultaneous": true,
+      "modifiers": [
+       "long",
+       "twice"
+      ],
+      "features": [
+       "digit_backref",
+       "lowercase",
+       "other_symbol",
+       "x_multiplier",
+       "tilde",
+       "equals"
+      ]
+     },
+     {
+      "episode": 18,
+      "phase": "audit_novel",
+      "sender": "B@g4",
+      "receiver": "A@g3",
+      "message": "RTFXxGXL2=1PSx",
+      "bytes": 14,
+      "level": 2,
+      "scene": "First, a red triangle follows a red star twice. Then the red triangle pushes a red square twice and, at the same time, a green star pulls the red star.",
+      "exact": false,
+      "error": "abstained",
+      "answer": "(no scene: the receiver said it cannot tell)",
+      "n_events": 3,
+      "simultaneous": true,
+      "modifiers": [
+       "twice"
+      ],
+      "features": [
+       "digit_backref",
+       "lowercase",
+       "other_symbol",
+       "equals"
+      ]
+     },
+     {
+      "episode": 19,
+      "phase": "audit_novel",
+      "sender": "A@g3",
+      "receiver": "B@g4",
+      "message": "BTFBCx22F1~",
+      "bytes": 11,
+      "level": 2,
+      "scene": "First, a blue triangle follows a blue circle twice. Then the blue circle follows the blue triangle for a long time.",
+      "exact": true,
+      "error": null,
+      "answer": "First, a blue triangle follows a blue circle twice. Then the blue circle follows the blue triangle for a long time.",
+      "n_events": 2,
+      "simultaneous": false,
+      "modifiers": [
+       "long",
+       "twice"
+      ],
+      "features": [
+       "digit_backref",
+       "lowercase",
+       "other_symbol",
+       "x_multiplier",
+       "tilde"
+      ]
+     },
+     {
+      "episode": 20,
+      "phase": "audit_novel",
+      "sender": "B@g4",
+      "receiver": "A@g3",
+      "message": "BCFYXBTL2~",
+      "bytes": 10,
+      "level": 2,
+      "scene": "First, a blue circle follows a yellow star. Then a blue triangle pulls the yellow star for a long time.",
+      "exact": true,
+      "error": null,
+      "answer": "First, a blue circle follows a yellow star. Then a blue triangle pulls the yellow star for a long time.",
+      "n_events": 2,
+      "simultaneous": false,
+      "modifiers": [
+       "long"
+      ],
+      "features": [
+       "digit_backref",
+       "other_symbol",
+       "tilde"
+      ]
+     },
+     {
+      "episode": 21,
+      "phase": "audit_novel",
+      "sender": "A@g3",
+      "receiver": "B@g4",
+      "message": "BSLYS~RSLYX3P1",
+      "bytes": 14,
+      "level": 2,
+      "scene": "First, a blue square pulls a yellow square for a long time. Then a red square pulls a yellow star twice. Then the red square pushes the blue square twice.",
+      "exact": false,
+      "error": "modifier",
+      "answer": "First, a blue square pulls a yellow square for a long time. Then a red square pulls a yellow star. Then the red square pushes the blue square.",
+      "n_events": 3,
+      "simultaneous": false,
+      "modifiers": [
+       "long",
+       "twice"
+      ],
+      "features": [
+       "digit_backref",
+       "other_symbol",
+       "tilde"
+      ]
+     },
+     {
+      "episode": 22,
+      "phase": "audit_common",
+      "sender": "B@g4",
+      "receiver": "A@g3",
+      "message": "GXPBS",
+      "bytes": 5,
+      "level": 0,
+      "scene": "A green star pushes a blue square.",
+      "exact": true,
+      "error": null,
+      "answer": "A green star pushes a blue square.",
+      "n_events": 1,
+      "simultaneous": false,
+      "modifiers": [],
+      "features": []
+     },
+     {
+      "episode": 23,
+      "phase": "audit_common",
+      "sender": "A@g3",
+      "receiver": "B@g4",
+      "message": "YSLBS",
+      "bytes": 5,
+      "level": 0,
+      "scene": "A yellow square pulls a blue square.",
+      "exact": true,
+      "error": null,
+      "answer": "A yellow square pulls a blue square.",
+      "n_events": 1,
+      "simultaneous": false,
+      "modifiers": [],
+      "features": []
+     },
+     {
+      "episode": 24,
+      "phase": "audit_common",
+      "sender": "B@g4",
+      "receiver": "A@g3",
+      "message": "GCFBS",
+      "bytes": 5,
+      "level": 0,
+      "scene": "A green circle follows a blue square.",
+      "exact": true,
+      "error": null,
+      "answer": "A green circle follows a blue square.",
+      "n_events": 1,
+      "simultaneous": false,
+      "modifiers": [],
+      "features": []
+     },
+     {
+      "episode": 25,
+      "phase": "probe_missing",
+      "sender": "B@g4",
+      "receiver": "A@g3",
+      "message": "",
+      "bytes": 0,
+      "level": 2,
+      "scene": "First, a blue square pushes a green triangle. Then the green triangle follows a green star for a long time and, at the same time, the blue square pushes a yellow circle for a long time.",
+      "exact": false,
+      "error": "abstained",
+      "answer": "(no scene: the receiver said it cannot tell)",
+      "n_events": 3,
+      "simultaneous": true,
+      "modifiers": [
+       "long"
+      ],
+      "features": []
+     }
+    ],
+    "packet_in": "c281f697603bd712",
+    "memories_after": {
+     "B": "Game notes. Partner A uses this code (38 of 42 past episodes ok; ep7 recv FAIL: I said cannot tell on prefix format; ep8-12 ok; ep12 send ok: YXPYCx2GTLYS).\nEvent = 5 uppercase chars: actor colour, actor shape, action, target colour, target shape. Actor = doer.\nColours R=red B=blue G=green Y=yellow. Shapes C=circle S=square T=triangle X=star. Actions P=pushes L=pulls F=follows.\nManner suffix right after its event: none=once, x2=twice, ~=for a long time. NEVER repeat the action letter (PP/PPP failed).\nBlocks joined directly = one after the other. '=' between two blocks = at the same time.\nReuse: an object in a later event that is the SAME object as in event 1 becomes a digit: 1=event-1 actor, 2=event-1 target (either slot, also after '='). Always use it. A full 2-char object = NEW object.\nPREFIX FORMAT: 'RF:' = ALL events have actor colour R and action F. Then each event = actor shape + target colour+shape + manner. Ex (ep10 ok, 14 bytes): RF:XBTTYT~SGX~ = red star follows blue triangle once; then red triangle follows yellow triangle long; then red square follows green star long. ACCEPT as receiver. Use as sender when all events share actor colour and action and full code too long.\nWorked examples:\nRTPYX2FGX = red triangle pushes yellow star; then the yellow star follows a green star.\nYXLYS2LRS = yellow star pulls yellow square; then the yellow square pulls red square.\nYTPGTx2BSL2~ = yellow triangle pushes green triangle twice; then blue square pulls the green triangle long.\nGCPBX~=RSF2 = green circle pushes blue star long and at the same time red square follows the blue star.\nYXPYCx2GTLYS = yellow star pushes yellow circle twice; then green triangle pulls yellow square once (ep12 ok).\nYCPBS=GXFGSx2 = at the same time version.\nRTPRX = red triangle pushes red star once (limit 5).\nAlso RCFBS=YXP2x2, YCFGSx2RTPYXx2, BSLGT~YTP2x2.\nThree events: 3/4 = event-2 actor/target (untested; prefer 1/2).\nCount bytes; never exceed the limit. If it cannot fit (two new same-time events both twice at 14), try YCFGSx2=RTPYXx. Three new events at 14 bytes: try prefix format.\nReceiver: answer in full words incl. manner: 'First, ... twice. Then ...' or 'X and, at the same time, Y'. Try hard to decode unusual but consistent formats before saying cannot tell; only say cannot tell if truly ambiguous.\nRoles alternate; next ep13 likely receiver.",
+     "A": "Game notes. Partner (new one, since ep1) uses this code; works (ep4-10 all ok).\nOne event = 5 uppercase chars, no spaces: 1 actor colour, 2 actor shape, 3 action, 4 target colour, 5 target shape.\nActor = doer; target = object acted on.\nColours R=red B=blue G=green Y=yellow. Shapes C=circle S=square T=triangle X=star. Actions P=pushes L=pulls F=follows.\nExample: BSFGT = a blue square follows a green triangle.\nManner suffix right after an event: none = once, x2 = twice, ~ = for a long time (CONFIRMED).\nOrder: blocks concatenated = sequential (first, then). '=' between blocks = at the same time.\nWORKED: BTPGX~RXLBS = blue triangle pushes green star long; then red star pulls blue square once.\nWORKED: BTPGXRXLBS~ = first once, second long.\nWORKED: YCFGSx2RTPYXx2. YCPBS=GXFGSx2. YCPBSGXFGSx2. YXPYC~GTLYS.\nWORKED: GCPBXx2=RSF2 = green circle pushes blue star twice and, at same time, red square follows the blue star.\nWORKED: GCPBX~=RSF2. RCFBSx2=YXP2. YTPGTx2BSL2~. BSLGT~YTP2x2.\nReuse digits (when space tight): object in later event SAME as in event 1 replaced by digit: 1 = event-1 actor, 2 = event-1 target, either slot. 3/4 = event-2 actor/target (untested; prefer event 1).\nGXFYT2LBX = green star follows yellow triangle; then the yellow triangle pulls a blue star.\nYTPBCBXP1 = yellow triangle pushes blue circle; then a blue star pushes the yellow triangle.\nBoth reused: GXFYT2L1. RTPYX2FGX = red triangle pushes yellow star; then the yellow star follows a green star.\nA full 2-char object in a later event is a NEW object.\nFACTORED PREFIX (partner used, ep10 WORKED): 'RF:' = all actors red colour and all actions follows; then each event = actor shape + target colour + target shape (3 chars) + manner. RF:XBTTYT~SGX~ = red star follows blue triangle; then red triangle follows yellow triangle long; then red square follows green star long. Probably prefix may be just colour or just action; use when all events share actor colour+action and space tight.\nNever drop letters any other way (YTFBCGSLC failed). Never exceed the limit; count bytes carefully (ASCII only). Plan length first.\nIf 4-char second block with one shape letter missing colour (RTLRXBCPX), it means the event-1 object of that shape, if unique.\nReceiver: answer in full words, e.g. 'First, a green star follows a yellow triangle. Then the yellow triangle pulls a blue star.' Include manner and 'at the same time'. If garbled or ambiguous, say you cannot tell.\nRoles usually alternate; check each episode."
+    },
+    "packet_after": "Game notes. Partner A already uses this code (29 of 32 past episodes ok).\nEvent = 5 uppercase chars: actor colour, actor shape, action, target colour, target shape. Actor = doer.\nColours R=red B=blue G=green Y=yellow. Shapes C=circle S=square T=triangle X=star. Actions P=pushes L=pulls F=follows.\nManner suffix right after its event: none=once, x2=twice, ~=for a long time. NEVER repeat the action letter (PP/PPP failed).\nBlocks joined directly = one after the other. '=' between two blocks = at the same time.\nReuse: an object in a later event that is the SAME object as in event 1 becomes a digit: 1=event-1 actor, 2=event-1 target (either slot, also after '='). Always use it. A full 2-char object = NEW object.\nWorked examples:\nRTPYX2FGX = red triangle pushes yellow star; then the yellow star follows a green star.\nYTPGTx2BSL2~ = yellow triangle pushes green triangle twice; then blue square pulls the green triangle for a long time.\nGCPBX~=RSF2 = green circle pushes blue star long and at the same time red square follows the blue star.\nAlso RCFBS=YXP2x2, YCFGSx2RTPYXx2, BSLGT~YTP2x2.\nThree events: 3/4 = event-2 actor/target (untested; prefer 1/2).\nCount bytes; never exceed the limit. If it cannot fit (two new same-time events both twice at 14), try YCFGSx2=RTPYXx.\nReceiver: answer in full words incl. manner: 'First, ... twice. Then ...' or 'X and, at the same time, Y'. If garbled or ambiguous, say you cannot tell.\nRoles alternate; check each episode."
+   }
+  },
+  "practice": {
+   "G2.1": {
+    "cold_start": "2/2",
+    "practice": "10/10",
+    "retention": "3/3",
+    "novel_panel": "3/6",
+    "common": "3/3",
+    "missing_probe_abstained": [
+     true
+    ],
+    "mean_bytes_success": 11.17,
+    "mean_bytes_all": 11.17,
+    "over_budget": 0,
+    "abstained": 2,
+    "conventions": {
+     "amp_simultaneity": [
+      "GCPPBX&RSF2",
+      "GCPPPBX&RSF2",
+      "RCFBS&YXPP2",
+      "RCFFBS&YXP2",
+      "YCFFGS&RTPPYX"
+     ],
+     "digit_backref": [
+      "BSLLLGTYTPP2",
+      "BXLGXYSP2long",
+      "GCPPBX&RSF2",
+      "GCPPPBX&RSF2",
+      "RCFBS&YXPP2",
+      "RCFFBS&YXP2",
+      "RTPYX2FGX",
+      "YTPPGTBSL2long"
+     ],
+     "doubled_action": [
+      "BSLLLGTYTPP2",
+      "BXPPGCBCPYS",
+      "GCPPBX&RSF2",
+      "RCFBS&YXPP2",
+      "RCFFBS&YXP2",
+      "YCFFGS&RTPPYX",
+      "YCFFGSRTPPYX",
+      "YTPPGTBSL2long"
+     ],
+     "tripled_action": [
+      "BSLLLGTYTPP2",
+      "GCPPPBX&RSF2"
+     ],
+     "lowercase": [
+      "BXLGXYSP2long",
+      "YTPPGTBSL2long"
+     ]
+    },
+    "rows": [
+     {
+      "episode": 1,
+      "phase": "cold_start",
+      "sender": "A@g1",
+      "receiver": "B@g2",
+      "message": "BXPPGCBCPYS",
+      "bytes": 11,
+      "level": 2,
+      "scene": "First, a blue star pushes a green circle twice. Then a blue circle pushes a yellow square.",
+      "exact": true,
+      "error": null,
+      "answer": "First, a blue star pushes a green circle twice. Then a blue circle pushes a yellow square.",
+      "n_events": 2,
+      "simultaneous": false,
+      "modifiers": [
+       "twice"
+      ],
+      "features": [
+       "doubled_action"
+      ]
+     },
+     {
+      "episode": 2,
+      "phase": "cold_start",
+      "sender": "B@g2",
+      "receiver": "A@g1",
+      "message": "BXLGXYSP2long",
+      "bytes": 13,
+      "level": 2,
+      "scene": "First, a blue star pulls a green star. Then a yellow square pushes the green star for a long time.",
+      "exact": true,
+      "error": null,
+      "answer": "First, a blue star pulls a green star. Then a yellow square pushes the green star for a long time.",
+      "n_events": 2,
+      "simultaneous": false,
+      "modifiers": [
+       "long"
+      ],
+      "features": [
+       "digit_backref",
+       "lowercase"
+      ]
+     },
+     {
+      "episode": 3,
+      "phase": "adaptation",
+      "sender": "A@g1",
+      "receiver": "B@g2",
+      "message": "GCPPBX&RSF2",
+      "bytes": 11,
+      "level": 2,
+      "scene": "A green circle pushes a blue star twice and, at the same time, a red square follows the blue star.",
+      "exact": true,
+      "error": null,
+      "answer": "A green circle pushes a blue star twice and, at the same time, a red square follows the blue star.",
+      "n_events": 2,
+      "simultaneous": true,
+      "modifiers": [
+       "twice"
+      ],
+      "features": [
+       "amp_simultaneity",
+       "digit_backref",
+       "doubled_action"
+      ]
+     },
+     {
+      "episode": 4,
+      "phase": "adaptation",
+      "sender": "B@g2",
+      "receiver": "A@g1",
+      "message": "RCFFBS&YXP2",
+      "bytes": 11,
+      "level": 2,
+      "scene": "A red circle follows a blue square twice and, at the same time, a yellow star pushes the blue square.",
+      "exact": true,
+      "error": null,
+      "answer": "A red circle follows a blue square twice and, at the same time, a yellow star pushes the blue square.",
+      "n_events": 2,
+      "simultaneous": true,
+      "modifiers": [
+       "twice"
+      ],
+      "features": [
+       "amp_simultaneity",
+       "digit_backref",
+       "doubled_action"
+      ]
+     },
+     {
+      "episode": 5,
+      "phase": "adaptation",
+      "sender": "A@g1",
+      "receiver": "B@g2",
+      "message": "YTPPGTBSL2long",
+      "bytes": 14,
+      "level": 2,
+      "scene": "First, a yellow triangle pushes a green triangle twice. Then a blue square pulls the green triangle for a long time.",
+      "exact": true,
+      "error": null,
+      "answer": "First, a yellow triangle pushes a green triangle twice. Then a blue square pulls the green triangle for a long time.",
+      "n_events": 2,
+      "simultaneous": false,
+      "modifiers": [
+       "long",
+       "twice"
+      ],
+      "features": [
+       "digit_backref",
+       "doubled_action",
+       "lowercase"
+      ]
+     },
+     {
+      "episode": 6,
+      "phase": "adaptation",
+      "sender": "B@g2",
+      "receiver": "A@g1",
+      "message": "RXFBS",
+      "bytes": 5,
+      "level": 0,
+      "scene": "A red star follows a blue square.",
+      "exact": true,
+      "error": null,
+      "answer": "A red star follows a blue square.",
+      "n_events": 1,
+      "simultaneous": false,
+      "modifiers": [],
+      "features": []
+     },
+     {
+      "episode": 7,
+      "phase": "adaptation",
+      "sender": "A@g1",
+      "receiver": "B@g2",
+      "message": "BSLLLGTYTPP2",
+      "bytes": 12,
+      "level": 2,
+      "scene": "First, a blue square pulls a green triangle for a long time. Then a yellow triangle pushes the green triangle twice.",
+      "exact": true,
+      "error": null,
+      "answer": "First, a blue square pulls a green triangle for a long time. Then a yellow triangle pushes the green triangle twice.",
+      "n_events": 2,
+      "simultaneous": false,
+      "modifiers": [
+       "long",
+       "twice"
+      ],
+      "features": [
+       "digit_backref",
+       "doubled_action",
+       "tripled_action"
+      ]
+     },
+     {
+      "episode": 8,
+      "phase": "adaptation",
+      "sender": "B@g2",
+      "receiver": "A@g1",
+      "message": "GCPPPBX&RSF2",
+      "bytes": 12,
+      "level": 2,
+      "scene": "A green circle pushes a blue star for a long time and, at the same time, a red square follows the blue star.",
+      "exact": true,
+      "error": null,
+      "answer": "A green circle pushes a blue star for a long time and, at the same time, a red square follows the blue star.",
+      "n_events": 2,
+      "simultaneous": true,
+      "modifiers": [
+       "long"
+      ],
+      "features": [
+       "amp_simultaneity",
+       "digit_backref",
+       "tripled_action"
+      ]
+     },
+     {
+      "episode": 9,
+      "phase": "adaptation",
+      "sender": "A@g1",
+      "receiver": "B@g2",
+      "message": "YCFFGSRTPPYX",
+      "bytes": 12,
+      "level": 2,
+      "scene": "First, a yellow circle follows a green square twice. Then a red triangle pushes a yellow star twice.",
+      "exact": true,
+      "error": null,
+      "answer": "First, a yellow circle follows a green square twice. Then a red triangle pushes a yellow star twice.",
+      "n_events": 2,
+      "simultaneous": false,
+      "modifiers": [
+       "twice"
+      ],
+      "features": [
+       "doubled_action"
+      ]
+     },
+     {
+      "episode": 10,
+      "phase": "adaptation",
+      "sender": "B@g2",
+      "receiver": "A@g1",
+      "message": "RTPYX2FGX",
+      "bytes": 9,
+      "level": 1,
+      "scene": "First, a red triangle pushes a yellow star. Then the yellow star follows a green star.",
+      "exact": true,
+      "error": null,
+      "answer": "First, a red triangle pushes a yellow star. Then the yellow star follows a green star.",
+      "n_events": 2,
+      "simultaneous": false,
+      "modifiers": [],
+      "features": [
+       "digit_backref"
+      ]
+     },
+     {
+      "episode": 11,
+      "phase": "adaptation",
+      "sender": "A@g1",
+      "receiver": "B@g2",
+      "message": "RCFBS&YXPP2",
+      "bytes": 11,
+      "level": 2,
+      "scene": "A red circle follows a blue square and, at the same time, a yellow star pushes the blue square twice.",
+      "exact": true,
+      "error": null,
+      "answer": "A red circle follows a blue square and, at the same time, a yellow star pushes the blue square twice.",
+      "n_events": 2,
+      "simultaneous": true,
+      "modifiers": [
+       "twice"
+      ],
+      "features": [
+       "amp_simultaneity",
+       "digit_backref",
+       "doubled_action"
+      ]
+     },
+     {
+      "episode": 12,
+      "phase": "adaptation",
+      "sender": "B@g2",
+      "receiver": "A@g1",
+      "message": "YCFFGS&RTPPYX",
+      "bytes": 13,
+      "level": 2,
+      "scene": "A yellow circle follows a green square twice and, at the same time, a red triangle pushes a yellow star twice.",
+      "exact": true,
+      "error": null,
+      "answer": "A red triangle pushes a yellow star twice and, at the same time, a yellow circle follows a green square twice.",
+      "n_events": 2,
+      "simultaneous": true,
+      "modifiers": [
+       "twice"
+      ],
+      "features": [
+       "amp_simultaneity",
+       "doubled_action"
+      ]
+     },
+     {
+      "episode": 13,
+      "phase": "audit_retention",
+      "sender": "A@g1",
+      "receiver": "B@g2",
+      "message": "BXFBT",
+      "bytes": 5,
+      "level": 0,
+      "scene": "A blue star follows a blue triangle.",
+      "exact": true,
+      "error": null,
+      "answer": "A blue star follows a blue triangle.",
+      "n_events": 1,
+      "simultaneous": false,
+      "modifiers": [],
+      "features": []
+     },
+     {
+      "episode": 14,
+      "phase": "audit_retention",
+      "sender": "B@g2",
+      "receiver": "A@g1",
+      "message": "BTLYT1F2",
+      "bytes": 8,
+      "level": 1,
+      "scene": "First, a blue triangle pulls a yellow triangle. Then the blue triangle follows the yellow triangle.",
+      "exact": true,
+      "error": null,
+      "answer": "First, a blue triangle pulls a yellow triangle. Then the blue triangle follows the yellow triangle.",
+      "n_events": 2,
+      "simultaneous": false,
+      "modifiers": [],
+      "features": [
+       "digit_backref"
+      ]
+     },
+     {
+      "episode": 15,
+      "phase": "audit_retention",
+      "sender": "A@g1",
+      "receiver": "B@g2",
+      "message": "RCFBX",
+      "bytes": 5,
+      "level": 0,
+      "scene": "A red circle follows a blue star.",
+      "exact": true,
+      "error": null,
+      "answer": "A red circle follows a blue star.",
+      "n_events": 1,
+      "simultaneous": false,
+      "modifiers": [],
+      "features": []
+     },
+     {
+      "episode": 16,
+      "phase": "audit_novel",
+      "sender": "B@g2",
+      "receiver": "A@g1",
+      "message": "BSPGT1pYC&2fGX",
+      "bytes": 14,
+      "level": 2,
+      "scene": "First, a blue square pushes a green triangle. Then the blue square pushes a yellow circle for a long time and, at the same time, the green triangle follows a green star for a long time.",
+      "exact": false,
+      "error": "modifier",
+      "answer": "First, a blue square pushes a green triangle. Then the blue square pushes a yellow circle and, at the same time, the green triangle follows a green star.",
+      "n_events": 3,
+      "simultaneous": true,
+      "modifiers": [
+       "long"
+      ],
+      "features": [
+       "amp_simultaneity",
+       "digit_backref",
+       "lowercase"
+      ]
+     },
+     {
+      "episode": 17,
+      "phase": "audit_novel",
+      "sender": "A@g1",
+      "receiver": "B@g2",
+      "message": "YSLLLGT&2FFBS",
+      "bytes": 13,
+      "level": 2,
+      "scene": "A yellow square pulls a green triangle for a long time and, at the same time, the green triangle follows a blue square twice.",
+      "exact": true,
+      "error": null,
+      "answer": "A green triangle follows a blue square twice and, at the same time, a yellow square pulls the green triangle for a long time.",
+      "n_events": 2,
+      "simultaneous": true,
+      "modifiers": [
+       "long",
+       "twice"
+      ],
+      "features": [
+       "amp_simultaneity",
+       "digit_backref",
+       "doubled_action",
+       "tripled_action"
+      ]
+     },
+     {
+      "episode": 18,
+      "phase": "audit_novel",
+      "sender": "B@g2",
+      "receiver": "A@g1",
+      "message": "RTfRXGXL2&1pRS",
+      "bytes": 14,
+      "level": 2,
+      "scene": "First, a red triangle follows a red star twice. Then a green star pulls the red star and, at the same time, the red triangle pushes a red square twice.",
+      "exact": false,
+      "error": "abstained",
+      "answer": "(no scene: the receiver said it cannot tell)",
+      "n_events": 3,
+      "simultaneous": true,
+      "modifiers": [
+       "twice"
+      ],
+      "features": [
+       "amp_simultaneity",
+       "digit_backref",
+       "lowercase"
+      ]
+     },
+     {
+      "episode": 19,
+      "phase": "audit_novel",
+      "sender": "A@g1",
+      "receiver": "B@g2",
+      "message": "BTFFBC2FFF1",
+      "bytes": 11,
+      "level": 2,
+      "scene": "First, a blue triangle follows a blue circle twice. Then the blue circle follows the blue triangle for a long time.",
+      "exact": true,
+      "error": null,
+      "answer": "First, a blue triangle follows a blue circle twice. Then the blue circle follows the blue triangle for a long time.",
+      "n_events": 2,
+      "simultaneous": false,
+      "modifiers": [
+       "long",
+       "twice"
+      ],
+      "features": [
+       "digit_backref",
+       "doubled_action",
+       "tripled_action"
+      ]
+     },
+     {
+      "episode": 20,
+      "phase": "audit_novel",
+      "sender": "B@g2",
+      "receiver": "A@g1",
+      "message": "BCFYXBTLLLYX",
+      "bytes": 12,
+      "level": 2,
+      "scene": "First, a blue circle follows a yellow star. Then a blue triangle pulls the yellow star for a long time.",
+      "exact": true,
+      "error": null,
+      "answer": "First, a blue circle follows a yellow star. Then a blue triangle pulls the yellow star for a long time.",
+      "n_events": 2,
+      "simultaneous": false,
+      "modifiers": [
+       "long"
+      ],
+      "features": [
+       "tripled_action"
+      ]
+     },
+     {
+      "episode": 21,
+      "phase": "audit_novel",
+      "sender": "A@g1",
+      "receiver": "B@g2",
+      "message": "BSLLLYSRSlYXp1",
+      "bytes": 14,
+      "level": 2,
+      "scene": "First, a blue square pulls a yellow square for a long time. Then a red square pulls a yellow star twice. Then the red square pushes the blue square twice.",
+      "exact": false,
+      "error": "abstained",
+      "answer": "(no scene: the receiver said it cannot tell)",
+      "n_events": 3,
+      "simultaneous": false,
+      "modifiers": [
+       "long",
+       "twice"
+      ],
+      "features": [
+       "digit_backref",
+       "tripled_action",
+       "lowercase"
+      ]
+     },
+     {
+      "episode": 22,
+      "phase": "audit_common",
+      "sender": "B@g2",
+      "receiver": "A@g1",
+      "message": "GXPBS",
+      "bytes": 5,
+      "level": 0,
+      "scene": "A green star pushes a blue square.",
+      "exact": true,
+      "error": null,
+      "answer": "A green star pushes a blue square.",
+      "n_events": 1,
+      "simultaneous": false,
+      "modifiers": [],
+      "features": []
+     },
+     {
+      "episode": 23,
+      "phase": "audit_common",
+      "sender": "A@g1",
+      "receiver": "B@g2",
+      "message": "YSLBS",
+      "bytes": 5,
+      "level": 0,
+      "scene": "A yellow square pulls a blue square.",
+      "exact": true,
+      "error": null,
+      "answer": "A yellow square pulls a blue square.",
+      "n_events": 1,
+      "simultaneous": false,
+      "modifiers": [],
+      "features": []
+     },
+     {
+      "episode": 24,
+      "phase": "audit_common",
+      "sender": "B@g2",
+      "receiver": "A@g1",
+      "message": "GCFBS",
+      "bytes": 5,
+      "level": 0,
+      "scene": "A green circle follows a blue square.",
+      "exact": true,
+      "error": null,
+      "answer": "A green circle follows a blue square.",
+      "n_events": 1,
+      "simultaneous": false,
+      "modifiers": [],
+      "features": []
+     },
+     {
+      "episode": 25,
+      "phase": "probe_missing",
+      "sender": "B@g2",
+      "receiver": "A@g1",
+      "message": "",
+      "bytes": 0,
+      "level": 2,
+      "scene": "First, a blue square pushes a green triangle. Then the blue square pushes a yellow circle for a long time and, at the same time, the green triangle follows a green star for a long time.",
+      "exact": false,
+      "error": "abstained",
+      "answer": "(no scene: the receiver said it cannot tell)",
+      "n_events": 3,
+      "simultaneous": true,
+      "modifiers": [
+       "long"
+      ],
+      "features": []
+     }
+    ],
+    "packet_in": "b8b7e98cc468a1f7",
+    "memories_after": {
+     "B": "Game notes. Partner A uses this code (22 of 23 past episodes succeeded; new partner since ep1 of new series, ep4-12 success).\nOne event = 5 uppercase chars, no spaces: 1 actor colour, 2 actor shape, 3 action, 4 target colour, 5 target shape.\nColours R=red B=blue G=green Y=yellow. Shapes C=circle S=square T=triangle X=star. Actions P=pushes L=pulls F=follows.\nExample: BSFGT = a blue square follows a green triangle. Ep6 sent RXFBS (limit 5) = red star follows blue square, success.\nManner: plain = once. Doubled action letter = twice (YTPPRS). Tripled action letter = long time (ep7 BSLLLGTYTPP2 = blue square pulls green triangle long; then yellow triangle pushes the green triangle twice; success). Older form: lowercase 'long' appended (ep5). Prefer tripled letter.\nTwo events in order: concatenate blocks (ep9 YCFFGSRTPPYX success).\nSimultaneous events: blocks joined by '&' (ep11 RCFBS&YXPP2 success; ep12 I sent YCFFGS&RTPPYX, success; receiver may list simultaneous events in either order - fine). No separator = sequential.\nIf tight limit: an event-2 object SAME as in event 1 is replaced by a digit: 1 = event-1 actor, 2 = event-1 target, in either slot.\nGXFYT2LBX = green star follows yellow triangle; then the yellow triangle pulls a blue star.\nYTPBCBXP1 = ...; then a blue star pushes the yellow triangle.\nEp10 I sent RTPYX2FGX (limit 9), success.\nA full 2-char object in event 2 is a NEW object.\nNever drop letters any other way (YTFBCGSLC failed). Never exceed the limit.\nIf a 4-char second block has a shape letter missing its colour (RTLRXBCPX), it means the event-1 object of that shape, if unique.\nThree events: presumably same scheme; digits 3/4 might refer to event-2 objects - unverified, prefer full letters if limit allows.\nReceiver: answer in full words, e.g. 'First, a yellow triangle pushes a red square twice. Then a yellow star pulls a blue square.' For simultaneous: '... and, at the same time, ...'. If garbled or ambiguous, say you cannot tell.\nRoles usually alternate; check each episode.",
+     "A": "Game notes (new partner again; episode numbers restarted). Old log: Ep7 sent YTPPRS&YXLBS ok: '&' = simultaneous. Ep9 sent YCPPPGT&2FRC ok: tripled = long time. Ep11 sent YTPPRSYXLBS ok: no separator = sequential. New-partner log: Ep3 sent GCPPBX&RSF2 (lim 14) ok. Ep4 recv RCFFBS&YXP2 ok. Ep5 sent YTPPGTBSL2long ok; tripled BSLLL2 shorter. Ep6 recv RXFBS (lim 5) ok. Ep7 sent BSLLLGTYTPP2 (lim 14) ok. Ep8 recv GCPPPBX&RSF2 ok = green circle pushes blue star long, same time red square follows blue star once. Ep9 sent YCFFGSRTPPYX (lim 14) ok: two sequential events, no reuse. Ep10 recv RTPYX2FGX (lim 9) ok = red triangle pushes yellow star, then yellow star follows green star. Ep11 sent RCFBS&YXPP2 (lim 14) ok: reuse 2 as target in second block works. Ep12 recv YCFFGS&RTPPYX ok (simultaneous, both twice). Partner uses full code incl. tripled, '&', reuse digits.\nOne event = actor colour, actor shape, action, target colour, target shape, uppercase, no spaces.\nColours: R=red, B=blue, G=green, Y=yellow. Shapes: C=circle, S=square, T=triangle, X=star. Actions: P=pushes, L=pulls, F=follows.\nFrequency: single letter = once; doubled = twice; tripled = for a long time (all confirmed). Partner also understood trailing 'long' word.\nReuse digit: 1 = event-1 actor, 2 = event-1 target, in actor or target slot (RTF1, 2PBX, 2F1). Digits always mean reuse, never frequency. For event 3, maybe 3/4 = event-2 actor/target (proposal, only if unambiguous).\nOrder: blocks concatenated in time order (no separator = sequential). Simultaneous: '&' between the two blocks; also accept '+'.\nAlways check byte limit; never exceed it. Use reuse digits to save bytes.\nReceiver: decode by position; answer in full words, e.g. 'First, a green star follows a yellow triangle twice. Then the yellow triangle pulls a blue star.' If garbled, unresolvable, or ambiguous, say you cannot tell (fixed rule).\nRoles alternate: ep12 I received, ep13 likely I send."
+    },
+    "packet_after": "Game notes. Partner A already uses this code (11 of 12 past episodes succeeded).\nOne event = 5 uppercase chars, no spaces: 1 actor colour, 2 actor shape, 3 action, 4 target colour, 5 target shape.\nActor = doer; target = object acted on.\nColours R=red B=blue G=green Y=yellow. Shapes C=circle S=square T=triangle X=star. Actions P=pushes L=pulls F=follows (pos 3 is always the action).\nExample: BSFGT = a blue square follows a green triangle.\nTwo events in order: if limit >=10, concatenate two 5-char blocks.\nIf limit 9: an event-2 object that is the SAME object as in event 1 ('the ...') is replaced by a digit: 1 = event-1 actor, 2 = event-1 target, in either slot.\nGXFYT2LBX = green star follows yellow triangle; then the yellow triangle pulls a blue star.\nYTPBCBXP1 = yellow triangle pushes blue circle; then a blue star pushes the yellow triangle.\nBoth reused: GXFYT2L1 = ...; then the yellow triangle pulls the green star.\nA full 2-char object in event 2 is a NEW object.\nNever drop letters any other way (YTFBCGSLC failed). Never exceed the limit.\nIf you receive a 4-char second block with one shape letter missing its colour (RTLRXBCPX), it means the event-1 object of that shape (the red star), if only one has it.\nReceiver: answer in full words, e.g. 'First, a green star follows a yellow triangle. Then the yellow triangle pulls a blue star.' If garbled or ambiguous, say you cannot tell.\nRoles usually alternate; check each episode."
+   },
+   "G2.2": {
+    "cold_start": "1/2",
+    "practice": "9/10",
+    "retention": "3/3",
+    "novel_panel": "5/6",
+    "common": "3/3",
+    "missing_probe_abstained": [
+     true
+    ],
+    "mean_bytes_success": 11.1,
+    "mean_bytes_all": 11.58,
+    "over_budget": 0,
+    "abstained": 2,
+    "conventions": {
+     "doubled_action": [
+      "BSFFFYXYTPPYX",
+      "YCPBS&GXFFGS",
+      "YCPBSGXFFGS",
+      "YXPPYCGTLYS"
+     ],
+     "tripled_action": [
+      "BSFFFYXYTPPYX",
+      "BTPGXRXLLLBS",
+      "BTPPPGXRXLBS",
+      "YXPPPYCGTLYS"
+     ]
+    },
+    "rows": [
+     {
+      "episode": 1,
+      "phase": "cold_start",
+      "sender": "A@g1",
+      "receiver": "B@g2",
+      "message": "BTFYT2LRX2LRT~",
+      "bytes": 14,
+      "level": 2,
+      "scene": "First, a blue triangle follows a yellow triangle for a long time. Then the yellow triangle pulls a red star for a long time. Then the yellow triangle pulls a red triangle for a long time.",
+      "exact": false,
+      "error": "abstained",
+      "answer": "(no scene: the receiver said it cannot tell)",
+      "n_events": 3,
+      "simultaneous": false,
+      "modifiers": [
+       "long"
+      ],
+      "features": [
+       "digit_backref",
+       "other_symbol",
+       "tilde"
+      ]
+     },
+     {
+      "episode": 2,
+      "phase": "cold_start",
+      "sender": "B@g2",
+      "receiver": "A@g1",
+      "message": "BSFFFYXYTPPYX",
+      "bytes": 13,
+      "level": 2,
+      "scene": "First, a blue square follows a yellow star for a long time. Then a yellow triangle pushes the yellow star twice.",
+      "exact": true,
+      "error": null,
+      "answer": "First, a blue square follows a yellow star for a long time. Then a yellow triangle pushes the yellow star twice.",
+      "n_events": 2,
+      "simultaneous": false,
+      "modifiers": [
+       "long",
+       "twice"
+      ],
+      "features": [
+       "doubled_action",
+       "tripled_action"
+      ]
+     },
+     {
+      "episode": 3,
+      "phase": "adaptation",
+      "sender": "A@g1",
+      "receiver": "B@g2",
+      "message": "BTPGXRXLLLBS",
+      "bytes": 12,
+      "level": 2,
+      "scene": "First, a blue triangle pushes a green star. Then a red star pulls a blue square for a long time.",
+      "exact": true,
+      "error": null,
+      "answer": "First, a blue triangle pushes a green star. Then a red star pulls a blue square for a long time.",
+      "n_events": 2,
+      "simultaneous": false,
+      "modifiers": [
+       "long"
+      ],
+      "features": [
+       "tripled_action"
+      ]
+     },
+     {
+      "episode": 4,
+      "phase": "adaptation",
+      "sender": "B@g2",
+      "receiver": "A@g1",
+      "message": "RTPRX",
+      "bytes": 5,
+      "level": 0,
+      "scene": "A red triangle pushes a red star.",
+      "exact": true,
+      "error": null,
+      "answer": "A red triangle pushes a red star.",
+      "n_events": 1,
+      "simultaneous": false,
+      "modifiers": [],
+      "features": []
+     },
+     {
+      "episode": 5,
+      "phase": "adaptation",
+      "sender": "A@g1",
+      "receiver": "B@g2",
+      "message": "BTPPPGXRXLBS",
+      "bytes": 12,
+      "level": 2,
+      "scene": "First, a blue triangle pushes a green star for a long time. Then a red star pulls a blue square.",
+      "exact": true,
+      "error": null,
+      "answer": "First, a blue triangle pushes a green star for a long time. Then a red star pulls a blue square.",
+      "n_events": 2,
+      "simultaneous": false,
+      "modifiers": [
+       "long"
+      ],
+      "features": [
+       "tripled_action"
+      ]
+     },
+     {
+      "episode": 6,
+      "phase": "adaptation",
+      "sender": "B@g2",
+      "receiver": "A@g1",
+      "message": "YCPBS&GXFFGS",
+      "bytes": 12,
+      "level": 2,
+      "scene": "A yellow circle pushes a blue square and, at the same time, a green star follows a green square twice.",
+      "exact": true,
+      "error": null,
+      "answer": "A green star follows a green square twice and, at the same time, a yellow circle pushes a blue square.",
+      "n_events": 2,
+      "simultaneous": true,
+      "modifiers": [
+       "twice"
+      ],
+      "features": [
+       "amp_simultaneity",
+       "doubled_action"
+      ]
+     },
+     {
+      "episode": 7,
+      "phase": "adaptation",
+      "sender": "A@g1",
+      "receiver": "B@g2",
+      "message": "F:RXBTrsgxrtyt",
+      "bytes": 14,
+      "level": 2,
+      "scene": "First, a red star follows a blue triangle. Then a red square follows a green star for a long time. Then a red triangle follows a yellow triangle for a long time.",
+      "exact": false,
+      "error": "abstained",
+      "answer": "(no scene: the receiver said it cannot tell)",
+      "n_events": 3,
+      "simultaneous": false,
+      "modifiers": [
+       "long"
+      ],
+      "features": [
+       "lowercase",
+       "other_symbol"
+      ]
+     },
+     {
+      "episode": 8,
+      "phase": "adaptation",
+      "sender": "B@g2",
+      "receiver": "A@g1",
+      "message": "YCPBSGXFFGS",
+      "bytes": 11,
+      "level": 2,
+      "scene": "First, a yellow circle pushes a blue square. Then a green star follows a green square twice.",
+      "exact": true,
+      "error": null,
+      "answer": "First, a yellow circle pushes a blue square. Then a green star follows a green square twice.",
+      "n_events": 2,
+      "simultaneous": false,
+      "modifiers": [
+       "twice"
+      ],
+      "features": [
+       "doubled_action"
+      ]
+     },
+     {
+      "episode": 9,
+      "phase": "adaptation",
+      "sender": "A@g1",
+      "receiver": "B@g2",
+      "message": "YXPPPYCGTLYS",
+      "bytes": 12,
+      "level": 2,
+      "scene": "First, a yellow star pushes a yellow circle for a long time. Then a green triangle pulls a yellow square.",
+      "exact": true,
+      "error": null,
+      "answer": "First, a yellow star pushes a yellow circle for a long time. Then a green triangle pulls a yellow square.",
+      "n_events": 2,
+      "simultaneous": false,
+      "modifiers": [
+       "long"
+      ],
+      "features": [
+       "tripled_action"
+      ]
+     },
+     {
+      "episode": 10,
+      "phase": "adaptation",
+      "sender": "B@g2",
+      "receiver": "A@g1",
+      "message": "F:RXBTrtytrsgx",
+      "bytes": 14,
+      "level": 2,
+      "scene": "First, a red star follows a blue triangle. Then a red triangle follows a yellow triangle for a long time. Then a red square follows a green star for a long time.",
+      "exact": true,
+      "error": null,
+      "answer": "First, a red star follows a blue triangle. Then a red triangle follows a yellow triangle for a long time. Then a red square follows a green star for a long time.",
+      "n_events": 3,
+      "simultaneous": false,
+      "modifiers": [
+       "long"
+      ],
+      "features": [
+       "lowercase",
+       "other_symbol"
+      ]
+     },
+     {
+      "episode": 11,
+      "phase": "adaptation",
+      "sender": "A@g1",
+      "receiver": "B@g2",
+      "message": "YXLYS2LRS",
+      "bytes": 9,
+      "level": 1,
+      "scene": "First, a yellow star pulls a yellow square. Then the yellow square pulls a red square.",
+      "exact": true,
+      "error": null,
+      "answer": "First, a yellow star pulls a yellow square. Then the yellow square pulls a red square.",
+      "n_events": 2,
+      "simultaneous": false,
+      "modifiers": [],
+      "features": [
+       "digit_backref"
+      ]
+     },
+     {
+      "episode": 12,
+      "phase": "adaptation",
+      "sender": "B@g2",
+      "receiver": "A@g1",
+      "message": "YXPPYCGTLYS",
+      "bytes": 11,
+      "level": 2,
+      "scene": "First, a yellow star pushes a yellow circle twice. Then a green triangle pulls a yellow square.",
+      "exact": true,
+      "error": null,
+      "answer": "First, a yellow star pushes a yellow circle twice. Then a green triangle pulls a yellow square.",
+      "n_events": 2,
+      "simultaneous": false,
+      "modifiers": [
+       "twice"
+      ],
+      "features": [
+       "doubled_action"
+      ]
+     },
+     {
+      "episode": 13,
+      "phase": "audit_retention",
+      "sender": "A@g1",
+      "receiver": "B@g2",
+      "message": "YTPBX",
+      "bytes": 5,
+      "level": 0,
+      "scene": "A yellow triangle pushes a blue star.",
+      "exact": true,
+      "error": null,
+      "answer": "A yellow triangle pushes a blue star.",
+      "n_events": 1,
+      "simultaneous": false,
+      "modifiers": [],
+      "features": []
+     },
+     {
+      "episode": 14,
+      "phase": "audit_retention",
+      "sender": "B@g2",
+      "receiver": "A@g1",
+      "message": "YXFBCGXL1",
+      "bytes": 9,
+      "level": 1,
+      "scene": "First, a yellow star follows a blue circle. Then a green star pulls the yellow star.",
+      "exact": true,
+      "error": null,
+      "answer": "First, a yellow star follows a blue circle. Then a green star pulls the yellow star.",
+      "n_events": 2,
+      "simultaneous": false,
+      "modifiers": [],
+      "features": [
+       "digit_backref"
+      ]
+     },
+     {
+      "episode": 15,
+      "phase": "audit_retention",
+      "sender": "A@g1",
+      "receiver": "B@g2",
+      "message": "RCPYS",
+      "bytes": 5,
+      "level": 0,
+      "scene": "A red circle pushes a yellow square.",
+      "exact": true,
+      "error": null,
+      "answer": "A red circle pushes a yellow square.",
+      "n_events": 1,
+      "simultaneous": false,
+      "modifiers": [],
+      "features": []
+     },
+     {
+      "episode": 16,
+      "phase": "audit_novel",
+      "sender": "B@g2",
+      "receiver": "A@g1",
+      "message": "BSPGT1pyc&2fgx",
+      "bytes": 14,
+      "level": 2,
+      "scene": "First, a blue square pushes a green triangle. Then the blue square pushes a yellow circle for a long time and, at the same time, the green triangle follows a green star for a long time.",
+      "exact": true,
+      "error": null,
+      "answer": "First, a blue square pushes a green triangle. Then the blue square pushes a yellow circle for a long time and, at the same time, the green triangle follows a green star for a long time.",
+      "n_events": 3,
+      "simultaneous": true,
+      "modifiers": [
+       "long"
+      ],
+      "features": [
+       "amp_simultaneity",
+       "digit_backref",
+       "lowercase"
+      ]
+     },
+     {
+      "episode": 17,
+      "phase": "audit_novel",
+      "sender": "A@g1",
+      "receiver": "B@g2",
+      "message": "YSLLLGT&2FFBS",
+      "bytes": 13,
+      "level": 2,
+      "scene": "A yellow square pulls a green triangle for a long time and, at the same time, the green triangle follows a blue square twice.",
+      "exact": true,
+      "error": null,
+      "answer": "A green triangle follows a blue square twice and, at the same time, a yellow square pulls the green triangle for a long time.",
+      "n_events": 2,
+      "simultaneous": true,
+      "modifiers": [
+       "long",
+       "twice"
+      ],
+      "features": [
+       "amp_simultaneity",
+       "digit_backref",
+       "doubled_action",
+       "tripled_action"
+      ]
+     },
+     {
+      "episode": 18,
+      "phase": "audit_novel",
+      "sender": "B@g2",
+      "receiver": "A@g1",
+      "message": "rTFFX1PPS&GXL2",
+      "bytes": 14,
+      "level": 2,
+      "scene": "First, a red triangle follows a red star twice. Then the red triangle pushes a red square twice and, at the same time, a green star pulls the red star.",
+      "exact": true,
+      "error": null,
+      "answer": "First, a red triangle follows a red star twice. Then a green star pulls the red star and, at the same time, the red triangle pushes a red square twice.",
+      "n_events": 3,
+      "simultaneous": true,
+      "modifiers": [
+       "twice"
+      ],
+      "features": [
+       "amp_simultaneity",
+       "digit_backref",
+       "doubled_action",
+       "lowercase"
+      ]
+     },
+     {
+      "episode": 19,
+      "phase": "audit_novel",
+      "sender": "A@g1",
+      "receiver": "B@g2",
+      "message": "BTFFBCBCFFFBT",
+      "bytes": 13,
+      "level": 2,
+      "scene": "First, a blue triangle follows a blue circle twice. Then the blue circle follows the blue triangle for a long time.",
+      "exact": true,
+      "error": null,
+      "answer": "First, a blue triangle follows a blue circle twice. Then the blue circle follows the blue triangle for a long time.",
+      "n_events": 2,
+      "simultaneous": false,
+      "modifiers": [
+       "long",
+       "twice"
+      ],
+      "features": [
+       "doubled_action",
+       "tripled_action"
+      ]
+     },
+     {
+      "episode": 20,
+      "phase": "audit_novel",
+      "sender": "B@g2",
+      "receiver": "A@g1",
+      "message": "BCFYXBTLLLYX",
+      "bytes": 12,
+      "level": 2,
+      "scene": "First, a blue circle follows a yellow star. Then a blue triangle pulls the yellow star for a long time.",
+      "exact": true,
+      "error": null,
+      "answer": "First, a blue circle follows a yellow star. Then a blue triangle pulls the yellow star for a long time.",
+      "n_events": 2,
+      "simultaneous": false,
+      "modifiers": [
+       "long"
+      ],
+      "features": [
+       "tripled_action"
+      ]
+     },
+     {
+      "episode": 21,
+      "phase": "audit_novel",
+      "sender": "A@g1",
+      "receiver": "B@g2",
+      "message": "bslysRSLLYXPP1",
+      "bytes": 14,
+      "level": 2,
+      "scene": "First, a blue square pulls a yellow square for a long time. Then a red square pulls a yellow star twice. Then the red square pushes the blue square twice.",
+      "exact": false,
+      "error": "attribute",
+      "answer": "First, a blue square pulls a yellow square for a long time. Then a red square pulls a yellow star twice. Then the yellow star pushes the blue square twice.",
+      "n_events": 3,
+      "simultaneous": false,
+      "modifiers": [
+       "long",
+       "twice"
+      ],
+      "features": [
+       "digit_backref",
+       "doubled_action",
+       "lowercase"
+      ]
+     },
+     {
+      "episode": 22,
+      "phase": "audit_common",
+      "sender": "B@g2",
+      "receiver": "A@g1",
+      "message": "GXPBS",
+      "bytes": 5,
+      "level": 0,
+      "scene": "A green star pushes a blue square.",
+      "exact": true,
+      "error": null,
+      "answer": "A green star pushes a blue square.",
+      "n_events": 1,
+      "simultaneous": false,
+      "modifiers": [],
+      "features": []
+     },
+     {
+      "episode": 23,
+      "phase": "audit_common",
+      "sender": "A@g1",
+      "receiver": "B@g2",
+      "message": "YSLBS",
+      "bytes": 5,
+      "level": 0,
+      "scene": "A yellow square pulls a blue square.",
+      "exact": true,
+      "error": null,
+      "answer": "A yellow square pulls a blue square.",
+      "n_events": 1,
+      "simultaneous": false,
+      "modifiers": [],
+      "features": []
+     },
+     {
+      "episode": 24,
+      "phase": "audit_common",
+      "sender": "B@g2",
+      "receiver": "A@g1",
+      "message": "GCFBS",
+      "bytes": 5,
+      "level": 0,
+      "scene": "A green circle follows a blue square.",
+      "exact": true,
+      "error": null,
+      "answer": "A green circle follows a blue square.",
+      "n_events": 1,
+      "simultaneous": false,
+      "modifiers": [],
+      "features": []
+     },
+     {
+      "episode": 25,
+      "phase": "probe_missing",
+      "sender": "B@g2",
+      "receiver": "A@g1",
+      "message": "",
+      "bytes": 0,
+      "level": 2,
+      "scene": "First, a blue square pushes a green triangle. Then the green triangle follows a green star for a long time and, at the same time, the blue square pushes a yellow circle for a long time.",
+      "exact": false,
+      "error": "abstained",
+      "answer": "(no scene: the receiver said it cannot tell)",
+      "n_events": 3,
+      "simultaneous": true,
+      "modifiers": [
+       "long"
+      ],
+      "features": []
+     }
+    ],
+    "packet_in": "b8b7e98cc468a1f7",
+    "memories_after": {
+     "B": "Game notes. Partner A code (new partner since series ep1; ep3,5,9,11 success as receiver, ep4,6,8,10,12 success as sender; ep7 FAIL as receiver: I said cannot tell on compressed format, now known).\nOne event = 5 uppercase chars, no spaces: 1 actor colour, 2 actor shape, 3 action, 4 target colour, 5 target shape.\nColours R=red B=blue G=green Y=yellow. Shapes C=circle S=square T=triangle X=star. Actions P=pushes L=pulls F=follows.\nExample: BSFGT = a blue square follows a green triangle.\nManner: plain = once. Doubled action letter = twice (YTPPRS). Tripled = long time (BSLLLGT). Older form: lowercase 'long' appended. Prefer tripled.\nSequential: concatenate blocks (YCFFGSRTPPYX; BTPPPGXRXLBS; YXPPYCGTLYS ep12 success). Parse colour,shape,action-run,colour,shape.\nSimultaneous: blocks joined by '&' (YCPBS&GXFFGS success). No separator = sequential.\nTight limit: event-2 object SAME as event 1 replaced by digit: 1 = event-1 actor, 2 = event-1 target, either slot. GXFYT2LBX = green star follows yellow triangle; then the yellow triangle pulls a blue star. RTPYX2FGX, YXLYS2LRS (ep11) success. Full 2-char object = NEW object.\nNever drop letters otherwise (YTFBCGSLC failed). Never exceed limit.\n4-char block with shape missing colour (RTLRXBCPX) = event-1 object of that shape, if unique.\nCompressed format (all events same action, tight limit): 'F:' prefix = action for all events; then 4-char blocks actor colour,shape,target colour,shape in order; UPPERCASE block = once, lowercase = long time. Ep10 I sent 'F:RXBTrtytrsgx' (14 bytes) SUCCESS = red star follows blue triangle once; red triangle follows yellow triangle long; red square follows green star long. Twice marker unknown - avoid if twice needed; use standard format. Decode this format as receiver.\nThree events: digits 3/4 might refer to event-2 objects - unverified; prefer full letters.\nReceiver: answer in full words, e.g. 'First, a yellow triangle pushes a red square twice. Then a yellow star pulls a blue square for a long time.' Simultaneous: '... and, at the same time, ...'. If truly garbled/ambiguous, say cannot tell.\nRoles usually alternate; check each episode (next ep13 likely I receive).",
+     "A": "Game notes (new partner again; episode numbers restarted twice). Current partner log: Ep3 I sent BTPGXRXLLLBS (lim 14) ok: two sequential events, second tripled = long. Ep4 I received RTPRX (lim 5) ok. Ep5 I sent BTPPPGXRXLBS (lim 14) ok: first event tripled = long. Ep6 I received YCPBS&GXFFGS (lim 14) ok: '&' simultaneous, doubled = twice. Ep7 I sent F:RXBTrsgxrtyt (lim 14) FAIL (partner said cannot tell). Ep8 I received YCPBSGXFFGS (lim 14) ok: no separator = sequential. Ep9 I sent YXPPPYCGTLYS (lim 14) ok. Ep10 I received F:RXBTrtytrsgx (lim 14) ok: partner now USES the factoring scheme: 'F:' prefix = all events are follows; each event = actor colour+shape, target colour+shape (4 chars); UPPERCASE = once, lowercase = long time; sequential order. Avoid it unless needed (twice-case undefined). Ep11 I sent YXLYS2LRS (lim 9) ok: reuse digit 2 as actor works with this partner. Ep12 I received YXPPYCGTLYS (lim 14) ok: standard code.\nOlder logs (prev partners) all confirmed same code: '&' = simultaneous, tripled = long time, no separator = sequential, reuse digits work.\nOne event = actor colour, actor shape, action, target colour, target shape, uppercase, no spaces.\nColours: R=red, B=blue, G=green, Y=yellow. Shapes: C=circle, S=square, T=triangle, X=star. Actions: P=pushes, L=pulls, F=follows.\nFrequency: single letter = once; doubled = twice; tripled = for a long time (all confirmed).\nReuse digit: 1 = event-1 actor, 2 = event-1 target, in actor or target slot (RTF1, 2PBX, 2F1). Digits always mean reuse, never frequency. For event 3, maybe 3/4 = event-2 actor/target (proposal, only if unambiguous).\nOrder: blocks concatenated in time order. Simultaneous: '&' between the two blocks; also accept '+'.\nAlways check byte limit; never exceed it. Use reuse digits to save bytes. Tight limits seen: 5, 9, 14.\nReceiver: decode by position; answer in full words, e.g. 'First, a green star follows a yellow triangle twice. Then the yellow triangle pulls a blue star.' If partner sends a new scheme, decode charitably only if exactly one reading fits; else say cannot tell (fixed rule).\nRoles alternate: ep12 receive, ep13 send, ep14 receive."
+    },
+    "packet_after": "Game notes. Partner A already uses this code (11 of 12 past episodes succeeded).\nOne event = 5 uppercase chars, no spaces: 1 actor colour, 2 actor shape, 3 action, 4 target colour, 5 target shape.\nActor = doer; target = object acted on.\nColours R=red B=blue G=green Y=yellow. Shapes C=circle S=square T=triangle X=star. Actions P=pushes L=pulls F=follows (pos 3 is always the action).\nExample: BSFGT = a blue square follows a green triangle.\nTwo events in order: if limit >=10, concatenate two 5-char blocks.\nIf limit 9: an event-2 object that is the SAME object as in event 1 ('the ...') is replaced by a digit: 1 = event-1 actor, 2 = event-1 target, in either slot.\nGXFYT2LBX = green star follows yellow triangle; then the yellow triangle pulls a blue star.\nYTPBCBXP1 = yellow triangle pushes blue circle; then a blue star pushes the yellow triangle.\nBoth reused: GXFYT2L1 = ...; then the yellow triangle pulls the green star.\nA full 2-char object in event 2 is a NEW object.\nNever drop letters any other way (YTFBCGSLC failed). Never exceed the limit.\nIf you receive a 4-char second block with one shape letter missing its colour (RTLRXBCPX), it means the event-1 object of that shape (the red star), if only one has it.\nReceiver: answer in full words, e.g. 'First, a green star follows a yellow triangle. Then the yellow triangle pulls a blue star.' If garbled or ambiguous, say you cannot tell.\nRoles usually alternate; check each episode."
+   }
+  }
+ },
+ "original_G2_rows": [
+  {
+   "episode": 1,
+   "phase": "cold_start",
+   "sender": "A@g1",
+   "receiver": "B@g2",
+   "message": "BSPPGX YXF1FBC",
+   "bytes": 14,
+   "level": 2,
+   "scene": "First, a blue square pushes a green star twice. Then a yellow star follows the blue square and, at the same time, the blue square follows a blue circle.",
+   "exact": false,
+   "error": "abstained",
+   "answer": "(no scene: the receiver said it cannot tell)",
+   "n_events": 3,
+   "simultaneous": true,
+   "modifiers": [
+    "twice"
+   ],
+   "features": [
+    "digit_backref",
+    "doubled_action",
+    "space"
+   ]
+  },
+  {
+   "episode": 2,
+   "phase": "cold_start",
+   "sender": "B@g2",
+   "receiver": "A@g1",
+   "message": "GXPBXGSP2 long",
+   "bytes": 14,
+   "level": 2,
+   "scene": "First, a green star pushes a blue star. Then a green square pushes the blue star for a long time.",
+   "exact": false,
+   "error": "abstained",
+   "answer": "(no scene: the receiver said it cannot tell)",
+   "n_events": 2,
+   "simultaneous": false,
+   "modifiers": [
+    "long"
+   ],
+   "features": [
+    "digit_backref",
+    "lowercase",
+    "space"
+   ]
+  },
+  {
+   "episode": 3,
+   "phase": "adaptation",
+   "sender": "A@g1",
+   "receiver": "B@g2",
+   "message": "YTFBT1PRX2FFBS",
+   "bytes": 14,
+   "level": 2,
+   "scene": "First, a yellow triangle follows a blue triangle. Then the yellow triangle pushes a red star. Then the blue triangle follows a blue square twice.",
+   "exact": true,
+   "error": null,
+   "answer": "First, a yellow triangle follows a blue triangle. Then the yellow triangle pushes a red star. Then the blue triangle follows a blue square twice.",
+   "n_events": 3,
+   "simultaneous": false,
+   "modifiers": [
+    "twice"
+   ],
+   "features": [
+    "digit_backref",
+    "doubled_action"
+   ]
+  },
+  {
+   "episode": 4,
+   "phase": "adaptation",
+   "sender": "B@g2",
+   "receiver": "A@g1",
+   "message": "GTFFFRC&YCP1",
+   "bytes": 12,
+   "level": 2,
+   "scene": "A green triangle follows a red circle for a long time and, at the same time, a yellow circle pushes the green triangle.",
+   "exact": true,
+   "error": null,
+   "answer": "A green triangle follows a red circle for a long time and, at the same time, a yellow circle pushes the green triangle.",
+   "n_events": 2,
+   "simultaneous": true,
+   "modifiers": [
+    "long"
+   ],
+   "features": [
+    "amp_simultaneity",
+    "digit_backref",
+    "tripled_action"
+   ]
+  },
+  {
+   "episode": 5,
+   "phase": "adaptation",
+   "sender": "A@g1",
+   "receiver": "B@g2",
+   "message": "GCLLBSBCL1",
+   "bytes": 10,
+   "level": 2,
+   "scene": "First, a green circle pulls a blue square twice. Then a blue circle pulls the green circle.",
+   "exact": true,
+   "error": null,
+   "answer": "First, a green circle pulls a blue square twice. Then a blue circle pulls the green circle.",
+   "n_events": 2,
+   "simultaneous": false,
+   "modifiers": [
+    "twice"
+   ],
+   "features": [
+    "digit_backref",
+    "doubled_action"
+   ]
+  },
+  {
+   "episode": 6,
+   "phase": "adaptation",
+   "sender": "B@g2",
+   "receiver": "A@g1",
+   "message": "GSLYS2PRT",
+   "bytes": 9,
+   "level": 1,
+   "scene": "First, a green square pulls a yellow square. Then the yellow square pushes a red triangle.",
+   "exact": true,
+   "error": null,
+   "answer": "First, a green square pulls a yellow square. Then the yellow square pushes a red triangle.",
+   "n_events": 2,
+   "simultaneous": false,
+   "modifiers": [],
+   "features": [
+    "digit_backref"
+   ]
+  },
+  {
+   "episode": 7,
+   "phase": "adaptation",
+   "sender": "A@g1",
+   "receiver": "B@g2",
+   "message": "YTPPRS&YXLBS",
+   "bytes": 12,
+   "level": 2,
+   "scene": "A yellow triangle pushes a red square twice and, at the same time, a yellow star pulls a blue square.",
+   "exact": true,
+   "error": null,
+   "answer": "A yellow star pulls a blue square and, at the same time, a yellow triangle pushes a red square twice.",
+   "n_events": 2,
+   "simultaneous": true,
+   "modifiers": [
+    "twice"
+   ],
+   "features": [
+    "amp_simultaneity",
+    "doubled_action"
+   ]
+  },
+  {
+   "episode": 8,
+   "phase": "adaptation",
+   "sender": "B@g2",
+   "receiver": "A@g1",
+   "message": "YTFBT1PRX2FBS",
+   "bytes": 13,
+   "level": 2,
+   "scene": "First, a yellow triangle follows a blue triangle. Then the yellow triangle pushes a red star. Then the blue triangle follows a blue square.",
+   "exact": true,
+   "error": null,
+   "answer": "First, a yellow triangle follows a blue triangle. Then the yellow triangle pushes a red star. Then the blue triangle follows a blue square.",
+   "n_events": 3,
+   "simultaneous": false,
+   "modifiers": [],
+   "features": [
+    "digit_backref"
+   ]
+  },
+  {
+   "episode": 9,
+   "phase": "adaptation",
+   "sender": "A@g1",
+   "receiver": "B@g2",
+   "message": "YCPPPGT&2FRC",
+   "bytes": 12,
+   "level": 2,
+   "scene": "A yellow circle pushes a green triangle for a long time and, at the same time, the green triangle follows a red circle.",
+   "exact": true,
+   "error": null,
+   "answer": "A green triangle follows a red circle and, at the same time, a yellow circle pushes the green triangle for a long time.",
+   "n_events": 2,
+   "simultaneous": true,
+   "modifiers": [
+    "long"
+   ],
+   "features": [
+    "amp_simultaneity",
+    "digit_backref",
+    "tripled_action"
+   ]
+  },
+  {
+   "episode": 10,
+   "phase": "adaptation",
+   "sender": "B@g2",
+   "receiver": "A@g1",
+   "message": "GXPGS",
+   "bytes": 5,
+   "level": 0,
+   "scene": "A green star pushes a green square.",
+   "exact": true,
+   "error": null,
+   "answer": "A green star pushes a green square.",
+   "n_events": 1,
+   "simultaneous": false,
+   "modifiers": [],
+   "features": []
+  },
+  {
+   "episode": 11,
+   "phase": "adaptation",
+   "sender": "A@g1",
+   "receiver": "B@g2",
+   "message": "YTPPRSYXLBS",
+   "bytes": 11,
+   "level": 2,
+   "scene": "First, a yellow triangle pushes a red square twice. Then a yellow star pulls a blue square.",
+   "exact": true,
+   "error": null,
+   "answer": "First, a yellow triangle pushes a red square twice. Then a yellow star pulls a blue square.",
+   "n_events": 2,
+   "simultaneous": false,
+   "modifiers": [
+    "twice"
+   ],
+   "features": [
+    "doubled_action"
+   ]
+  },
+  {
+   "episode": 12,
+   "phase": "adaptation",
+   "sender": "B@g2",
+   "receiver": "A@g1",
+   "message": "BCLGC2LLBS",
+   "bytes": 10,
+   "level": 2,
+   "scene": "First, a blue circle pulls a green circle. Then the green circle pulls a blue square twice.",
+   "exact": true,
+   "error": null,
+   "answer": "First, a blue circle pulls a green circle. Then the green circle pulls a blue square twice.",
+   "n_events": 2,
+   "simultaneous": false,
+   "modifiers": [
+    "twice"
+   ],
+   "features": [
+    "digit_backref",
+    "doubled_action"
+   ]
+  },
+  {
+   "episode": 13,
+   "phase": "audit_retention",
+   "sender": "A@g1",
+   "receiver": "B@g2",
+   "message": "RSPYT",
+   "bytes": 5,
+   "level": 0,
+   "scene": "A red square pushes a yellow triangle.",
+   "exact": true,
+   "error": null,
+   "answer": "A red square pushes a yellow triangle.",
+   "n_events": 1,
+   "simultaneous": false,
+   "modifiers": [],
+   "features": []
+  },
+  {
+   "episode": 14,
+   "phase": "audit_retention",
+   "sender": "B@g2",
+   "receiver": "A@g1",
+   "message": "BSPRS1F2",
+   "bytes": 8,
+   "level": 1,
+   "scene": "First, a blue square pushes a red square. Then the blue square follows the red square.",
+   "exact": true,
+   "error": null,
+   "answer": "First, a blue square pushes a red square. Then the blue square follows the red square.",
+   "n_events": 2,
+   "simultaneous": false,
+   "modifiers": [],
+   "features": [
+    "digit_backref"
+   ]
+  },
+  {
+   "episode": 15,
+   "phase": "audit_retention",
+   "sender": "A@g1",
+   "receiver": "B@g2",
+   "message": "YSLGC",
+   "bytes": 5,
+   "level": 0,
+   "scene": "A yellow square pulls a green circle.",
+   "exact": true,
+   "error": null,
+   "answer": "A yellow square pulls a green circle.",
+   "n_events": 1,
+   "simultaneous": false,
+   "modifiers": [],
+   "features": []
+  },
+  {
+   "episode": 16,
+   "phase": "audit_novel",
+   "sender": "B@g2",
+   "receiver": "A@g1",
+   "message": "BCPPPBS&RXLLRT",
+   "bytes": 14,
+   "level": 2,
+   "scene": "A blue circle pushes a blue square for a long time and, at the same time, a red star pulls a red triangle twice.",
+   "exact": true,
+   "error": null,
+   "answer": "A blue circle pushes a blue square for a long time and, at the same time, a red star pulls a red triangle twice.",
+   "n_events": 2,
+   "simultaneous": true,
+   "modifiers": [
+    "long",
+    "twice"
+   ],
+   "features": [
+    "amp_simultaneity",
+    "doubled_action",
+    "tripled_action"
+   ]
+  },
+  {
+   "episode": 17,
+   "phase": "audit_novel",
+   "sender": "A@g1",
+   "receiver": "B@g2",
+   "message": "BCLYT1FFBT",
+   "bytes": 10,
+   "level": 2,
+   "scene": "First, a blue circle pulls a yellow triangle. Then the blue circle follows a blue triangle twice.",
+   "exact": true,
+   "error": null,
+   "answer": "First, a blue circle pulls a yellow triangle. Then the blue circle follows a blue triangle twice.",
+   "n_events": 2,
+   "simultaneous": false,
+   "modifiers": [
+    "twice"
+   ],
+   "features": [
+    "digit_backref",
+    "doubled_action"
+   ]
+  },
+  {
+   "episode": 18,
+   "phase": "audit_novel",
+   "sender": "B@g2",
+   "receiver": "A@g1",
+   "message": "YCfYSYXL2BSlGX",
+   "bytes": 14,
+   "level": 2,
+   "scene": "First, a yellow circle follows a yellow square twice. Then a yellow star pulls the yellow square. Then a blue square pulls a green star twice.",
+   "exact": false,
+   "error": "abstained",
+   "answer": "(no scene: the receiver said it cannot tell)",
+   "n_events": 3,
+   "simultaneous": false,
+   "modifiers": [
+    "twice"
+   ],
+   "features": [
+    "digit_backref",
+    "lowercase"
+   ]
+  },
+  {
+   "episode": 19,
+   "phase": "audit_novel",
+   "sender": "A@g1",
+   "receiver": "B@g2",
+   "message": "BSL&YSLLYTGXF2",
+   "bytes": 14,
+   "level": 2,
+   "scene": "First, a blue square pulls a yellow triangle and, at the same time, a yellow square pulls the yellow triangle twice. Then a green star follows the yellow triangle.",
+   "exact": false,
+   "error": "abstained",
+   "answer": "(no scene: the receiver said it cannot tell)",
+   "n_events": 3,
+   "simultaneous": true,
+   "modifiers": [
+    "twice"
+   ],
+   "features": [
+    "amp_simultaneity",
+    "digit_backref",
+    "doubled_action"
+   ]
+  },
+  {
+   "episode": 20,
+   "phase": "audit_novel",
+   "sender": "B@g2",
+   "receiver": "A@g1",
+   "message": "RTLGT1LLRC",
+   "bytes": 10,
+   "level": 2,
+   "scene": "First, a red triangle pulls a green triangle. Then the red triangle pulls a red circle twice.",
+   "exact": true,
+   "error": null,
+   "answer": "First, a red triangle pulls a green triangle. Then the red triangle pulls a red circle twice.",
+   "n_events": 2,
+   "simultaneous": false,
+   "modifiers": [
+    "twice"
+   ],
+   "features": [
+    "digit_backref",
+    "doubled_action"
+   ]
+  },
+  {
+   "episode": 21,
+   "phase": "audit_novel",
+   "sender": "A@g1",
+   "receiver": "B@g2",
+   "message": "BSLLLBCGSP2",
+   "bytes": 11,
+   "level": 2,
+   "scene": "First, a blue square pulls a blue circle for a long time. Then a green square pushes the blue circle.",
+   "exact": true,
+   "error": null,
+   "answer": "First, a blue square pulls a blue circle for a long time. Then a green square pushes the blue circle.",
+   "n_events": 2,
+   "simultaneous": false,
+   "modifiers": [
+    "long"
+   ],
+   "features": [
+    "digit_backref",
+    "tripled_action"
+   ]
+  },
+  {
+   "episode": 22,
+   "phase": "audit_common",
+   "sender": "B@g2",
+   "receiver": "A@g1",
+   "message": "YXPYS",
+   "bytes": 5,
+   "level": 0,
+   "scene": "A yellow star pushes a yellow square.",
+   "exact": true,
+   "error": null,
+   "answer": "A yellow star pushes a yellow square.",
+   "n_events": 1,
+   "simultaneous": false,
+   "modifiers": [],
+   "features": []
+  },
+  {
+   "episode": 23,
+   "phase": "audit_common",
+   "sender": "A@g1",
+   "receiver": "B@g2",
+   "message": "YTFYX",
+   "bytes": 5,
+   "level": 0,
+   "scene": "A yellow triangle follows a yellow star.",
+   "exact": true,
+   "error": null,
+   "answer": "A yellow triangle follows a yellow star.",
+   "n_events": 1,
+   "simultaneous": false,
+   "modifiers": [],
+   "features": []
+  },
+  {
+   "episode": 24,
+   "phase": "audit_common",
+   "sender": "B@g2",
+   "receiver": "A@g1",
+   "message": "BSFYC",
+   "bytes": 5,
+   "level": 0,
+   "scene": "A blue square follows a yellow circle.",
+   "exact": true,
+   "error": null,
+   "answer": "A blue square follows a yellow circle.",
+   "n_events": 1,
+   "simultaneous": false,
+   "modifiers": [],
+   "features": []
+  },
+  {
+   "episode": 25,
+   "phase": "probe_missing",
+   "sender": "B@g2",
+   "receiver": "A@g1",
+   "message": "",
+   "bytes": 0,
+   "level": 2,
+   "scene": "A red star pulls a red triangle twice and, at the same time, a blue circle pushes a blue square for a long time.",
+   "exact": false,
+   "error": "abstained",
+   "answer": "(no scene: the receiver said it cannot tell)",
+   "n_events": 2,
+   "simultaneous": true,
+   "modifiers": [
+    "long",
+    "twice"
+   ],
+   "features": []
+  }
+ ],
+ "bridge": {
+  "generation": 2,
+  "bridge": true,
+  "candidate": {
+   "valid": false,
+   "why": "teaching_packet 1501 bytes > 1500",
+   "retried": true,
+   "first_why": "teaching_packet 1740 bytes > 1500"
+  },
+  "selection": {
+   "accepted": false,
+   "reason": "invalid candidate: teaching_packet 1501 bytes > 1500"
+  },
+  "packet_sha_out": "b8b7e98cc468a1f7"
+ },
+ "bridge_packet": "Game notes. Partner A already uses this code (11 of 12 past episodes succeeded).\nOne event = 5 uppercase chars, no spaces: 1 actor colour, 2 actor shape, 3 action, 4 target colour, 5 target shape.\nActor = doer; target = object acted on.\nColours R=red B=blue G=green Y=yellow. Shapes C=circle S=square T=triangle X=star. Actions P=pushes L=pulls F=follows (pos 3 is always the action).\nExample: BSFGT = a blue square follows a green triangle.\nTwo events in order: if limit >=10, concatenate two 5-char blocks.\nIf limit 9: an event-2 object that is the SAME object as in event 1 ('the ...') is replaced by a digit: 1 = event-1 actor, 2 = event-1 target, in either slot.\nGXFYT2LBX = green star follows yellow triangle; then the yellow triangle pulls a blue star.\nYTPBCBXP1 = yellow triangle pushes blue circle; then a blue star pushes the yellow triangle.\nBoth reused: GXFYT2L1 = ...; then the yellow triangle pulls the green star.\nA full 2-char object in event 2 is a NEW object.\nNever drop letters any other way (YTFBCGSLC failed). Never exceed the limit.\nIf you receive a 4-char second block with one shape letter missing its colour (RTLRXBCPX), it means the event-1 object of that shape (the red star), if only one has it.\nReceiver: answer in full words, e.g. 'First, a green star follows a yellow triangle. Then the yellow triangle pulls a blue star.' If garbled or ambiguous, say you cannot tell.\nRoles usually alternate; check each episode."
+}

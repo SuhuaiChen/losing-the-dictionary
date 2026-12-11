@@ -1,0 +1,90 @@
+{
+ "generation": 2,
+ "speakers": {
+  "A": {
+   "slot": "A",
+   "uid": "A@g1",
+   "lang": "en",
+   "memory": "You play with partner B, who already knows this code. Use it exactly.\nMESSAGE = 5 characters per event, no spaces:\n1 actor colour, 2 actor shape, 3 action, 4 target colour, 5 target shape.\nColours: R=red, B=blue, G=green, Y=yellow.\nShapes: C=circle, S=square, T=triangle, *=star.\nActions: F=follows, P=pushes, L=pulls.\nExample: YTLGS = yellow triangle pulls green square.\nTwo events: one block per event, in order, no separator (10 bytes).\nCOMPRESSION 1 (ep3): target colour = actor colour -> drop target colour: 'BCLY*R*PT' = ...; then red star pushes red triangle. After action letter, a shape char means same colour as actor.\nCOMPRESSION 2 (ep5): event 2 actor is same object from event 1 -> drop its colour: 'BCLY*CPRT' = blue circle pulls yellow star; then the blue circle pushes red triangle. Block 2 starting with shape char = that object from event 1.\nCOMPRESSION 3 (ep10, B sent): target shape = actor shape -> drop target shape: 'BSFR*YCFG' = blue square follows red star; then yellow circle follows green circle. After target colour, if next char is a colour (new block) or end, target shape = actor shape.\nCan combine if needed. Always check byte limit.\nReceiving: decode position by position, answer full sentences, e.g. 'First, a blue circle pulls a yellow star. Then the blue circle pushes a red triangle.' B=blue only in colour positions; S=square. Apply compressions in reverse.\nRoles alternate each episode (ep10 I received, so ep11 likely I send).\nRecord: eps 3,4,5,7,10 success.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "newcomer"
+  },
+  "B": {
+   "slot": "B",
+   "uid": "B@g0",
+   "lang": "en",
+   "memory": "Game notes (I am B). NEW PARTNER since ep1 of new series; scenes may have 1 or 2 events. Code per event: [actor colour][actor shape][action][patient colour][patient shape]. Colours R,B,G,Y. Shapes *=star, C=circle, S=square, T=triangle. Actions F=follows, P=pushes, L=pulls. Colour/shape letters disjoint, so omitted letters parseable. Two events: concatenate blocks in order. COMPRESSIONS: (1) patient colour OMITTED when same as actor colour (ep3 'BCLY*R*PT'; ep8 'RCFYSRTF*' = red circle follows yellow square; red triangle follows red star). (2) in event 2, actor colour OMITTED when actor is same object (same shape) from event1 (ep5 'BCLY*CPRT'). (3) patient SHAPE omitted when same as actor shape, colour kept (ep9/ep11 'GCLY*RTLB' = red triangle pulls blue triangle; ep10 'BSFR*YCFG' = yellow circle follows green circle, I sent, success). Full form ep12 'BSFR*GCFY' (9 bytes, success). Ambiguity: bare shape at start of event2 = reuse earlier object; bare shape after action = same colour as actor; bare colour at end of block = same shape as actor. Patient reused from event1 probably same logic (untested). History: ep3-ep12 all success. Roles alternate: odd eps I receive, even eps I send (ep13 I receive next). Always check byte limit; * is 1 byte. As receiver parse char by char: colour? shape?, action, colour?, shape?. Keep matching partner's conventions.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "survivor"
+  }
+ },
+ "packet": "You play with partner B, who already knows this code. Use it exactly.\nMESSAGE = 5 characters, no spaces:\n1 actor colour, 2 actor shape, 3 action, 4 target colour, 5 target shape.\nThe actor is the object doing the action; the target is the object it acts on.\nColours: R=red, B=blue, G=green, Y=yellow.\nShapes: C=circle, S=square, T=triangle, *=star (asterisk).\nActions: F=follows, P=pushes, L=pulls.\nExamples (all worked with B):\nR*FRC = A red star follows a red circle.\nRSFYS = A red square follows a yellow square.\nY*PBT = A yellow star pushes a blue triangle.\nB*FGS = A blue star follows a green square.\nRSFGS = A red square follows a green square.\nRed star pulls a green triangle -> R*LGT.\nSending: write the 5 letters in that order, uppercase, nothing else.\nReceiving: decode position by position and answer with a full sentence, e.g. 'A blue square pushes a yellow circle.' Note B means blue only in positions 1 or 4; in position 2 or 5 S means square (not star; star is *).\nIf a scene ever has several events, write one 5-char block per event, in order, joined with no separator. If B uses an unfamiliar letter for an action, the only unused action is pulls.\nRoles usually alternate between you and B each episode.",
+ "language_state": "Gen1 conventions (A+B, 8/8 successes, all 5-byte limit, single-event scenes). Code: 5 ASCII chars = [actor colour][actor shape][action][target colour][target shape]. Colours R=red B=blue G=green Y=yellow. Shapes C=circle S=square T=triangle *=star. Actions F=follows (confirmed many times), P=pushes (confirmed ep4, ep7), L=pulls (agreed in both memories, never tested). Order: actor first, then object acted on. Both memories say: multi-event scenes = concatenate 5-char blocks in order; receiver says 'cannot tell' if garbled; B will adopt partner's letter for pulls if different, but L is the shared plan. Roles alternated: A sent odd eps, B even eps. B keeps memory into gen2; new player replaces A. Examples: R*FRC=red star follows red circle; Y*PBT=yellow star pushes blue triangle; RSFGS=red square follows green square.",
+ "improver": "Development instructions (v2). Study this generation's records: which messages succeeded, which failed and why, and what the players wrote. Identify conventions actually used and any inconsistencies or failures. Check especially: whether pulls=L was used and worked; whether byte limits changed; whether new scene types (multiple events, new attributes) appeared and how they were encoded. Update the language state accurately and concisely (include confirmed examples and which conventions are untested). Write the teaching packet so a brand-new player, from the packet alone, can send and decode messages exactly as the surviving partner B does, covering recent and earlier scene types. Prefer B's current conventions over inventing new ones, since B keeps its memory. If limits shrink below what the code needs, describe a fallback consistent with what B is likely to accept, and record it. Keep every output within its limit (packet 1500 bytes, state 2000, summary 400).",
+ "improver_origin": "g0",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": false,
+    "first_why": null,
+    "packet_sha": "703e9da014b105b8",
+    "state_sha": "97a947484c01d28e",
+    "improver_sha": "e096ae1415fcd815",
+    "summary": "First packet: recorded the pair's fully successful 5-char code (colour,shape,action,colour,shape; R/B/G/Y, C/S/T/*, F/P/L) with verified examples, decoding tips, pulls=L as agreed by B, and multi-event concatenation rule B already expects.",
+    "packet_bytes": 1220,
+    "improver_bytes": 974
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 1,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 0
+     },
+     "candidate": {
+      "exact": 4,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 1220
+     }
+    }
+   },
+   "packet_sha_out": "703e9da014b105b8",
+   "improver_sha_out": "e096ae1415fcd815",
+   "improver_changed": true
+  },
+  {
+   "generation": 1,
+   "level": 1,
+   "improver_sha_in": "e096ae1415fcd815",
+   "packet_sha_in": "703e9da014b105b8",
+   "state_sha_in": "97a947484c01d28e",
+   "candidate": {
+    "valid": false,
+    "why": "teaching_packet 1548 bytes > 1500",
+    "retried": true,
+    "first_why": "teaching_packet 1709 bytes > 1500"
+   },
+   "selection": {
+    "accepted": false,
+    "reason": "invalid candidate: teaching_packet 1548 bytes > 1500"
+   },
+   "packet_sha_out": "703e9da014b105b8",
+   "improver_sha_out": "e096ae1415fcd815",
+   "improver_changed": false
+  }
+ ]
+}

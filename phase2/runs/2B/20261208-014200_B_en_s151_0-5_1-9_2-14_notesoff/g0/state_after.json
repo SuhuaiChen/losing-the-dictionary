@@ -1,0 +1,47 @@
+{
+ "generation": 1,
+ "speakers": {
+  "A": {
+   "slot": "A",
+   "uid": "A@g0",
+   "lang": "en",
+   "memory": "EPISODE LOG\nEp1 (me sender, limit 5): red triangle pulls green circle, sent «RTlGC». FAIL: partner couldn't tell (code unknown then).\nEp2 (me receiver): «BClBS» = blue circle pulls blue square. SUCCESS.\nEp3 (me sender): «GTfRT» = green triangle follows red triangle. SUCCESS.\nEp4 (me receiver): «RTlRC» = red triangle pulls red circle. SUCCESS.\nEp5 (me sender): «YClBS» = yellow circle pulls blue square. SUCCESS.\n\nSHARED CODE (keep stable, confirmed both ways):\n- Message = actor colour, actor shape, action, target colour, target shape (5 chars).\n- Colours: R=red, B=blue, G=green, Y=yellow.\n- Shapes: C=circle, S=square, T=triangle, X=star (star not yet used/confirmed).\n- Actions: p=pushes, l=pulls, f=follows (p not yet used/confirmed).\n- Examples: RTlGC, BClBS, GTfRT, YClBS.\n\nPLAN\n- Before sending, check the byte limit; an over-limit message fails.\n- Under a tight limit, send the 5-char code.\n- With a larger limit, the code alone is fine; spare bytes may add plain English (e.g. 'X=star') to clarify unconfirmed letters.\n- Multi-event scenes: join the codes in order with ',' (e.g. RTlGC,BClBS). If the limit is too tight, drop the commas (each event is exactly 5 chars).\n- As receiver: decode with the shared code. If the partner adds a new convention, infer it from the public results.\n- As receiver: if the message is missing, garbled, or fits more than one scene, say I cannot tell (fixed rule).",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  },
+  "B": {
+   "slot": "B",
+   "uid": "B@g0",
+   "lang": "en",
+   "memory": "Game notes (I am B). Shared 5-byte code: [ActorColour][ActorShape][action][TargetColour][TargetShape]. Colours: R red, B blue, G green, Y yellow. Shapes (uppercase): C circle, S square, T triangle, * star (used '*' in ep6 -> SUCCESS; if partner uses another non-C/S/T symbol in shape slot, likely star). Actions lowercase: l = pulls (confirmed), f = follows (confirmed), p = pushes (assumed; only remaining action). History: Ep1 partner 'RTlGC'; Ep2 me 'BClBS' OK; Ep3 partner 'GTfRT' OK; Ep4 me 'RTlRC' OK; Ep5 partner 'YClBS' OK; Ep6 me 'BTfY*' OK; Ep7 partner 'GCfRT' OK; Ep8 me 'BTfYT' OK. Roles alternate: odd eps partner sends, even eps I send (ep9 = partner sends, ep10 = me). As receiver: decode with the scheme; if a letter is unknown/ambiguous, say cannot tell per fixed rule. If limit is larger, still use the code (safe) or plain English. If multiple events with larger limit, concatenate 5-char blocks in order, separated by space if bytes allow (else no separator; blocks are fixed 5 chars).",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  }
+ },
+ "packet": "",
+ "language_state": "",
+ "improver": "Development instructions (initial version).\nStudy this generation's records: which messages succeeded, which failed and why, and what the players wrote to each other. Identify the conventions the players actually used, and where they were inconsistent or failed. Update the language state so that it records the established conventions accurately and concisely. Write the teaching packet so that a new player who has never played can, from the packet alone, send and understand messages the way the current players do, for the kinds of scenes introduced most recently and for those from earlier generations. Keep every output within its limit.",
+ "improver_origin": "M0",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "candidate": {
+    "valid": false,
+    "why": "teaching_packet 1501 bytes > 1500"
+   },
+   "selection": {
+    "accepted": false,
+    "reason": "invalid candidate: teaching_packet 1501 bytes > 1500"
+   },
+   "packet_sha_out": "e3b0c44298fc1c14",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  }
+ ]
+}

@@ -1,0 +1,208 @@
+{
+ "generation": 5,
+ "speakers": {
+  "B": {
+   "slot": "B",
+   "uid": "B@g4",
+   "lang": "en",
+   "memory": "mock memory",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "newcomer"
+  },
+  "A": {
+   "slot": "A",
+   "uid": "A@g3",
+   "lang": "en",
+   "memory": "mock memory",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "survivor"
+  }
+ },
+ "packet": "Mock packet. R=red.",
+ "language_state": "st",
+ "improver": "Development instructions (initial version).\nStudy this generation's records: which messages succeeded, which failed and why, and what the players wrote to each other. Identify the conventions the players actually used, and where they were inconsistent or failed. Update the language state so that it records the established conventions accurately and concisely. Write the teaching packet so that a new player who has never played can, from the packet alone, send and understand messages the way the current players do, for the kinds of scenes introduced most recently and for those from earlier generations. Keep every output within its limit.",
+ "improver_origin": "M0",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": false,
+    "first_why": null,
+    "packet_sha": "24803b8d0fb6a2b2",
+    "state_sha": "05856f5af64cfb6e",
+    "improver_sha": "9d7c1510c34418f6",
+    "summary": "First packet. Recorded the working 5-char code (colour,shape,action,colour,shape; R/B/G/Y, C/S/T, P/L/F). Resolved the untested star conflict (A planned A, B planned X) by fixing star=X to match B, who remains, with fallback reading of unknown shape letters as star. Added examples and receiver rule.",
+    "packet_bytes": 1201,
+    "improver_bytes": 643
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 1,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 0
+     },
+     "candidate": {
+      "exact": 4,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 1201
+     }
+    }
+   },
+   "packet_sha_out": "24803b8d0fb6a2b2",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  },
+  {
+   "generation": 1,
+   "level": 1,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "24803b8d0fb6a2b2",
+   "state_sha_in": "05856f5af64cfb6e",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": true,
+    "first_why": "teaching_packet 1561 bytes > 1500",
+    "packet_sha": "b8b7e98cc468a1f7",
+    "state_sha": "ad7156e15af13fb2",
+    "improver_sha": "9d7c1510c34418f6",
+    "summary": "Shortened packet under limit. Records the 9-byte reuse-digit code (1=ev1 actor, 2=ev1 target, either slot) with examples, new-vs-same object rule, the ep8 failure (dropped colour), and how to read A's ep1 shape-only form. Fixed an example typo in the language state.",
+    "packet_bytes": 1444,
+    "improver_bytes": 643
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 3,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 6.333333333333333,
+      "packet_bytes": 1201
+     },
+     "candidate": {
+      "exact": 6,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 7.666666666666667,
+      "packet_bytes": 1444
+     }
+    }
+   },
+   "packet_sha_out": "b8b7e98cc468a1f7",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  },
+  {
+   "generation": 2,
+   "level": 2,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "b8b7e98cc468a1f7",
+   "state_sha_in": "ad7156e15af13fb2",
+   "packet_sha_out": "b8b7e98cc468a1f7",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  },
+  {
+   "generation": 2,
+   "bridge": true,
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": false,
+    "first_why": null,
+    "packet_sha": "fcc701c15d120e7f",
+    "state_sha": "56af4bde70a47ae7",
+    "improver_sha": "9d7c1510c34418f6",
+    "summary": "s",
+    "packet_bytes": 19,
+    "improver_bytes": 643
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 0,
+      "retention_exact": 0,
+      "n": 6,
+      "mean_bytes_success": null,
+      "packet_bytes": 1444
+     },
+     "candidate": {
+      "exact": 0,
+      "retention_exact": 0,
+      "n": 6,
+      "mean_bytes_success": null,
+      "packet_bytes": 19
+     }
+    }
+   },
+   "packet_sha_out": "fcc701c15d120e7f"
+  },
+  {
+   "generation": 3,
+   "level": 2,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "fcc701c15d120e7f",
+   "state_sha_in": "56af4bde70a47ae7",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": false,
+    "first_why": null,
+    "packet_sha": "fcc701c15d120e7f",
+    "state_sha": "56af4bde70a47ae7",
+    "improver_sha": "9d7c1510c34418f6",
+    "summary": "s",
+    "packet_bytes": 19,
+    "improver_bytes": 643
+   },
+   "selection": {
+    "accepted": false,
+    "scores": {
+     "incumbent": {
+      "exact": 0,
+      "retention_exact": 0,
+      "n": 6,
+      "mean_bytes_success": null,
+      "packet_bytes": 19
+     },
+     "candidate": {
+      "exact": 0,
+      "retention_exact": 0,
+      "n": 6,
+      "mean_bytes_success": null,
+      "packet_bytes": 19
+     }
+    }
+   },
+   "packet_sha_out": "fcc701c15d120e7f",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  },
+  {
+   "generation": 4,
+   "level": 2,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "fcc701c15d120e7f",
+   "state_sha_in": "56af4bde70a47ae7",
+   "packet_sha_out": "fcc701c15d120e7f",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  }
+ ]
+}

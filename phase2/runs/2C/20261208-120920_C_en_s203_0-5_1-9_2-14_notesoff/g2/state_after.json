@@ -1,0 +1,121 @@
+{
+ "generation": 3,
+ "speakers": {
+  "B": {
+   "slot": "B",
+   "uid": "B@g2",
+   "lang": "en",
+   "memory": "Game notes. Partner A uses this code; it works.\nONE EVENT = 5 chars: [actor colour][actor shape][action][target colour][target shape]\nColours: R=red B=blue G=green Y=yellow. Shapes: C=circle Q=square S=star T=triangle.\nActions lower: p=pushes l=pulls f=follows (=once). UPPERCASE = long time. Doubled lowercase (ll) = twice.\nSimultaneous marker not yet seen.\nEvents in order, space-separated if room, else joined.\nObject refs by digit: 1=e1 actor, 2=e1 target, 3=e2 actor, 4=e2 target. A sometimes repeats full object instead of digit (ep11: RTLGSYQlGS = RT pulls GS long, then YQ pulls GS).\nEp8 (I sent, lim 14, ok): GCFRTBTpYC3ll1 = GC follows RT long, then BT pushes YC, then BT pulls GC twice.\nEp12 (I sent, lim 14, ok): GCppYTBTp1 = GC pushes YT twice, then BT pushes GC.\nLimit 9 shortcuts for block 2:\na) Same action as event 1: omit it. BSfBCGQRC.\nb) Digit refs in actor/target slot. GTfRSGSl1, BQfGC2pRQ.\nc) Block 2 starting with action = event-1 target acts: YTpYClYQ.\nHard case: 4-char block 2, lowercase one letter for its action: actor colour=p, target colour=l, target shape=f. BSpBCGQRc = BSpBC then GQfRC.\nTRUNCATION DOES NOT WORK: ep7 and ep10 FAILED. Scene type: 3 events, 6 distinct objects, no shared objects, needs 17 chars, limit 14. As sender, no known fix; as receiver, truncated = cannot tell.\nAs sender with 3 events: use digit refs and omissions to fit.\nResults: ep3 ok, ep4 ok, ep7 fail, ep8 ok, ep10 fail, ep11 ok (recv), ep12 ok (sent).",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "newcomer"
+  },
+  "A": {
+   "slot": "A",
+   "uid": "A@g1",
+   "lang": "en",
+   "memory": "Game notes. New partner (joined ep1 of new set). Successes: Ep3 'RTlGS YQLGS' = RT pulls GS, then YQ pulls GS long. Ep4 recv 'GCfRTBTpYC3ll1' = GC follows RT once, BT pushes YC, obj3(BT) pulls obj1(GC) twice. Ep5 sent 'BTpGC=GCppYT' = BT pushes GC SAME TIME GC pushes YT twice. Ep6 recv 'BSfYT' (limit 5). Ep8 recv 'GCFRTBTpYC3ll1'. Ep9 sent 'YSpGQYTGT' (limit 9) = YS pushes GQ, then YT pushes GT once (dropped 'p' = implied repeat). Risky; only when forced. Ep11 sent 'RTLGSYQlGS' ok. Ep12 recv 'GCppYTBTp1' = GC pushes YT twice, then BT pushes obj1(GC) once: success.\nBLOCK = [actor colour][actor shape][action][target colour][target shape], actor first.\nColours: R,B,G,Y. Shapes: C=circle, Q=square (NOT S), S=star, T=triangle.\nAction letter: p=push, l=pull, f=follow. lowercase = once; UPPERCASE = long time; doubled lowercase = twice.\nObject refs: digit N = Nth distinct object in order of first appearance in message (1-based). Can replace actor or target.\nNo spaces when tight; parse by capital colour letter + shape letter (P/L/F never colour letters).\nSimultaneous: '=' between blocks. Concatenation = sequential.\nMissing action letter between two objects = same action & manner as previous block (once).\nIf too tight, send best attempt; prefer clarity.\nAs receiver: parse colour+shape pairs, action letters, '='=same time, digits=object refs. Say cannot tell if garbled/ambiguous. Record partner conventions after each episode.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "survivor"
+  }
+ },
+ "packet": "Game notes (new player). Partner A uses this code; it works.\nONE EVENT = 5 chars, no spaces:\n[actor colour][actor shape][action][target colour][target shape]\nColours (upper): R=red B=blue G=green Y=yellow.\nShapes (upper): C=circle Q=square S=star T=triangle.\nActions (lower): p=pushes l=pulls f=follows.\nEx: RClRT = red circle pulls red triangle.\nTWO EVENTS, in order: block 1 then block 2.\nLimit 11+: 'BSpBC GQfRC'. Limit 10: 'BSpBCGQfRC'.\nLimit 9 shortcuts for block 2 (A knows all):\na) Same action as event 1: omit it.\n BSfBCGQRC = blue star follows blue circle, then green square follows red circle.\n BSlYSGCRC = blue star pulls yellow star, then green circle pulls red circle.\nb) Reused object: digit 1=event-1 actor, 2=event-1 target, in actor or target slot.\n GTfRSGSl1 = green tri follows red star, then green star pulls the green tri.\n BQfGCRQp2 = ..., then red square pushes the green circle.\n BQfGC2pRQ = ..., then the green circle pushes a red square.\nc) Block 2 starting with action = event-1 target acts:\n YTpYClYQ = yellow tri pushes yellow circle, then that circle pulls a yellow square.\nHard case (9 bytes, no shared object, different actions): 4-char block 2, lowercase one letter for its action: actor colour=p, target colour=l, target shape=f. BSpBC then GQfRC -> BSpBCGQRc.\nAs receiver: decode all these confidently. Say cannot tell only if a colour/shape is missing (e.g. BSpBCGQfR).",
+ "language_state": "Code of A and B, gens 1-2. All items confirmed unless marked.\nEvent = 5 ASCII chars: actor colour, actor shape, action, target colour, target shape. Colours upper R B G Y; shapes upper C=circle Q=square S=star T=triangle; actions lower p=pushes l=pulls f=follows. T and f now confirmed (eps 4,5,8,9).\nTwo events: blocks in order; space between if limit 11+; concatenate at limit 10.\nLimit 9 shortcuts for block 2:\n(a) same action omitted: BSfBCGQRC, RTfYSBQBC, RTfYSBQRT.\n(b) digit refs 1=ev1 actor, 2=ev1 target, actor or target slot: GTfRSGSl1, BQfGCRQp2, GSlGT2fRS, BQfGC2pRQ. Combined with (a): BQfGCRQ2 (assumed, unused).\n(c) block 2 starting with an action letter = actor is ev1 target: YTpYClYQ (ep2, A decoded).\nFailures: ep1 BSlYSGCRC (valid (a)) got cannot tell from new player before practice, so the packet now states it. Ep11 hard case (9 bytes, no shared object, different actions) failed: A sent BSpBCGQfR (last shape dropped); undecodable.\nAssumed, new this step, A does not know it: case-flag for the hard case: block 2 = 4 chars, no action letter, one letter lowercased gives action: lowercase actor colour=p, lowercase target colour=l, lowercase target shape=f. Example: BSpBC then GQfRC = BSpBCGQRc. Lowercase r/b/g/y/c/q/s/t never clash with p/l/f. Unproven; A will likely say cannot tell. Packet tells new player to use it only in the hard case.\nReceiver stance: decode confidently; cannot tell only if a shape/colour is missing or garbled.",
+ "improver": "Development instructions.\n1. Study this generation's records: which messages succeeded, which failed and why, and what the players wrote to each other.\n2. Identify conventions actually used, inconsistencies and failures. Note codes first seen this generation and new scene types or limits.\n3. Update the language state accurately and concisely; mark items confirmed or assumed.\n4. Write the teaching packet so a new player can, from it alone, send and understand messages as the surviving partner does, covering recent and earlier scene types. Include worked examples for every shortcut, especially forms a new receiver previously failed on.\n5. Keep the packet consistent with the continuing player's memory. Tell receivers to decode well-formed codes confidently and say cannot tell only when truly undeterminable.\n6. Unsolved case: 9-byte limit, two events, no shared object, different actions. An assumed case-flag scheme was added (4-char block 2, lowercase actor colour=p, target colour=l, target shape=f; e.g. BSpBCGQRc). Check whether it was used and whether the partner decoded it; keep, fix, or drop accordingly. If limits shrink further, design a compact extension with examples and record it.\n7. Keep every output within its limit; count bytes carefully and leave a margin (packet under ~1400 bytes).",
+ "improver_origin": "g1",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": false,
+    "first_why": null,
+    "packet_sha": "831842c13dd442e9",
+    "state_sha": "44072388f11b314d",
+    "improver_sha": "cce1d51488bfaaa4",
+    "summary": "Recorded the shared 5-char code (colour, shape, action, colour, shape; Q=square, S=star, T=triangle, p/l/f) that B already uses. Wrote a packet so the new player sends and decodes exactly as B does. It includes examples and an instruction to decode confidently, which avoids a repeat of the ep1 failure.",
+    "packet_bytes": 1078,
+    "improver_bytes": 1250
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 1,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 0
+     },
+     "candidate": {
+      "exact": 4,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 1078
+     }
+    }
+   },
+   "packet_sha_out": "831842c13dd442e9",
+   "improver_sha_out": "cce1d51488bfaaa4",
+   "improver_changed": true
+  },
+  {
+   "generation": 1,
+   "level": 1,
+   "improver_sha_in": "cce1d51488bfaaa4",
+   "packet_sha_in": "831842c13dd442e9",
+   "state_sha_in": "44072388f11b314d",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": true,
+    "first_why": "teaching_packet 1551 bytes > 1500",
+    "packet_sha": "b772b4702ffb386c",
+    "state_sha": "99f5b1e7a9bdbb5c",
+    "improver_sha": "b4c55bfd69e0d531",
+    "summary": "Confirmed T, f, shortcuts (a),(b) and chain form (c) YTpYClYQ; added explicit same-action example since ep1 BSlYSGCRC failed for a new receiver. Added assumed case-flag scheme for the unsolved 9-byte hard case; told receivers when cannot tell is correct. Trimmed packet to fit limit.",
+    "packet_bytes": 1405,
+    "improver_bytes": 1311
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 3,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 6.333333333333333,
+      "packet_bytes": 1078
+     },
+     "candidate": {
+      "exact": 6,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 7.666666666666667,
+      "packet_bytes": 1405
+     }
+    }
+   },
+   "packet_sha_out": "b772b4702ffb386c",
+   "improver_sha_out": "b4c55bfd69e0d531",
+   "improver_changed": true
+  },
+  {
+   "generation": 2,
+   "level": 2,
+   "improver_sha_in": "b4c55bfd69e0d531",
+   "packet_sha_in": "b772b4702ffb386c",
+   "state_sha_in": "99f5b1e7a9bdbb5c",
+   "packet_sha_out": "b772b4702ffb386c",
+   "improver_sha_out": "b4c55bfd69e0d531",
+   "improver_changed": false
+  }
+ ]
+}

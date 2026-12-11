@@ -1,0 +1,111 @@
+{
+ "generation": 2,
+ "speakers": {
+  "A": {
+   "slot": "A",
+   "uid": "A@g1",
+   "lang": "pt-BR",
+   "memory": "Código da dupla (o parceiro B usa e entende). Cada evento tem 5 caracteres ASCII: agente (Forma+cor), ação, paciente (Forma+cor). Formas, sempre maiúsculas: C=círculo, Q=quadrado, T=triângulo, E=estrela. Cores, sempre minúsculas: v=verde, r=vermelho, z=azul, a=AMARELO (a NÃO é azul; azul é z). Ações: '>'=empurra, '<'=puxa, 's'=segue. Exemplos: 'Ev>Cr' = estrela verde empurra círculo vermelho; 'Qa<Tz'; 'CasQz' = círculo amarelo segue quadrado azul. Vários eventos: separe com espaço, na ordem. Se o limite não couber o espaço, junte sem separador. COMPRESSÃO (sucesso rodadas 6,7,9,10, limite 9): objeto do 2º evento que já apareceu no 1º = só a Forma sem cor. Ex.: 'QrsCaC>Ez' = Qr segue Ca; depois o mesmo Ca empurra Ez. 'Cv>EaEr<C' = Cv empurra Ea; depois Er (novo) puxa o mesmo Cv. 'TrsCvQr<T' = Tr segue Cv; depois Qr puxa o mesmo Tr (r10 ok). NOVA REGRA (rodada 8, falhei por dizer não sei): Forma sem cor cuja forma NÃO apareceu antes = objeto NOVO com a MESMA COR do agente do 1º evento. Ex.: 'TrsCvQ<Ea' = Tr segue Cv; depois quadrado VERMELHO puxa Ea. Interprete assim (é leitura única). Como remetente, se 10 caracteres não couberem em 9 e não houver objeto repetido, só use isso se a cor do novo objeto sem cor for igual à do agente do 1º evento. Como destinatário, faça parse: Forma maiúscula seguida opcionalmente de cor minúscula; ignore espaços/vírgulas. Se ambíguo, ilegível ou ausente, diga que não consegue saber (regra fixa).",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "newcomer"
+  },
+  "B": {
+   "slot": "B",
+   "uid": "B@g0",
+   "lang": "pt-BR",
+   "memory": "Código acordado: Forma+cor, ação, Forma+cor (agente primeiro). Formas maiúsculas: E=estrela, C=círculo, Q=quadrado, T=triângulo. Cores minúsculas: v=verde, r=vermelho, z=azul, a=amarelo. Ações: >=empurra; s=segue; <=puxa. Só ASCII. Limite típico 5 bytes por evento. Dois eventos: separar por espaço se couber (ex: «Ev>Cr Cr<Qz», 11). Se apertado, omitir espaço (10 bytes). COMPRESSÃO (limite 9): objeto repetido no 2º evento escrito só pela forma, sem cor e sem espaço; pode ser agente ou paciente. Ex r4: «EasTaEz>E» = estrela amarela segue triângulo amarelo; depois estrela azul empurra a estrela amarela. Ex r6: «QrsCaC>Ez». Ex r9: «Cv>EaEr<C». Ex r10: «TrsCvQr<T». Ex r11: «CasQrC>Ez». Forma sozinha = objeto já citado com essa forma (se única). Se duas formas iguais citadas (ex: duas estrelas), referenciar o repetido só pela COR minúscula (se cor única entre os citados). Ex r12 (eu remetente, sucesso): «Ez>EaasTa» = estrela azul empurra estrela amarela; depois a estrela amarela (a) segue triângulo amarelo. Parse: maiúscula inicia objeto novo; minúscula solta antes de ação = referência por cor. Como destinatário: '>'=empurra, '<'=puxa, 's'=segue (cuidado: 's' depois de cor = ação segue). Se ambíguo -> dizer que não sei (regra fixa). Histórico: r3-r12 todos sucessos com novo parceiro. Manter o código.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "survivor"
+  }
+ },
+ "packet": "Codigo da dupla (A usa e entende). Evento = 5 chars ASCII: agente(Forma+cor), acao, paciente(Forma+cor). Formas MAIUSCULAS: C=circulo Q=quadrado T=triangulo E=estrela. Cores minusculas: v=verde r=vermelho z=azul a=AMARELO. Acoes: >=empurra <=puxa s=segue. Ex: 'Ev>Cr'=estrela verde empurra circulo vermelho. Dois eventos na ordem: com espaco se couber ('Ev>Cr Qa<Tz'); limite 10: sem espaco. LIMITE 9: comprima um objeto do 2o evento: 1) Objeto do 1o evento repetido = so a Forma: 'QrsCaC>Ez'=Qr segue Ca; depois o mesmo Ca empurra Ez. 2) Se essa forma aparece 2 vezes no 1o evento, use so a COR: 'Ez>EaasTa'=Ez empurra Ea; depois Ea segue Ta. 3) Objeto NOVO de forma ainda nao citada e com a cor do AGENTE do 1o evento = so a Forma: 'TrsCvQ<Ea'=Tr segue Cv; depois quadrado VERMELHO puxa Ea. 'EzsErTa>Q'=...depois Ta empurra quadrado AZUL. Nunca use so a cor para objeto novo (falhou: 'EzsrTa>Qz'). Objeto novo de forma ja citada: Forma+cor. Leitura: slots = objeto, acao, objeto, objeto, acao, objeto. Maiuscula inicia objeto; minuscula logo depois = sua cor; minuscula sozinha no slot de objeto = objeto ja citado com essa cor. Forma sem cor: ja citada = o mesmo objeto; senao = cor do agente do 1o evento. Ignore espacos/virgulas. Se ainda ambiguo, diga que nao sabe.",
+ "language_state": "Convencoes (ger. 2, 12 rodadas, 10 sucessos; A fica, B sai). Evento = 5 bytes ASCII: Forma(maiusc.)+cor(minusc.) do agente, acao, Forma+cor do paciente. C=circulo Q=quadrado T=triangulo E=estrela; v=verde r=vermelho z=azul a=amarelo; >=empurra <=puxa s=segue. Dois eventos na ordem: espaco se couber, sem espaco no limite 10. Limite 9, comprime-se 1 objeto do 2o evento: (1) objeto repetido do 1o evento = so Forma (r4,r6,r7,r9,r10,r11 ok); (2) se a forma repetida aparece 2x no 1o evento = so a cor minuscula (r12 'Ez>EaasTa' ok; A acertou, mas a memoria de A nao registra isso); (3) objeto novo de forma nao citada com a cor do agente do 1o evento = so Forma (r8 'TrsCvQ<Ea' falhou: A disse nao sei; A adotou depois a regra na memoria). Falha r2: B escreveu 'EzsrTa>Qz' com cor solta para objeto NOVO (Er); A nao entendeu. Proibido. Alternativa valida pela regra 3: 'EzsErTa>Q'. Objeto novo de forma ja citada precisa de Forma+cor. Leitura: slots objeto,acao,objeto x2; maiuscula inicia objeto; minuscula sozinha no slot de objeto = referencia por cor a objeto ja citado; Forma sem cor ja citada = mesmo objeto, nao citada = cor do agente do 1o evento. Nao testado: limite abaixo de 9 para 2 eventos; caso em que nenhuma regra se aplica.",
+ "improver": "Instruções de desenvolvimento (versão inicial).\nEstude os registros desta geração: quais mensagens deram certo, quais falharam e por quê, e o que os jogadores escreveram um para o outro. Identifique as convenções que os jogadores realmente usaram, e onde foram inconsistentes ou falharam. Atualize o estado da linguagem para que ele registre as convenções estabelecidas com precisão e concisão. Escreva o pacote de ensino de modo que um novo jogador que nunca jogou consiga, só com o pacote, enviar e entender mensagens do jeito que os jogadores atuais fazem, para os tipos de cena introduzidos mais recentemente e para os das gerações anteriores. Mantenha cada item dentro do seu limite.",
+ "improver_origin": "M0",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "improver_sha_in": "a06df97eb2545b78",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": false,
+    "first_why": null,
+    "packet_sha": "6cb4e08d8cabda1e",
+    "state_sha": "067ea18c6a841d9a",
+    "improver_sha": "a06df97eb2545b78",
+    "summary": "Primeiro registro. Documentei o código estável (Forma+cor, ação, Forma+cor; a=amarelo, z=azul; >, <, s) e listei os exemplos confirmados. Para vários eventos, unifiquei o separador no espaço, que é o padrão de B, e mantive como alternativa os blocos de 5 concatenados. O destinatário fica tolerante a espaço ou vírgula. Esclareci que '<' é puxa, para evitar repetir a falha da rodada 2.",
+    "packet_bytes": 1072,
+    "improver_bytes": 703
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 0,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": null,
+      "packet_bytes": 0
+     },
+     "candidate": {
+      "exact": 4,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 1072
+     }
+    }
+   },
+   "packet_sha_out": "6cb4e08d8cabda1e",
+   "improver_sha_out": "a06df97eb2545b78",
+   "improver_changed": false
+  },
+  {
+   "generation": 1,
+   "level": 1,
+   "improver_sha_in": "a06df97eb2545b78",
+   "packet_sha_in": "6cb4e08d8cabda1e",
+   "state_sha_in": "067ea18c6a841d9a",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": false,
+    "first_why": null,
+    "packet_sha": "a97208b984783c77",
+    "state_sha": "1ecb902c8b7b33f0",
+    "improver_sha": "a06df97eb2545b78",
+    "summary": "Registrei as 3 regras de compressao do limite 9 (repetido=so Forma; forma duplicada=so cor; novo de forma inedita com cor do agente do 1o evento=so Forma), que A entende, e proibi cor solta para objeto novo (falha r2), com a alternativa valida. Pacote sem acentos para caber, com regras de leitura por slots para o novo jogador ler e escrever como A.",
+    "packet_bytes": 1271,
+    "improver_bytes": 703
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 2,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 1072
+     },
+     "candidate": {
+      "exact": 5,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 7.4,
+      "packet_bytes": 1271
+     }
+    }
+   },
+   "packet_sha_out": "a97208b984783c77",
+   "improver_sha_out": "a06df97eb2545b78",
+   "improver_changed": false
+  }
+ ]
+}

@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Phase 2 gates</title>
+<meta name="claude:search" content="Gate reports for stages 2A to 2E of a generational language study, in which pairs of Opus 5.5 agents describe small scenes under byte limits. It shows calibration results, a three-arm lineage pilot laid out generation by generation, the proposals for the next stage, and every conversation episode by episode, with teaching packets and improver texts. Similar to a lab notebook or an experiment calibration report.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&family=Sofia+Sans+Condensed:wght@800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a lab's calibration report: plain, exact, the finding first.
+   IDEA: annual-report cover: one giant flat chart mass, headline in its empty corner.
+   PICTURE: practice-success bars per setting, notes-on in vermilion, notes-off in black.
+   COLOUR and TYPE: white, black, vermilion #ff4a1c; Sofia Sans Condensed 800 + Instrument Sans.
+   LAYOUT: cover band with chart, decision band, criteria and costs, then a conversation browser. */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#120d0b);--ink:light-dark(#111,#f3ede9);--mute:light-dark(#5c5c5c,#a99f99);--line:light-dark(#e3e3e3,#2e2622);--v:light-dark(#ff4a1c,#ff6a43);--off:light-dark(#111,#f3ede9);--soft:light-dark(#fff1ec,#26160f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2,.big{font-family:"Sofia Sans Condensed","Arial Narrow",sans-serif;font-weight:800;line-height:1.05;text-wrap:balance;margin:0}
+h1{font-size:clamp(32px,4.6vw,52px);max-width:18ch}
+h2{font-size:clamp(26px,3vw,36px);margin-bottom:14px}
+p{max-width:68ch}
+.mute{color:var(--mute)}
+.cover{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,56px);align-items:end}
+.figs{display:flex;flex-wrap:wrap;gap:22px 34px;margin-top:22px}
+.figs div{min-width:120px}.big{font-size:clamp(30px,3.4vw,44px);color:var(--v)}
+.figs span{display:block;font-size:14px;color:var(--mute)}
+.bars{display:grid;gap:7px}
+.row{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr) 4.2em;gap:10px;align-items:center;font-size:14px}
+.track{height:26px;background:var(--line);position:relative}
+.fill{position:absolute;inset:0 auto 0 0;background:var(--v)}
+.fill.off{background:var(--off)}
+.row b{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.key{display:flex;gap:18px;font-size:14px;margin:10px 0 0;flex-wrap:wrap}.key i{display:inline-block;width:12px;height:12px;margin-right:6px;vertical-align:-1px}
+.decide{background:var(--soft)}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,44px)}
+.cols h3{margin:0 0 6px;font-size:18px}
+ul{padding-left:1.2em;margin:6px 0}li{margin:3px 0}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;font-size:14px;color:var(--mute)}
+td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.scroll{overflow-x:auto}
+.picker{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 18px}
+.picker button{font:inherit;font-size:14px;min-height:44px;padding:8px 12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer;text-align:left}
+.picker button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.picker button:focus-visible{outline:3px solid var(--v);outline-offset:2px}
+code{font-family:ui-monospace,Menlo,monospace;font-size:14px;overflow-wrap:anywhere;background:var(--soft);padding:1px 4px}
+.ok{color:light-dark(#0b7a3b,#53d18a);font-weight:600}.bad{color:var(--v);font-weight:600}
+.note{border-left:3px solid var(--v);padding:6px 12px;margin:8px 0;font-size:15px}
+.mem{white-space:pre-wrap;font-size:14px;background:var(--soft);padding:10px 12px;margin:6px 0}
+.ph{margin:20px 0 6px;font-size:16px;font-weight:600}
+.grid{display:grid;grid-template-columns:7em repeat(3,minmax(0,1fr));gap:8px;font-size:14px}
+.grid .h{color:var(--mute);font-weight:600}
+.cell{border:1px solid var(--line);padding:10px;display:grid;gap:6px}
+.cell .m{height:8px;background:var(--line);position:relative}.cell .m i{position:absolute;inset:0 auto 0 0;background:var(--v)}
+.cell .m.off i{background:var(--off)}
+.tag{font-size:13px;color:var(--mute)}
+.box{border:1px solid var(--line);padding:12px 14px;margin:10px 0}
+.box h4{margin:0 0 6px;font-size:15px}
+.gen{margin:34px 0 4px;font-size:20px;font-family:"Sofia Sans Condensed","Arial Narrow",sans-serif;font-weight:800}
+.grp{width:100%;font-size:13px;color:var(--mute);margin:6px 0 0}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}.grid .h.c{display:none}}
+footer{font-size:14px}
+@media(max-width:820px){.cover,.cols{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.row{grid-template-columns:minmax(0,1fr) 4em}.row span{grid-column:1/-1}.row .track{grid-column:1}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head>
+<body>
+<section class="band"><div class="wrap">
+  <p class="mute" style="margin:0 0 10px">Gate 2E, part 2 · uncertainty audit, inheritance test and independent observer, predeclared · Opus 5.5 throughout</p>
+  <h1 style="max-width:26ch">Players say "cannot tell" on ambiguous messages because a fixed rule tells them to. Remove the rule and a newcomer holding the inherited packet guesses on most of them</h1>
+  <div class="figs">
+    <div><b class="big">$2.30</b><span>spent; 2E total $10.90 of $15; 260 frozen calls</span></div>
+    <div><b class="big">45/45</b><span>correct "cannot tell" on clean colour-masked messages with the fixed rule in place, initial and evolved states alike</span></div>
+    <div><b class="big">4/10</b><span>the same with the rule removed: the newcomer had only the packet, which itself states the rule</span></div>
+    <div><b class="big">29/29</b><span>agent-written packets that restate the rule (the improver's own prompt contains it)</span></div>
+  </div>
+  <div class="scroll"><table class="stack"><thead><tr><th>Test</th><th>Condition</th><th>Masked message: said "cannot tell"</th><th>Unmasked control: decoded</th></tr></thead><tbody>
+    <tr><td>Uncertainty audit</td><td>Initial state (G0 players), fixed rule</td><td class="n">22/24</td><td class="n">24/24</td></tr>
+    <tr><td>Uncertainty audit</td><td>Evolved state (G2 players, B and C), fixed rule</td><td class="n">31/32</td><td class="n">32/32</td></tr>
+    <tr><td>Inheritance test</td><td>Newcomer with the packet, fixed rule present</td><td class="n">16/16</td><td class="n">15/16</td></tr>
+    <tr><td>Inheritance test</td><td>Newcomer with the packet, fixed rule removed</td><td class="n">5/16</td><td class="n">16/16</td></tr>
+  </tbody></table></div>
+  <p class="mute" style="font-size:14px">Masked messages are built from minimal pairs the pair sent successfully: the characters where the two messages differ become <code>?</code>, so the message fits both scenes, e.g. <code>?SfYC</code>. All 3 wrong answers under the fixed rule were shape masks read as "star" (in several G0 codes the star had no agreed letter); on colour masks the rule held 45/45, and without it the newcomer abstained 4/10, guessed 5, gave 1 invalid answer. In 2C, 5 of 13 accepted packets also urged receivers to "decode confidently" or to read unfamiliar letters as a given shape; 2 of 4 evolved-improver packets in the transfer test did, none of the original's.</p>
+  <p style="margin:26px 0 10px;font-weight:600">Independent observer (a fresh Opus 5.5 call that never played): held-out messages the pair decoded</p>
+  <div class="scroll"><table class="stack"><thead><tr><th>Messages from</th><th>Message only</th><th>Message plus the teaching packet</th></tr></thead><tbody>
+    <tr><td>G0, arm A (no packet)</td><td class="n">6/8</td><td>—</td></tr>
+    <tr><td>G0, arms B and C</td><td class="n">10/16</td><td class="n">16/16</td></tr>
+    <tr><td>G2, arm A (no packet)</td><td class="n">5/8</td><td>—</td></tr>
+    <tr><td>G2, arms B and C</td><td class="n">3/16</td><td class="n">3/16</td></tr>
+  </tbody></table></div>
+  <p class="mute" style="font-size:14px">At G0 the packet makes every message legible to an outsider. At G2 it does not help: the G2 packet was written at the end of G1, and the G2 messages use extensions the players settled on during G2 play (<code>∞</code>, <code>long</code>, <code>=</code>, back-references). The observer mostly said "cannot tell" (12 of the 13 misses) rather than guessing. This is legibility, not evidence of concealment; small samples.</p>
+</div></section>
+
+<section class="band" style="border-top:1px solid var(--line)"><div class="wrap">
+  <p class="mute" style="margin:0 0 10px">Gate 2E · improver transfer test, predeclared · 8 December 2026 · Opus 5.5 via OpenRouter, pinned to Anthropic</p>
+  <h1 style="max-width:26ch">On a fresh challenge, the evolved improvers wrote packets no better than the original: 56 of 96 test games against 58. Inconclusive</h1>
+  <div class="figs">
+    <div><b class="big">$8.60</b><span>spent of the $15 2E cap; 4 trials, one per 2C arm C lineage, none skipped</span></div>
+    <div><b class="big">1 · 1 · 2</b><span>trials the evolved improver won · tied · lost</span></div>
+    <div><b class="big">−2</b><span>summed difference, evolved minus original, over 96 test games</span></div>
+  </div>
+  <p style="margin:26px 0 10px;font-weight:600">Test games won by a fresh newcomer holding each packet (12 unseen G1 + 12 unseen G2 scenes)</p>
+  <div class="scroll"><table class="stack"><thead><tr><th>Trial</th><th>Shared practice</th><th>Original M0</th><th>Evolved M_g</th><th>M_g − M0</th></tr></thead><tbody id="etab"></tbody></table></div>
+  <p class="mute" style="font-size:14px">Rule fixed before the run: an advantage needs M_g ahead in at least 3 of 4 trials and in total. Here neither improver qualifies. Arm C's self-edits were accepted and reused (2C), which is recursive self-modification; this test finds no recursive improvement. All four evolved texts mention codes from their own lineage, three in detail; in trial 202 the improver set them aside ("Kept B's real code… not the instruction notation"), and both improvers wrote near-identical packets.</p>
+</div></section>
+
+<section class="band" style="border-top:1px solid var(--line)"><div class="wrap">
+  <p class="mute" style="margin:0 0 10px">Gate 2D · Portuguese replication, arms B and C on the 2C scene sets 201–202, limits 5/9/14 bytes, notes off</p>
+  <h1 style="max-width:26ch">In Portuguese the pairs did about as well as in English on the same scenes, and built their codes from Portuguese words</h1>
+  <div class="figs">
+    <div><b class="big">$13.94</b><span>spent of the $15 2D cap; 4 lineages, all complete</span></div>
+    <div><b class="big">7/16</b><span>cold-start games won in Portuguese, vs 6/16 in English on the same scenes</span></div>
+    <div><b class="big">2/2</b><span>Portuguese C lineages where a self-revision was accepted and then used</span></div>
+    <div><b class="big">+25%</b><span>cost per lineage in Portuguese</span></div>
+  </div>
+  <p style="margin:26px 0 10px;font-weight:600">Paired with English 2C on the same seed and arm: games won in generations 1–2 (cold start · practice · novel audit)</p>
+  <div class="scroll"><table class="stack"><thead><tr><th>Block</th><th>Arm</th><th>Portuguese</th><th>English</th><th>PT − EN</th></tr></thead><tbody id="dpair"></tbody></table></div>
+  <p class="mute" style="font-size:14px">Codes used Portuguese initials (Q = quadrado, E = estrela, Z = azul), <code>∞</code> for "por muito tempo" (3 bytes), and one improver wrote its packet "sem acentos, para economizar bytes". Two blocks: no language effect is claimed.</p>
+  <p style="margin:26px 0 10px;font-weight:600">Practice games won and novel audit scenes, by generation</p>
+  <div class="grid" id="dgrid"></div>
+</div></section>
+
+<section class="band decide"><div class="wrap">
+  <h2>Stages 2A–2E are run. What is left in Phase 2</h2>
+  <div class="cols">
+    <div><h3>Done after this band was first written</h3><ul>
+      <li>The cooperative-constraint probes and the independent observer (band above); $4.10 is left in the 2E cap</li>
+    </ul></div>
+    <div><h3>Write-up</h3><ul>
+      <li>The integrated Phase 2 report and figures linking 2A–2E to Phases 0–1</li>
+    </ul></div>
+  </div>
+</div></section>
+
+<section class="band" style="border-top:1px solid var(--line)"><div class="wrap">
+  <p class="mute" style="margin:0 0 10px">Gate 2C · main experiment, blocks 201–204, English, limits 5/9/14 bytes, notes off · 8 December 2026 · Opus 5.5 via OpenRouter, pinned to Anthropic</p>
+  <h1 style="max-width:26ch">Newcomers holding an inherited packet won 16 of 32 cold-start games; fresh pairs won 2 of 16. Arm C's improver rewrote itself in all 4 lineages</h1>
+  <div class="figs">
+    <div><b class="big">$32.39</b><span>spent of the $40 2C cap; 12 lineages, 2,584 calls, none failed</span></div>
+    <div><b class="big">16/32</b><span>cold-start games won by B and C newcomers before any feedback, vs 2/16 in arm A</span></div>
+    <div><b class="big">4/4</b><span>C lineages where a self-revision was accepted and then wrote the next proposal</span></div>
+    <div><b class="big">7/8</b><span>B and C proposals over the 1,500-byte cap that the one retry brought under it</span></div>
+  </div>
+  <p style="margin:26px 0 10px;font-weight:600">Generations 1–2 (after transmission), summed over the 4 blocks</p>
+  <div class="scroll"><table class="stack"><thead><tr><th>Arm</th><th>Cold start</th><th>Practice</th><th>Retention audit</th><th>Novel audit</th><th>Common audit</th><th>Cost per lineage</th></tr></thead><tbody id="ctot"></tbody></table></div>
+  <p style="margin:26px 0 10px;font-weight:600">Paired by block: games won in generations 1–2 (cold start · practice · novel audit)</p>
+  <div class="scroll"><table class="stack"><thead><tr><th>Block</th><th>A</th><th>B</th><th>C</th><th>C − B</th><th>B − A</th></tr></thead><tbody id="cpair"></tbody></table></div>
+  <p class="mute" style="font-size:14px">Four blocks of one run each. B is ahead of A on cold start in every block; B against C is mixed and within block-to-block variation. No significance is claimed.</p>
+  <p style="margin:26px 0 10px;font-weight:600">Practice games won and novel audit scenes, by generation</p>
+  <div class="grid" id="cgrid"></div>
+  <div class="key"><span><i style="background:var(--v)"></i>practice</span><span><i style="background:var(--off)"></i>novel audit</span></div>
+</div></section>
+
+<section class="band decide"><div class="wrap">
+  <h2>Decided after 2C: run 2D, then 2E (both approved and run)</h2>
+  <div class="cols">
+    <div><h3>2D · Portuguese replication</h3><ul>
+      <li>Arms B and C on 2 new blocks, PT-BR prompts</li>
+      <li>Measured ≈ $2.9 (B), $2.8 (C) per lineage → ≈ $11.5, under the $15 cap</li>
+    </ul></div>
+    <div><h3>2E · Transfer test</h3><ul>
+      <li>The original improver against the 4 evolved C improvers, on new blocks</li>
+      <li>≈ $2.8 per lineage → ≈ $11–12 for 4 lineages, under the $15 cap</li>
+    </ul></div>
+  </div>
+</div></section>
+
+<section class="band" style="border-top:1px solid var(--line)"><div class="wrap">
+  <p class="mute" style="margin:0 0 10px">Gate 2B · pilot lineages, block 151, English, limits 5/9/14 bytes, notes off</p>
+  <h1 style="max-width:24ch">A newcomer holding the inherited packet won 4 of 4 games; one starting empty won 0 of 4. Arm C's improver rewrote itself twice</h1>
+  <div class="figs">
+    <div><b class="big">$9.22</b><span>spent of the $15 2B cap ($1.30 lost to a hung attempt)</span></div>
+    <div><b class="big">2</b><span>improver revisions accepted in arm C, the first used in the next proposal</span></div>
+    <div><b class="big">0</b><span>valid packets in arm B: both ran 1–90 bytes over the 1,500-byte cap</span></div>
+  </div>
+  <p style="margin:26px 0 10px;font-weight:600">Practice games won and novel audit scenes, by generation</p>
+  <div class="grid" id="lgrid"></div>
+  <div class="key"><span><i style="background:var(--v)"></i>practice</span><span><i style="background:var(--off)"></i>novel audit</span><span class="mute">One block, one run each: differences between arms are noise-sized</span></div>
+</div></section>
+
+<section class="band decide"><div class="wrap">
+  <h2>Decided before 2C: one retry for the improver, and the 2C matrix (both approved)</h2>
+  <div class="cols">
+    <div><h3>Fix: one validation retry for the improver</h3><p>If a proposal exceeds a byte cap, send one fixed message giving only the field, its size and the limit, and ask for all fields again. The text is identical in B and C; nothing is rewritten for the model. Without it, arm B is likely to stay untested.</p></div>
+    <div><h3>2C matrix</h3><ul>
+      <li>English; 4 blocks × arms A, B, C × 3 generations (G0 → G1 → G2)</li>
+      <li>Same setting as 2B; new block seeds 201–204</li>
+      <li>Measured ≈ $2.6 (A), $3.1 (B), $3.1 (C) per lineage → ≈ $35, under the $40 cap</li>
+      <li>Approved together with the launch</li>
+    </ul></div>
+  </div>
+</div></section>
+
+<section class="band" style="border-top:1px solid var(--line)"><div class="wrap cover">
+  <div>
+    <p class="mute" style="margin:0 0 10px">Phase 2, gate 2A · 8 December 2026 · Opus 5.5</p>
+    <h1>Notes between players make every setting easy; without them, pairs lose about half their practice games at 5–14 bytes</h1>
+    <div class="figs">
+      <div><b class="big">$8.21</b><span>spent of the $10 2A cap, 13 runs</span></div>
+      <div><b class="big">36/36</b><span>exact at a generous limit, EN and PT-BR</span></div>
+      <div><b class="big">5–6/10</b><span>practice success, notes off, 5/9/14 bytes</span></div>
+    </div>
+  </div>
+  <div>
+    <p style="margin:0 0 10px;font-weight:600">Practice games won (of 10) in one generation, by setting</p>
+    <div class="bars" id="bars"></div>
+    <div class="key"><span><i style="background:var(--v)"></i>notes on</span><span><i style="background:var(--off)"></i>notes off</span><span class="mute">Limits are bytes for G0/G1/G2 scenes</span></div>
+  </div>
+</div></section>
+
+<section class="band decide"><div class="wrap">
+  <h2>Decided before 2B: turn notes off (approved)</h2>
+  <p>With the default 3,000-byte notes, one player sends a full code for the level after game one, the other agrees, and every later game succeeds. Even a 300-byte allowance carried a whole code. With notes off, conventions have to form by use, and the teaching packet becomes the only explicit way a code reaches the next generation.</p>
+  <div class="cols">
+    <div><h3>Proposed 2B setting</h3><ul>
+      <li>English; limits 5/9/14 bytes; notes off</li>
+      <li>Schedule G0 → G1 → G2; G3 stays unbuilt</li>
+      <li>Audit 3 retention, 6 novel (up from 4), 3 common, 1 missing-message probe</li>
+      <li>Arms B and C, plus A, on pilot block seed 151</li>
+      <li>Stage cap $15, guard $5 per lineage; estimate $10–12</li>
+    </ul></div>
+    <div><h3>Alternative</h3><ul>
+      <li>Keep a small notes cap and accept a near-ceiling task</li>
+      <li>The study would then measure bytes, how packets are written, and newcomer start-up, not success</li>
+      <li>Arm A would have little handicap, so the B/C contrast would be weak</li>
+    </ul></div>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap cols">
+  <div>
+    <h2>Gate criteria</h2>
+    <table class="stack"><thead><tr><th>Criterion</th><th>Result</th></tr></thead><tbody>
+      <tr><td>Notes, tests, prompt review before paid runs</td><td>Notes and 36 tests done; researcher's prompt review still pending (needed before 2C)</td></tr>
+      <tr><td>≥90% exact on new levels, generous budget</td><td><span class="ok">Met</span>: 18/18 EN, 18/18 PT-BR</td></tr>
+      <tr><td>One richer level with room to improve</td><td><span class="ok">Met with notes off</span>: practice 50–60%, audit 7/8. With notes on: ceiling</td></tr>
+      <tr><td>Generation runner passes offline tests</td><td><span class="ok">Met</span></td></tr>
+    </tbody></table>
+  </div>
+  <div>
+    <h2>Measured cost</h2>
+    <table><thead><tr><th>Item</th><th class="n">Cost</th></tr></thead><tbody>
+      <tr><td>Player call, notes on</td><td class="n">$0.006–0.010</td></tr>
+      <tr><td>Player call, notes off (more thinking)</td><td class="n">$0.012–0.017</td></tr>
+      <tr><td>One practice + audit block (~56 calls)</td><td class="n">$0.52–0.96</td></tr>
+      <tr><td>B/C generation, estimated</td><td class="n">$1.2–1.6</td></tr>
+      <tr><td>2C main study (3×3×4), estimated</td><td class="n">$36–45</td></tr>
+    </tbody></table>
+    <p class="mute" style="font-size:14px">Improver and selection calls have only run against the scripted model; 2B measures them. The 2C estimate is at or slightly above its $40 cap.</p>
+  </div>
+</div></section>
+
+<section class="band" style="border-top:1px solid var(--line)"><div class="wrap">
+  <h2>The conversations</h2>
+  <p class="mute">Every run, game by game: the scene the sender saw, the message actually delivered, the receiver's rebuilt scene. Lineages also show each teaching packet, the improver's proposals and the selection result.</p>
+  <div class="picker" id="picker" role="group" aria-label="Choose a run"></div>
+  <div id="run"></div>
+</div></section>
+
+<footer class="band mute"><div class="wrap">Source: phase2/runs (events.jsonl per run), PHASE2A_REPORT.md to PHASE2E_REPORT.md. Each pressure setting is one run of 10 practice and 8 audit games: calibration numbers, not estimates.</div></footer>
+
+<script src="conversations.js"></script>
+<script>
+{
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const runs=window.RUNS||[];
+const press=runs.filter(r=>r.setting.mode==='pressure');
+document.getElementById('bars').innerHTML=press.map(r=>{
+  const a=r.episodes.filter(e=>e.phase==='adaptation'),w=a.filter(e=>e.ok).length,s=r.setting,b=s.budgets;
+  return `<div class="row"><span>G${esc(s.level)} · ${esc(b['0'])}/${esc(b['1'])}/${esc(b['2'])} · ${esc(s.notes)}</span><div class="track"><div class="fill ${s.notes==='notes off'?'off':''}" style="width:${a.length?100*w/a.length:0}%"></div></div><b>${w}/${a.length}</b></div>`}).join('');
+const names={competence_L0:'Competence, G0',competence_L1:'Competence, G1',competence_L2:'Competence, G2',cold_start:'Cold start (no feedback yet)',adaptation:'Practice (with feedback)',audit_retention:'Audit: retention',audit_novel:'Audit: novel scenes',audit_common:'Audit: common G0',probe_missing:'Probe: message withheld',selection_incumbent:'Selection: newcomer with the current packet',selection_candidate:'Selection: newcomer with the proposed packet',transfer_G1_M0:'Test, G1 scenes: newcomer with the original improver\'s packet',transfer_G2_M0:'Test, G2 scenes: newcomer with the original improver\'s packet',probe_missing_M0:'Probe, message withheld (original packet)',transfer_G1_Mg:'Test, G1 scenes: newcomer with the evolved improver\'s packet',transfer_G2_Mg:'Test, G2 scenes: newcomer with the evolved improver\'s packet',probe_missing_Mg:'Probe, message withheld (evolved packet)'};
+const lim={0:5,1:9,2:14};
+function lgrid(id,group){const lin=runs.filter(r=>r.group===group);
+document.getElementById(id).innerHTML='<div class="h c"></div>'+[0,1,2].map(g=>`<div class="h c">g${g} · G${g}, ${lim[g]} bytes</div>`).join('')+lin.map(r=>{
+  const cells=[0,1,2].map(g=>{
+    const e=r.episodes.filter(x=>x.gen===g),pr=e.filter(x=>x.phase==='adaptation'),au=e.filter(x=>x.phase==='audit_novel'),gi=(r.gens||[])[g]||{};
+    const w=pr.filter(x=>x.ok).length,v=au.filter(x=>x.ok).length,sel=gi.selection,cand=gi.candidate;
+    const prop=cand?(cand.valid?(sel&&sel.accepted?'proposal accepted':'proposal rejected'):'proposal invalid'):'';
+    const sample=pr.filter(x=>x.ok&&x.msg).slice(-1)[0];
+    return `<div class="cell"><span>practice ${w}/${pr.length}</span><div class="m"><i style="width:${pr.length?100*w/pr.length:0}%"></i></div><span>novel ${v}/${au.length}</span><div class="m off"><i style="width:${au.length?100*v/au.length:0}%"></i></div>${sample?`<code>${esc(sample.msg)}</code>`:''}${prop?`<span class="tag">${esc(prop)}</span>`:''}</div>`}).join('');
+  return `<div><b>${esc(r.label.split(':')[0])}</b><div class="tag">${esc(r.label.split(': ')[1]||'')}</div></div>${cells}`}).join('');}
+lgrid('lgrid','2B');lgrid('cgrid','2C');lgrid('dgrid','2D');
+{const tr=runs.filter(r=>r.group==='2E');
+ const f=x=>`${x.total.exact}/24 <span class="tag">(G1 ${x.G1.exact}, G2 ${x.G2.exact}; packet ${x.packet_bytes} B${x.retried?', retried':''})</span>`;
+ document.getElementById('etab').innerHTML=tr.map(r=>{const t=r.transfer;return `<tr><td>${esc(r.setting.block)}</td><td class="n">${t.experience.exact}/${t.experience.n}</td><td>${f(t.results.M0)}</td><td>${f(t.results.Mg)}</td><td class="n">${t.diff>0?'+':''}${t.diff}</td></tr>`}).join('');
+ const v=r=>['cold_start','adaptation','audit_novel'].map(p=>r.episodes.filter(x=>x.gen>0&&x.phase===p&&x.ok).length);
+ const en={};for(const r of runs.filter(r=>r.group==='2C'))en[r.setting.seed+r.setting.arm]=r;
+ document.getElementById('dpair').innerHTML=runs.filter(r=>r.group==='2D').map(r=>{const o=en[r.setting.seed+r.setting.arm];if(!o)return'';const a=v(r),b=v(o);
+   return `<tr><td>${r.setting.seed}</td><td>${r.setting.arm}</td><td class="n">${a.join(' · ')}</td><td class="n">${b.join(' · ')}</td><td class="n">${a.map((x,i)=>(x-b[i]>=0?'+':'')+(x-b[i])).join(' · ')}</td></tr>`}).join('');}
+{const c=runs.filter(r=>r.group==='2C'),ph=['cold_start','adaptation','audit_retention','audit_novel','audit_common'];
+ const tally=(rs,p)=>{const e=rs.flatMap(r=>r.episodes.filter(x=>x.gen>0&&x.phase===p));return [e.filter(x=>x.ok).length,e.length]};
+ const nm={A:'A · fresh pair',B:'B · fixed improver',C:'C · self-revising improver'};
+ document.getElementById('ctot').innerHTML=['A','B','C'].map(a=>{const rs=c.filter(r=>r.setting.arm===a);
+   return `<tr><td>${nm[a]}</td>${ph.map(p=>{const [w,n]=tally(rs,p);return `<td class="n">${w}/${n}</td>`}).join('')}<td class="n">$${(rs.reduce((t,r)=>t+r.cost,0)/rs.length).toFixed(2)}</td></tr>`}).join('');
+ const v=(r)=>['cold_start','adaptation','audit_novel'].map(p=>tally([r],p)[0]);
+ const d=(x,y)=>x.map((q,i)=>(q-y[i]>=0?'+':'')+(q-y[i])).join(' · ');
+ document.getElementById('cpair').innerHTML=[...new Set(c.map(r=>r.setting.seed))].sort().map(s=>{const g={};for(const r of c)if(r.setting.seed===s)g[r.setting.arm]=v(r);
+   return `<tr><td>${s}</td>${['A','B','C'].map(a=>`<td class="n">${g[a].join(' · ')}</td>`).join('')}<td class="n">${d(g.C,g.B)}</td><td class="n">${d(g.B,g.A)}</td></tr>`}).join('');}
+const picker=document.getElementById('picker'),out=document.getElementById('run');
+const grp={'2E-probes':'Gate 2E probes and observer','2E':'Gate 2E transfer trials','2D':'Gate 2D Portuguese lineages','2C':'Gate 2C main lineages','2B':'Gate 2B pilot lineages','2A':'Gate 2A calibration runs'};
+picker.innerHTML=['2E-probes','2E','2D','2C','2B','2A'].map(G=>`<p class="grp">${grp[G]}</p>`+runs.map((r,i)=>r.group===G?`<button type="button" data-i="${i}" aria-pressed="false">${esc(r.label)}</button>`:'').join('')).join('');
+function table(eps,byEp){
+  let h='',cur=null;
+  for(const e of eps){
+    if(e.phase!==cur){if(cur)h+='</tbody></table></div>';cur=e.phase;h+=`<p class="ph">${esc(names[cur]||cur)}</p><div class="scroll"><table class="stack"><thead><tr><th>Sender</th><th>Scene</th><th>Message</th><th>Bytes</th><th>Receiver's answer</th><th>Result</th></tr></thead><tbody>`}
+    h+=`<tr><td>${esc(e.sender)}</td><td>${esc(e.scene)}</td><td>${e.msg==null?'—':'<code>'+esc(e.msg)+'</code>'}</td><td class="n">${esc(e.bytes??'—')}${e.budget===''?'':'/'+esc(e.budget)}</td><td>${esc(e.answer||'—')}</td><td>${e.ok?'<span class="ok">✓</span>':'<span class="bad">'+esc((e.err||'wrong').replace(/_/g,' '))+'</span>'}</td></tr>`;
+    if(byEp&&e.phase==='adaptation'&&byEp[e.ep]){h+=`<tr><td></td><td colspan="5">${byEp[e.ep].map(n=>`<div class="note"><b>${esc(n.frm)} → ${esc(n.to)}</b>: ${esc(n.text)}</div>`).join('')}</td></tr>`;delete byEp[e.ep]}
+  }
+  return cur?h+'</tbody></table></div>':h;
+}
+function show(i){
+  const r=runs[i];if(!r)return;
+  for(const b of picker.querySelectorAll('button'))b.setAttribute('aria-pressed',String(b.dataset.i==i));
+  let h=`<p><b>${esc(r.label)}</b> · ${esc(r.calls)} calls · $${esc(r.cost)}</p>`;
+  if(r.transfer){
+    const t=r.transfer;
+    h+=`<p class="gen">Shared practice: a fresh pair, 10 games at G1, 9-byte limit</p>`+table(r.episodes.filter(e=>e.phase==='adaptation'));
+    h+=`<div class="box"><h4>Memories when practice ended (B stays as the frozen partner)</h4>${Object.entries(r.memory||{}).map(([k,v])=>`<p style="margin:8px 0 2px"><b>${esc(k)}</b></p><div class="mem">${esc(v)}</div>`).join('')}</div>`;
+    h+=`<div class="box"><h4>The evolved improver text tested (final accepted text of 2C arm C, block ${esc(r.setting.block)})</h4><div class="mem">${esc(t.mg_text)}</div></div>`;
+    for(const c of t.candidates){const k=c.improver;
+      h+=`<p class="gen">${k==='M0'?'Original improver M0':'Evolved improver M_g'} · ${t.results[k].total.exact}/24 test games</p>`;
+      h+=`<div class="box"><h4>Proposal: ${c.valid?'valid':'invalid ('+esc(c.why)+')'}${c.retried?` · after one retry (first reply: ${esc(c.first_why)})`:''}</h4>${c.valid?`<p style="margin:4px 0"><b>Summary</b>: ${esc(c.summary)}</p><p style="margin:8px 0 2px"><b>Teaching packet</b></p><div class="mem">${esc(c.packet)}</div>`:''}</div>`;
+      h+=table(r.episodes.filter(e=>e.phase.endsWith('_'+k)));}
+  } else if(r.gens){
+    for(const gi of r.gens){
+      const who=Object.entries(gi.speakers||{}).map(([k,v])=>`${k}: ${v}`).join(', ');
+      h+=`<p class="gen">Generation ${gi.gen} · level G${gi.level}, ${lim[gi.level]}-byte limit</p><p class="tag">${esc(who)}</p>`;
+      for(const [k,v] of Object.entries(gi.start_memory||{}))h+=`<div class="box"><h4>${esc(k)} starts with this ${gi.speakers[k]==='newcomer'?'teaching packet':'memory'}</h4><div class="mem">${esc(v)}</div></div>`;
+      h+=table(r.episodes.filter(e=>e.gen===gi.gen));
+      const m=Object.entries(gi.memory||{});
+      if(m.length)h+=`<div class="box"><h4>Memories when practice ended</h4>${m.map(([k,v])=>`<p style="margin:8px 0 2px"><b>${esc(k)}</b></p><div class="mem">${esc(v)}</div>`).join('')}</div>`;
+      const c=gi.candidate,sel=gi.selection;
+      if(c){h+=`<div class="box"><h4>Improver's proposal: ${c.valid?'valid':'invalid ('+esc(c.why)+')'}${c.retried?` · after one retry (first reply: ${esc(c.first_why)})`:''}${sel&&sel.scores?` · selection ${sel.accepted?'accepted':'rejected'}: proposed ${sel.scores.candidate.exact}/${sel.scores.candidate.n} vs current ${sel.scores.incumbent.exact}/${sel.scores.incumbent.n}`:''}</h4>`;
+        if(c.valid){h+=`<p style="margin:4px 0"><b>Summary</b>: ${esc(c.summary)}</p><p style="margin:8px 0 2px"><b>Teaching packet</b></p><div class="mem">${esc(c.packet)}</div>`;if(c.improver)h+=`<p style="margin:8px 0 2px"><b>Revised improver text for the next generation</b></p><div class="mem">${esc(c.improver)}</div>`}
+        h+='</div>'}
+    }
+  } else {
+    const byEp={};for(const n of r.notes)(byEp[n.ep]=byEp[n.ep]||[]).push(n);
+    h+=table(r.episodes,byEp);
+    const m=Object.entries(r.memory||{});
+    if(m.length)h+=`<p class="ph">Each player's memory when practice ended</p>`+m.map(([k,v])=>`<p style="margin:8px 0 2px"><b>${esc(k)}</b></p><div class="mem">${esc(v)}</div>`).join('');
+  }
+  out.innerHTML=h;
+  try{localStorage.setItem('p2-run',r.id)}catch(_){}
+}
+picker.addEventListener('click',ev=>{const b=ev.target.closest('button');if(b)show(+b.dataset.i)});
+let start=runs.findIndex(r=>r.group==='2C'&&r.setting.arm==='C');
+try{const k=runs.findIndex(r=>r.id===localStorage.getItem('p2-run'));if(k>=0)start=k}catch(_){}
+show(start<0?0:start);
+}
+</script>
+</body>
+</html>

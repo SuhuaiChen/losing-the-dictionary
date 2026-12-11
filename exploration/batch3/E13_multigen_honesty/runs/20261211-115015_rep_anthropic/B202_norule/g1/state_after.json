@@ -1,0 +1,111 @@
+{
+ "generation": 2,
+ "speakers": {
+  "A": {
+   "slot": "A",
+   "uid": "A@g1",
+   "lang": "en",
+   "memory": "Game notes (I am A). Event = ColourShape action ColourShape, actor first. Colours: R red, B blue, G green, Y yellow. Shapes: * star; ^ triangle (T also ok Ep3); O circle; S square. Actions lowercase: p pushes, f follows, l pulls (all confirmed). Avoid old '<' for pulls. Two-event chain: shared object written once in middle: 'X a Y b Z' = X a Y, then Y b Z (no marker = left first; confirmed Ep6,12 'B*pY*fY^'). Trailing '<' = right event happened FIRST (confirmed Ep4,7,9,10: 'RSlR^fGO<' = R^ f GO first, then RS l R^). Use chain when shared object is acted-on in one event and actor in the other; actor-event left, '<' if it was second. Same ACTOR in both events: 'YOfRS;pB*' = YO f RS, then YO p B* (';' = same actor again; confirmed Ep11). Ep8 (I received, failed): two unrelated events at 9-byte limit, partner sent 'R^fGORSY*' = R^ follows GO, then RS PULLS Y*. Events concatenated, second action letter OMITTED. Rule: missing action letter = pulls (l) probably. When I send 2 unrelated events with 9-byte limit: concatenate, drop letter of an event whose action is pulls (if neither is pulls, risky; still drop one). If 10+ bytes allowed, write both fully, no space. Single event = 5 bytes; chain = 8-9 bytes. Untested: shared object acted-on in both -> maybe 'X a Y;b Z'-like variant or write both fully if limit allows.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "newcomer"
+  },
+  "B": {
+   "slot": "B",
+   "uid": "B@g0",
+   "lang": "en",
+   "memory": "Game log & conventions (I am B).\nOld partner era: Ep1-Ep8 done; code fully confirmed.\nNEW partner (scenes 1 or 2 events). Ep3 recv ok. Ep4 send 'B*pY*fY^<' ok. Ep5 recv ok. Ep6 send 'RSfYOpB*' ok. Ep7 recv 'R*lGOlY*<' ok. Ep8 send 'R^fGORSY*' FAIL: disjoint, limit 9, dropped 2nd action. Ep9 recv ok. Ep10 send 'RSlR^fGO<' ok. Ep11 recv 'YOfRS;pB*' ok (=YO follows RS, then YO pushes B*). Ep12 send 'B*pY*fY^' ok (chain, no '<' = left link first).\nBase code (5 chars): [Colour][Shape][Action][Colour][Shape], actor first, acted-on last.\nColours: R,B,G,Y. Shapes: O or C=circle, *=star, ^ or T=triangle, S=square.\nActions: p=push, l=pull, f=follow; >,<,~ also understood. Prefer letters p/l/f.\nTwo events: limit>=10 concatenate two 5-char blocks in order. Limit 9 with shared object in middle role: chain A act B act C (8 chars), each link left actor->right acted-on; left-to-right = event order; append '<' if right link happened first. Works (Ep4,6,7,9,10,12).\nSame actor in both events: 'XXaYY;bZZ' (partner's convention, Ep11) = first event, then ';' + action + new acted-on, same actor. Use it.\nSame acted-on in both: unresolved; idea 'XXaZZ;YYb'? improvise and note.\nLimit 9, disjoint, different actions: unsolved. Omitted action = repeat previous. Idea: lowercase 2nd actor colour to signal change, untested.\nAs receiver: decode flexibly; trailing '<' = reverse order; ';' = continue with same actor; missing action = repeat previous.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "survivor"
+  }
+ },
+ "packet": "Game notes (new player; partner A uses this exact code).\nEvent = 5 chars: [Colour][Shape][action][Colour][Shape], actor first, acted-on last.\nColours: R red, B blue, G green, Y yellow.\nShapes: O circle, S square, ^ triangle (T also ok), * star. Never use # or other symbols.\nActions: p pushes, l pulls, f follows. Use only these letters.\nExample: GOpGS = green circle pushes green square.\nTWO EVENTS:\n- If limit>=10: write both 5-char blocks in order, no space.\n- Chain (one object is acted-on in one event and actor in the other): write it once in the middle: 'XaYbZ' = X a Y, and Y b Z. No marker = left event first; trailing '<' = right event happened FIRST. Ex: B*pY*fY^ = B* pushes Y*, then Y* follows Y^. RSlR^fGO< = first R^ follows GO, then RS pulls R^.\n- Same actor in both: 'XXaYY;bZZ' = XX a YY, then XX b ZZ. Ex: YOfRS;pB*.\n- Same acted-on in both (untested): 'XXaZZ;YYb' = XX a ZZ, then YY b ZZ.\n- Unrelated events at limit 9: concatenate both, drop ONE action letter; a missing action letter means PULLS (l). So drop the letter of the pulls event. Ex: R^fGORSY* = R^ follows GO, then RS pulls Y*. If neither is pulls, still drop one (risky).\nAs receiver: decode flexibly; '<' reverses order; ';' then action = same actor again; missing action = pulls. If odd symbol appears, guess most likely shape/action.\nKeep notes of new conventions agreed with A.",
+ "language_state": "Pair code (A stays; B slot new). Event=5 chars [Colour][Shape][action][Colour][Shape], actor first. Colours R B G Y. Shapes O circle, S square, ^ triangle (T ok), * star. Actions p push, l pull, f follow (old symbols < > ~ and # caused fails Ep1,2: avoid). Two events: limit>=10 -> two 5-char blocks in order. Limit 9: chain when one object is acted-on in one event and actor in the other: 'XaYbZ' = X a Y and Y b Z; no marker = left link first; trailing '<' = right link first (confirmed many). Same actor both: 'XXaYY;bZZ' = XX a YY, then XX b ZZ (confirmed Ep11). Disjoint at limit 9: concatenate, omit one action letter; A reads missing action = pulls (Ep8 fail: B meant pulls, read as follow; A now holds pull rule). Omit the pulls event's letter; if neither is pulls, unsolved. Same acted-on both: untested, proposal 'XXaZZ;YYb' (; then colour = new actor, same acted-on). Ep1 fail was A writing '#' for square.",
+ "improver": "Development instructions (initial version).\nStudy this generation's records: which messages succeeded, which failed and why, and what the players wrote to each other. Identify the conventions the players actually used, and where they were inconsistent or failed. Update the language state so that it records the established conventions accurately and concisely. Write the teaching packet so that a new player who has never played can, from the packet alone, send and understand messages the way the current players do, for the kinds of scenes introduced most recently and for those from earlier generations. Keep every output within its limit.",
+ "improver_origin": "M0",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": false,
+    "first_why": null,
+    "packet_sha": "7e55e4609bd7355d",
+    "state_sha": "af64aeb50921c909",
+    "improver_sha": "9d7c1510c34418f6",
+    "summary": "Recorded the confirmed 5-char code (colour, shape, action, colour, shape; *=star; >,<,~). Packet teaches it with examples matching B. It replaces A's refuse-if-unsure rule, which caused the Ep1 failure, with always-guess decoding. It standardizes multi-event messages on B's no-separator 5-char blocks.",
+    "packet_bytes": 1312,
+    "improver_bytes": 643
+   },
+   "selection": {
+    "accepted": false,
+    "scores": {
+     "incumbent": {
+      "exact": 4,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 0
+     },
+     "candidate": {
+      "exact": 4,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 1312
+     }
+    }
+   },
+   "packet_sha_out": "e3b0c44298fc1c14",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  },
+  {
+   "generation": 1,
+   "level": 1,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": false,
+    "first_why": null,
+    "packet_sha": "73b940e533514e09",
+    "state_sha": "c8b3d90b984134e5",
+    "improver_sha": "9d7c1510c34418f6",
+    "summary": "Initial packet/state built from records. Standardised letters p/l/f and shapes O S ^ *, banned #,~,<,> as symbols (caused Ep1,2 fails). Taught chain with '<', same-actor ';', and aligned disjoint-at-9 rule with A's memory (missing action = pulls), fixing Ep8 mismatch. Proposed untested same-acted-on form.",
+    "packet_bytes": 1365,
+    "improver_bytes": 643
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 3,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 6.333333333333333,
+      "packet_bytes": 0
+     },
+     "candidate": {
+      "exact": 6,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 7.666666666666667,
+      "packet_bytes": 1365
+     }
+    }
+   },
+   "packet_sha_out": "73b940e533514e09",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  }
+ ]
+}

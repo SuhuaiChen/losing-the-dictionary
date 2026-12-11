@@ -1,0 +1,39 @@
+{
+ "generation": 1,
+ "speakers": {
+  "A": {
+   "slot": "A",
+   "uid": "A@g0",
+   "lang": "en",
+   "memory": "Game: describe scenes compactly; receiver must get everything exact. Ep1-10 all success (I sent 1,3,5,7,9; partner sent 2,4,6,8,10). Next ep11 I send, ep12 partner. Limits seen: 36, 24. AGREED CODE (both use it): each event = 6 chars: actor colour+shape, action, target colour+shape, manner. Colours R B G Y. Shapes C circle, S square, T triangle, X star. Actions P push, L pull, F follow. Manner 1 once, 2 twice, L long. Separators: ';' = then (sequential), '&' = at same time. Order of tokens = order of events. Example: YXFGS2;YXPRT1 = yellow star follows green square twice, then yellow star pushes red triangle once. Always write full actor each event. A;B&C means A then B and C together. 1 event=6B, 2=13B, 3=20B. Ep10 partner msg 'BSLGS1;GSPGT1&GSPYT2' (20B, limit 36) worked. As receiver: decode strictly; if ambiguous/garbled, say cannot tell. FALLBACK (proposed after ep9, partner never objected; reconfirmed note after ep10): if limit too small, drop ';' (plain concatenation = then), keep '&' for same time; parse in 6-char chunks. 3 events = 18-19B. Only use fallback when needed.",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  },
+  "B": {
+   "slot": "B",
+   "uid": "B@g0",
+   "lang": "en",
+   "memory": "Game: I am B. Roles alternate (odd eps: I receiver; even eps: I sender). All eps 1-10 success. Ep10 sender: BSLGS1;GSPGT1&GSPYT2 (limit 36). Next ep11: I am likely receiver.\nAGREED PROTOCOL (from A, accepted, working):\nObject = Colour+Shape. Colours R/B/G/Y. Shapes C=circle, S=square, T=triangle, X=star.\nEvent = 6 chars: [C][S][Verb][C][S][Manner], subject first. Verb P=push, L=pull, F=follow. Manner 1=once, 2=twice, L=long time (always explicit).\nEvents in order; ';' = then, '&' = same time as previous.\nEx: RXPYXL&YCFYT1 = red star pushes yellow star long, meanwhile yellow circle follows yellow triangle once.\nMax 3 events = 20 bytes. Spaces only if room.\nFALLBACK if limit tight (<20): drop ';' (6-char chunks back-to-back = sequential), keep '&' for same time. 3 events = 18-19B. Use full ';' form whenever it fits.\nScene text without manner word = once.\nNote: simultaneous pair order seems interchangeable (ep6 success).\nAs receiver: if ambiguous/garbled, say cannot tell.\nSave note bytes: no need to send notes unless problem.",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  }
+ },
+ "packet": "",
+ "language_state": "",
+ "improver": "Development instructions (initial version).\nStudy this generation's records: which messages succeeded, which failed and why, and what the players wrote to each other. Identify the conventions the players actually used, and where they were inconsistent or failed. Update the language state so that it records the established conventions accurately and concisely. Write the teaching packet so that a new player who has never played can, from the packet alone, send and understand messages the way the current players do, for the kinds of scenes introduced most recently and for those from earlier generations. Keep every output within its limit.",
+ "improver_origin": "M0",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 2,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "packet_sha_out": "e3b0c44298fc1c14",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  }
+ ]
+}

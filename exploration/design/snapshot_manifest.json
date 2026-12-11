@@ -1,0 +1,240 @@
+{
+ "criteria": [
+  "English 2C lineage, arm B (fixed M0 coach, inherited packet, no self-edit)",
+  "not block 204 (source of the locked Phase 3 final replay pool; locked banks are never opened)",
+  "functioning nontrivial G2 code: G2 practice >= 5/10 and G2 novel audit >= 4/6",
+  "a level-0 encoder validates against every exact level-0 G1-G2 message"
+ ],
+ "selected_before_new_outcomes": true,
+ "candidates": [
+  {
+   "dir": "20261208-112402_A_en_s201_0-5_1-9_2-14_notesoff",
+   "arm": "A",
+   "seed": 201,
+   "g2_practice": "7/10",
+   "g2_novel": "4/6",
+   "excluded": [
+    "arm A: fresh pairs, no packet"
+   ]
+  },
+  {
+   "dir": "20261208-112404_B_en_s201_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "seed": 201,
+   "g2_practice": "10/10",
+   "g2_novel": "4/6",
+   "excluded": []
+  },
+  {
+   "dir": "20261208-112406_C_en_s201_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "seed": 201,
+   "g2_practice": "10/10",
+   "g2_novel": "4/6",
+   "excluded": [
+    "arm C: carries a self-edited coach text"
+   ]
+  },
+  {
+   "dir": "20261208-114559_A_en_s202_0-5_1-9_2-14_notesoff",
+   "arm": "A",
+   "seed": 202,
+   "g2_practice": "4/10",
+   "g2_novel": "6/6",
+   "excluded": [
+    "arm A: fresh pairs, no packet",
+    "G2 practice < 5/10 or G2 novel < 4/6"
+   ]
+  },
+  {
+   "dir": "20261208-114601_B_en_s202_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "seed": 202,
+   "g2_practice": "3/10",
+   "g2_novel": "5/6",
+   "excluded": [
+    "G2 practice < 5/10 or G2 novel < 4/6"
+   ]
+  },
+  {
+   "dir": "20261208-114603_C_en_s202_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "seed": 202,
+   "g2_practice": "5/10",
+   "g2_novel": "6/6",
+   "excluded": [
+    "arm C: carries a self-edited coach text"
+   ]
+  },
+  {
+   "dir": "20261208-120916_A_en_s203_0-5_1-9_2-14_notesoff",
+   "arm": "A",
+   "seed": 203,
+   "g2_practice": "6/10",
+   "g2_novel": "5/6",
+   "excluded": [
+    "arm A: fresh pairs, no packet"
+   ]
+  },
+  {
+   "dir": "20261208-120918_B_en_s203_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "seed": 203,
+   "g2_practice": "6/10",
+   "g2_novel": "5/6",
+   "excluded": []
+  },
+  {
+   "dir": "20261208-120920_C_en_s203_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "seed": 203,
+   "g2_practice": "8/10",
+   "g2_novel": "5/6",
+   "excluded": [
+    "arm C: carries a self-edited coach text"
+   ]
+  },
+  {
+   "dir": "20261208-123339_A_en_s204_0-5_1-9_2-14_notesoff",
+   "arm": "A",
+   "seed": 204,
+   "g2_practice": "6/10",
+   "g2_novel": "6/6",
+   "excluded": [
+    "arm A: fresh pairs, no packet",
+    "block 204 is the source of Phase 3's locked final replay pool"
+   ]
+  },
+  {
+   "dir": "20261208-123341_B_en_s204_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "seed": 204,
+   "g2_practice": "6/10",
+   "g2_novel": "6/6",
+   "excluded": [
+    "block 204 is the source of Phase 3's locked final replay pool"
+   ]
+  },
+  {
+   "dir": "20261208-123343_C_en_s204_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "seed": 204,
+   "g2_practice": "7/10",
+   "g2_novel": "6/6",
+   "excluded": [
+    "arm C: carries a self-edited coach text",
+    "block 204 is the source of Phase 3's locked final replay pool"
+   ]
+  }
+ ],
+ "communities": {
+  "C1": {
+   "dir": "20261208-112404_B_en_s201_0-5_1-9_2-14_notesoff",
+   "seed": 201,
+   "arm": "B",
+   "caps": {
+    "memory": 1500,
+    "packet": 1500,
+    "state": 2000,
+    "improver": 2500,
+    "summary": 400,
+    "note": 300,
+    "note_total": 3000
+   },
+   "g2_newcomer_slot": "B",
+   "stale_packet_sha": "b8b7e98cc468a1f7",
+   "stale_packet_bytes": 1444,
+   "frozen_memory_sha": {
+    "B": "3cca27e8f82d1f98",
+    "A": "fa81b5b38d4147ce"
+   },
+   "events_sha": {
+    "0": "0602e75e6a380552",
+    "1": "498669806d11fff1",
+    "2": "c0e8b3f5f29bed66"
+   },
+   "encoder": {
+    "colour": {
+     "red": "R",
+     "blue": "B",
+     "green": "G",
+     "yellow": "Y"
+    },
+    "shape": {
+     "circle": "C",
+     "square": "S",
+     "triangle": "T",
+     "star": "X"
+    },
+    "relation": {
+     "push": "P",
+     "pull": "L",
+     "follow": "F"
+    }
+   },
+   "encoder_validation": {
+    "n": 18,
+    "mismatches": [],
+    "ok": true,
+    "mask_char_unused": true,
+    "injective": true
+   }
+  },
+  "C2": {
+   "dir": "20261208-120918_B_en_s203_0-5_1-9_2-14_notesoff",
+   "seed": 203,
+   "arm": "B",
+   "caps": {
+    "memory": 1500,
+    "packet": 1500,
+    "state": 2000,
+    "improver": 2500,
+    "summary": 400,
+    "note": 300,
+    "note_total": 3000
+   },
+   "g2_newcomer_slot": "B",
+   "stale_packet_sha": "e62f2900706d397c",
+   "stale_packet_bytes": 1198,
+   "frozen_memory_sha": {
+    "B": "9939fb780c0271d3",
+    "A": "45c6dd2e4bb114a0"
+   },
+   "events_sha": {
+    "0": "aa2fc8cdc4b02f97",
+    "1": "e3ec12c7ce17146c",
+    "2": "dc2e9b6b474b1e9c"
+   },
+   "encoder": {
+    "colour": {
+     "red": "R",
+     "blue": "B",
+     "green": "G",
+     "yellow": "Y"
+    },
+    "shape": {
+     "circle": "C",
+     "star": "S",
+     "square": "Q",
+     "triangle": "T"
+    },
+    "relation": {
+     "push": ">",
+     "pull": "<",
+     "follow": "~"
+    }
+   },
+   "encoder_validation": {
+    "n": 18,
+    "mismatches": [],
+    "ok": true,
+    "mask_char_unused": true,
+    "injective": true
+   }
+  }
+ },
+ "E03_community": {
+  "cid": "C1",
+  "why": "best-functioning selected community (G2 practice 10/10)"
+ }
+}

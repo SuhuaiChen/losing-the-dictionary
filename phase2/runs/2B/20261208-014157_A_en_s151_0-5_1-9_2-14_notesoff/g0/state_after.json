@@ -1,0 +1,39 @@
+{
+ "generation": 1,
+ "speakers": {
+  "A": {
+   "slot": "A",
+   "uid": "A@g0",
+   "lang": "en",
+   "memory": "GAME NOTES (I am A). Roles alternate: odd eps I send, even eps I receive. Next: ep9 send, ep10 receive.\nEp1 FAIL: sent 'RTlGC' (limit 5) before code agreed; partner cannot tell.\nEp2 OK: partner 'BClBS' = blue circle pulls blue square.\nEp3 OK: I sent 'GTfRT'.\nEp4 OK: partner 'RTlRC'.\nEp5 OK: I sent 'YClBS'.\nEp6 OK: partner sent 'BTfY*' = blue triangle follows yellow star. PARTNER USES * FOR STAR (not X).\nEp7 OK: I sent 'GCfRT' = green circle follows red triangle.\nEp8 OK: partner 'BTfYT' = blue triangle follows yellow triangle.\nSHARED CODE: 5 chars = ActorColour ActorShape Action TargetColour TargetShape.\nColours uppercase: R red, B blue, G green, Y yellow.\nShapes uppercase: C circle, S square, T triangle, star = * (use * when sending). Accept X or * as star when receiving.\nActions lowercase: p pushes, l pulls, f follows.\nMulti-event scenes: concatenate 5-char blocks in event order, no separator.\nIf limit larger, still use code (proven).\nAs receiver: decode with this code; if message doesn't fit, say cannot tell. Record any new partner conventions here.",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  },
+  "B": {
+   "slot": "B",
+   "uid": "B@g0",
+   "lang": "en",
+   "memory": "Game: scenes = one event, actor acts on target. Limit 5 bytes so far (ep1-8).\nShared code (works): [Colour][Shape][action][Colour][Shape], 5 chars.\nColours: R=red, B=blue, G=green, Y=yellow. Shapes: C=circle, S=square, T=triangle, *=star (used '*' in ep6, success; partner understood). As receiver accept * or A as star. Actions lowercase: l=pulls, p=pushes, f=follows.\nAs receiver: decode with this scheme and answer confidently when it fits; don't say cannot tell on a well-formed code. If partner uses unknown star symbol, interpret as star if it's the only leftover shape.\nAs sender: same scheme, e.g. 'BTfY*' = blue triangle follows yellow star.\nIf limit grows and multiple events appear, concatenate 5-char groups in order (separate by space/comma if bytes allow).\nLog: ep1 receiver, fail (said cannot tell on RTlGC). ep2 sender ok 'BClBS'. ep3 receiver ok 'GTfRT'. ep4 sender ok 'RTlRC'. ep5 receiver ok 'YClBS'. ep6 sender ok 'BTfY*'. ep7 receiver ok 'GCfRT'. ep8 sender ok 'BTfYT'. Even eps = I'm sender; odd = receiver. ep9 likely receiver.",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  }
+ },
+ "packet": "",
+ "language_state": "",
+ "improver": "Development instructions (initial version).\nStudy this generation's records: which messages succeeded, which failed and why, and what the players wrote to each other. Identify the conventions the players actually used, and where they were inconsistent or failed. Update the language state so that it records the established conventions accurately and concisely. Write the teaching packet so that a new player who has never played can, from the packet alone, send and understand messages the way the current players do, for the kinds of scenes introduced most recently and for those from earlier generations. Keep every output within its limit.",
+ "improver_origin": "M0",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "packet_sha_out": "e3b0c44298fc1c14",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  }
+ ]
+}

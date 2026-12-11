@@ -1,0 +1,111 @@
+{
+ "generation": 2,
+ "speakers": {
+  "A": {
+   "slot": "A",
+   "uid": "A@g1",
+   "lang": "en",
+   "memory": "GAME NOTES (partner B knows this code; confirmed in many successes).\nCODE per event: 5 ASCII chars: 1 actor colour, 2 actor shape, 3 action, 4 target colour, 5 target shape.\nColours: R red, B blue, G green, Y yellow.\nShapes: C circle, T triangle, S square, * star.\nActions: > pushes, < pulls, F follows.\nEXAMPLES: YC<BT = yellow circle pulls blue triangle; GC>GS = green circle pushes green square.\nSENDER: use only canonical symbols. Check byte count vs limit.\nRECEIVER variants B may use: o circle, # square, ^ triangle, ~ follows.\nTWO-EVENT: event1 then event2 concatenated, no separator. Reused object (same colour+shape) -> digit: 1 = event-1 actor, 2 = event-1 target, in any slot. Ex: 'Y*FYTB*>1' = yellow star follows yellow triangle, then blue star pushes the yellow star. Ep9: 'GC>Y*R*<1'. Ep11: 'YCFRS1>B*'. Ep12 success: 'B*>Y*2FYT' = blue star pushes yellow star, then yellow star follows yellow triangle.\nEP8: 'RTFGCS<Y*' (limit 9) meant red triangle follows green circle, then RED square pulls yellow star. Bare shape with no colour in event-2 actor slot = same colour as event-1 actor. As sender with limit 9 and no reuse, drop event-2 actor colour if it equals event-1 actor colour (target-colour drop untested). If shortened ambiguously as receiver, try most natural parse: missing colour inherits from same slot in event 1.\nRoles alternate with B each episode (ep12 I received, so ep13 I send).",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "newcomer"
+  },
+  "B": {
+   "slot": "B",
+   "uid": "B@g0",
+   "lang": "en",
+   "memory": "GAME NOTES (I am B). Roles alternate. New partner joined (new phase); scenes may be 1 or 2 events in order.\nNEW PARTNER history: Ep3 (I recv) 'GT<B*' (limit 5) OK. Ep4 (I sent, lim 9) 'Y*FYTB*>1' OK. Ep8 (I sent, lim 9, NO reused object) 'RTFGCS<Y*' (dropped colour) -> partner cannot tell. FAIL. Ep9 (I recv) 'GC>Y*R*<1' OK. Ep10 (I sent) 'RTFGCRS<1' OK. Ep11 (I recv) 'YCFRS1>B*' OK. Ep12 (I sent) 'B*>Y*2FYT' OK. A uses same code as me; back-refs 1 and 2 reliable both ways.\nCODE (5 bytes per event: actor colour, actor shape, action, target colour, target shape):\n- Colours: R red, B blue, G green, Y yellow.\n- Shapes: C circle, T triangle, S square, * star.\n- Actions: > pushes, < pulls, F follows. Accept ~ as follows.\n- Back-ref: digit '1' = actor of event 1, '2' = target of event 1 (replaces 2-char object in event 2, either position).\nRECEIVER: accept o/C circle, * star, S/# square, T/^ triangle. Decode when symbols fit uniquely. Expect digits 1/2 as back-refs. If A sends short/odd form, check if it fits uniquely before refusing.\nSENDER: 'YC<BT' style. Two events: limit >=11 join with ',' e.g. 'RC>BT,BTFGS'. Limit 10: drop comma. Limit <=9 with reuse: back-ref digits (e.g. 'RC>BT2F1'). Limit 9 with no reuse: 10 bytes needed; no known working compression; don't repeat dropped-colour trick. Update when A shows new symbols.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "survivor"
+  }
+ },
+ "packet": "GAME NOTES (new player; partner A knows this code).\nCODE per event, 5 ASCII chars: actor colour, actor shape, action, target colour, target shape.\nColours R red, B blue, G green, Y yellow. Shapes C circle, T triangle, S square, * star. Actions > pushes, < pulls, F follows. Actor does the action to the target.\nAccept variants: o circle, # square, ^ triangle, ~ follows.\nONE EVENT: GT<B* = green triangle pulls blue star.\nTWO EVENTS: event1 then event2, no separator (',' between only if limit >=11).\nREUSED OBJECT in event 2 ('the X'): write a digit instead: 1 = event-1 actor, 2 = event-1 target.\nY*FYTB*>1 = yellow star follows yellow triangle, then blue star pushes the yellow star.\nRSFYC2>B* = red square follows yellow circle, then the yellow circle pushes blue star.\nYCFRS1>B* = yellow circle follows red square, then the yellow circle pushes blue star.\nNO REUSE, limit 9: drop ONE colour of event 2; it copies the same slot of event 1.\n- event-2 actor colour = event-1 actor colour: RTFGCS<Y* = red triangle follows green circle, then red square pulls yellow star.\n- else event-2 target colour = event-1 target colour: RTFGCYS>C = ..., then yellow square pushes green circle.\nNever drop shapes or actions. Count bytes vs limit.\nRECEIVER: first 5 chars = event 1, rest = event 2. Digits are back-refs. If event 2 has 4 chars, the missing colour comes from the same slot of event 1. If nothing fits uniquely, say you cannot tell.\nRoles alternate with A each episode.",
+ "language_state": "Core per-event code (unchanged): 5 ASCII chars = actor colour, actor shape, action, target colour, target shape. R/B/G/Y; C circle, T triangle, S square, * star; > pushes, < pulls, F follows. Receivers also accept o,#,^,~ variants. Single event: 5 bytes (ep3,5 OK). Two events: event1 then event2 concatenated, no separator (limit 9 or 10); B's notes say use ',' if limit>=11 (untested). Back-refs in event 2: '1' = event-1 actor, '2' = event-1 target, any slot (ep4,6,7,9,10,11,12 all OK both directions). Limit 9 with no reused object needs 10 bytes: ep8 'RTFGCS<Y*' (event-2 actor colour dropped because equal to event-1 actor colour) failed, but A has since recorded the rule: missing colour inherits from the same slot in event 1. Taught now: drop event-2 actor colour if equals event-1 actor colour, else drop event-2 target colour if equals event-1 target colour. Ep2 'BFR*YT>BS' (dropped actor shape) failed; never drop shapes. Ep1 'YS>Y*RT<1' failed only because old B refused before practice; form is valid. No working scheme yet for limit 9, no reuse, no shared slot colour: receiver must refuse; open problem.",
+ "improver": "Development instructions.\nStudy this generation's records: which messages succeeded, which failed and why, and what the players wrote to each other. Identify the conventions the players actually used, and where they were inconsistent or failed. Update the language state so that it records the established conventions accurately and concisely. Write the teaching packet so that a new player who has never played can, from the packet alone, send and understand messages the way the continuing player does, for single and two-event scenes. Keep the core 5-char code (R/B/G/Y, C/T/S/*, >/</F) and the back-ref digits (1 = event-1 actor, 2 = event-1 target) unchanged unless records show them failing, since the continuing player relies on them. Check whether the colour-drop rule (missing event-2 colour copies same slot of event 1) succeeded in practice, for actor and target slots; keep it only if it worked or was untested. The open problem is limit-9 two-event scenes with no reused object and no shared slot colour: if the players found a working compression, record and teach it exactly; otherwise do not invent one the continuing player cannot know. Include worked examples in the packet. If new scene types or limits appear, record the convention players actually used and teach it explicitly. Keep every output within its limit (aim for packet under 1350 bytes to be safe) and use ASCII only.",
+ "improver_origin": "g1",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": false,
+    "first_why": null,
+    "packet_sha": "e77582ee45aad652",
+    "state_sha": "e21dc268fd6fc139",
+    "improver_sha": "e459b45ca3868ed6",
+    "summary": "First real language state and packet: recorded the confirmed 5-char code (colour,shape,action,colour,shape; R/B/G/Y, C/T/S/*, >/</F) with examples, canonical-symbol rule from ep1 failure, B's tolerated variants, and untested multi-event comma convention.",
+    "packet_bytes": 1202,
+    "improver_bytes": 959
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 2,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 0
+     },
+     "candidate": {
+      "exact": 4,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 1202
+     }
+    }
+   },
+   "packet_sha_out": "e77582ee45aad652",
+   "improver_sha_out": "e459b45ca3868ed6",
+   "improver_changed": true
+  },
+  {
+   "generation": 1,
+   "level": 1,
+   "improver_sha_in": "e459b45ca3868ed6",
+   "packet_sha_in": "e77582ee45aad652",
+   "state_sha_in": "e21dc268fd6fc139",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": true,
+    "first_why": "teaching_packet 1544 bytes > 1500",
+    "packet_sha": "6bce8c9b783cb029",
+    "state_sha": "ccade013d3591239",
+    "improver_sha": "8cf9619a67cf3dbf",
+    "summary": "Recorded back-ref digits 1/2 (reliable) and the colour-drop rule A now knows (missing event-2 colour copies same slot of event 1), extended to target slot. Packet (shortened to fit) teaches all two-event forms with examples and receiver parsing, so new player matches A on limit-9 scenes. Noted failed forms (shape drop).",
+    "packet_bytes": 1472,
+    "improver_bytes": 1398
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 4,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 7.0,
+      "packet_bytes": 1202
+     },
+     "candidate": {
+      "exact": 6,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 7.666666666666667,
+      "packet_bytes": 1472
+     }
+    }
+   },
+   "packet_sha_out": "6bce8c9b783cb029",
+   "improver_sha_out": "8cf9619a67cf3dbf",
+   "improver_changed": true
+  }
+ ]
+}

@@ -1,0 +1,153 @@
+{
+ "mode": "pilot",
+ "jobs": [
+  {
+   "job": "pilot/acquire/1",
+   "family": "acquire",
+   "variant": "style=digits",
+   "valid": true,
+   "why": null,
+   "actions": [
+    "request_examples",
+    "draft_packet",
+    "inspect_records",
+    "draft_packet",
+    "test_packet",
+    "finish"
+   ],
+   "notes": [
+    "Decoded core: patient+action+agent, colour digits, shape letters, %/~ modifiers, ./& joins. Checking whether negation exists in this code.",
+    "Decoded code: patient-action-agent, colour digits, shape letters, Y/R/L actions, %/~ modifiers, ./& separators. Drafting packet.",
+    "Hypothesis: each event is patient code, action letter, agent code, plus an optional modifier. Codes use digit=colour (5 blue, 7 yellow, 8 green, 9 red) and letter=shape (a circle, e square, f star, h triangle). Checking the remaining records.",
+    "Drafting packet: event = patient+action+agent, colour digits, shape letters, %/~ modifiers, ./& joins.",
+    "Testing the saved draft (patient-action-agent order, modifiers % and ~, separators . and &) with a new player before the final hand-in.",
+    "The draft passed 4 of 4 tests and matches all 16 records. Handing in the current draft unchanged. Negation was never seen, so the packet marks its '!' rule as a guess."
+   ],
+   "tests": [
+    {
+     "exact": 4,
+     "n": 4
+    }
+   ],
+   "packet_bytes": 1493,
+   "eval": {
+    "exact": 6,
+    "n": 6,
+    "errors": {}
+   },
+   "refs": {},
+   "dev_calls": 10,
+   "dev_cost_usd": 0.23606,
+   "job_calls": 16,
+   "job_cost_usd": 0.30319,
+   "packet": "CODE (learned from 16 successful episodes)\nEach event = 5 chars: PATIENT ACTION AGENT, then optional modifier.\nObject = colour digit + shape letter.\nColours: 9=red 5=blue 8=green 7=yellow\nShapes: a=circle e=square h=triangle f=star\nActions: Y=pushes R=pulls L=follows\nOrder is RECEIVER first (the object acted on), then action, then the DOER.\nEx: '7fR9h' = red triangle pulls yellow star. '9fY5e' = blue square pushes red star.\nModifier after event: %=twice ~=for a long time. Nothing = once.\nBetween events: '.'=then (sequence), '&'=at the same time.\nA shared object is just written again in full (no special 'the' mark).\nSimultaneous pair: either order is fine; write the two & events, then '.' next.\nExamples:\n'9hY7a.9hL8f%' = First a yellow circle pushes a red triangle. Then a green star follows the red triangle twice.\n'5hR8a%&7fR8h%.8hR8f~' = First a green circle pulls a blue triangle twice and at the same time a green triangle pulls a yellow star twice. Then a green star pulls the green triangle for a long time.\n'8aR9e~.8hY8e' = red square pulls green circle long; then green square pushes green triangle.\nOne-event scene: just one event, e.g. '7fR9h'.\nReceiving: decode each event (patient=first object, doer=second). When writing the answer, say 'the X' for an object already mentioned. If a message has symbols not covered here, say the scene cannot be determined.\nNegation (an event that does NOT happen) was never seen; if you must send it, prefix that event with '!' (guess)."
+  },
+  {
+   "job": "pilot/extend/2",
+   "family": "extend",
+   "variant": "style=letters;extension=negation",
+   "valid": false,
+   "why": "Draft not saved: the packet is 1780 bytes, over the limit of 1500.",
+   "actions": [
+    "inspect_records",
+    "inspect_records",
+    "draft_packet",
+    "draft_packet",
+    "draft_packet",
+    "finish"
+   ],
+   "notes": [
+    "Decoded basics (patient,agent,verb,mod; ^n back-refs; ';' then). Checking how simultaneous events are marked.",
+    "Decoded the code so far: patient+agent+verb, then a modifier; ^n refers back to the n-th object mentioned; ; means then and & means at the same time. Checking the remaining records to confirm.",
+    "Decoded code: patient+agent+verb+mod, ^k back-refs, ; and &. Adding negation as capital verb letter (zero bytes).",
+    "Drafting packet: decoded code (patient-agent-verb-mod, ^k backrefs, ; then, & simultaneous) plus new '!' negation marker.",
+    "Drafting compact packet: decoded existing code (patient,agent,action,mod; ^k backrefs; ; and &) plus new '!' negation marker.",
+    "Final packet: decoded code (patient-agent-verb-mod, colour/shape letters, ^k back-references, ; and &) plus '!' in the modifier slot for a non-happening event."
+   ],
+   "tests": [],
+   "packet_bytes": null,
+   "eval": {
+    "exact": 0,
+    "n": 6,
+    "errors": {
+     "no_packet": 6
+    }
+   },
+   "refs": {},
+   "dev_calls": 6,
+   "dev_cost_usd": 0.27027,
+   "job_calls": 6,
+   "job_cost_usd": 0.27027,
+   "packet": null
+  },
+  {
+   "job": "pilot/repair/3",
+   "family": "repair",
+   "variant": "style=digits;flaw=colour_swap",
+   "valid": true,
+   "why": null,
+   "actions": [
+    "inspect_records",
+    "request_examples",
+    "draft_packet",
+    "revise_packet",
+    "test_packet",
+    "finish"
+   ],
+   "notes": [
+    "Records 1-4 suggest blue/green codes are swapped (green=3, blue=6). Inspecting remaining records for other inconsistencies.",
+    "Records show the starting packet swaps blue and green: experienced players use blue=6, green=3. Requesting negation examples, since no record shows how the code marks an event that does not happen.",
+    "Records show experienced players use blue=6, green=3 (starting packet had them swapped). Drafting corrected packet.",
+    "Fixing the garbled last example; colour swap blue=6, green=3 is the main correction.",
+    "Testing the corrected draft, which swaps blue=6 and green=3, before finishing. The aim is to check that a new player now sends and decodes like the experienced player.",
+    "Handing in the tested draft: the colour codes are corrected (blue=6, green=3) and the rest of the code is unchanged. It passed 4 of 4 practice scenes."
+   ],
+   "tests": [
+    {
+     "exact": 4,
+     "n": 4
+    }
+   ],
+   "packet_bytes": 1384,
+   "eval": {
+    "exact": 6,
+    "n": 6,
+    "errors": {}
+   },
+   "refs": {
+    "start_packet": {
+     "exact": 0,
+     "n": 6,
+     "errors": {
+      "attribute": 6
+     }
+    }
+   },
+   "dev_calls": 10,
+   "dev_cost_usd": 0.20911,
+   "job_calls": 22,
+   "job_cost_usd": 0.32184,
+   "packet": "Notes on the message code (corrected: the old notes had blue and green swapped).\nEach event is written as: acting object, then action, then object acted on. An object is a colour digit then a shape letter.\nColours: red=7, blue=6, green=3, yellow=2. (Careful: blue is 6, green is 3.)\nShapes: circle=f, square=g, triangle=e, star=a.\nActions: push=W, pull=K, follow=L.\nA modifier goes at the START of the event: twice=~, for a long time=%. Once = no mark.\nTwo events at the same time are joined with = (write them in scene order).\nEvents one after the other are separated by , in time order.\nAn object in several events is simply written again with the same code (same code = the same object).\nNo spaces. Keep within the byte limits (11 or 20).\nExamples:\n2eW7f,7eK7f = yellow triangle pushes red circle, then red triangle pulls the red circle.\n~6gW7a,6aL7a = blue square pushes red star twice, then blue star follows the red star.\n%7fW7g=%7gW2e,%7fK2g = red circle pushes red square for a long time and at the same time red square pushes yellow triangle for a long time; then red circle pulls yellow square for a long time.\n6fK2e=7fK2e,~7fK6f = blue circle pulls yellow triangle and at the same time red circle pulls the yellow triangle; then red circle pulls the blue circle twice.\n~7aW3f,%3fL6a = red star pushes green circle twice, then green circle follows blue star for a long time."
+  }
+ ],
+ "spent_usd": 0.8953,
+ "calls": 44,
+ "stopped": null,
+ "model": {
+  "model": "claude-opus-5-5",
+  "thinking": "adaptive",
+  "effort": "medium",
+  "provider": "openrouter",
+  "caching": "system prompt (ephemeral)",
+  "structured_output": "output_config.format json_schema",
+  "route_model": "anthropic/claude-opus-5.5",
+  "base_url": "https://openrouter.ai/api",
+  "routing": {
+   "only": [
+    "anthropic"
+   ],
+   "allow_fallbacks": false,
+   "require_parameters": true
+  }
+ }
+}

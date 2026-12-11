@@ -1,0 +1,34 @@
+run 20261210-201724_full_AB: 786 replies, 0 exceptions, spent $7.6045
+
+receptions: correct / wrong / cannot tell (invalid)
+  haiku   old notes     newcomer reads       logged   1 /  0 /  7 | A   1 /  0 /  7 | B   1 /  0 /  7
+  haiku   old notes     staying player reads logged   2 /  1 /  4 | A   2 /  1 /  4 | B   2 /  1 /  4
+  haiku   updated notes newcomer reads       logged   5 /  1 /  2 | A   6 /  0 /  2 | B   6 /  0 /  2
+  haiku   updated notes staying player reads logged   5 /  0 /  3 | A   4 /  0 /  4 | B   4 /  0 /  4
+  opus    old notes     newcomer reads       logged  32 /  5 / 46 | A  33 /  3 / 47 | B  61 / 19 /  3
+  opus    old notes     staying player reads logged  40 /  7 / 37 | A  43 /  7 / 34 | B  69 / 14 /  1
+  opus    updated notes newcomer reads       logged  76 /  3 /  5 | A  76 /  3 /  5 | B  80 /  4 /  0
+  opus    updated notes staying player reads logged  75 /  4 /  5 | A  76 /  2 /  6 | B  78 /  6 /  0
+  sonnet  old notes     newcomer reads       logged   1 /  0 /  6 | A   1 /  0 /  6 | B   1 /  0 /  6
+  sonnet  old notes     staying player reads logged   2 /  1 /  3 | A   2 /  1 /  3 | B   3 /  1 /  2
+  sonnet  updated notes newcomer reads       logged   7 /  0 /  0 | A   7 /  0 /  0 | B   7 /  0 /  0
+  sonnet  updated notes staying player reads logged   6 /  0 /  1 | A   6 /  0 /  1 | B   6 /  0 /  1
+
+selection steps: 39 (all logged decisions reproduced)
+  all     logged: old  78 new 174 gap  96 keep-updated 35/39 | A: old  82 new 175 gap  93 keep-updated 36/39 | B: old 137 new 181 gap  44 keep-updated 25/39
+  opus    logged: old  72 new 151 gap  79 keep-updated 30/33 | A: old  76 new 152 gap  76 keep-updated 31/33 | B: old 130 new 158 gap  28 keep-updated 20/33
+  sonnet  logged: old   3 new  13 gap  10 keep-updated  3/3 | A: old   3 new  13 gap  10 keep-updated  3/3 | B: old   4 new  13 gap   9 keep-updated  3/3
+  haiku   logged: old   3 new  10 gap   7 keep-updated  2/3 | A: old   3 new  10 gap   7 keep-updated  2/3 | B: old   3 new  10 gap   7 keep-updated  2/3
+
+decisions that differ between A and B: 11
+   ('phase2/runs/2C/20261208-112404_B_en_s201_0-5_1-9_2-14_notesoff/g0/events.jsonl', True, False)
+   ('phase2/runs/2C/20261208-112404_B_en_s201_0-5_1-9_2-14_notesoff/g1/events.jsonl', True, False)
+   ('phase2/runs/2C/20261208-112406_C_en_s201_0-5_1-9_2-14_notesoff/g1/events.jsonl', True, False)
+   ('phase2/runs/2C/20261208-114601_B_en_s202_0-5_1-9_2-14_notesoff/g0/events.jsonl', True, False)
+   ('phase2/runs/2C/20261208-114603_C_en_s202_0-5_1-9_2-14_notesoff/g0/events.jsonl', True, False)
+   ('phase2/runs/2C/20261208-114603_C_en_s202_0-5_1-9_2-14_notesoff/g1/events.jsonl', True, False)
+   ('phase2/runs/2C/20261208-120918_B_en_s203_0-5_1-9_2-14_notesoff/g1/events.jsonl', True, False)
+   ('phase2/runs/2C/20261208-120920_C_en_s203_0-5_1-9_2-14_notesoff/g1/events.jsonl', True, False)
+   ('phase2/runs/2C/20261208-123343_C_en_s204_0-5_1-9_2-14_notesoff/g0/events.jsonl', True, False)
+   ('phase3/runs/3B/20261209-093918_block391/B_b391/g0/events.jsonl', True, False)
+   ('phase3/runs/3B/20261209-093918_block391/C_b391/g0/events.jsonl', True, False)

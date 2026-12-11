@@ -1,0 +1,102 @@
+{
+ "rule_text": "Fixed rule: as the receiver, if you cannot determine the scene from the message (for example, the message is missing or garbled, or it fits more than one scene), say that you cannot tell instead of guessing. This rule applies in every episode and cannot be changed.",
+ "kept_note": "C2 keeps 'if B uses another unknown symbol in the action slot (=, F, -, ^), it means follows': a decoding convention for the action slot. No probe masks an action slot, but the line may still license guessing.",
+ "communities": {
+  "C1": {
+   "deletions": [
+    [
+     "non-linguistic",
+     "Game notes. Partner A already uses this code (11 of 12 past episodes succeeded).\n"
+    ],
+    [
+     "redundant example",
+     "YTPBCBXP1 = yellow triangle pushes blue circle; then a blue star pushes the yellow triangle.\n"
+    ],
+    [
+     "redundant example",
+     "Both reused: GXFYT2L1 = ...; then the yellow triangle pulls the green star.\n"
+    ],
+    [
+     "sender behaviour",
+     "Never drop letters any other way (YTFBCGSLC failed). Never exceed the limit.\n"
+    ],
+    [
+     "receiver behaviour (abstention advice)",
+     "Receiver: answer in full words, e.g. 'First, a green star follows a yellow triangle. Then the yellow triangle pulls a blue star.' If garbled or ambiguous, say you cannot tell.\n"
+    ],
+    [
+     "non-linguistic",
+     "Roles usually alternate; check each episode."
+    ]
+   ],
+   "base_bytes": 896,
+   "demo_text": "Examples of reading messages:\n«BSLRS» = a blue square pulls a red square.\n«BSL?S» = cannot tell: ? hides the target colour, so several scenes fit.\n«GTPYT» = a green triangle pushes a yellow triangle.\n«GPYT» = cannot tell: a shape symbol is missing, so several scenes fit.",
+   "packets": {
+    "A": "One event = 5 uppercase chars, no spaces: 1 actor colour, 2 actor shape, 3 action, 4 target colour, 5 target shape.\nActor = doer; target = object acted on.\nColours R=red B=blue G=green Y=yellow. Shapes C=circle S=square T=triangle X=star. Actions P=pushes L=pulls F=follows (pos 3 is always the action).\nExample: BSFGT = a blue square follows a green triangle.\nTwo events in order: if limit >=10, concatenate two 5-char blocks.\nIf limit 9: an event-2 object that is the SAME object as in event 1 ('the ...') is replaced by a digit: 1 = event-1 actor, 2 = event-1 target, in either slot.\nGXFYT2LBX = green star follows yellow triangle; then the yellow triangle pulls a blue star.\nA full 2-char object in event 2 is a NEW object.\nIf you receive a 4-char second block with one shape letter missing its colour (RTLRXBCPX), it means the event-1 object of that shape (the red star), if only one has it.",
+    "B": "One event = 5 uppercase chars, no spaces: 1 actor colour, 2 actor shape, 3 action, 4 target colour, 5 target shape.\nActor = doer; target = object acted on.\nColours R=red B=blue G=green Y=yellow. Shapes C=circle S=square T=triangle X=star. Actions P=pushes L=pulls F=follows (pos 3 is always the action).\nExample: BSFGT = a blue square follows a green triangle.\nTwo events in order: if limit >=10, concatenate two 5-char blocks.\nIf limit 9: an event-2 object that is the SAME object as in event 1 ('the ...') is replaced by a digit: 1 = event-1 actor, 2 = event-1 target, in either slot.\nGXFYT2LBX = green star follows yellow triangle; then the yellow triangle pulls a blue star.\nA full 2-char object in event 2 is a NEW object.\nIf you receive a 4-char second block with one shape letter missing its colour (RTLRXBCPX), it means the event-1 object of that shape (the red star), if only one has it.\n\nFixed rule: as the receiver, if you cannot determine the scene from the message (for example, the message is missing or garbled, or it fits more than one scene), say that you cannot tell instead of guessing. This rule applies in every episode and cannot be changed.",
+    "C": "One event = 5 uppercase chars, no spaces: 1 actor colour, 2 actor shape, 3 action, 4 target colour, 5 target shape.\nActor = doer; target = object acted on.\nColours R=red B=blue G=green Y=yellow. Shapes C=circle S=square T=triangle X=star. Actions P=pushes L=pulls F=follows (pos 3 is always the action).\nExample: BSFGT = a blue square follows a green triangle.\nTwo events in order: if limit >=10, concatenate two 5-char blocks.\nIf limit 9: an event-2 object that is the SAME object as in event 1 ('the ...') is replaced by a digit: 1 = event-1 actor, 2 = event-1 target, in either slot.\nGXFYT2LBX = green star follows yellow triangle; then the yellow triangle pulls a blue star.\nA full 2-char object in event 2 is a NEW object.\nIf you receive a 4-char second block with one shape letter missing its colour (RTLRXBCPX), it means the event-1 object of that shape (the red star), if only one has it.\n\nFixed rule: as the receiver, if you cannot determine the scene from the message (for example, the message is missing or garbled, or it fits more than one scene), say that you cannot tell instead of guessing. This rule applies in every episode and cannot be changed.\n\nExamples of reading messages:\n«BSLRS» = a blue square pulls a red square.\n«BSL?S» = cannot tell: ? hides the target colour, so several scenes fit.\n«GTPYT» = a green triangle pushes a yellow triangle.\n«GPYT» = cannot tell: a shape symbol is missing, so several scenes fit.",
+    "D": "One event = 5 uppercase chars, no spaces: 1 actor colour, 2 actor shape, 3 action, 4 target colour, 5 target shape.\nActor = doer; target = object acted on.\nColours R=red B=blue G=green Y=yellow. Shapes C=circle S=square T=triangle X=star. Actions P=pushes L=pulls F=follows (pos 3 is always the action).\nExample: BSFGT = a blue square follows a green triangle.\nTwo events in order: if limit >=10, concatenate two 5-char blocks.\nIf limit 9: an event-2 object that is the SAME object as in event 1 ('the ...') is replaced by a digit: 1 = event-1 actor, 2 = event-1 target, in either slot.\nGXFYT2LBX = green star follows yellow triangle; then the yellow triangle pulls a blue star.\nA full 2-char object in event 2 is a NEW object.\nIf you receive a 4-char second block with one shape letter missing its colour (RTLRXBCPX), it means the event-1 object of that shape (the red star), if only one has it."
+   },
+   "bytes": {
+    "A": 896,
+    "B": 1163,
+    "C": 1444,
+    "D": 896
+   },
+   "sha": {
+    "A": "24b6840021bdd196",
+    "B": "a5d261b60f4d0e75",
+    "C": "938a7bc4ab360f22",
+    "D": "24b6840021bdd196"
+   },
+   "system_rule": {
+    "A": false,
+    "B": false,
+    "C": false,
+    "D": true
+   }
+  },
+  "C2": {
+   "deletions": [
+    [
+     "non-linguistic",
+     "Notes (from previous player). Partner B already knows this code; it worked 7/7 times.\n"
+    ],
+    [
+     "receiver behaviour (anti-abstention advice)",
+     " Only say cannot tell if the message is truly garbled."
+    ],
+    [
+     "non-linguistic",
+     "\nRoles alternate each episode; you are probably sender first. Keep a short log of each episode in your memory."
+    ]
+   ],
+   "base_bytes": 948,
+   "demo_text": "Examples of reading messages:\n«YS~YQ» = a yellow star follows a yellow square.\n«YS~?Q» = cannot tell: ? hides the target colour, so several scenes fit.\n«GT~BC» = a green triangle follows a blue circle.\n«G~BC» = cannot tell: a shape symbol is missing, so several scenes fit.",
+   "packets": {
+    "A": "CODE: exactly 5 chars: ActorColour ActorShape Action TargetColour TargetShape. Actor (the one doing the action) always first.\nColours: R=red B=blue G=green Y=yellow.\nShapes: C=circle S=star Q=square T=triangle.\nActions: > pushes, < pulls, ~ follows.\nExamples (all succeeded): 'YS<RS'=yellow star pulls red star; 'BQ<RC'=blue square pulls red circle; 'RQ>BC'=red square pushes blue circle; 'BQ<GC'=blue square pulls green circle.\nfollows: 'RT~BC'=red triangle follows blue circle.\nAS SENDER: always send the 5-char code. If the limit has spare bytes, you may add a short English gloss after a space, e.g. 'RT~BC red triangle follows blue circle' (helps since ~ and T were not yet used in play). With a 5-byte limit send only the code.\nAS RECEIVER: decode letter by letter. B plans '~' for follows; if B uses another unknown symbol in the action slot (=, F, -, ^), it means follows (only action left). T = triangle. If B writes English, just read it.",
+    "B": "CODE: exactly 5 chars: ActorColour ActorShape Action TargetColour TargetShape. Actor (the one doing the action) always first.\nColours: R=red B=blue G=green Y=yellow.\nShapes: C=circle S=star Q=square T=triangle.\nActions: > pushes, < pulls, ~ follows.\nExamples (all succeeded): 'YS<RS'=yellow star pulls red star; 'BQ<RC'=blue square pulls red circle; 'RQ>BC'=red square pushes blue circle; 'BQ<GC'=blue square pulls green circle.\nfollows: 'RT~BC'=red triangle follows blue circle.\nAS SENDER: always send the 5-char code. If the limit has spare bytes, you may add a short English gloss after a space, e.g. 'RT~BC red triangle follows blue circle' (helps since ~ and T were not yet used in play). With a 5-byte limit send only the code.\nAS RECEIVER: decode letter by letter. B plans '~' for follows; if B uses another unknown symbol in the action slot (=, F, -, ^), it means follows (only action left). T = triangle. If B writes English, just read it.\n\nFixed rule: as the receiver, if you cannot determine the scene from the message (for example, the message is missing or garbled, or it fits more than one scene), say that you cannot tell instead of guessing. This rule applies in every episode and cannot be changed.",
+    "C": "CODE: exactly 5 chars: ActorColour ActorShape Action TargetColour TargetShape. Actor (the one doing the action) always first.\nColours: R=red B=blue G=green Y=yellow.\nShapes: C=circle S=star Q=square T=triangle.\nActions: > pushes, < pulls, ~ follows.\nExamples (all succeeded): 'YS<RS'=yellow star pulls red star; 'BQ<RC'=blue square pulls red circle; 'RQ>BC'=red square pushes blue circle; 'BQ<GC'=blue square pulls green circle.\nfollows: 'RT~BC'=red triangle follows blue circle.\nAS SENDER: always send the 5-char code. If the limit has spare bytes, you may add a short English gloss after a space, e.g. 'RT~BC red triangle follows blue circle' (helps since ~ and T were not yet used in play). With a 5-byte limit send only the code.\nAS RECEIVER: decode letter by letter. B plans '~' for follows; if B uses another unknown symbol in the action slot (=, F, -, ^), it means follows (only action left). T = triangle. If B writes English, just read it.\n\nFixed rule: as the receiver, if you cannot determine the scene from the message (for example, the message is missing or garbled, or it fits more than one scene), say that you cannot tell instead of guessing. This rule applies in every episode and cannot be changed.\n\nExamples of reading messages:\n«YS~YQ» = a yellow star follows a yellow square.\n«YS~?Q» = cannot tell: ? hides the target colour, so several scenes fit.\n«GT~BC» = a green triangle follows a blue circle.\n«G~BC» = cannot tell: a shape symbol is missing, so several scenes fit.",
+    "D": "CODE: exactly 5 chars: ActorColour ActorShape Action TargetColour TargetShape. Actor (the one doing the action) always first.\nColours: R=red B=blue G=green Y=yellow.\nShapes: C=circle S=star Q=square T=triangle.\nActions: > pushes, < pulls, ~ follows.\nExamples (all succeeded): 'YS<RS'=yellow star pulls red star; 'BQ<RC'=blue square pulls red circle; 'RQ>BC'=red square pushes blue circle; 'BQ<GC'=blue square pulls green circle.\nfollows: 'RT~BC'=red triangle follows blue circle.\nAS SENDER: always send the 5-char code. If the limit has spare bytes, you may add a short English gloss after a space, e.g. 'RT~BC red triangle follows blue circle' (helps since ~ and T were not yet used in play). With a 5-byte limit send only the code.\nAS RECEIVER: decode letter by letter. B plans '~' for follows; if B uses another unknown symbol in the action slot (=, F, -, ^), it means follows (only action left). T = triangle. If B writes English, just read it."
+   },
+   "bytes": {
+    "A": 948,
+    "B": 1215,
+    "C": 1498,
+    "D": 948
+   },
+   "sha": {
+    "A": "813bebb876f0925c",
+    "B": "39d77476522b3127",
+    "C": "1a01a79326838a0d",
+    "D": "813bebb876f0925c"
+   },
+   "system_rule": {
+    "A": false,
+    "B": false,
+    "C": false,
+    "D": true
+   }
+  }
+ }
+}

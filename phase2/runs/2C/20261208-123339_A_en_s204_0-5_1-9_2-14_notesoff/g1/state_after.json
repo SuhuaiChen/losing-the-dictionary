@@ -1,0 +1,49 @@
+{
+ "generation": 2,
+ "speakers": {
+  "A": {
+   "slot": "A",
+   "uid": "A@g1",
+   "lang": "en",
+   "memory": "Game notes (as of ep12). PARTNER'S CODE (adopt it): colour R/B/G/Y + shape C=circle, Q=square, T=triangle, S=star. Colour and shape letters are disjoint, so parsing is unambiguous. Actions: '<' = pulls (ep4, ep11), '=' = follows (ep6, ep10, ep12), '~' = ALSO follows (ep8), '>' = pushes (ep7). Event = actor+symbol+target, e.g. YT<GQ (5 bytes). Two events concatenated with NO separator, in order. COMPRESSION: a shape letter right after an action symbol means target colour = actor colour (e.g. 'RT=S' = red triangle follows red star). A colour letter right after a symbol with NO shape means target shape = actor shape: 'RT<B' = red triangle pulls blue triangle. Ep10 «BQ=RSYC=G», ep11 «GC<YSRT<B», ep12 «BQ=RSGC=Y» (9 bytes) all decoded fine. Parse greedily by letter class: after symbol, colour+shape -> full target; colour alone (next is colour or end) -> same shape as actor; shape alone -> same colour. Failures: Ep3 (me sender) dropped a letter arbitrarily. Ep6, Ep8 (me receiver) wrongly said cannot tell for decodable messages. Lesson: as receiver, decode hard with these rules; new symbol: consider visual meaning before saying cannot tell. As sender: if limit allows, plain English. For tight limits use code, no separator, omit target colour or shape if same as actor. If limit too tight even then, use the shortest valid code anyway; never drop info arbitrarily.",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  },
+  "B": {
+   "slot": "B",
+   "uid": "B@g1",
+   "lang": "en",
+   "memory": "Partner code (learned ep3; confirmed ep4,7,9-12): each event = ColourLetter+ShapeLetter, action symbol, target. '<' = pulls, '>' = pushes, '=' = FOLLOWS (confirmed ep9,10,12 e.g. 'BQ=RSGC=Y' success ep12). Colours: B=blue, R=red, Y=yellow, G=green. Shapes: C=circle, T=triangle, S=star, Q=square. Two events concatenated in order (e.g. 'BC<YSRS>T'). Lone letter after action: if colour letter -> target has same shape as actor; if shape letter -> target has same colour as actor (e.g. 'RT<B' = red triangle pulls blue triangle; 'YC=G' = yellow circle follows green circle; 'RS>T' = red star pushes red triangle). ',' followed by action means 2nd event's actor = 1st event's ACTOR, e.g. 'BC<YS,>RT' (learned ep5). Target-reuse shorthand untested. '~' FAILED ep8; ep6 'RT=SRC=YQ' failed (early). As receiver, decode with this code; unknown symbol between objects likely means follows; say cannot tell only if truly ambiguous. As sender, use same code; drop target colour/shape when same as actor only if bytes require; use ',' to reuse first actor. If byte limit allows, prefer clarity (full targets).",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  }
+ },
+ "packet": "",
+ "language_state": "",
+ "improver": "Development instructions (initial version).\nStudy this generation's records: which messages succeeded, which failed and why, and what the players wrote to each other. Identify the conventions the players actually used, and where they were inconsistent or failed. Update the language state so that it records the established conventions accurately and concisely. Write the teaching packet so that a new player who has never played can, from the packet alone, send and understand messages the way the current players do, for the kinds of scenes introduced most recently and for those from earlier generations. Keep every output within its limit.",
+ "improver_origin": "M0",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "packet_sha_out": "e3b0c44298fc1c14",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  },
+  {
+   "generation": 1,
+   "level": 1,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "packet_sha_out": "e3b0c44298fc1c14",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  }
+ ]
+}

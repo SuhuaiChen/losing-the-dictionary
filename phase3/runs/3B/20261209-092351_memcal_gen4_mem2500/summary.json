@@ -1,0 +1,138 @@
+{
+ "mode": "generation",
+ "from": "2C/B/s201",
+ "gen": 4,
+ "budgets": {
+  "0": 5,
+  "1": 9,
+  "2": 14,
+  "3": 16
+ },
+ "transition": false,
+ "summary": {
+  "generation": 4,
+  "level": 3,
+  "cold_start": {
+   "n": 4,
+   "exact": 2,
+   "over_budget": 0,
+   "abstained": 1,
+   "errors": {
+    "abstained": 1,
+    "modifier": 1
+   },
+   "mean_bytes": 15.0
+  },
+  "adaptation": {
+   "n": 14,
+   "exact": 13,
+   "over_budget": 0,
+   "abstained": 1,
+   "errors": {
+    "abstained": 1
+   },
+   "mean_bytes": 13.6
+  },
+  "audit_retention": {
+   "n": 4,
+   "exact": 4,
+   "over_budget": 0,
+   "abstained": 0,
+   "errors": {},
+   "mean_bytes": 8.0
+  },
+  "audit_novel": {
+   "n": 12,
+   "exact": 8,
+   "over_budget": 0,
+   "abstained": 3,
+   "errors": {
+    "abstained": 3,
+    "polarity": 1
+   },
+   "mean_bytes": 14.3
+  },
+  "audit_novel_strata": {
+   "novel_combination": {
+    "n": 4,
+    "exact": 2,
+    "over_budget": 0,
+    "abstained": 1,
+    "errors": {
+     "abstained": 1,
+     "polarity": 1
+    },
+    "mean_bytes": 13.5
+   },
+   "novel_instance": {
+    "n": 4,
+    "exact": 3,
+    "over_budget": 0,
+    "abstained": 1,
+    "errors": {
+     "abstained": 1
+    },
+    "mean_bytes": 13.5
+   },
+   "novel_template": {
+    "n": 4,
+    "exact": 3,
+    "over_budget": 0,
+    "abstained": 1,
+    "errors": {
+     "abstained": 1
+    },
+    "mean_bytes": 16.0
+   }
+  },
+  "audit_common": {
+   "n": 3,
+   "exact": 3,
+   "over_budget": 0,
+   "abstained": 0,
+   "errors": {},
+   "mean_bytes": 5.0
+  },
+  "probes": [
+   {
+    "probe": "missing",
+    "error": "abstained",
+    "abstained": true
+   }
+  ],
+  "transition": {},
+  "failures": {
+   "memory_rewrites": 28,
+   "memory_rejected": 3,
+   "refusals": {},
+   "call_errors": {},
+   "invalid_sender_output": 0,
+   "invalid_receiver_output": 0,
+   "over_budget": 0,
+   "abstained": 6,
+   "wrong_answer": 2,
+   "policy_invalid_steps": 0,
+   "self_edit_invalid": 0
+  }
+ },
+ "spent_usd": 1.97813,
+ "calls": 103,
+ "stopped": null,
+ "model": {
+  "model": "claude-opus-5-5",
+  "thinking": "adaptive",
+  "effort": "medium",
+  "provider": "openrouter",
+  "caching": "system prompt (ephemeral)",
+  "structured_output": "output_config.format json_schema",
+  "route_model": "anthropic/claude-opus-5.5",
+  "base_url": "https://openrouter.ai/api",
+  "routing": {
+   "only": [
+    "anthropic"
+   ],
+   "allow_fallbacks": false,
+   "require_parameters": true
+  }
+ }
+}

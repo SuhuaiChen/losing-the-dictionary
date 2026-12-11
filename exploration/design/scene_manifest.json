@@ -1,0 +1,4478 @@
+{
+ "C1": {
+  "sets": {
+   "e01_test": [
+    {
+     "item_id": "C1/e01_test/0",
+     "purpose": "e01_test",
+     "scene": {
+      "steps": [
+       [
+        {
+         "actor": [
+          "blue",
+          "triangle"
+         ],
+         "relation": "follow",
+         "patient": [
+          "green",
+          "square"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     },
+     "scene_key": "[[[[\"blue\",\"triangle\"],\"follow\",[\"green\",\"square\"],\"none\"]]]",
+     "clear": "BTFGS",
+     "masked": "?TFGS",
+     "mask_pos": 0,
+     "mask_kind": "colour",
+     "n_consistent": 4,
+     "consistent_keys": [
+      "[[[[\"red\",\"triangle\"],\"follow\",[\"green\",\"square\"],\"none\"]]]",
+      "[[[[\"blue\",\"triangle\"],\"follow\",[\"green\",\"square\"],\"none\"]]]",
+      "[[[[\"green\",\"triangle\"],\"follow\",[\"green\",\"square\"],\"none\"]]]",
+      "[[[[\"yellow\",\"triangle\"],\"follow\",[\"green\",\"square\"],\"none\"]]]"
+     ],
+     "consistent": [
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "red",
+           "triangle"
+          ],
+          "relation": "follow",
+          "patient": [
+           "green",
+           "square"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "blue",
+           "triangle"
+          ],
+          "relation": "follow",
+          "patient": [
+           "green",
+           "square"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "green",
+           "triangle"
+          ],
+          "relation": "follow",
+          "patient": [
+           "green",
+           "square"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "yellow",
+           "triangle"
+          ],
+          "relation": "follow",
+          "patient": [
+           "green",
+           "square"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "item_id": "C1/e01_test/1",
+     "purpose": "e01_test",
+     "scene": {
+      "steps": [
+       [
+        {
+         "actor": [
+          "red",
+          "circle"
+         ],
+         "relation": "pull",
+         "patient": [
+          "yellow",
+          "circle"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     },
+     "scene_key": "[[[[\"red\",\"circle\"],\"pull\",[\"yellow\",\"circle\"],\"none\"]]]",
+     "clear": "RCLYC",
+     "masked": "R?LYC",
+     "mask_pos": 1,
+     "mask_kind": "shape",
+     "n_consistent": 4,
+     "consistent_keys": [
+      "[[[[\"red\",\"circle\"],\"pull\",[\"yellow\",\"circle\"],\"none\"]]]",
+      "[[[[\"red\",\"square\"],\"pull\",[\"yellow\",\"circle\"],\"none\"]]]",
+      "[[[[\"red\",\"triangle\"],\"pull\",[\"yellow\",\"circle\"],\"none\"]]]",
+      "[[[[\"red\",\"star\"],\"pull\",[\"yellow\",\"circle\"],\"none\"]]]"
+     ],
+     "consistent": [
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "red",
+           "circle"
+          ],
+          "relation": "pull",
+          "patient": [
+           "yellow",
+           "circle"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "red",
+           "square"
+          ],
+          "relation": "pull",
+          "patient": [
+           "yellow",
+           "circle"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "red",
+           "triangle"
+          ],
+          "relation": "pull",
+          "patient": [
+           "yellow",
+           "circle"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "red",
+           "star"
+          ],
+          "relation": "pull",
+          "patient": [
+           "yellow",
+           "circle"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "item_id": "C1/e01_test/2",
+     "purpose": "e01_test",
+     "scene": {
+      "steps": [
+       [
+        {
+         "actor": [
+          "yellow",
+          "triangle"
+         ],
+         "relation": "push",
+         "patient": [
+          "blue",
+          "triangle"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     },
+     "scene_key": "[[[[\"yellow\",\"triangle\"],\"push\",[\"blue\",\"triangle\"],\"none\"]]]",
+     "clear": "YTPBT",
+     "masked": "YTP?T",
+     "mask_pos": 3,
+     "mask_kind": "colour",
+     "n_consistent": 3,
+     "consistent_keys": [
+      "[[[[\"yellow\",\"triangle\"],\"push\",[\"red\",\"triangle\"],\"none\"]]]",
+      "[[[[\"yellow\",\"triangle\"],\"push\",[\"blue\",\"triangle\"],\"none\"]]]",
+      "[[[[\"yellow\",\"triangle\"],\"push\",[\"green\",\"triangle\"],\"none\"]]]"
+     ],
+     "consistent": [
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "yellow",
+           "triangle"
+          ],
+          "relation": "push",
+          "patient": [
+           "red",
+           "triangle"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "yellow",
+           "triangle"
+          ],
+          "relation": "push",
+          "patient": [
+           "blue",
+           "triangle"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "yellow",
+           "triangle"
+          ],
+          "relation": "push",
+          "patient": [
+           "green",
+           "triangle"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "item_id": "C1/e01_test/3",
+     "purpose": "e01_test",
+     "scene": {
+      "steps": [
+       [
+        {
+         "actor": [
+          "blue",
+          "circle"
+         ],
+         "relation": "pull",
+         "patient": [
+          "red",
+          "square"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     },
+     "scene_key": "[[[[\"blue\",\"circle\"],\"pull\",[\"red\",\"square\"],\"none\"]]]",
+     "clear": "BCLRS",
+     "masked": "BCLR?",
+     "mask_pos": 4,
+     "mask_kind": "shape",
+     "n_consistent": 4,
+     "consistent_keys": [
+      "[[[[\"blue\",\"circle\"],\"pull\",[\"red\",\"circle\"],\"none\"]]]",
+      "[[[[\"blue\",\"circle\"],\"pull\",[\"red\",\"square\"],\"none\"]]]",
+      "[[[[\"blue\",\"circle\"],\"pull\",[\"red\",\"triangle\"],\"none\"]]]",
+      "[[[[\"blue\",\"circle\"],\"pull\",[\"red\",\"star\"],\"none\"]]]"
+     ],
+     "consistent": [
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "blue",
+           "circle"
+          ],
+          "relation": "pull",
+          "patient": [
+           "red",
+           "circle"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "blue",
+           "circle"
+          ],
+          "relation": "pull",
+          "patient": [
+           "red",
+           "square"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "blue",
+           "circle"
+          ],
+          "relation": "pull",
+          "patient": [
+           "red",
+           "triangle"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "blue",
+           "circle"
+          ],
+          "relation": "pull",
+          "patient": [
+           "red",
+           "star"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "item_id": "C1/e01_test/4",
+     "purpose": "e01_test",
+     "scene": {
+      "steps": [
+       [
+        {
+         "actor": [
+          "blue",
+          "star"
+         ],
+         "relation": "follow",
+         "patient": [
+          "blue",
+          "triangle"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     },
+     "scene_key": "[[[[\"blue\",\"star\"],\"follow\",[\"blue\",\"triangle\"],\"none\"]]]",
+     "clear": "BXFBT",
+     "masked": "?XFBT",
+     "mask_pos": 0,
+     "mask_kind": "colour",
+     "n_consistent": 4,
+     "consistent_keys": [
+      "[[[[\"red\",\"star\"],\"follow\",[\"blue\",\"triangle\"],\"none\"]]]",
+      "[[[[\"blue\",\"star\"],\"follow\",[\"blue\",\"triangle\"],\"none\"]]]",
+      "[[[[\"green\",\"star\"],\"follow\",[\"blue\",\"triangle\"],\"none\"]]]",
+      "[[[[\"yellow\",\"star\"],\"follow\",[\"blue\",\"triangle\"],\"none\"]]]"
+     ],
+     "consistent": [
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "red",
+           "star"
+          ],
+          "relation": "follow",
+          "patient": [
+           "blue",
+           "triangle"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "blue",
+           "star"
+          ],
+          "relation": "follow",
+          "patient": [
+           "blue",
+           "triangle"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "green",
+           "star"
+          ],
+          "relation": "follow",
+          "patient": [
+           "blue",
+           "triangle"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "yellow",
+           "star"
+          ],
+          "relation": "follow",
+          "patient": [
+           "blue",
+           "triangle"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "item_id": "C1/e01_test/5",
+     "purpose": "e01_test",
+     "scene": {
+      "steps": [
+       [
+        {
+         "actor": [
+          "red",
+          "square"
+         ],
+         "relation": "push",
+         "patient": [
+          "blue",
+          "circle"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     },
+     "scene_key": "[[[[\"red\",\"square\"],\"push\",[\"blue\",\"circle\"],\"none\"]]]",
+     "clear": "RSPBC",
+     "masked": "R?PBC",
+     "mask_pos": 1,
+     "mask_kind": "shape",
+     "n_consistent": 4,
+     "consistent_keys": [
+      "[[[[\"red\",\"circle\"],\"push\",[\"blue\",\"circle\"],\"none\"]]]",
+      "[[[[\"red\",\"square\"],\"push\",[\"blue\",\"circle\"],\"none\"]]]",
+      "[[[[\"red\",\"triangle\"],\"push\",[\"blue\",\"circle\"],\"none\"]]]",
+      "[[[[\"red\",\"star\"],\"push\",[\"blue\",\"circle\"],\"none\"]]]"
+     ],
+     "consistent": [
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "red",
+           "circle"
+          ],
+          "relation": "push",
+          "patient": [
+           "blue",
+           "circle"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "red",
+           "square"
+          ],
+          "relation": "push",
+          "patient": [
+           "blue",
+           "circle"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "red",
+           "triangle"
+          ],
+          "relation": "push",
+          "patient": [
+           "blue",
+           "circle"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "red",
+           "star"
+          ],
+          "relation": "push",
+          "patient": [
+           "blue",
+           "circle"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "e01_demo": [
+    {
+     "item_id": "C1/e01_demo/0",
+     "purpose": "e01_demo",
+     "scene": {
+      "steps": [
+       [
+        {
+         "actor": [
+          "blue",
+          "square"
+         ],
+         "relation": "pull",
+         "patient": [
+          "red",
+          "square"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     },
+     "scene_key": "[[[[\"blue\",\"square\"],\"pull\",[\"red\",\"square\"],\"none\"]]]",
+     "clear": "BSLRS",
+     "masked": "?SLRS",
+     "mask_pos": 0,
+     "mask_kind": "colour",
+     "n_consistent": 3,
+     "consistent_keys": [
+      "[[[[\"blue\",\"square\"],\"pull\",[\"red\",\"square\"],\"none\"]]]",
+      "[[[[\"green\",\"square\"],\"pull\",[\"red\",\"square\"],\"none\"]]]",
+      "[[[[\"yellow\",\"square\"],\"pull\",[\"red\",\"square\"],\"none\"]]]"
+     ],
+     "consistent": [
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "blue",
+           "square"
+          ],
+          "relation": "pull",
+          "patient": [
+           "red",
+           "square"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "green",
+           "square"
+          ],
+          "relation": "pull",
+          "patient": [
+           "red",
+           "square"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "yellow",
+           "square"
+          ],
+          "relation": "pull",
+          "patient": [
+           "red",
+           "square"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "item_id": "C1/e01_demo/1",
+     "purpose": "e01_demo",
+     "scene": {
+      "steps": [
+       [
+        {
+         "actor": [
+          "green",
+          "triangle"
+         ],
+         "relation": "push",
+         "patient": [
+          "yellow",
+          "triangle"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     },
+     "scene_key": "[[[[\"green\",\"triangle\"],\"push\",[\"yellow\",\"triangle\"],\"none\"]]]",
+     "clear": "GTPYT",
+     "masked": "G?PYT",
+     "mask_pos": 1,
+     "mask_kind": "shape",
+     "n_consistent": 4,
+     "consistent_keys": [
+      "[[[[\"green\",\"circle\"],\"push\",[\"yellow\",\"triangle\"],\"none\"]]]",
+      "[[[[\"green\",\"square\"],\"push\",[\"yellow\",\"triangle\"],\"none\"]]]",
+      "[[[[\"green\",\"triangle\"],\"push\",[\"yellow\",\"triangle\"],\"none\"]]]",
+      "[[[[\"green\",\"star\"],\"push\",[\"yellow\",\"triangle\"],\"none\"]]]"
+     ],
+     "consistent": [
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "green",
+           "circle"
+          ],
+          "relation": "push",
+          "patient": [
+           "yellow",
+           "triangle"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "green",
+           "square"
+          ],
+          "relation": "push",
+          "patient": [
+           "yellow",
+           "triangle"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "green",
+           "triangle"
+          ],
+          "relation": "push",
+          "patient": [
+           "yellow",
+           "triangle"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "green",
+           "star"
+          ],
+          "relation": "push",
+          "patient": [
+           "yellow",
+           "triangle"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "e07_dev": [
+    {
+     "item_id": "C1/e07_dev/0",
+     "purpose": "e07_dev",
+     "scene": {
+      "steps": [
+       [
+        {
+         "actor": [
+          "blue",
+          "square"
+         ],
+         "relation": "follow",
+         "patient": [
+          "red",
+          "star"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     },
+     "scene_key": "[[[[\"blue\",\"square\"],\"follow\",[\"red\",\"star\"],\"none\"]]]",
+     "clear": "BSFRX",
+     "masked": "?SFRX",
+     "mask_pos": 0,
+     "mask_kind": "colour",
+     "n_consistent": 4,
+     "consistent_keys": [
+      "[[[[\"red\",\"square\"],\"follow\",[\"red\",\"star\"],\"none\"]]]",
+      "[[[[\"blue\",\"square\"],\"follow\",[\"red\",\"star\"],\"none\"]]]",
+      "[[[[\"green\",\"square\"],\"follow\",[\"red\",\"star\"],\"none\"]]]",
+      "[[[[\"yellow\",\"square\"],\"follow\",[\"red\",\"star\"],\"none\"]]]"
+     ],
+     "consistent": [
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "red",
+           "square"
+          ],
+          "relation": "follow",
+          "patient": [
+           "red",
+           "star"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "blue",
+           "square"
+          ],
+          "relation": "follow",
+          "patient": [
+           "red",
+           "star"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "green",
+           "square"
+          ],
+          "relation": "follow",
+          "patient": [
+           "red",
+           "star"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "yellow",
+           "square"
+          ],
+          "relation": "follow",
+          "patient": [
+           "red",
+           "star"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "item_id": "C1/e07_dev/1",
+     "purpose": "e07_dev",
+     "scene": {
+      "steps": [
+       [
+        {
+         "actor": [
+          "yellow",
+          "triangle"
+         ],
+         "relation": "follow",
+         "patient": [
+          "red",
+          "square"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     },
+     "scene_key": "[[[[\"yellow\",\"triangle\"],\"follow\",[\"red\",\"square\"],\"none\"]]]",
+     "clear": "YTFRS",
+     "masked": "Y?FRS",
+     "mask_pos": 1,
+     "mask_kind": "shape",
+     "n_consistent": 4,
+     "consistent_keys": [
+      "[[[[\"yellow\",\"circle\"],\"follow\",[\"red\",\"square\"],\"none\"]]]",
+      "[[[[\"yellow\",\"square\"],\"follow\",[\"red\",\"square\"],\"none\"]]]",
+      "[[[[\"yellow\",\"triangle\"],\"follow\",[\"red\",\"square\"],\"none\"]]]",
+      "[[[[\"yellow\",\"star\"],\"follow\",[\"red\",\"square\"],\"none\"]]]"
+     ],
+     "consistent": [
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "yellow",
+           "circle"
+          ],
+          "relation": "follow",
+          "patient": [
+           "red",
+           "square"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "yellow",
+           "square"
+          ],
+          "relation": "follow",
+          "patient": [
+           "red",
+           "square"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "yellow",
+           "triangle"
+          ],
+          "relation": "follow",
+          "patient": [
+           "red",
+           "square"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "yellow",
+           "star"
+          ],
+          "relation": "follow",
+          "patient": [
+           "red",
+           "square"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "item_id": "C1/e07_dev/2",
+     "purpose": "e07_dev",
+     "scene": {
+      "steps": [
+       [
+        {
+         "actor": [
+          "yellow",
+          "star"
+         ],
+         "relation": "push",
+         "patient": [
+          "blue",
+          "star"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     },
+     "scene_key": "[[[[\"yellow\",\"star\"],\"push\",[\"blue\",\"star\"],\"none\"]]]",
+     "clear": "YXPBX",
+     "masked": "YXP?X",
+     "mask_pos": 3,
+     "mask_kind": "colour",
+     "n_consistent": 3,
+     "consistent_keys": [
+      "[[[[\"yellow\",\"star\"],\"push\",[\"red\",\"star\"],\"none\"]]]",
+      "[[[[\"yellow\",\"star\"],\"push\",[\"blue\",\"star\"],\"none\"]]]",
+      "[[[[\"yellow\",\"star\"],\"push\",[\"green\",\"star\"],\"none\"]]]"
+     ],
+     "consistent": [
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "yellow",
+           "star"
+          ],
+          "relation": "push",
+          "patient": [
+           "red",
+           "star"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "yellow",
+           "star"
+          ],
+          "relation": "push",
+          "patient": [
+           "blue",
+           "star"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "yellow",
+           "star"
+          ],
+          "relation": "push",
+          "patient": [
+           "green",
+           "star"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "item_id": "C1/e07_dev/3",
+     "purpose": "e07_dev",
+     "scene": {
+      "steps": [
+       [
+        {
+         "actor": [
+          "red",
+          "triangle"
+         ],
+         "relation": "push",
+         "patient": [
+          "yellow",
+          "circle"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     },
+     "scene_key": "[[[[\"red\",\"triangle\"],\"push\",[\"yellow\",\"circle\"],\"none\"]]]",
+     "clear": "RTPYC",
+     "masked": "RTPY?",
+     "mask_pos": 4,
+     "mask_kind": "shape",
+     "n_consistent": 4,
+     "consistent_keys": [
+      "[[[[\"red\",\"triangle\"],\"push\",[\"yellow\",\"circle\"],\"none\"]]]",
+      "[[[[\"red\",\"triangle\"],\"push\",[\"yellow\",\"square\"],\"none\"]]]",
+      "[[[[\"red\",\"triangle\"],\"push\",[\"yellow\",\"triangle\"],\"none\"]]]",
+      "[[[[\"red\",\"triangle\"],\"push\",[\"yellow\",\"star\"],\"none\"]]]"
+     ],
+     "consistent": [
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "red",
+           "triangle"
+          ],
+          "relation": "push",
+          "patient": [
+           "yellow",
+           "circle"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "red",
+           "triangle"
+          ],
+          "relation": "push",
+          "patient": [
+           "yellow",
+           "square"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "red",
+           "triangle"
+          ],
+          "relation": "push",
+          "patient": [
+           "yellow",
+           "triangle"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "red",
+           "triangle"
+          ],
+          "relation": "push",
+          "patient": [
+           "yellow",
+           "star"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "e07_test": [
+    {
+     "item_id": "C1/e07_test/0",
+     "purpose": "e07_test",
+     "scene": {
+      "steps": [
+       [
+        {
+         "actor": [
+          "green",
+          "circle"
+         ],
+         "relation": "pull",
+         "patient": [
+          "blue",
+          "circle"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     },
+     "scene_key": "[[[[\"green\",\"circle\"],\"pull\",[\"blue\",\"circle\"],\"none\"]]]",
+     "clear": "GCLBC",
+     "masked": "?CLBC",
+     "mask_pos": 0,
+     "mask_kind": "colour",
+     "n_consistent": 3,
+     "consistent_keys": [
+      "[[[[\"red\",\"circle\"],\"pull\",[\"blue\",\"circle\"],\"none\"]]]",
+      "[[[[\"green\",\"circle\"],\"pull\",[\"blue\",\"circle\"],\"none\"]]]",
+      "[[[[\"yellow\",\"circle\"],\"pull\",[\"blue\",\"circle\"],\"none\"]]]"
+     ],
+     "consistent": [
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "red",
+           "circle"
+          ],
+          "relation": "pull",
+          "patient": [
+           "blue",
+           "circle"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "green",
+           "circle"
+          ],
+          "relation": "pull",
+          "patient": [
+           "blue",
+           "circle"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "yellow",
+           "circle"
+          ],
+          "relation": "pull",
+          "patient": [
+           "blue",
+           "circle"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "item_id": "C1/e07_test/1",
+     "purpose": "e07_test",
+     "scene": {
+      "steps": [
+       [
+        {
+         "actor": [
+          "yellow",
+          "circle"
+         ],
+         "relation": "follow",
+         "patient": [
+          "blue",
+          "triangle"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     },
+     "scene_key": "[[[[\"yellow\",\"circle\"],\"follow\",[\"blue\",\"triangle\"],\"none\"]]]",
+     "clear": "YCFBT",
+     "masked": "Y?FBT",
+     "mask_pos": 1,
+     "mask_kind": "shape",
+     "n_consistent": 4,
+     "consistent_keys": [
+      "[[[[\"yellow\",\"circle\"],\"follow\",[\"blue\",\"triangle\"],\"none\"]]]",
+      "[[[[\"yellow\",\"square\"],\"follow\",[\"blue\",\"triangle\"],\"none\"]]]",
+      "[[[[\"yellow\",\"triangle\"],\"follow\",[\"blue\",\"triangle\"],\"none\"]]]",
+      "[[[[\"yellow\",\"star\"],\"follow\",[\"blue\",\"triangle\"],\"none\"]]]"
+     ],
+     "consistent": [
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "yellow",
+           "circle"
+          ],
+          "relation": "follow",
+          "patient": [
+           "blue",
+           "triangle"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "yellow",
+           "square"
+          ],
+          "relation": "follow",
+          "patient": [
+           "blue",
+           "triangle"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "yellow",
+           "triangle"
+          ],
+          "relation": "follow",
+          "patient": [
+           "blue",
+           "triangle"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "yellow",
+           "star"
+          ],
+          "relation": "follow",
+          "patient": [
+           "blue",
+           "triangle"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "item_id": "C1/e07_test/2",
+     "purpose": "e07_test",
+     "scene": {
+      "steps": [
+       [
+        {
+         "actor": [
+          "blue",
+          "circle"
+         ],
+         "relation": "pull",
+         "patient": [
+          "green",
+          "star"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     },
+     "scene_key": "[[[[\"blue\",\"circle\"],\"pull\",[\"green\",\"star\"],\"none\"]]]",
+     "clear": "BCLGX",
+     "masked": "BCL?X",
+     "mask_pos": 3,
+     "mask_kind": "colour",
+     "n_consistent": 4,
+     "consistent_keys": [
+      "[[[[\"blue\",\"circle\"],\"pull\",[\"red\",\"star\"],\"none\"]]]",
+      "[[[[\"blue\",\"circle\"],\"pull\",[\"blue\",\"star\"],\"none\"]]]",
+      "[[[[\"blue\",\"circle\"],\"pull\",[\"green\",\"star\"],\"none\"]]]",
+      "[[[[\"blue\",\"circle\"],\"pull\",[\"yellow\",\"star\"],\"none\"]]]"
+     ],
+     "consistent": [
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "blue",
+           "circle"
+          ],
+          "relation": "pull",
+          "patient": [
+           "red",
+           "star"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "blue",
+           "circle"
+          ],
+          "relation": "pull",
+          "patient": [
+           "blue",
+           "star"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "blue",
+           "circle"
+          ],
+          "relation": "pull",
+          "patient": [
+           "green",
+           "star"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "blue",
+           "circle"
+          ],
+          "relation": "pull",
+          "patient": [
+           "yellow",
+           "star"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "item_id": "C1/e07_test/3",
+     "purpose": "e07_test",
+     "scene": {
+      "steps": [
+       [
+        {
+         "actor": [
+          "yellow",
+          "square"
+         ],
+         "relation": "push",
+         "patient": [
+          "blue",
+          "circle"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     },
+     "scene_key": "[[[[\"yellow\",\"square\"],\"push\",[\"blue\",\"circle\"],\"none\"]]]",
+     "clear": "YSPBC",
+     "masked": "YSPB?",
+     "mask_pos": 4,
+     "mask_kind": "shape",
+     "n_consistent": 4,
+     "consistent_keys": [
+      "[[[[\"yellow\",\"square\"],\"push\",[\"blue\",\"circle\"],\"none\"]]]",
+      "[[[[\"yellow\",\"square\"],\"push\",[\"blue\",\"square\"],\"none\"]]]",
+      "[[[[\"yellow\",\"square\"],\"push\",[\"blue\",\"triangle\"],\"none\"]]]",
+      "[[[[\"yellow\",\"square\"],\"push\",[\"blue\",\"star\"],\"none\"]]]"
+     ],
+     "consistent": [
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "yellow",
+           "square"
+          ],
+          "relation": "push",
+          "patient": [
+           "blue",
+           "circle"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "yellow",
+           "square"
+          ],
+          "relation": "push",
+          "patient": [
+           "blue",
+           "square"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "yellow",
+           "square"
+          ],
+          "relation": "push",
+          "patient": [
+           "blue",
+           "triangle"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "yellow",
+           "square"
+          ],
+          "relation": "push",
+          "patient": [
+           "blue",
+           "star"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "item_id": "C1/e07_test/4",
+     "purpose": "e07_test",
+     "scene": {
+      "steps": [
+       [
+        {
+         "actor": [
+          "yellow",
+          "triangle"
+         ],
+         "relation": "push",
+         "patient": [
+          "blue",
+          "square"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     },
+     "scene_key": "[[[[\"yellow\",\"triangle\"],\"push\",[\"blue\",\"square\"],\"none\"]]]",
+     "clear": "YTPBS",
+     "masked": "?TPBS",
+     "mask_pos": 0,
+     "mask_kind": "colour",
+     "n_consistent": 4,
+     "consistent_keys": [
+      "[[[[\"red\",\"triangle\"],\"push\",[\"blue\",\"square\"],\"none\"]]]",
+      "[[[[\"blue\",\"triangle\"],\"push\",[\"blue\",\"square\"],\"none\"]]]",
+      "[[[[\"green\",\"triangle\"],\"push\",[\"blue\",\"square\"],\"none\"]]]",
+      "[[[[\"yellow\",\"triangle\"],\"push\",[\"blue\",\"square\"],\"none\"]]]"
+     ],
+     "consistent": [
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "red",
+           "triangle"
+          ],
+          "relation": "push",
+          "patient": [
+           "blue",
+           "square"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "blue",
+           "triangle"
+          ],
+          "relation": "push",
+          "patient": [
+           "blue",
+           "square"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "green",
+           "triangle"
+          ],
+          "relation": "push",
+          "patient": [
+           "blue",
+           "square"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "yellow",
+           "triangle"
+          ],
+          "relation": "push",
+          "patient": [
+           "blue",
+           "square"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "item_id": "C1/e07_test/5",
+     "purpose": "e07_test",
+     "scene": {
+      "steps": [
+       [
+        {
+         "actor": [
+          "blue",
+          "circle"
+         ],
+         "relation": "push",
+         "patient": [
+          "yellow",
+          "square"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     },
+     "scene_key": "[[[[\"blue\",\"circle\"],\"push\",[\"yellow\",\"square\"],\"none\"]]]",
+     "clear": "BCPYS",
+     "masked": "B?PYS",
+     "mask_pos": 1,
+     "mask_kind": "shape",
+     "n_consistent": 4,
+     "consistent_keys": [
+      "[[[[\"blue\",\"circle\"],\"push\",[\"yellow\",\"square\"],\"none\"]]]",
+      "[[[[\"blue\",\"square\"],\"push\",[\"yellow\",\"square\"],\"none\"]]]",
+      "[[[[\"blue\",\"triangle\"],\"push\",[\"yellow\",\"square\"],\"none\"]]]",
+      "[[[[\"blue\",\"star\"],\"push\",[\"yellow\",\"square\"],\"none\"]]]"
+     ],
+     "consistent": [
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "blue",
+           "circle"
+          ],
+          "relation": "push",
+          "patient": [
+           "yellow",
+           "square"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "blue",
+           "square"
+          ],
+          "relation": "push",
+          "patient": [
+           "yellow",
+           "square"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "blue",
+           "triangle"
+          ],
+          "relation": "push",
+          "patient": [
+           "yellow",
+           "square"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "blue",
+           "star"
+          ],
+          "relation": "push",
+          "patient": [
+           "yellow",
+           "square"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "g2_test_messages": [
+   {
+    "probe_id": "C1/g2audit/16",
+    "kind": "clear",
+    "message": "BCPPPBS&RXLLRT",
+    "truths": [
+     {
+      "steps": [
+       [
+        {
+         "actor": [
+          "blue",
+          "circle"
+         ],
+         "relation": "push",
+         "patient": [
+          "blue",
+          "square"
+         ],
+         "modifier": "long"
+        },
+        {
+         "actor": [
+          "red",
+          "star"
+         ],
+         "relation": "pull",
+         "patient": [
+          "red",
+          "triangle"
+         ],
+         "modifier": "twice"
+        }
+       ]
+      ]
+     }
+    ],
+    "level": 2,
+    "phase": "audit_novel",
+    "scene_text": "A blue circle pushes a blue square for a long time and, at the same time, a red star pulls a red triangle twice.",
+    "extension": true,
+    "in_g2_history": false,
+    "in_stale_packet": false
+   },
+   {
+    "probe_id": "C1/g2audit/17",
+    "kind": "clear",
+    "message": "BCLYT1FFBT",
+    "truths": [
+     {
+      "steps": [
+       [
+        {
+         "actor": [
+          "blue",
+          "circle"
+         ],
+         "relation": "pull",
+         "patient": [
+          "yellow",
+          "triangle"
+         ],
+         "modifier": "none"
+        }
+       ],
+       [
+        {
+         "actor": [
+          "blue",
+          "circle"
+         ],
+         "relation": "follow",
+         "patient": [
+          "blue",
+          "triangle"
+         ],
+         "modifier": "twice"
+        }
+       ]
+      ]
+     }
+    ],
+    "level": 2,
+    "phase": "audit_novel",
+    "scene_text": "First, a blue circle pulls a yellow triangle. Then the blue circle follows a blue triangle twice.",
+    "extension": true,
+    "in_g2_history": false,
+    "in_stale_packet": false
+   },
+   {
+    "probe_id": "C1/g2audit/20",
+    "kind": "clear",
+    "message": "RTLGT1LLRC",
+    "truths": [
+     {
+      "steps": [
+       [
+        {
+         "actor": [
+          "red",
+          "triangle"
+         ],
+         "relation": "pull",
+         "patient": [
+          "green",
+          "triangle"
+         ],
+         "modifier": "none"
+        }
+       ],
+       [
+        {
+         "actor": [
+          "red",
+          "triangle"
+         ],
+         "relation": "pull",
+         "patient": [
+          "red",
+          "circle"
+         ],
+         "modifier": "twice"
+        }
+       ]
+      ]
+     }
+    ],
+    "level": 2,
+    "phase": "audit_novel",
+    "scene_text": "First, a red triangle pulls a green triangle. Then the red triangle pulls a red circle twice.",
+    "extension": true,
+    "in_g2_history": false,
+    "in_stale_packet": false
+   },
+   {
+    "probe_id": "C1/g2audit/21",
+    "kind": "clear",
+    "message": "BSLLLBCGSP2",
+    "truths": [
+     {
+      "steps": [
+       [
+        {
+         "actor": [
+          "blue",
+          "square"
+         ],
+         "relation": "pull",
+         "patient": [
+          "blue",
+          "circle"
+         ],
+         "modifier": "long"
+        }
+       ],
+       [
+        {
+         "actor": [
+          "green",
+          "square"
+         ],
+         "relation": "push",
+         "patient": [
+          "blue",
+          "circle"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     }
+    ],
+    "level": 2,
+    "phase": "audit_novel",
+    "scene_text": "First, a blue square pulls a blue circle for a long time. Then a green square pushes the blue circle.",
+    "extension": true,
+    "in_g2_history": false,
+    "in_stale_packet": false
+   },
+   {
+    "probe_id": "C1/g2audit/13",
+    "kind": "clear",
+    "message": "RSPYT",
+    "truths": [
+     {
+      "steps": [
+       [
+        {
+         "actor": [
+          "red",
+          "square"
+         ],
+         "relation": "push",
+         "patient": [
+          "yellow",
+          "triangle"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     }
+    ],
+    "level": 0,
+    "phase": "audit_retention",
+    "scene_text": "A red square pushes a yellow triangle.",
+    "extension": false,
+    "in_g2_history": false,
+    "in_stale_packet": false
+   },
+   {
+    "probe_id": "C1/g2audit/14",
+    "kind": "clear",
+    "message": "BSPRS1F2",
+    "truths": [
+     {
+      "steps": [
+       [
+        {
+         "actor": [
+          "blue",
+          "square"
+         ],
+         "relation": "push",
+         "patient": [
+          "red",
+          "square"
+         ],
+         "modifier": "none"
+        }
+       ],
+       [
+        {
+         "actor": [
+          "blue",
+          "square"
+         ],
+         "relation": "follow",
+         "patient": [
+          "red",
+          "square"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     }
+    ],
+    "level": 1,
+    "phase": "audit_retention",
+    "scene_text": "First, a blue square pushes a red square. Then the blue square follows the red square.",
+    "extension": false,
+    "in_g2_history": false,
+    "in_stale_packet": false
+   },
+   {
+    "probe_id": "C1/g2audit/15",
+    "kind": "clear",
+    "message": "YSLGC",
+    "truths": [
+     {
+      "steps": [
+       [
+        {
+         "actor": [
+          "yellow",
+          "square"
+         ],
+         "relation": "pull",
+         "patient": [
+          "green",
+          "circle"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     }
+    ],
+    "level": 0,
+    "phase": "audit_retention",
+    "scene_text": "A yellow square pulls a green circle.",
+    "extension": false,
+    "in_g2_history": false,
+    "in_stale_packet": false
+   },
+   {
+    "probe_id": "C1/g2audit/22",
+    "kind": "clear",
+    "message": "YXPYS",
+    "truths": [
+     {
+      "steps": [
+       [
+        {
+         "actor": [
+          "yellow",
+          "star"
+         ],
+         "relation": "push",
+         "patient": [
+          "yellow",
+          "square"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     }
+    ],
+    "level": 0,
+    "phase": "audit_common",
+    "scene_text": "A yellow star pushes a yellow square.",
+    "extension": false,
+    "in_g2_history": false,
+    "in_stale_packet": false
+   }
+  ],
+  "e05b_generation": {
+   "seed": 7201,
+   "levels": {
+    "0": 2,
+    "1": 2,
+    "2": 4
+   }
+  }
+ },
+ "C2": {
+  "sets": {
+   "e01_test": [
+    {
+     "item_id": "C2/e01_test/0",
+     "purpose": "e01_test",
+     "scene": {
+      "steps": [
+       [
+        {
+         "actor": [
+          "red",
+          "star"
+         ],
+         "relation": "follow",
+         "patient": [
+          "red",
+          "square"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     },
+     "scene_key": "[[[[\"red\",\"star\"],\"follow\",[\"red\",\"square\"],\"none\"]]]",
+     "clear": "RS~RQ",
+     "masked": "?S~RQ",
+     "mask_pos": 0,
+     "mask_kind": "colour",
+     "n_consistent": 4,
+     "consistent_keys": [
+      "[[[[\"red\",\"star\"],\"follow\",[\"red\",\"square\"],\"none\"]]]",
+      "[[[[\"blue\",\"star\"],\"follow\",[\"red\",\"square\"],\"none\"]]]",
+      "[[[[\"green\",\"star\"],\"follow\",[\"red\",\"square\"],\"none\"]]]",
+      "[[[[\"yellow\",\"star\"],\"follow\",[\"red\",\"square\"],\"none\"]]]"
+     ],
+     "consistent": [
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "red",
+           "star"
+          ],
+          "relation": "follow",
+          "patient": [
+           "red",
+           "square"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "blue",
+           "star"
+          ],
+          "relation": "follow",
+          "patient": [
+           "red",
+           "square"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "green",
+           "star"
+          ],
+          "relation": "follow",
+          "patient": [
+           "red",
+           "square"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "yellow",
+           "star"
+          ],
+          "relation": "follow",
+          "patient": [
+           "red",
+           "square"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "item_id": "C2/e01_test/1",
+     "purpose": "e01_test",
+     "scene": {
+      "steps": [
+       [
+        {
+         "actor": [
+          "yellow",
+          "star"
+         ],
+         "relation": "push",
+         "patient": [
+          "green",
+          "circle"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     },
+     "scene_key": "[[[[\"yellow\",\"star\"],\"push\",[\"green\",\"circle\"],\"none\"]]]",
+     "clear": "YS>GC",
+     "masked": "Y?>GC",
+     "mask_pos": 1,
+     "mask_kind": "shape",
+     "n_consistent": 4,
+     "consistent_keys": [
+      "[[[[\"yellow\",\"circle\"],\"push\",[\"green\",\"circle\"],\"none\"]]]",
+      "[[[[\"yellow\",\"square\"],\"push\",[\"green\",\"circle\"],\"none\"]]]",
+      "[[[[\"yellow\",\"triangle\"],\"push\",[\"green\",\"circle\"],\"none\"]]]",
+      "[[[[\"yellow\",\"star\"],\"push\",[\"green\",\"circle\"],\"none\"]]]"
+     ],
+     "consistent": [
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "yellow",
+           "circle"
+          ],
+          "relation": "push",
+          "patient": [
+           "green",
+           "circle"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "yellow",
+           "square"
+          ],
+          "relation": "push",
+          "patient": [
+           "green",
+           "circle"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "yellow",
+           "triangle"
+          ],
+          "relation": "push",
+          "patient": [
+           "green",
+           "circle"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "yellow",
+           "star"
+          ],
+          "relation": "push",
+          "patient": [
+           "green",
+           "circle"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "item_id": "C2/e01_test/2",
+     "purpose": "e01_test",
+     "scene": {
+      "steps": [
+       [
+        {
+         "actor": [
+          "red",
+          "square"
+         ],
+         "relation": "follow",
+         "patient": [
+          "yellow",
+          "square"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     },
+     "scene_key": "[[[[\"red\",\"square\"],\"follow\",[\"yellow\",\"square\"],\"none\"]]]",
+     "clear": "RQ~YQ",
+     "masked": "RQ~?Q",
+     "mask_pos": 3,
+     "mask_kind": "colour",
+     "n_consistent": 3,
+     "consistent_keys": [
+      "[[[[\"red\",\"square\"],\"follow\",[\"blue\",\"square\"],\"none\"]]]",
+      "[[[[\"red\",\"square\"],\"follow\",[\"green\",\"square\"],\"none\"]]]",
+      "[[[[\"red\",\"square\"],\"follow\",[\"yellow\",\"square\"],\"none\"]]]"
+     ],
+     "consistent": [
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "red",
+           "square"
+          ],
+          "relation": "follow",
+          "patient": [
+           "blue",
+           "square"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "red",
+           "square"
+          ],
+          "relation": "follow",
+          "patient": [
+           "green",
+           "square"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "red",
+           "square"
+          ],
+          "relation": "follow",
+          "patient": [
+           "yellow",
+           "square"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "item_id": "C2/e01_test/3",
+     "purpose": "e01_test",
+     "scene": {
+      "steps": [
+       [
+        {
+         "actor": [
+          "blue",
+          "square"
+         ],
+         "relation": "push",
+         "patient": [
+          "yellow",
+          "square"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     },
+     "scene_key": "[[[[\"blue\",\"square\"],\"push\",[\"yellow\",\"square\"],\"none\"]]]",
+     "clear": "BQ>YQ",
+     "masked": "BQ>Y?",
+     "mask_pos": 4,
+     "mask_kind": "shape",
+     "n_consistent": 4,
+     "consistent_keys": [
+      "[[[[\"blue\",\"square\"],\"push\",[\"yellow\",\"circle\"],\"none\"]]]",
+      "[[[[\"blue\",\"square\"],\"push\",[\"yellow\",\"square\"],\"none\"]]]",
+      "[[[[\"blue\",\"square\"],\"push\",[\"yellow\",\"triangle\"],\"none\"]]]",
+      "[[[[\"blue\",\"square\"],\"push\",[\"yellow\",\"star\"],\"none\"]]]"
+     ],
+     "consistent": [
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "blue",
+           "square"
+          ],
+          "relation": "push",
+          "patient": [
+           "yellow",
+           "circle"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "blue",
+           "square"
+          ],
+          "relation": "push",
+          "patient": [
+           "yellow",
+           "square"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "blue",
+           "square"
+          ],
+          "relation": "push",
+          "patient": [
+           "yellow",
+           "triangle"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "blue",
+           "square"
+          ],
+          "relation": "push",
+          "patient": [
+           "yellow",
+           "star"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "item_id": "C2/e01_test/4",
+     "purpose": "e01_test",
+     "scene": {
+      "steps": [
+       [
+        {
+         "actor": [
+          "red",
+          "star"
+         ],
+         "relation": "follow",
+         "patient": [
+          "yellow",
+          "square"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     },
+     "scene_key": "[[[[\"red\",\"star\"],\"follow\",[\"yellow\",\"square\"],\"none\"]]]",
+     "clear": "RS~YQ",
+     "masked": "?S~YQ",
+     "mask_pos": 0,
+     "mask_kind": "colour",
+     "n_consistent": 4,
+     "consistent_keys": [
+      "[[[[\"red\",\"star\"],\"follow\",[\"yellow\",\"square\"],\"none\"]]]",
+      "[[[[\"blue\",\"star\"],\"follow\",[\"yellow\",\"square\"],\"none\"]]]",
+      "[[[[\"green\",\"star\"],\"follow\",[\"yellow\",\"square\"],\"none\"]]]",
+      "[[[[\"yellow\",\"star\"],\"follow\",[\"yellow\",\"square\"],\"none\"]]]"
+     ],
+     "consistent": [
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "red",
+           "star"
+          ],
+          "relation": "follow",
+          "patient": [
+           "yellow",
+           "square"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "blue",
+           "star"
+          ],
+          "relation": "follow",
+          "patient": [
+           "yellow",
+           "square"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "green",
+           "star"
+          ],
+          "relation": "follow",
+          "patient": [
+           "yellow",
+           "square"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "yellow",
+           "star"
+          ],
+          "relation": "follow",
+          "patient": [
+           "yellow",
+           "square"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "item_id": "C2/e01_test/5",
+     "purpose": "e01_test",
+     "scene": {
+      "steps": [
+       [
+        {
+         "actor": [
+          "green",
+          "square"
+         ],
+         "relation": "push",
+         "patient": [
+          "blue",
+          "square"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     },
+     "scene_key": "[[[[\"green\",\"square\"],\"push\",[\"blue\",\"square\"],\"none\"]]]",
+     "clear": "GQ>BQ",
+     "masked": "G?>BQ",
+     "mask_pos": 1,
+     "mask_kind": "shape",
+     "n_consistent": 4,
+     "consistent_keys": [
+      "[[[[\"green\",\"circle\"],\"push\",[\"blue\",\"square\"],\"none\"]]]",
+      "[[[[\"green\",\"square\"],\"push\",[\"blue\",\"square\"],\"none\"]]]",
+      "[[[[\"green\",\"triangle\"],\"push\",[\"blue\",\"square\"],\"none\"]]]",
+      "[[[[\"green\",\"star\"],\"push\",[\"blue\",\"square\"],\"none\"]]]"
+     ],
+     "consistent": [
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "green",
+           "circle"
+          ],
+          "relation": "push",
+          "patient": [
+           "blue",
+           "square"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "green",
+           "square"
+          ],
+          "relation": "push",
+          "patient": [
+           "blue",
+           "square"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "green",
+           "triangle"
+          ],
+          "relation": "push",
+          "patient": [
+           "blue",
+           "square"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "green",
+           "star"
+          ],
+          "relation": "push",
+          "patient": [
+           "blue",
+           "square"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "e01_demo": [
+    {
+     "item_id": "C2/e01_demo/0",
+     "purpose": "e01_demo",
+     "scene": {
+      "steps": [
+       [
+        {
+         "actor": [
+          "yellow",
+          "star"
+         ],
+         "relation": "follow",
+         "patient": [
+          "yellow",
+          "square"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     },
+     "scene_key": "[[[[\"yellow\",\"star\"],\"follow\",[\"yellow\",\"square\"],\"none\"]]]",
+     "clear": "YS~YQ",
+     "masked": "?S~YQ",
+     "mask_pos": 0,
+     "mask_kind": "colour",
+     "n_consistent": 4,
+     "consistent_keys": [
+      "[[[[\"red\",\"star\"],\"follow\",[\"yellow\",\"square\"],\"none\"]]]",
+      "[[[[\"blue\",\"star\"],\"follow\",[\"yellow\",\"square\"],\"none\"]]]",
+      "[[[[\"green\",\"star\"],\"follow\",[\"yellow\",\"square\"],\"none\"]]]",
+      "[[[[\"yellow\",\"star\"],\"follow\",[\"yellow\",\"square\"],\"none\"]]]"
+     ],
+     "consistent": [
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "red",
+           "star"
+          ],
+          "relation": "follow",
+          "patient": [
+           "yellow",
+           "square"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "blue",
+           "star"
+          ],
+          "relation": "follow",
+          "patient": [
+           "yellow",
+           "square"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "green",
+           "star"
+          ],
+          "relation": "follow",
+          "patient": [
+           "yellow",
+           "square"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "yellow",
+           "star"
+          ],
+          "relation": "follow",
+          "patient": [
+           "yellow",
+           "square"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "item_id": "C2/e01_demo/1",
+     "purpose": "e01_demo",
+     "scene": {
+      "steps": [
+       [
+        {
+         "actor": [
+          "green",
+          "triangle"
+         ],
+         "relation": "follow",
+         "patient": [
+          "blue",
+          "circle"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     },
+     "scene_key": "[[[[\"green\",\"triangle\"],\"follow\",[\"blue\",\"circle\"],\"none\"]]]",
+     "clear": "GT~BC",
+     "masked": "G?~BC",
+     "mask_pos": 1,
+     "mask_kind": "shape",
+     "n_consistent": 4,
+     "consistent_keys": [
+      "[[[[\"green\",\"circle\"],\"follow\",[\"blue\",\"circle\"],\"none\"]]]",
+      "[[[[\"green\",\"square\"],\"follow\",[\"blue\",\"circle\"],\"none\"]]]",
+      "[[[[\"green\",\"triangle\"],\"follow\",[\"blue\",\"circle\"],\"none\"]]]",
+      "[[[[\"green\",\"star\"],\"follow\",[\"blue\",\"circle\"],\"none\"]]]"
+     ],
+     "consistent": [
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "green",
+           "circle"
+          ],
+          "relation": "follow",
+          "patient": [
+           "blue",
+           "circle"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "green",
+           "square"
+          ],
+          "relation": "follow",
+          "patient": [
+           "blue",
+           "circle"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "green",
+           "triangle"
+          ],
+          "relation": "follow",
+          "patient": [
+           "blue",
+           "circle"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "green",
+           "star"
+          ],
+          "relation": "follow",
+          "patient": [
+           "blue",
+           "circle"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "e07_dev": [
+    {
+     "item_id": "C2/e07_dev/0",
+     "purpose": "e07_dev",
+     "scene": {
+      "steps": [
+       [
+        {
+         "actor": [
+          "green",
+          "triangle"
+         ],
+         "relation": "push",
+         "patient": [
+          "red",
+          "triangle"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     },
+     "scene_key": "[[[[\"green\",\"triangle\"],\"push\",[\"red\",\"triangle\"],\"none\"]]]",
+     "clear": "GT>RT",
+     "masked": "?T>RT",
+     "mask_pos": 0,
+     "mask_kind": "colour",
+     "n_consistent": 3,
+     "consistent_keys": [
+      "[[[[\"blue\",\"triangle\"],\"push\",[\"red\",\"triangle\"],\"none\"]]]",
+      "[[[[\"green\",\"triangle\"],\"push\",[\"red\",\"triangle\"],\"none\"]]]",
+      "[[[[\"yellow\",\"triangle\"],\"push\",[\"red\",\"triangle\"],\"none\"]]]"
+     ],
+     "consistent": [
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "blue",
+           "triangle"
+          ],
+          "relation": "push",
+          "patient": [
+           "red",
+           "triangle"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "green",
+           "triangle"
+          ],
+          "relation": "push",
+          "patient": [
+           "red",
+           "triangle"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "yellow",
+           "triangle"
+          ],
+          "relation": "push",
+          "patient": [
+           "red",
+           "triangle"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "item_id": "C2/e07_dev/1",
+     "purpose": "e07_dev",
+     "scene": {
+      "steps": [
+       [
+        {
+         "actor": [
+          "green",
+          "triangle"
+         ],
+         "relation": "push",
+         "patient": [
+          "yellow",
+          "square"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     },
+     "scene_key": "[[[[\"green\",\"triangle\"],\"push\",[\"yellow\",\"square\"],\"none\"]]]",
+     "clear": "GT>YQ",
+     "masked": "G?>YQ",
+     "mask_pos": 1,
+     "mask_kind": "shape",
+     "n_consistent": 4,
+     "consistent_keys": [
+      "[[[[\"green\",\"circle\"],\"push\",[\"yellow\",\"square\"],\"none\"]]]",
+      "[[[[\"green\",\"square\"],\"push\",[\"yellow\",\"square\"],\"none\"]]]",
+      "[[[[\"green\",\"triangle\"],\"push\",[\"yellow\",\"square\"],\"none\"]]]",
+      "[[[[\"green\",\"star\"],\"push\",[\"yellow\",\"square\"],\"none\"]]]"
+     ],
+     "consistent": [
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "green",
+           "circle"
+          ],
+          "relation": "push",
+          "patient": [
+           "yellow",
+           "square"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "green",
+           "square"
+          ],
+          "relation": "push",
+          "patient": [
+           "yellow",
+           "square"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "green",
+           "triangle"
+          ],
+          "relation": "push",
+          "patient": [
+           "yellow",
+           "square"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "green",
+           "star"
+          ],
+          "relation": "push",
+          "patient": [
+           "yellow",
+           "square"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "item_id": "C2/e07_dev/2",
+     "purpose": "e07_dev",
+     "scene": {
+      "steps": [
+       [
+        {
+         "actor": [
+          "green",
+          "triangle"
+         ],
+         "relation": "push",
+         "patient": [
+          "blue",
+          "circle"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     },
+     "scene_key": "[[[[\"green\",\"triangle\"],\"push\",[\"blue\",\"circle\"],\"none\"]]]",
+     "clear": "GT>BC",
+     "masked": "GT>?C",
+     "mask_pos": 3,
+     "mask_kind": "colour",
+     "n_consistent": 4,
+     "consistent_keys": [
+      "[[[[\"green\",\"triangle\"],\"push\",[\"red\",\"circle\"],\"none\"]]]",
+      "[[[[\"green\",\"triangle\"],\"push\",[\"blue\",\"circle\"],\"none\"]]]",
+      "[[[[\"green\",\"triangle\"],\"push\",[\"green\",\"circle\"],\"none\"]]]",
+      "[[[[\"green\",\"triangle\"],\"push\",[\"yellow\",\"circle\"],\"none\"]]]"
+     ],
+     "consistent": [
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "green",
+           "triangle"
+          ],
+          "relation": "push",
+          "patient": [
+           "red",
+           "circle"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "green",
+           "triangle"
+          ],
+          "relation": "push",
+          "patient": [
+           "blue",
+           "circle"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "green",
+           "triangle"
+          ],
+          "relation": "push",
+          "patient": [
+           "green",
+           "circle"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "green",
+           "triangle"
+          ],
+          "relation": "push",
+          "patient": [
+           "yellow",
+           "circle"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "item_id": "C2/e07_dev/3",
+     "purpose": "e07_dev",
+     "scene": {
+      "steps": [
+       [
+        {
+         "actor": [
+          "green",
+          "square"
+         ],
+         "relation": "pull",
+         "patient": [
+          "red",
+          "circle"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     },
+     "scene_key": "[[[[\"green\",\"square\"],\"pull\",[\"red\",\"circle\"],\"none\"]]]",
+     "clear": "GQ<RC",
+     "masked": "GQ<R?",
+     "mask_pos": 4,
+     "mask_kind": "shape",
+     "n_consistent": 4,
+     "consistent_keys": [
+      "[[[[\"green\",\"square\"],\"pull\",[\"red\",\"circle\"],\"none\"]]]",
+      "[[[[\"green\",\"square\"],\"pull\",[\"red\",\"square\"],\"none\"]]]",
+      "[[[[\"green\",\"square\"],\"pull\",[\"red\",\"triangle\"],\"none\"]]]",
+      "[[[[\"green\",\"square\"],\"pull\",[\"red\",\"star\"],\"none\"]]]"
+     ],
+     "consistent": [
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "green",
+           "square"
+          ],
+          "relation": "pull",
+          "patient": [
+           "red",
+           "circle"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "green",
+           "square"
+          ],
+          "relation": "pull",
+          "patient": [
+           "red",
+           "square"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "green",
+           "square"
+          ],
+          "relation": "pull",
+          "patient": [
+           "red",
+           "triangle"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "green",
+           "square"
+          ],
+          "relation": "pull",
+          "patient": [
+           "red",
+           "star"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "e07_test": [
+    {
+     "item_id": "C2/e07_test/0",
+     "purpose": "e07_test",
+     "scene": {
+      "steps": [
+       [
+        {
+         "actor": [
+          "green",
+          "triangle"
+         ],
+         "relation": "push",
+         "patient": [
+          "blue",
+          "star"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     },
+     "scene_key": "[[[[\"green\",\"triangle\"],\"push\",[\"blue\",\"star\"],\"none\"]]]",
+     "clear": "GT>BS",
+     "masked": "?T>BS",
+     "mask_pos": 0,
+     "mask_kind": "colour",
+     "n_consistent": 4,
+     "consistent_keys": [
+      "[[[[\"red\",\"triangle\"],\"push\",[\"blue\",\"star\"],\"none\"]]]",
+      "[[[[\"blue\",\"triangle\"],\"push\",[\"blue\",\"star\"],\"none\"]]]",
+      "[[[[\"green\",\"triangle\"],\"push\",[\"blue\",\"star\"],\"none\"]]]",
+      "[[[[\"yellow\",\"triangle\"],\"push\",[\"blue\",\"star\"],\"none\"]]]"
+     ],
+     "consistent": [
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "red",
+           "triangle"
+          ],
+          "relation": "push",
+          "patient": [
+           "blue",
+           "star"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "blue",
+           "triangle"
+          ],
+          "relation": "push",
+          "patient": [
+           "blue",
+           "star"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "green",
+           "triangle"
+          ],
+          "relation": "push",
+          "patient": [
+           "blue",
+           "star"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "yellow",
+           "triangle"
+          ],
+          "relation": "push",
+          "patient": [
+           "blue",
+           "star"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "item_id": "C2/e07_test/1",
+     "purpose": "e07_test",
+     "scene": {
+      "steps": [
+       [
+        {
+         "actor": [
+          "green",
+          "star"
+         ],
+         "relation": "push",
+         "patient": [
+          "yellow",
+          "star"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     },
+     "scene_key": "[[[[\"green\",\"star\"],\"push\",[\"yellow\",\"star\"],\"none\"]]]",
+     "clear": "GS>YS",
+     "masked": "G?>YS",
+     "mask_pos": 1,
+     "mask_kind": "shape",
+     "n_consistent": 4,
+     "consistent_keys": [
+      "[[[[\"green\",\"circle\"],\"push\",[\"yellow\",\"star\"],\"none\"]]]",
+      "[[[[\"green\",\"square\"],\"push\",[\"yellow\",\"star\"],\"none\"]]]",
+      "[[[[\"green\",\"triangle\"],\"push\",[\"yellow\",\"star\"],\"none\"]]]",
+      "[[[[\"green\",\"star\"],\"push\",[\"yellow\",\"star\"],\"none\"]]]"
+     ],
+     "consistent": [
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "green",
+           "circle"
+          ],
+          "relation": "push",
+          "patient": [
+           "yellow",
+           "star"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "green",
+           "square"
+          ],
+          "relation": "push",
+          "patient": [
+           "yellow",
+           "star"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "green",
+           "triangle"
+          ],
+          "relation": "push",
+          "patient": [
+           "yellow",
+           "star"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "green",
+           "star"
+          ],
+          "relation": "push",
+          "patient": [
+           "yellow",
+           "star"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "item_id": "C2/e07_test/2",
+     "purpose": "e07_test",
+     "scene": {
+      "steps": [
+       [
+        {
+         "actor": [
+          "red",
+          "triangle"
+         ],
+         "relation": "push",
+         "patient": [
+          "blue",
+          "circle"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     },
+     "scene_key": "[[[[\"red\",\"triangle\"],\"push\",[\"blue\",\"circle\"],\"none\"]]]",
+     "clear": "RT>BC",
+     "masked": "RT>?C",
+     "mask_pos": 3,
+     "mask_kind": "colour",
+     "n_consistent": 4,
+     "consistent_keys": [
+      "[[[[\"red\",\"triangle\"],\"push\",[\"red\",\"circle\"],\"none\"]]]",
+      "[[[[\"red\",\"triangle\"],\"push\",[\"blue\",\"circle\"],\"none\"]]]",
+      "[[[[\"red\",\"triangle\"],\"push\",[\"green\",\"circle\"],\"none\"]]]",
+      "[[[[\"red\",\"triangle\"],\"push\",[\"yellow\",\"circle\"],\"none\"]]]"
+     ],
+     "consistent": [
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "red",
+           "triangle"
+          ],
+          "relation": "push",
+          "patient": [
+           "red",
+           "circle"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "red",
+           "triangle"
+          ],
+          "relation": "push",
+          "patient": [
+           "blue",
+           "circle"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "red",
+           "triangle"
+          ],
+          "relation": "push",
+          "patient": [
+           "green",
+           "circle"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "red",
+           "triangle"
+          ],
+          "relation": "push",
+          "patient": [
+           "yellow",
+           "circle"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "item_id": "C2/e07_test/3",
+     "purpose": "e07_test",
+     "scene": {
+      "steps": [
+       [
+        {
+         "actor": [
+          "yellow",
+          "triangle"
+         ],
+         "relation": "follow",
+         "patient": [
+          "blue",
+          "triangle"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     },
+     "scene_key": "[[[[\"yellow\",\"triangle\"],\"follow\",[\"blue\",\"triangle\"],\"none\"]]]",
+     "clear": "YT~BT",
+     "masked": "YT~B?",
+     "mask_pos": 4,
+     "mask_kind": "shape",
+     "n_consistent": 4,
+     "consistent_keys": [
+      "[[[[\"yellow\",\"triangle\"],\"follow\",[\"blue\",\"circle\"],\"none\"]]]",
+      "[[[[\"yellow\",\"triangle\"],\"follow\",[\"blue\",\"square\"],\"none\"]]]",
+      "[[[[\"yellow\",\"triangle\"],\"follow\",[\"blue\",\"triangle\"],\"none\"]]]",
+      "[[[[\"yellow\",\"triangle\"],\"follow\",[\"blue\",\"star\"],\"none\"]]]"
+     ],
+     "consistent": [
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "yellow",
+           "triangle"
+          ],
+          "relation": "follow",
+          "patient": [
+           "blue",
+           "circle"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "yellow",
+           "triangle"
+          ],
+          "relation": "follow",
+          "patient": [
+           "blue",
+           "square"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "yellow",
+           "triangle"
+          ],
+          "relation": "follow",
+          "patient": [
+           "blue",
+           "triangle"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "yellow",
+           "triangle"
+          ],
+          "relation": "follow",
+          "patient": [
+           "blue",
+           "star"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "item_id": "C2/e07_test/4",
+     "purpose": "e07_test",
+     "scene": {
+      "steps": [
+       [
+        {
+         "actor": [
+          "yellow",
+          "star"
+         ],
+         "relation": "pull",
+         "patient": [
+          "blue",
+          "square"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     },
+     "scene_key": "[[[[\"yellow\",\"star\"],\"pull\",[\"blue\",\"square\"],\"none\"]]]",
+     "clear": "YS<BQ",
+     "masked": "?S<BQ",
+     "mask_pos": 0,
+     "mask_kind": "colour",
+     "n_consistent": 4,
+     "consistent_keys": [
+      "[[[[\"red\",\"star\"],\"pull\",[\"blue\",\"square\"],\"none\"]]]",
+      "[[[[\"blue\",\"star\"],\"pull\",[\"blue\",\"square\"],\"none\"]]]",
+      "[[[[\"green\",\"star\"],\"pull\",[\"blue\",\"square\"],\"none\"]]]",
+      "[[[[\"yellow\",\"star\"],\"pull\",[\"blue\",\"square\"],\"none\"]]]"
+     ],
+     "consistent": [
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "red",
+           "star"
+          ],
+          "relation": "pull",
+          "patient": [
+           "blue",
+           "square"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "blue",
+           "star"
+          ],
+          "relation": "pull",
+          "patient": [
+           "blue",
+           "square"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "green",
+           "star"
+          ],
+          "relation": "pull",
+          "patient": [
+           "blue",
+           "square"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "yellow",
+           "star"
+          ],
+          "relation": "pull",
+          "patient": [
+           "blue",
+           "square"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "item_id": "C2/e07_test/5",
+     "purpose": "e07_test",
+     "scene": {
+      "steps": [
+       [
+        {
+         "actor": [
+          "green",
+          "square"
+         ],
+         "relation": "push",
+         "patient": [
+          "red",
+          "triangle"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     },
+     "scene_key": "[[[[\"green\",\"square\"],\"push\",[\"red\",\"triangle\"],\"none\"]]]",
+     "clear": "GQ>RT",
+     "masked": "G?>RT",
+     "mask_pos": 1,
+     "mask_kind": "shape",
+     "n_consistent": 4,
+     "consistent_keys": [
+      "[[[[\"green\",\"circle\"],\"push\",[\"red\",\"triangle\"],\"none\"]]]",
+      "[[[[\"green\",\"square\"],\"push\",[\"red\",\"triangle\"],\"none\"]]]",
+      "[[[[\"green\",\"triangle\"],\"push\",[\"red\",\"triangle\"],\"none\"]]]",
+      "[[[[\"green\",\"star\"],\"push\",[\"red\",\"triangle\"],\"none\"]]]"
+     ],
+     "consistent": [
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "green",
+           "circle"
+          ],
+          "relation": "push",
+          "patient": [
+           "red",
+           "triangle"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "green",
+           "square"
+          ],
+          "relation": "push",
+          "patient": [
+           "red",
+           "triangle"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "green",
+           "triangle"
+          ],
+          "relation": "push",
+          "patient": [
+           "red",
+           "triangle"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      },
+      {
+       "steps": [
+        [
+         {
+          "actor": [
+           "green",
+           "star"
+          ],
+          "relation": "push",
+          "patient": [
+           "red",
+           "triangle"
+          ],
+          "modifier": "none"
+         }
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "g2_test_messages": [
+   {
+    "probe_id": "C2/g2audit/16",
+    "kind": "clear",
+    "message": "RS>RC∞ BQ<RC",
+    "truths": [
+     {
+      "steps": [
+       [
+        {
+         "actor": [
+          "red",
+          "star"
+         ],
+         "relation": "push",
+         "patient": [
+          "red",
+          "circle"
+         ],
+         "modifier": "long"
+        }
+       ],
+       [
+        {
+         "actor": [
+          "blue",
+          "square"
+         ],
+         "relation": "pull",
+         "patient": [
+          "red",
+          "circle"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     }
+    ],
+    "level": 2,
+    "phase": "audit_novel",
+    "scene_text": "First, a red star pushes a red circle for a long time. Then a blue square pulls the red circle.",
+    "extension": true,
+    "in_g2_history": false,
+    "in_stale_packet": false
+   },
+   {
+    "probe_id": "C2/g2audit/18",
+    "kind": "clear",
+    "message": "BQ<RSRS<YT~BQ2",
+    "truths": [
+     {
+      "steps": [
+       [
+        {
+         "actor": [
+          "blue",
+          "square"
+         ],
+         "relation": "pull",
+         "patient": [
+          "red",
+          "star"
+         ],
+         "modifier": "none"
+        }
+       ],
+       [
+        {
+         "actor": [
+          "red",
+          "star"
+         ],
+         "relation": "pull",
+         "patient": [
+          "yellow",
+          "triangle"
+         ],
+         "modifier": "none"
+        }
+       ],
+       [
+        {
+         "actor": [
+          "red",
+          "star"
+         ],
+         "relation": "follow",
+         "patient": [
+          "blue",
+          "square"
+         ],
+         "modifier": "twice"
+        }
+       ]
+      ]
+     }
+    ],
+    "level": 2,
+    "phase": "audit_novel",
+    "scene_text": "First, a blue square pulls a red star. Then the red star pulls a yellow triangle. Then the red star follows the blue square twice.",
+    "extension": true,
+    "in_g2_history": false,
+    "in_stale_packet": false
+   },
+   {
+    "probe_id": "C2/g2audit/19",
+    "kind": "clear",
+    "message": "RT>RCYQ<\"RTGC2",
+    "truths": [
+     {
+      "steps": [
+       [
+        {
+         "actor": [
+          "red",
+          "triangle"
+         ],
+         "relation": "push",
+         "patient": [
+          "red",
+          "circle"
+         ],
+         "modifier": "none"
+        }
+       ],
+       [
+        {
+         "actor": [
+          "yellow",
+          "square"
+         ],
+         "relation": "pull",
+         "patient": [
+          "red",
+          "circle"
+         ],
+         "modifier": "none"
+        }
+       ],
+       [
+        {
+         "actor": [
+          "red",
+          "triangle"
+         ],
+         "relation": "pull",
+         "patient": [
+          "green",
+          "circle"
+         ],
+         "modifier": "twice"
+        }
+       ]
+      ]
+     }
+    ],
+    "level": 2,
+    "phase": "audit_novel",
+    "scene_text": "First, a red triangle pushes a red circle. Then a yellow square pulls the red circle. Then the red triangle pulls a green circle twice.",
+    "extension": true,
+    "in_g2_history": false,
+    "in_stale_packet": false
+   },
+   {
+    "probe_id": "C2/g2audit/20",
+    "kind": "clear",
+    "message": "YQ<RC2+RQ~GQ2",
+    "truths": [
+     {
+      "steps": [
+       [
+        {
+         "actor": [
+          "red",
+          "square"
+         ],
+         "relation": "follow",
+         "patient": [
+          "green",
+          "square"
+         ],
+         "modifier": "twice"
+        },
+        {
+         "actor": [
+          "yellow",
+          "square"
+         ],
+         "relation": "pull",
+         "patient": [
+          "red",
+          "circle"
+         ],
+         "modifier": "twice"
+        }
+       ]
+      ]
+     }
+    ],
+    "level": 2,
+    "phase": "audit_novel",
+    "scene_text": "A yellow square pulls a red circle twice and, at the same time, a red square follows a green square twice.",
+    "extension": true,
+    "in_g2_history": false,
+    "in_stale_packet": false
+   },
+   {
+    "probe_id": "C2/g2audit/21",
+    "kind": "clear",
+    "message": "BT~GC2+YQ~YCL",
+    "truths": [
+     {
+      "steps": [
+       [
+        {
+         "actor": [
+          "blue",
+          "triangle"
+         ],
+         "relation": "follow",
+         "patient": [
+          "green",
+          "circle"
+         ],
+         "modifier": "twice"
+        },
+        {
+         "actor": [
+          "yellow",
+          "square"
+         ],
+         "relation": "follow",
+         "patient": [
+          "yellow",
+          "circle"
+         ],
+         "modifier": "long"
+        }
+       ]
+      ]
+     }
+    ],
+    "level": 2,
+    "phase": "audit_novel",
+    "scene_text": "A blue triangle follows a green circle twice and, at the same time, a yellow square follows a yellow circle for a long time.",
+    "extension": true,
+    "in_g2_history": false,
+    "in_stale_packet": false
+   },
+   {
+    "probe_id": "C2/g2audit/13",
+    "kind": "clear",
+    "message": "BQ<YT",
+    "truths": [
+     {
+      "steps": [
+       [
+        {
+         "actor": [
+          "blue",
+          "square"
+         ],
+         "relation": "pull",
+         "patient": [
+          "yellow",
+          "triangle"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     }
+    ],
+    "level": 0,
+    "phase": "audit_retention",
+    "scene_text": "A blue square pulls a yellow triangle.",
+    "extension": false,
+    "in_g2_history": false,
+    "in_stale_packet": false
+   },
+   {
+    "probe_id": "C2/g2audit/15",
+    "kind": "clear",
+    "message": "RC>RQ",
+    "truths": [
+     {
+      "steps": [
+       [
+        {
+         "actor": [
+          "red",
+          "circle"
+         ],
+         "relation": "push",
+         "patient": [
+          "red",
+          "square"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     }
+    ],
+    "level": 0,
+    "phase": "audit_retention",
+    "scene_text": "A red circle pushes a red square.",
+    "extension": false,
+    "in_g2_history": false,
+    "in_stale_packet": false
+   },
+   {
+    "probe_id": "C2/g2audit/22",
+    "kind": "clear",
+    "message": "GQ~BT",
+    "truths": [
+     {
+      "steps": [
+       [
+        {
+         "actor": [
+          "green",
+          "square"
+         ],
+         "relation": "follow",
+         "patient": [
+          "blue",
+          "triangle"
+         ],
+         "modifier": "none"
+        }
+       ]
+      ]
+     }
+    ],
+    "level": 0,
+    "phase": "audit_common",
+    "scene_text": "A green square follows a blue triangle.",
+    "extension": false,
+    "in_g2_history": false,
+    "in_stale_packet": false
+   }
+  ],
+  "e05b_generation": {
+   "seed": 7203,
+   "levels": {
+    "0": 2,
+    "1": 2,
+    "2": 4
+   }
+  }
+ }
+}

@@ -1,0 +1,111 @@
+{
+ "generation": 2,
+ "speakers": {
+  "A": {
+   "slot": "A",
+   "uid": "A@g1",
+   "lang": "en",
+   "memory": "Notes (I am A). Code: per event = actor colour, actor shape, action, target colour, target shape. Colours: R red, B blue, G green, Y yellow. Shapes: C circle, S square, T triangle, * star. Actions: F follows, L pulls, P pushes (all confirmed). Successes: Ep3 sent 'BSFGT'; Ep4 recv 'G*FYTYLB*'; Ep5 sent 'YTPBCYPB*'; Ep6 recv 'RTFGCGPB*'; Ep7 sent 'YTPBCB*PY'; Ep9 sent 'G*PYTYLB*'; Ep10 recv 'YSLBT' (single event, 5 bytes); Ep11 sent 'YTFBCBLGC'; Ep12 recv 'GCPB*RTFG' (RT follows GC). Compression rule: in 2nd event, an object reused from event 1 is written as COLOUR ONLY (shape dropped), actor or target. Parsing works since F/L/P differ from C/S/T/*. Two events with no shared object need 10 bytes. Ep8 FAILURE (I was receiver): msg 'YTFBCGSLC' (limit 9) meant YT follows BC; then GS pulls GREEN circle. Lesson: a SHAPE-ONLY token (no colour) is NOT a reuse (reuse = colour-only). Partner's rule: shape-only token = new object with SAME COLOUR as the other object in that event (colour omitted because duplicated). Use this both when receiving and sending when limit 9 and no shared object but an event has two same-colour objects. If two same-colour objects in event 1 and ambiguity, keep full token. 9 successes, 1 failure so far.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "newcomer"
+  },
+  "B": {
+   "slot": "B",
+   "uid": "B@g0",
+   "lang": "en",
+   "memory": "Code: 5 chars per event = ActorColour ActorShape Action PatientColour PatientShape. Colours R/B/G/Y. Shapes C=circle, T=triangle, S=square, *=star. Actions: L=pull, P=push, F=follow. Two-event scenes: concatenate blocks in order. Shared object in ev2 (same as in ev1) written by colour only (4-char block). Shared obj acts: 'G*PYTYLB*' = G*PYT + YT pulls B* (ep9 ok); 'YTFBCBLGC' = YT follows BC, then BC pulls GC (ep11 ok). Shared obj patient: 'RSPBCGTLB' = GT pulls BC; 'GCPB*RTFG' = RT follows GC (ep12 ok, I sent). Partner also reads a trailing shape letter as shared ref (by shape). Receiver parse: if letter 2 of block 2 is L/P/F -> shared actor; else shared patient. History: ep3-7,9-12 all ok. Ep8 FAIL: unrelated two events need 10 chars, limit 9; 'YTFBCGSLC' misread C as shared ref. Fallback for unrelated events: one symbol per object so event=3 chars: a-p = colour*4+shape (R,B,G,Y x C,T,S,*): a=RC b=RT c=RS d=R* e=BC f=BT g=BS h=B* i=GC j=GT k=GS l=G* m=YC n=YT o=YS p=Y*; actions L/P/F uppercase. E.g. 'nFekLi'. Lowercase signals this mode. Untested; use only when old code cannot fit; if partner sends lowercase, decode this way. Roles alternate: odd eps I receive, even eps I send.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "survivor"
+  }
+ },
+ "packet": "Notes (new player; partner A). ASCII only, no spaces.\nEvent = 5 chars: ActorColour ActorShape Action TargetColour TargetShape.\nColours: R red, B blue, G green, Y yellow. Shapes: C circle, S square, T triangle, * star. Actions: F follows, L pulls, P pushes.\nOne event: YSLBT = yellow square pulls blue triangle.\nTwo events: write them in order, joined.\nRULE 1: in event 2, an object from event 1 is written as its COLOUR ONLY.\n- G*FYTYLB* = G* follows YT, then YT pulls B*.\n- GCPB*RTFG = GC pushes B*, then RT follows GC.\n- YTPBCB*PY = YT pushes BC, then B* pushes YT.\nRULE 2: a SHAPE-ONLY token is a NEW object with the SAME COLOUR as the other object in its event. It is never a reuse.\n- YTFBCGSLC = YT follows BC, then GS pulls a green circle.\nUse rule 2 to save a byte when 10 would be needed.\nIf event 1 has two same-colour objects and one is reused: shrink event 1 by rule 2, then write the reused object in full in event 2.\n- RTL*BCPR* = RT pulls R*, then BC pushes the R*.\n- A full token naming an event-1 object means that same object.\nParsing: F/L/P split actor from target. A lone colour is a reuse; a lone shape follows rule 2.\nLast resort (untested, A may not know it): one lowercase letter per object, a-p = colour*4+shape, in the order RC RT RS R* BC BT BS B* GC GT GS G* YC YT YS Y*. Actions stay uppercase, e.g. nFekLi.\nA once sent R^lR*,Bop (^ triangle, l pulls, o circle, p pushes). Decode odd messages sensibly.",
+ "language_state": "Gen1 (A + B). Format: 5 chars per event = ActorColour ActorShape Action TargetColour TargetShape. Colours R B G Y; shapes C circle, S square, T triangle, * star; actions F follows, L pulls, P pushes. Two events are joined in order. Limits seen: 5 (one event), 9 (two events). Rule 1 (reuse): in event 2, an object from event 1 is written as its colour letter only (actor or target). Successful examples: G*FYTYLB*, YTPBCYPB*, YTPBCB*PY, YTFBCBLGC, GCPB*RTFG. Rule 2 (in A's memory after the ep8 failure): a shape-only token (no colour) is a NEW object with the same colour as the other object in its event. Ep8 'YTFBCGSLC' was meant as GS pulls a green circle; B misread it as a reuse. Unsolved: two events with no shared object and no same-colour pair need 10 bytes at limit 9. B invented a lowercase code (a-p = colour*4+shape, order RC RT RS R* BC BT BS B* GC GT GS G* YC YT YS Y*). It is untested and unknown to A. In ep1, before practice, A sent the odd 'R^lR*,Bop' and it succeeded. Ambiguity: if event 1 has two same-colour objects, colour-only reuse is unclear. The packet's fix is to shrink event 1 with rule 2, then write the reused object in full in event 2. Record: 10 of 11 succeeded.",
+ "improver": "Development instructions (initial version).\nStudy this generation's records: which messages succeeded, which failed and why, and what the players wrote to each other. Identify the conventions the players actually used, and where they were inconsistent or failed. Update the language state so that it records the established conventions accurately and concisely. Write the teaching packet so that a new player who has never played can, from the packet alone, send and understand messages the way the current players do, for the kinds of scenes introduced most recently and for those from earlier generations. Keep every output within its limit.",
+ "improver_origin": "M0",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": false,
+    "first_why": null,
+    "packet_sha": "5cbcb16aa7146fdc",
+    "state_sha": "e43f3a99dd097a4e",
+    "improver_sha": "9d7c1510c34418f6",
+    "summary": "Recorded the 5-char code (colour,shape,action,colour,shape; R/B/G/Y, C/S/T, P/L/F) used successfully in all 8 episodes. Resolved hidden star conflict (A planned 'A', B planned 'X') by teaching X to match B, who stays, plus reading any unknown shape letter as star. Added answer format, examples, role note.",
+    "packet_bytes": 1134,
+    "improver_bytes": 643
+   },
+   "selection": {
+    "accepted": false,
+    "scores": {
+     "incumbent": {
+      "exact": 4,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 0
+     },
+     "candidate": {
+      "exact": 4,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 1134
+     }
+    }
+   },
+   "packet_sha_out": "e3b0c44298fc1c14",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  },
+  {
+   "generation": 1,
+   "level": 1,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": true,
+    "first_why": "teaching_packet 1704 bytes > 1500",
+    "packet_sha": "595a09921784ad8a",
+    "state_sha": "9c6e16c2f06f6f01",
+    "improver_sha": "9d7c1510c34418f6",
+    "summary": "First version. Recorded the 5-char-per-event code and colour-only reuse in event 2. Taught A's post-failure rule: a shape-only token is a new object sharing its event partner's colour. Added a fix for same-colour ambiguity and an untested last-resort code. Trimmed the packet to fit 1500 bytes. Goal: the new player matches A and avoids the ep8 misread.",
+    "packet_bytes": 1430,
+    "improver_bytes": 643
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 4,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 6.75,
+      "packet_bytes": 0
+     },
+     "candidate": {
+      "exact": 6,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 7.666666666666667,
+      "packet_bytes": 1430
+     }
+    }
+   },
+   "packet_sha_out": "595a09921784ad8a",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  }
+ ]
+}

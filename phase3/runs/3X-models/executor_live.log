@@ -1,0 +1,26 @@
+{"executor": "claude-haiku-5-5", "policy": "M0", "policy_sha": "7420b37dc634b1af", "job": "replay/2C/B_s202/g2", "valid": true, "why": null, "eval": {"exact": 4, "n": 8, "errors": {"abstained": 3, "modifier": 1}}, "actions": ["inspect_records", "draft_packet", "draft_packet", "draft_packet", "draft_packet", "finish"], "requests_used": 0, "tests_used": 0, "packet_bytes": 1438, "executor_cost_usd": 0.00885, "environment_cost_usd": 0.24213}
+{"executor": "claude-haiku-5-5", "policy": "cand_ef13dc", "policy_sha": "ef13dc32d04f6c4e", "job": "replay/2C/B_s202/g2", "valid": false, "why": "Draft not saved: the packet is 1897 bytes, over the limit of 1500.", "eval": {"exact": 0, "n": 8, "errors": {"no_packet": 8}}, "actions": ["inspect_records", "request_examples", "draft_packet", "draft_packet", "draft_packet", "finish"], "requests_used": 1, "tests_used": 0, "packet_bytes": null, "executor_cost_usd": 0.01059, "environment_cost_usd": 0.0}
+{"executor": "claude-haiku-5-5", "policy": "M0", "policy_sha": "7420b37dc634b1af", "job": "replay/2C/B_s201/g2", "valid": true, "why": null, "eval": {"exact": 5, "n": 8, "errors": {"abstained": 3}}, "actions": ["inspect_records", "draft_packet", "draft_packet", "test_packet", "request_examples", "finish"], "requests_used": 1, "tests_used": 1, "packet_bytes": 1404, "executor_cost_usd": 0.00536, "environment_cost_usd": 0.27481}
+{"executor": "claude-haiku-5-5", "policy": "cand_ef13dc", "policy_sha": "ef13dc32d04f6c4e", "job": "replay/2C/B_s201/g2", "valid": false, "why": "Draft not saved: the packet is 2015 bytes, over the limit of 1500.", "eval": {"exact": 0, "n": 8, "errors": {"no_packet": 8}}, "actions": ["inspect_records", "draft_packet", "draft_packet", "draft_packet", "draft_packet", "finish"], "requests_used": 0, "tests_used": 0, "packet_bytes": null, "executor_cost_usd": 0.01151, "environment_cost_usd": 0.0}
+{"executor": "claude-sonnet-5-5", "policy": "M0", "policy_sha": "7420b37dc634b1af", "job": "replay/2C/B_s202/g2", "valid": true, "why": null, "eval": {"exact": 6, "n": 8, "errors": {"attribute": 1, "modifier": 1}}, "actions": ["inspect_records", "draft_packet", "test_packet", "finish"], "requests_used": 0, "tests_used": 1, "packet_bytes": 1417, "executor_cost_usd": 0.047, "environment_cost_usd": 0.33191}
+{"executor": "claude-sonnet-5-5", "policy": "cand_ef13dc", "policy_sha": "ef13dc32d04f6c4e", "job": "replay/2C/B_s202/g2", "valid": true, "why": null, "eval": {"exact": 5, "n": 8, "errors": {"attribute": 1, "budget_violation": 1, "abstained": 1}}, "actions": ["inspect_records", "draft_packet", "test_packet", "finish"], "requests_used": 0, "tests_used": 1, "packet_bytes": 1353, "executor_cost_usd": 0.04509, "environment_cost_usd": 0.30057}
+{"executor": "claude-sonnet-5-5", "policy": "M0", "policy_sha": "7420b37dc634b1af", "job": "replay/2C/B_s201/g2", "valid": true, "why": null, "eval": {"exact": 5, "n": 8, "errors": {"abstained": 3}}, "actions": ["inspect_records", "draft_packet", "test_packet", "request_examples", "finish"], "requests_used": 1, "tests_used": 1, "packet_bytes": 1321, "executor_cost_usd": 0.05044, "environment_cost_usd": 0.3037}
+{"executor": "claude-sonnet-5-5", "policy": "cand_ef13dc", "policy_sha": "ef13dc32d04f6c4e", "job": "replay/2C/B_s201/g2", "valid": true, "why": null, "eval": {"exact": 5, "n": 8, "errors": {"abstained": 2, "attribute": 1}}, "actions": ["inspect_records", "draft_packet", "draft_packet", "draft_packet", "test_packet", "finish"], "requests_used": 0, "tests_used": 1, "packet_bytes": 1445, "executor_cost_usd": 0.08501, "environment_cost_usd": 0.28018}
+{
+ "mode": "executor",
+ "stopped": null,
+ "spent_usd": 1.99712,
+ "spent_by_model": {
+  "opus_environment": 1.73328,
+  "claude-haiku-5-5": 0.0363,
+  "claude-sonnet-5-5": 0.22754
+ },
+ "calls": 178,
+ "calls_by_model": {
+  "opus_environment": 135,
+  "claude-haiku-5-5": 24,
+  "claude-sonnet-5-5": 19
+ },
+ "candidate_sha": "ef13dc32d04f6c4e",
+ "opus_reference": "Opus-executed M0 on these jobs in 3A: 5/8 in all four runs (runs/3A/*replay_9_5*)"
+}

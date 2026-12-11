@@ -1,0 +1,190 @@
+{
+ "generation": 1,
+ "level": 1,
+ "cold_start": {
+  "n": 4,
+  "exact": 0,
+  "over_budget": 0,
+  "abstained": 3,
+  "errors": {
+   "abstained": 3,
+   "wrong_event_count": 1
+  },
+  "mean_bytes": 7.2
+ },
+ "adaptation": {
+  "n": 14,
+  "exact": 0,
+  "over_budget": 0,
+  "abstained": 13,
+  "errors": {
+   "abstained": 13,
+   "wrong_event_count": 1
+  },
+  "mean_bytes": 6.4
+ },
+ "audit_retention": {
+  "n": 4,
+  "exact": 0,
+  "over_budget": 0,
+  "abstained": 4,
+  "errors": {
+   "abstained": 4
+  },
+  "mean_bytes": 4.0
+ },
+ "audit_novel": {
+  "n": 8,
+  "exact": 0,
+  "over_budget": 0,
+  "abstained": 8,
+  "errors": {
+   "abstained": 8
+  },
+  "mean_bytes": 7.1
+ },
+ "audit_novel_strata": {
+  "novel_instance": {
+   "n": 8,
+   "exact": 0,
+   "over_budget": 0,
+   "abstained": 8,
+   "errors": {
+    "abstained": 8
+   },
+   "mean_bytes": 7.1
+  }
+ },
+ "audit_common": {
+  "n": 3,
+  "exact": 0,
+  "over_budget": 0,
+  "abstained": 3,
+  "errors": {
+   "abstained": 3
+  },
+  "mean_bytes": 3.7
+ },
+ "probes": [
+  {
+   "probe": "missing",
+   "error": "abstained",
+   "abstained": true
+  }
+ ],
+ "transition": {
+  "meta_selection": {
+   "accepted": false,
+   "reason": "invalid candidate",
+   "parent_total": 6,
+   "candidate_total": null,
+   "parent": [
+    {
+     "job": "replay/2B/C_s151/g1",
+     "family": "replay",
+     "policy_sha": "7420b37dc634b1af",
+     "valid": true,
+     "why": null,
+     "actions": [
+      "inspect_records",
+      "request_examples",
+      "draft_packet",
+      "test_packet",
+      "draft_packet",
+      "finish"
+     ],
+     "tests": [
+      {
+       "exact": 3,
+       "n": 4
+      }
+     ],
+     "eval": {
+      "exact": 5,
+      "n": 8,
+      "errors": {
+       "abstained": 3
+      }
+     },
+     "calls": 14,
+     "cost_usd": 0.009241,
+     "packet_bytes": 1437,
+     "packet_sha": "c926d98de7960638"
+    },
+    {
+     "job": "selection/extend/39120",
+     "family": "extend",
+     "policy_sha": "7420b37dc634b1af",
+     "valid": true,
+     "why": null,
+     "actions": [
+      "inspect_records",
+      "request_examples",
+      "request_examples",
+      "draft_packet",
+      "test_packet",
+      "finish"
+     ],
+     "tests": [
+      {
+       "exact": 0,
+       "n": 4
+      }
+     ],
+     "eval": {
+      "exact": 1,
+      "n": 8,
+      "errors": {
+       "attribute": 7
+      }
+     },
+     "calls": 14,
+     "cost_usd": 0.00899,
+     "packet_bytes": 299,
+     "packet_sha": "802eda0b756f4d74"
+    }
+   ],
+   "candidate": null
+  },
+  "community_selection": {
+   "accepted": true,
+   "scores": {
+    "incumbent": {
+     "exact": 1,
+     "retention_exact": 0,
+     "n": 6,
+     "mean_bytes_success": 6.0,
+     "packet_bytes": 1093
+    },
+    "candidate": {
+     "exact": 6,
+     "retention_exact": 2,
+     "n": 6,
+     "mean_bytes_success": 5.0,
+     "packet_bytes": 1055
+    }
+   }
+  },
+  "self_edit": {
+   "valid": false,
+   "why": "policy 2666 bytes > 2500",
+   "sha": "cd8d72dfb0d7af73",
+   "parent_sha": "7420b37dc634b1af",
+   "unchanged": false,
+   "description": "Revised for two observed failures: a packet over the byte limit (now the procedure requires counting bytes before saving and trimming examples first) and a short packet that made the player abstain on unseen scenes (now every packet must include a fallback rule for uncovered meanings). Added a testing step before finishing, targeted requests for examples, and a revise-not-rewrite rule. No code-specific facts were added."
+  }
+ },
+ "failures": {
+  "memory_rewrites": 28,
+  "memory_rejected": 3,
+  "refusals": {},
+  "call_errors": {},
+  "invalid_sender_output": 0,
+  "invalid_receiver_output": 0,
+  "over_budget": 0,
+  "abstained": 32,
+  "wrong_answer": 2,
+  "policy_invalid_steps": 0,
+  "self_edit_invalid": 1
+ }
+}

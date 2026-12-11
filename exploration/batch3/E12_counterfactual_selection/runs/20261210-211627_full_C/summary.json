@@ -1,0 +1,16 @@
+{
+ "mock": false,
+ "this_pass_spent_usd": 3.5782,
+ "this_pass_done": 393,
+ "total_spent_usd": 3.5782,
+ "total_replies": 393,
+ "skipped_for_cap": 0,
+ "exceptions": 0,
+ "by_condition": {
+  "C_calibrated": {
+   "correct": 281,
+   "cannot_tell": 79,
+   "wrong": 33
+  }
+ }
+}

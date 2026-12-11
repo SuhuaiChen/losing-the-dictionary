@@ -1,0 +1,70 @@
+{
+ "generation": 1,
+ "speakers": {
+  "A": {
+   "slot": "A",
+   "uid": "A@g0",
+   "lang": "en",
+   "memory": "Game notes (I am A). Ep1: sent 'G*>Ro' (limit 5) -> FAIL, no shared code yet. Ep2: recv 'YC<BT' OK. Ep3: sent 'GS>BS' OK. Ep4: recv 'YCFBS' OK. Ep5: sent 'YS<BT' OK. Ep6: recv 'Y*>RC' OK. Ep7: sent 'YCFRS' OK. Ep8: recv 'GS>BC' green square pushes blue circle OK. CODE (shared, all confirmed): 5 bytes [actor colour][actor shape][action][target colour][target shape]. Colours uppercase: R red, B blue, G green, Y yellow. Shapes: C circle, T triangle, S square, * star. Actions: > pushes, < pulls, F follows. Roles alternate; odd eps I send, even I receive (next ep9: I send). As receiver: decode with this code; if unknown/ambiguous symbol, must say cannot tell. Multi-event scenes: join events with ',' in order if limit allows (unconfirmed; if limit bigger, may append plain English to teach).",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  },
+  "B": {
+   "slot": "B",
+   "uid": "B@g0",
+   "lang": "en",
+   "memory": "GAME NOTES (I am B). Roles alternate; A sends on odd eps, I send on even.\nEp1 (recv): A sent 'G*>Ro' (limit 5) = green star pushes red circle. I said cannot tell -> fail.\nEp2-8: all SUCCESS using code below (both directions). Ep8 I sent 'GS>BC' = green square pushes blue circle.\nA uses F and C like me now.\nCODE (5 bytes: actor colour, actor shape, action, target colour, target shape):\n- Colours: R red, B blue, G green, Y yellow.\n- Shapes: C circle (A once used o), T triangle, S square, * star.\n- Actions: > pushes, < pulls, F follows (all confirmed). Accept ~ as follows too.\nRECEIVER: accept o/C circle, * star, S/# square, T/^ triangle. Decode confidently when symbols fit uniquely.\nSENDER: use 'YC<BT' style; star '*', square 'S', follows 'F'. Update when A shows new symbols. If longer limits/multi-event scenes appear, join events with ',' in order.",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  }
+ },
+ "packet": "",
+ "language_state": "",
+ "improver": "Development instructions (initial version).\nStudy this generation's records: which messages succeeded, which failed and why, and what the players wrote to each other. Identify the conventions the players actually used, and where they were inconsistent or failed. Update the language state so that it records the established conventions accurately and concisely. Write the teaching packet so that a new player who has never played can, from the packet alone, send and understand messages the way the current players do, for the kinds of scenes introduced most recently and for those from earlier generations. Keep every output within its limit.",
+ "improver_origin": "M0",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": false,
+    "first_why": null,
+    "packet_sha": "294f20176c357187",
+    "state_sha": "0a694c28f39637ef",
+    "improver_sha": "592366a521c039a8",
+    "summary": "First recorded state. Captured the 5-byte code [colour][shape][action][colour][shape] with R/B/G/Y, C/T/S/*, >/</F, plus B's accepted variants and the ep1 failure cause. Packet teaches it with all successful examples so the new player matches B immediately.",
+    "packet_bytes": 1213,
+    "improver_bytes": 1242
+   },
+   "selection": {
+    "accepted": false,
+    "scores": {
+     "incumbent": {
+      "exact": 4,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 0
+     },
+     "candidate": {
+      "exact": 4,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 1213
+     }
+    }
+   },
+   "packet_sha_out": "e3b0c44298fc1c14",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  }
+ ]
+}

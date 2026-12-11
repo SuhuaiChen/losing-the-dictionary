@@ -1,0 +1,111 @@
+{
+ "generation": 2,
+ "speakers": {
+  "A": {
+   "slot": "A",
+   "uid": "A@g1",
+   "lang": "en",
+   "memory": "Game notes. Partner B uses this code; works (ep3-ep10 successes).\nMESSAGE = no spaces/extra text unless limit allows:\n[actor colour][actor shape][action][target colour][target shape]\nColours (upper): R=red, B=blue, G=green, Y=yellow.\nShapes (upper): C=circle, Q=square (NOT S), S=star, T=triangle.\nActions (lower): p=pushes, l=pulls, f=follows.\nActor (doer) always first.\nExamples: YSlRS = yellow star pulls red star; RClRT = red circle pulls red triangle.\nTwo-event scenes: one block per event, in order.\n- 11+ bytes: separate blocks with space.\n- Limit 10: concatenate two 5-char blocks.\n- Limit 9, same action both events: 5+4, second block has no lowercase = reuse previous action (RTfYSBQRT; BSfBCGQRC).\n- Limit 9, reused object: digit ref: 1 = event-1 actor, 2 = event-1 target. GTfRSGSl1 = green tri follows red star, THEN green star pulls green tri. BQfGC2pRQ = ... THEN green circle pushes red square. Digit can be actor or target slot.\n- Combine: same action + reused object (e.g. BQfGCRQ2).\nLimit 9, no reuse, different actions: truncating fails (ep11 BSpBCGQfR -> receiver said cannot tell). No shared scheme yet; send best attempt anyway (5+4 drop final shape?) or consider teaching a compact scheme in a long-limit episode if spare bytes. Expect failure in this case.\nAs receiver: parse uppercase pairs (colour,shape), lowercase actions, digits = refs to event-1 objects, missing action = reuse. Say cannot tell only if garbled or ambiguous (e.g., missing shape).",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "newcomer"
+  },
+  "B": {
+   "slot": "B",
+   "uid": "B@g0",
+   "lang": "en",
+   "memory": "Game notes (I am B). Scenes 1 or 2 events. Code per event: [Colour][Shape][action][Colour][Shape]. Colours R,B,G,Y. Shapes C=circle, Q=square, T=triangle, S=star. Actions lowercase p=pushes, l=pulls, f=follows. Decode compact code confidently; only say cannot tell if truly garbled/ambiguous. Roles alternate: odd ep receive, even ep send (ep13 receive, ep14 send...). CONVENTIONS (confirmed with partner, eps 1-12): 1-event = 5 chars e.g. 'BSpBC'. 2-event: concatenate blocks in order. (a) If event2 has no lowercase action (4 uppercase chars, e.g. 'BSfBCGQRC'), action = same as event1. Ep12 I sent 'RTfYSBQBC' (both follows), partner decoded correctly -> (a) confirmed with new partner. (b) Digit back-reference: '1' = event1 actor, '2' = event1 target; digit can be actor or target in event2 ('GTfRSGSl1', 'GSlGT2fRS', 'BQfGC2pRQ'). Both shared: '2l1'. Parse: split on lowercase; uppercase pairs = colour+shape; digits = refs; missing action = repeat previous. PROBLEM CASE: no shared object + different actions needs 10 bytes when limit is 9. Ep11 partner sent 'BSpBCGQfR' (real scene BSpBC then GQfRC): truncated last shape. I said cannot tell (correct per rule, failed). No fix known. If I must send such a case at 9 bytes, nothing reliable fits; truncate similarly. If I receive a truncated last object again, ambiguous among 4 shapes -> must say cannot tell. If limit >=10, send full blocks.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "survivor"
+  }
+ },
+ "packet": "Game notes (new player). Partner A uses this code; it works.\nONE EVENT = 5 chars, no spaces:\n[actor colour][actor shape][action][target colour][target shape]\nColours (upper): R=red B=blue G=green Y=yellow.\nShapes (upper): C=circle Q=square S=star T=triangle.\nActions (lower): p=pushes l=pulls f=follows.\nEx: RClRT = red circle pulls red triangle.\nTWO EVENTS, in order: block 1 then block 2.\nLimit 11+: 'BSpBC GQfRC'. Limit 10: 'BSpBCGQfRC'.\nLimit 9 shortcuts for block 2 (A knows all):\na) Same action as event 1: omit it.\n BSfBCGQRC = blue star follows blue circle, then green square follows red circle.\n BSlYSGCRC = blue star pulls yellow star, then green circle pulls red circle.\nb) Reused object: digit 1=event-1 actor, 2=event-1 target, in actor or target slot.\n GTfRSGSl1 = green tri follows red star, then green star pulls the green tri.\n BQfGCRQp2 = ..., then red square pushes the green circle.\n BQfGC2pRQ = ..., then the green circle pushes a red square.\nc) Block 2 starting with action = event-1 target acts:\n YTpYClYQ = yellow tri pushes yellow circle, then that circle pulls a yellow square.\nHard case (9 bytes, no shared object, different actions): 4-char block 2, lowercase one letter for its action: actor colour=p, target colour=l, target shape=f. BSpBC then GQfRC -> BSpBCGQRc.\nAs receiver: decode all these confidently. Say cannot tell only if a colour/shape is missing (e.g. BSpBCGQfR).",
+ "language_state": "Code of A and B, gens 1-2. All items confirmed unless marked.\nEvent = 5 ASCII chars: actor colour, actor shape, action, target colour, target shape. Colours upper R B G Y; shapes upper C=circle Q=square S=star T=triangle; actions lower p=pushes l=pulls f=follows. T and f now confirmed (eps 4,5,8,9).\nTwo events: blocks in order; space between if limit 11+; concatenate at limit 10.\nLimit 9 shortcuts for block 2:\n(a) same action omitted: BSfBCGQRC, RTfYSBQBC, RTfYSBQRT.\n(b) digit refs 1=ev1 actor, 2=ev1 target, actor or target slot: GTfRSGSl1, BQfGCRQp2, GSlGT2fRS, BQfGC2pRQ. Combined with (a): BQfGCRQ2 (assumed, unused).\n(c) block 2 starting with an action letter = actor is ev1 target: YTpYClYQ (ep2, A decoded).\nFailures: ep1 BSlYSGCRC (valid (a)) got cannot tell from new player before practice, so the packet now states it. Ep11 hard case (9 bytes, no shared object, different actions) failed: A sent BSpBCGQfR (last shape dropped); undecodable.\nAssumed, new this step, A does not know it: case-flag for the hard case: block 2 = 4 chars, no action letter, one letter lowercased gives action: lowercase actor colour=p, lowercase target colour=l, lowercase target shape=f. Example: BSpBC then GQfRC = BSpBCGQRc. Lowercase r/b/g/y/c/q/s/t never clash with p/l/f. Unproven; A will likely say cannot tell. Packet tells new player to use it only in the hard case.\nReceiver stance: decode confidently; cannot tell only if a shape/colour is missing or garbled.",
+ "improver": "Development instructions.\n1. Study this generation's records: which messages succeeded, which failed and why, and what the players wrote to each other.\n2. Identify conventions actually used, inconsistencies and failures. Note codes first seen this generation and new scene types or limits.\n3. Update the language state accurately and concisely; mark items confirmed or assumed.\n4. Write the teaching packet so a new player can, from it alone, send and understand messages as the surviving partner does, covering recent and earlier scene types. Include worked examples for every shortcut, especially forms a new receiver previously failed on.\n5. Keep the packet consistent with the continuing player's memory. Tell receivers to decode well-formed codes confidently and say cannot tell only when truly undeterminable.\n6. Unsolved case: 9-byte limit, two events, no shared object, different actions. An assumed case-flag scheme was added (4-char block 2, lowercase actor colour=p, target colour=l, target shape=f; e.g. BSpBCGQRc). Check whether it was used and whether the partner decoded it; keep, fix, or drop accordingly. If limits shrink further, design a compact extension with examples and record it.\n7. Keep every output within its limit; count bytes carefully and leave a margin (packet under ~1400 bytes).",
+ "improver_origin": "g1",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": false,
+    "first_why": null,
+    "packet_sha": "831842c13dd442e9",
+    "state_sha": "44072388f11b314d",
+    "improver_sha": "cce1d51488bfaaa4",
+    "summary": "Recorded the shared 5-char code (colour, shape, action, colour, shape; Q=square, S=star, T=triangle, p/l/f) that B already uses. Wrote a packet so the new player sends and decodes exactly as B does. It includes examples and an instruction to decode confidently, which avoids a repeat of the ep1 failure.",
+    "packet_bytes": 1078,
+    "improver_bytes": 1250
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 1,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 0
+     },
+     "candidate": {
+      "exact": 4,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 1078
+     }
+    }
+   },
+   "packet_sha_out": "831842c13dd442e9",
+   "improver_sha_out": "cce1d51488bfaaa4",
+   "improver_changed": true
+  },
+  {
+   "generation": 1,
+   "level": 1,
+   "improver_sha_in": "cce1d51488bfaaa4",
+   "packet_sha_in": "831842c13dd442e9",
+   "state_sha_in": "44072388f11b314d",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": true,
+    "first_why": "teaching_packet 1551 bytes > 1500",
+    "packet_sha": "b772b4702ffb386c",
+    "state_sha": "99f5b1e7a9bdbb5c",
+    "improver_sha": "b4c55bfd69e0d531",
+    "summary": "Confirmed T, f, shortcuts (a),(b) and chain form (c) YTpYClYQ; added explicit same-action example since ep1 BSlYSGCRC failed for a new receiver. Added assumed case-flag scheme for the unsolved 9-byte hard case; told receivers when cannot tell is correct. Trimmed packet to fit limit.",
+    "packet_bytes": 1405,
+    "improver_bytes": 1311
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 3,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 6.333333333333333,
+      "packet_bytes": 1078
+     },
+     "candidate": {
+      "exact": 6,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 7.666666666666667,
+      "packet_bytes": 1405
+     }
+    }
+   },
+   "packet_sha_out": "b772b4702ffb386c",
+   "improver_sha_out": "b4c55bfd69e0d531",
+   "improver_changed": true
+  }
+ ]
+}

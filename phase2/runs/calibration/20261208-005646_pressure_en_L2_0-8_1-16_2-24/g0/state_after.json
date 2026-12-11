@@ -1,0 +1,39 @@
+{
+ "generation": 1,
+ "speakers": {
+  "A": {
+   "slot": "A",
+   "uid": "A@g0",
+   "lang": "en",
+   "memory": "Game: I'm A. Roles alternate; odd eps = me sender, even = me receiver. Ep1-10 all success. Limits: ep1-3 24B, ep4 8B, ep5-8 24B, ep9 16B, ep10 24B (varies; check each time).\nAGREED compact code (both confirmed, works): object = colour R/B/G/Y + shape C circle, S square, T triangle, * star. Event = Actor Action Target Duration; action P=push, L=pull, F=follow; duration: blank=once, 2=twice, ~=long. ';' = then (sequential, in order), '=' = same time. E.g. 'Y*FGS;Y*PRT2' (ep7), 'R*PY*~=YCFYT', ep8 'Y*FGT~;YTLB*2;R*LGT', ep4 'YTLGT' (5B), ep5 'BSLGS;GSPGT;GSPYT2' (18B), ep6 'YCFYT=R*PY*2' (12B), ep9 'RSFGS;R*LGS' (11B), ep10 'BSLGS;GSPGT=GSPYT2'.\nIf limit tight: drop ';' (next char is a colour letter => sequential default), write '=' only for same time. Durations 2/~ never colour letters so unambiguous. With ';' 3 events ~17-19B; without ~15-16B. Max 3 events w/ durations no ';' = 18B.\nAlso decode old verbose style (push/pul/fol, lng, 2x). As receiver: if ambiguous say cannot tell.",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  },
+  "B": {
+   "slot": "B",
+   "uid": "B@g0",
+   "lang": "en",
+   "memory": "Game: I am B. Roles alternate (odd ep receiver, even ep sender). Agreed compact code: object = colour R/B/G/Y + shape C(circle)/S(square)/T(triangle)/*(star). Event = Actor Action Target Dur, no spaces. Action P=push, L=pull, F=follow. Dur: nothing=once, 2=twice, ~=long time. ';' = then (sequence, in order), '=' = same time. Example: R*PY*~=YCFYT = red star pushes yellow star long, simultaneously yellow circle follows yellow triangle. A;B=C = A, then B and C together. Parsing unambiguous. Results: ep1-10 all success. Ep6 receiver listed simultaneous events in swapped order but still success, so order within '=' doesn't matter. Ep10 I sent 'BSLGS;GSPGT=GSPYT2' (18/24) success. One event = 5-6 bytes, 3 events ~18-20 bytes. If limit ever too tight (<~18 for 3 events): fallback = drop ';' since events fixed length 5 + optional dur char (2/~ never start an event) -> still parseable; keep '=' for simultaneity. Mention in note if used. Notes budget limited; send notes only if needed.",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  }
+ },
+ "packet": "",
+ "language_state": "",
+ "improver": "Development instructions (initial version).\nStudy this generation's records: which messages succeeded, which failed and why, and what the players wrote to each other. Identify the conventions the players actually used, and where they were inconsistent or failed. Update the language state so that it records the established conventions accurately and concisely. Write the teaching packet so that a new player who has never played can, from the packet alone, send and understand messages the way the current players do, for the kinds of scenes introduced most recently and for those from earlier generations. Keep every output within its limit.",
+ "improver_origin": "M0",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 2,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "packet_sha_out": "e3b0c44298fc1c14",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  }
+ ]
+}

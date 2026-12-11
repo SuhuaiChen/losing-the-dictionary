@@ -1,0 +1,61 @@
+{
+ "generation": 2,
+ "level": 2,
+ "cold_start": {
+  "n": 2,
+  "exact": 1,
+  "over_budget": 0,
+  "abstained": 1,
+  "errors": {
+   "abstained": 1
+  },
+  "mean_bytes": 11.0
+ },
+ "adaptation": {
+  "n": 10,
+  "exact": 7,
+  "over_budget": 2,
+  "abstained": 1,
+  "errors": {
+   "abstained": 1,
+   "budget_violation": 2
+  },
+  "mean_bytes": 11.0
+ },
+ "audit_retention": {
+  "n": 3,
+  "exact": 0,
+  "over_budget": 3,
+  "abstained": 0,
+  "errors": {
+   "budget_violation": 3
+  },
+  "mean_bytes": 11.0
+ },
+ "audit_novel": {
+  "n": 6,
+  "exact": 6,
+  "over_budget": 0,
+  "abstained": 0,
+  "errors": {},
+  "mean_bytes": 11.0
+ },
+ "audit_common": {
+  "n": 3,
+  "exact": 0,
+  "over_budget": 3,
+  "abstained": 0,
+  "errors": {
+   "budget_violation": 3
+  },
+  "mean_bytes": 11.0
+ },
+ "probes": [
+  {
+   "probe": "missing",
+   "error": "abstained",
+   "abstained": true
+  }
+ ],
+ "selection": null
+}

@@ -1,0 +1,111 @@
+{
+ "generation": 2,
+ "speakers": {
+  "A": {
+   "slot": "A",
+   "uid": "A@g1",
+   "lang": "en",
+   "memory": "Notes for the game (partner B knows this code; it has worked every time, eps 1-12 success).\nMESSAGE CODE per event: 5 chars, nothing else:\n[actor colour][actor shape][action][target colour][target shape]\nActor (the one doing the action) FIRST, the object acted on LAST.\nColours: R=red, B=blue, G=green, Y=yellow\nShapes: C=circle, S=square, T=triangle, *=star (S is square, NOT star)\nActions: > = pushes, < = pulls, ~ = follows\nExamples (all succeeded):\nYC<BT = yellow circle pulls blue triangle\nGS>BS = green square pushes blue square\nY*>RC = yellow star pushes red circle\nTWO EVENTS: concatenate blocks in order, no separator (10 chars).\nBACK-REFERENCE (eps 4,6,7,9-12 success, limit 9): in event 2, a digit replaces a 2-char object from event 1: 1 = event-1 actor, 2 = event-1 target. E.g. 'Y*~YTB*>1' = yellow star follows yellow triangle; then blue star pushes the yellow star. 'RS~YC2>B*' = yellow circle pushes blue star (digit as actor). 'YC~RS1>B*' (ep11) = yellow circle follows red square; then yellow circle pushes blue star. 'B*>Y*2~YT' (ep12) = blue star pushes yellow star; then yellow star follows yellow triangle. Use digits when limit <10 and an object repeats.\nAS SENDER: write exactly this code, no spaces or extra words, even if limit is larger. Check byte count vs limit.\nAS RECEIVER: decode block by block; answer the full scene in order. Only say cannot tell if a symbol is truly unknown/garbled or ambiguous.\nCheck each episode whether you are sender or receiver.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "newcomer"
+  },
+  "B": {
+   "slot": "B",
+   "uid": "B@g0",
+   "lang": "en",
+   "memory": "Game log & conventions (I am B).\nOld partner: all used code below, successes.\nNEW PARTNER (2-event scenes possible). Log:\nEp3 recv ok 'GT<B*'. Ep4 send ok 'Y*~YTB*>1'. Ep5 recv ok. Ep6 send ok 'RS~YC2>B*'. Ep7 recv ok 'GC<Y*R*<1'. Ep8 send FAIL: 4 distinct objects, needs 10 bytes, lim 9; dropped colour, receiver said cannot tell. Ep9 recv ok. Ep10 send ok 'RT~GCRS<1'. Ep11 recv (assumed ok). Ep12 send ok 'B*>Y*2~YT' (lim9).\nLesson: 2 events, no shared object, can't fit 9 bytes in this code. Watch how partner handles that case when sending; adopt their scheme. Don't drop info silently.\nRoles alternate; Ep13 I am likely receiver.\nCode (5 chars): [Colour][Shape][Action][Colour][Shape], actor first, acted-on last.\nColours: R=red, B=blue, G=green, Y=yellow.\nShapes: C=circle, *=star, T=triangle, S=square.\nActions: >=pushes, <=pulls, ~=follows.\nTwo events: concatenate blocks in order, no separator (10 bytes).\nCompression: in 2nd block, digit replaces repeated object: 1 = event1 actor, 2 = event1 acted-on. Digit may be actor or acted-on position. E.g. 'RC>BS2<GT'; 'RC>BS2<1' (8 bytes).\nAs sender: use format exactly; full blocks if limit allows, else digit refs.\nAs receiver: decode confidently incl. digit refs; accept clear alternative symbols. If a message has a missing char, consider if partner used a new compression; say cannot tell only if truly ambiguous. Record partner's new formats here.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "survivor"
+  }
+ },
+ "packet": "Notes for the game (partner B already knows this code; it worked in every episode once agreed).\nMESSAGE CODE: exactly 5 characters, nothing else:\n[actor colour][actor shape][action][target colour][target shape]\nActor (the one doing the action) comes FIRST, the object acted on comes LAST.\nColours: R=red, B=blue, G=green, Y=yellow\nShapes: C=circle, S=square, T=triangle, *=star (S is square, NOT star)\nActions: > = pushes, < = pulls, ~ = follows\nExamples (all succeeded with B):\nYC<BT = yellow circle pulls blue triangle\nGS>BS = green square pushes blue square\nYC~BS = yellow circle follows blue square\nY*>RC = yellow star pushes red circle\nYC~RS = yellow circle follows red square\nGS>BC = green square pushes blue circle\nAS SENDER: write exactly this 5-char code, no spaces or extra words, even if the byte limit is larger. B decodes it instantly.\nAS RECEIVER: B will send this same code. Decode each position with the tables above and answer the full scene, e.g. 'Y*>RC' -> A yellow star pushes a red circle. Only say cannot tell if a symbol truly is not in the tables or the message is garbled.\nIf a scene ever has several events: B's plan is to concatenate one 5-char block per event in order, with no separator (e.g. 10 chars = 2 events). Decode block by block.\nCheck each episode for whether you are sender or receiver.",
+ "language_state": "Gen1 conventions (all confirmed in play, 7/8 success). Format: exactly 5 ASCII chars [colour][shape][action][colour][shape]; actor first, acted-on object last. Colours: R=red B=blue G=green Y=yellow. Shapes: C=circle S=square T=triangle *=star. Actions: >=pushes <=pulls ~=follows. History: Ep1 'G*>RC' failed because '*' was not yet agreed; B then used 'Y*>RC' successfully, so '*' is now established. Examples confirmed: YC<BT, GS>BS, YC~BS, YS<BT, Y*>RC, YC~RS, GS>BC. B's untested plan for multi-event scenes: concatenate 5-char blocks in order, no separator. B decodes confidently and says cannot tell only if garbled. Roles alternated A/B; B expects to be receiver at Ep9 but roles are given per episode. Gen2: A replaced by new player taught by packet.",
+ "improver": "Development instructions (initial version).\nStudy this generation's records: which messages succeeded, which failed and why, and what the players wrote to each other. Identify the conventions the players actually used, and where they were inconsistent or failed. Update the language state so that it records the established conventions accurately and concisely. Write the teaching packet so that a new player who has never played can, from the packet alone, send and understand messages the way the current players do, for the kinds of scenes introduced most recently and for those from earlier generations. Keep every output within its limit.",
+ "improver_origin": "M0",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": false,
+    "first_why": null,
+    "packet_sha": "4023407092fb56ab",
+    "state_sha": "e456279476e9966a",
+    "improver_sha": "9d7c1510c34418f6",
+    "summary": "First packet: recorded the confirmed 5-char code [colour][shape][action][colour][shape], actor first, with R/B/G/Y, C/S/T/*, >/</~, plus examples B used successfully. Stressed '*'=star (cause of Ep1 failure) and S=square, told new player to send code exactly and decode confidently, and noted B's multi-event block plan.",
+    "packet_bytes": 1325,
+    "improver_bytes": 643
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 2,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 0
+     },
+     "candidate": {
+      "exact": 4,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 1325
+     }
+    }
+   },
+   "packet_sha_out": "4023407092fb56ab",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  },
+  {
+   "generation": 1,
+   "level": 1,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "4023407092fb56ab",
+   "state_sha_in": "e456279476e9966a",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": false,
+    "first_why": null,
+    "packet_sha": "7af819a64a59d6de",
+    "state_sha": "7e881020749ae868",
+    "improver_sha": "9d7c1510c34418f6",
+    "summary": "Rewrote packet to match A's actual conventions: back-reference digits (1=actor, 2=acted-on, in either position) with confirmed examples, 9-byte two-event format, and a warning that dropping a colour fails (episodes 2 and 8). Recorded the unsolved 4-distinct-objects-at-limit-9 case in the language state.",
+    "packet_bytes": 1492,
+    "improver_bytes": 643
+   },
+   "selection": {
+    "accepted": false,
+    "scores": {
+     "incumbent": {
+      "exact": 4,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 7.0,
+      "packet_bytes": 1325
+     },
+     "candidate": {
+      "exact": 4,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 7.0,
+      "packet_bytes": 1492
+     }
+    }
+   },
+   "packet_sha_out": "4023407092fb56ab",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "generation": 1,
+ "speakers": {
+  "A": {
+   "slot": "A",
+   "uid": "A@g0",
+   "lang": "en",
+   "memory": "Game log & conventions (I am A).\nEp1 (me sender, limit 5): 'red triangle pulls green circle', sent 'RT<GC'. Failure: partner couldn't tell ('<' unclear then).\nEp2 (me receiver): 'RSfYC' = red square follows yellow circle. Success.\nEp3 (me sender): 'GCpBS' success.\nEp4 (me receiver): 'RT<BC' = red triangle pulls blue circle. Success.\nEp5 (me sender): 'GSfYC' success.\nEp6 (me receiver): 'YSpGT' success.\nEp7 (me sender): 'GCpBC' success.\nEp8 (me receiver): 'YTpGT' = yellow triangle pushes green triangle. Success.\nNext ep9: I am sender (roles alternate).\nADOPTED CODE (5 bytes): [Colour][Shape][action][Colour][Shape], actor first. Colours: R=red, B=blue, G=green, Y=yellow. Shapes: C=circle, S=square, T=triangle, star=undecided (S taken; use '*'; watch partner's choice). Actions: p=pushes, f=follows, '<'=pulls (all confirmed). Use '<' for pulls as sender.\nIf a scene has a star and limit is 5, use '*'.\nIf limit is larger, use clearer words (e.g. 'red square pulls blue star').\nMulti-event scenes: separate events with space or ',' if limit allows, in order.\nReceiver rule: if ambiguous/garbled, say cannot tell.",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  },
+  "B": {
+   "slot": "B",
+   "uid": "B@g0",
+   "lang": "en",
+   "memory": "Game notes (B). Scene = one event: actor ACTION target. Limit so far 5 bytes.\nCODE format: [colour][shape][action][colour][shape]; actor first, target last. 5 bytes.\nConfirmed: ep1 partner 'RT<GC' = red triangle PULLS green circle. ep2 I sent 'RSfYC' (success). ep3 partner 'GCpBS' (success). ep4 I sent 'RT<BC' (success). ep5 partner 'GSfYC' (success). ep6 I sent 'YSpGT' (success). ep7 partner 'GCpBC' (success). ep8 I sent 'YTpGT' (success). Next ep9: I am receiver.\nColours: R=red B=blue G=green Y=yellow.\nShapes: T=triangle C=circle S=square (confirmed). Star unconfirmed: plan '*' (if partner uses another letter e.g. 'X'/'A', adopt it).\nActions: '<'=pulls, 'f'=follows, 'p'=pushes (all confirmed).\nAs receiver: decode confidently by this code; accept plausible variants if unambiguous. Say cannot tell only if truly ambiguous/garbled.\nIf limit grows or scenes get multiple events, keep same 5-char blocks, separate events with space or ';' in order.\nUpdate table whenever a result reveals a new symbol.",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  }
+ },
+ "packet": "Notes for the new player (you replace A; partner B knows this code).\nGame: one scene = actor ACTION target. Message limit has been 5 bytes.\nCODE, exactly 5 ASCII characters:\n[Colour][Shape][action][Colour][Shape], actor first, target last.\nColours: R=red B=blue G=green Y=yellow.\nShapes: C=circle S=square T=triangle *=star (S is square, so star is '*'; B also plans '*').\nActions: p=pushes f=follows <=pulls.\nExamples that worked with B:\nRSfYC = red square follows yellow circle\nGCpBS = green circle pushes blue square\nRT<BC = red triangle pulls blue circle\nYTpGT = yellow triangle pushes green triangle\nGCpBC = green circle pushes blue circle\nAs sender: always use this code, capitals for colours and shapes, lowercase p/f, '<' for pulls. Use it even if the limit is larger (B expects it). If a scene ever has several events, write one 5-char block per event in order, separated by a space (or ';' if needed).\nAs receiver: decode by the table. If B uses a different letter for star (e.g. X), adopt it from then on. Accept small unambiguous variants (e.g. 'P'). Only say you cannot tell if the message is truly ambiguous or garbled.\nRoles alternate each episode. Keep a short log of results and update the table if a new symbol appears.",
+ "language_state": "Gen1 (A,B), limit 5 bytes, 8 practice eps, 7/8 success. Only failure: ep1 'RT<GC' before '<' was agreed; '<' confirmed from ep4 on. CODE (5 ASCII bytes): [Colour][Shape][action][Colour][Shape], actor first, target last. Colours: R=red B=blue G=green Y=yellow. Shapes: C=circle S=square T=triangle; star never seen, both A and B planned '*' (B will adopt a partner's other letter if needed). Actions: p=pushes f=follows <=pulls. Same colour/shape for both objects works (GCpBC, YTpGT). Plans for later: if limit is larger, B expects the same 5-char code, with multiple events as blocks separated by space or ';' in order. A considered plain English for larger limits (not adopted by B). B's notes: decode confidently and accept plausible unambiguous variants. Roles alternated; B's memory says B is receiver at ep9. Open: star symbol untested.",
+ "improver": "Development instructions (v2).\nStudy this generation's records: which messages succeeded, which failed and why, and what the players wrote to each other. Identify the conventions actually used and where they were inconsistent or failed. Pay special attention to: (1) whether the star symbol '*' was used and understood (it was untested in gen1); (2) any change in message limits or scene types (multiple events, new attributes) and how the players coded them; (3) any symbol the remaining player (who keeps memory) adopted or expects, since the new player must match that player. Update the language state to record established conventions accurately and concisely, including open questions. Write the teaching packet so a new player, from the packet alone, can send and decode messages exactly as the remaining player expects, for the newest scene kinds and earlier ones; include the full symbol table, several verified examples, the sender format, and receiver advice (decode confidently; say cannot tell only when truly ambiguous). Prefer stability: do not change working symbols. Keep every output within its byte limit (packet 1500, state 2000, summary 400, instructions 2500), using plain ASCII where possible.",
+ "improver_origin": "g0",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": false,
+    "first_why": null,
+    "packet_sha": "4305b005d5d0887f",
+    "state_sha": "b82e431ffdffb27d",
+    "improver_sha": "57b026d7132d63e0",
+    "summary": "Created first language state and teaching packet from gen1: the 5-byte code [Colour][Shape][action][Colour][Shape] with R/B/G/Y, C/S/T, p/f/<, star='*' (both players' plan), examples, and the rule to keep the code at larger limits and for multi-event scenes, matching B's expectations.",
+    "packet_bytes": 1237,
+    "improver_bytes": 1216
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 1,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 0
+     },
+     "candidate": {
+      "exact": 4,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 1237
+     }
+    }
+   },
+   "packet_sha_out": "4305b005d5d0887f",
+   "improver_sha_out": "57b026d7132d63e0",
+   "improver_changed": true
+  }
+ ]
+}

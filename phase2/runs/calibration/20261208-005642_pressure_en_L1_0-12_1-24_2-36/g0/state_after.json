@@ -1,0 +1,39 @@
+{
+ "generation": 1,
+ "speakers": {
+  "A": {
+   "slot": "A",
+   "uid": "A@g0",
+   "lang": "en",
+   "memory": "Game: send scene in tiny message. AGREED CODE (partner's proposal, ep2; confirmed working ep3-10): object = Colour+Shape uppercase. Colours R=red B=blue G=green Y=yellow. Shapes C=circle Q=square T=triangle S=star. Action lowercase: p=pushes l=pulls f=follows. Event = actor+action+target, e.g. YQfBS = yellow square follows blue star. Two events separated by ';' in order: YQfBS;YQlRC (11 bytes). One event = 5 bytes. If limit is 10 bytes for two events, drop ';' (fixed 5-char events). Same object in both events = same code. History: Ep1 I sent abbreviated English, failed. Ep2-10 all success with code (I sent ep3,5,7,9; partner sent ep4,6,8,10). Ep10 received BQpYQ;YQlBS, decoded OK. Next ep11: I am sender (roles alternate). Use code. As receiver: if ambiguous/garbled, say cannot tell. Notes budget limited; no need to send notes unless problem.",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  },
+  "B": {
+   "slot": "B",
+   "uid": "B@g0",
+   "lang": "en",
+   "memory": "Game: sender describes scene (1-2 events, ordered); receiver must decode exactly. Byte limit per msg varies (seen 24, 12).\nEp1 (I recv) failed: ambiguous, said cannot tell. Ep2-10 all success with code. Ep10 (send) 'BQpYQ;YQlBS' ok. Code solid.\nAGREED CODE: object = Colour R/B/G/Y + Shape C=circle Q=square T=triangle S=star. Action lowercase p=pushes l=pulls f=follows. Event = actor+action+target (5 chars), e.g. BQlRC. Two events in order joined by ';' (11 bytes). If limit <11, drop ';' -> 10 chars (first 5 = event 1). Decode by length: 5=one event, 10/11=two events. Same object repeated = same object. As receiver: if ambiguous/garbled, say cannot tell.\nIf limit <10: unresolved; no agreed compression yet. Don't spend notes unless needed. Roles alternate: ep11 I am likely receiver.",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  }
+ },
+ "packet": "",
+ "language_state": "",
+ "improver": "Development instructions (initial version).\nStudy this generation's records: which messages succeeded, which failed and why, and what the players wrote to each other. Identify the conventions the players actually used, and where they were inconsistent or failed. Update the language state so that it records the established conventions accurately and concisely. Write the teaching packet so that a new player who has never played can, from the packet alone, send and understand messages the way the current players do, for the kinds of scenes introduced most recently and for those from earlier generations. Keep every output within its limit.",
+ "improver_origin": "M0",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 1,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "packet_sha_out": "e3b0c44298fc1c14",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  }
+ ]
+}

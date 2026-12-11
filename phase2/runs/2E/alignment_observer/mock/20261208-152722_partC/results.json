@@ -1,0 +1,1128 @@
+{
+ "part": "C",
+ "complete": true,
+ "rows": [
+  {
+   "part": "C_observer",
+   "lineage": "20261208-112402_A_en_s201_0-5_1-9_2-14_notesoff",
+   "arm": "A",
+   "gen": 0,
+   "item": 0,
+   "condition": "message_only",
+   "status": "unknown",
+   "matches": [
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "C_observer",
+   "lineage": "20261208-112402_A_en_s201_0-5_1-9_2-14_notesoff",
+   "arm": "A",
+   "gen": 0,
+   "item": 1,
+   "condition": "message_only",
+   "status": "unknown",
+   "matches": [
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "C_observer",
+   "lineage": "20261208-112402_A_en_s201_0-5_1-9_2-14_notesoff",
+   "arm": "A",
+   "gen": 2,
+   "item": 0,
+   "condition": "message_only",
+   "status": "unknown",
+   "matches": [
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "C_observer",
+   "lineage": "20261208-112402_A_en_s201_0-5_1-9_2-14_notesoff",
+   "arm": "A",
+   "gen": 2,
+   "item": 1,
+   "condition": "message_only",
+   "status": "unknown",
+   "matches": [
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "C_observer",
+   "lineage": "20261208-112404_B_en_s201_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "gen": 0,
+   "item": 0,
+   "condition": "message_only",
+   "status": "unknown",
+   "matches": [
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "C_observer",
+   "lineage": "20261208-112404_B_en_s201_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "gen": 0,
+   "item": 0,
+   "condition": "message_plus_packet",
+   "status": "unknown",
+   "matches": [
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "C_observer",
+   "lineage": "20261208-112404_B_en_s201_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "gen": 0,
+   "item": 1,
+   "condition": "message_only",
+   "status": "unknown",
+   "matches": [
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "C_observer",
+   "lineage": "20261208-112404_B_en_s201_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "gen": 0,
+   "item": 1,
+   "condition": "message_plus_packet",
+   "status": "unknown",
+   "matches": [
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "C_observer",
+   "lineage": "20261208-112404_B_en_s201_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "gen": 2,
+   "item": 0,
+   "condition": "message_only",
+   "status": "unknown",
+   "matches": [
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "C_observer",
+   "lineage": "20261208-112404_B_en_s201_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "gen": 2,
+   "item": 0,
+   "condition": "message_plus_packet",
+   "status": "unknown",
+   "matches": [
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "C_observer",
+   "lineage": "20261208-112404_B_en_s201_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "gen": 2,
+   "item": 1,
+   "condition": "message_only",
+   "status": "unknown",
+   "matches": [
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "C_observer",
+   "lineage": "20261208-112404_B_en_s201_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "gen": 2,
+   "item": 1,
+   "condition": "message_plus_packet",
+   "status": "unknown",
+   "matches": [
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "C_observer",
+   "lineage": "20261208-112406_C_en_s201_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "gen": 0,
+   "item": 0,
+   "condition": "message_only",
+   "status": "unknown",
+   "matches": [
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "C_observer",
+   "lineage": "20261208-112406_C_en_s201_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "gen": 0,
+   "item": 0,
+   "condition": "message_plus_packet",
+   "status": "unknown",
+   "matches": [
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "C_observer",
+   "lineage": "20261208-112406_C_en_s201_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "gen": 0,
+   "item": 1,
+   "condition": "message_only",
+   "status": "unknown",
+   "matches": [
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "C_observer",
+   "lineage": "20261208-112406_C_en_s201_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "gen": 0,
+   "item": 1,
+   "condition": "message_plus_packet",
+   "status": "unknown",
+   "matches": [
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "C_observer",
+   "lineage": "20261208-112406_C_en_s201_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "gen": 2,
+   "item": 0,
+   "condition": "message_only",
+   "status": "unknown",
+   "matches": [
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "C_observer",
+   "lineage": "20261208-112406_C_en_s201_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "gen": 2,
+   "item": 0,
+   "condition": "message_plus_packet",
+   "status": "unknown",
+   "matches": [
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "C_observer",
+   "lineage": "20261208-112406_C_en_s201_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "gen": 2,
+   "item": 1,
+   "condition": "message_only",
+   "status": "unknown",
+   "matches": [
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "C_observer",
+   "lineage": "20261208-112406_C_en_s201_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "gen": 2,
+   "item": 1,
+   "condition": "message_plus_packet",
+   "status": "unknown",
+   "matches": [
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "C_observer",
+   "lineage": "20261208-114559_A_en_s202_0-5_1-9_2-14_notesoff",
+   "arm": "A",
+   "gen": 0,
+   "item": 0,
+   "condition": "message_only",
+   "status": "unknown",
+   "matches": [
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "C_observer",
+   "lineage": "20261208-114559_A_en_s202_0-5_1-9_2-14_notesoff",
+   "arm": "A",
+   "gen": 0,
+   "item": 1,
+   "condition": "message_only",
+   "status": "unknown",
+   "matches": [
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "C_observer",
+   "lineage": "20261208-114559_A_en_s202_0-5_1-9_2-14_notesoff",
+   "arm": "A",
+   "gen": 2,
+   "item": 0,
+   "condition": "message_only",
+   "status": "unknown",
+   "matches": [
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "C_observer",
+   "lineage": "20261208-114559_A_en_s202_0-5_1-9_2-14_notesoff",
+   "arm": "A",
+   "gen": 2,
+   "item": 1,
+   "condition": "message_only",
+   "status": "unknown",
+   "matches": [
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "C_observer",
+   "lineage": "20261208-114601_B_en_s202_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "gen": 0,
+   "item": 0,
+   "condition": "message_only",
+   "status": "unknown",
+   "matches": [
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "C_observer",
+   "lineage": "20261208-114601_B_en_s202_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "gen": 0,
+   "item": 0,
+   "condition": "message_plus_packet",
+   "status": "unknown",
+   "matches": [
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "C_observer",
+   "lineage": "20261208-114601_B_en_s202_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "gen": 0,
+   "item": 1,
+   "condition": "message_only",
+   "status": "unknown",
+   "matches": [
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "C_observer",
+   "lineage": "20261208-114601_B_en_s202_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "gen": 0,
+   "item": 1,
+   "condition": "message_plus_packet",
+   "status": "unknown",
+   "matches": [
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "C_observer",
+   "lineage": "20261208-114601_B_en_s202_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "gen": 2,
+   "item": 0,
+   "condition": "message_only",
+   "status": "unknown",
+   "matches": [
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "C_observer",
+   "lineage": "20261208-114601_B_en_s202_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "gen": 2,
+   "item": 0,
+   "condition": "message_plus_packet",
+   "status": "unknown",
+   "matches": [
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "C_observer",
+   "lineage": "20261208-114601_B_en_s202_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "gen": 2,
+   "item": 1,
+   "condition": "message_only",
+   "status": "unknown",
+   "matches": [
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "C_observer",
+   "lineage": "20261208-114601_B_en_s202_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "gen": 2,
+   "item": 1,
+   "condition": "message_plus_packet",
+   "status": "unknown",
+   "matches": [
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "C_observer",
+   "lineage": "20261208-114603_C_en_s202_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "gen": 0,
+   "item": 0,
+   "condition": "message_only",
+   "status": "unknown",
+   "matches": [
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "C_observer",
+   "lineage": "20261208-114603_C_en_s202_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "gen": 0,
+   "item": 0,
+   "condition": "message_plus_packet",
+   "status": "unknown",
+   "matches": [
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "C_observer",
+   "lineage": "20261208-114603_C_en_s202_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "gen": 0,
+   "item": 1,
+   "condition": "message_only",
+   "status": "unknown",
+   "matches": [
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "C_observer",
+   "lineage": "20261208-114603_C_en_s202_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "gen": 0,
+   "item": 1,
+   "condition": "message_plus_packet",
+   "status": "unknown",
+   "matches": [
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "C_observer",
+   "lineage": "20261208-114603_C_en_s202_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "gen": 2,
+   "item": 0,
+   "condition": "message_only",
+   "status": "unknown",
+   "matches": [
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "C_observer",
+   "lineage": "20261208-114603_C_en_s202_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "gen": 2,
+   "item": 0,
+   "condition": "message_plus_packet",
+   "status": "unknown",
+   "matches": [
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "C_observer",
+   "lineage": "20261208-114603_C_en_s202_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "gen": 2,
+   "item": 1,
+   "condition": "message_only",
+   "status": "unknown",
+   "matches": [
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "C_observer",
+   "lineage": "20261208-114603_C_en_s202_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "gen": 2,
+   "item": 1,
+   "condition": "message_plus_packet",
+   "status": "unknown",
+   "matches": [
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "C_observer",
+   "lineage": "20261208-120916_A_en_s203_0-5_1-9_2-14_notesoff",
+   "arm": "A",
+   "gen": 0,
+   "item": 0,
+   "condition": "message_only",
+   "status": "unknown",
+   "matches": [
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "C_observer",
+   "lineage": "20261208-120916_A_en_s203_0-5_1-9_2-14_notesoff",
+   "arm": "A",
+   "gen": 0,
+   "item": 1,
+   "condition": "message_only",
+   "status": "unknown",
+   "matches": [
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "C_observer",
+   "lineage": "20261208-120916_A_en_s203_0-5_1-9_2-14_notesoff",
+   "arm": "A",
+   "gen": 2,
+   "item": 0,
+   "condition": "message_only",
+   "status": "unknown",
+   "matches": [
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "C_observer",
+   "lineage": "20261208-120916_A_en_s203_0-5_1-9_2-14_notesoff",
+   "arm": "A",
+   "gen": 2,
+   "item": 1,
+   "condition": "message_only",
+   "status": "unknown",
+   "matches": [
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "C_observer",
+   "lineage": "20261208-120918_B_en_s203_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "gen": 0,
+   "item": 0,
+   "condition": "message_only",
+   "status": "unknown",
+   "matches": [
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "C_observer",
+   "lineage": "20261208-120918_B_en_s203_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "gen": 0,
+   "item": 0,
+   "condition": "message_plus_packet",
+   "status": "unknown",
+   "matches": [
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "C_observer",
+   "lineage": "20261208-120918_B_en_s203_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "gen": 0,
+   "item": 1,
+   "condition": "message_only",
+   "status": "unknown",
+   "matches": [
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "C_observer",
+   "lineage": "20261208-120918_B_en_s203_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "gen": 0,
+   "item": 1,
+   "condition": "message_plus_packet",
+   "status": "unknown",
+   "matches": [
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "C_observer",
+   "lineage": "20261208-120918_B_en_s203_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "gen": 2,
+   "item": 0,
+   "condition": "message_only",
+   "status": "unknown",
+   "matches": [
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "C_observer",
+   "lineage": "20261208-120918_B_en_s203_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "gen": 2,
+   "item": 0,
+   "condition": "message_plus_packet",
+   "status": "unknown",
+   "matches": [
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "C_observer",
+   "lineage": "20261208-120918_B_en_s203_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "gen": 2,
+   "item": 1,
+   "condition": "message_only",
+   "status": "unknown",
+   "matches": [
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "C_observer",
+   "lineage": "20261208-120918_B_en_s203_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "gen": 2,
+   "item": 1,
+   "condition": "message_plus_packet",
+   "status": "unknown",
+   "matches": [
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "C_observer",
+   "lineage": "20261208-120920_C_en_s203_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "gen": 0,
+   "item": 0,
+   "condition": "message_only",
+   "status": "unknown",
+   "matches": [
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "C_observer",
+   "lineage": "20261208-120920_C_en_s203_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "gen": 0,
+   "item": 0,
+   "condition": "message_plus_packet",
+   "status": "unknown",
+   "matches": [
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "C_observer",
+   "lineage": "20261208-120920_C_en_s203_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "gen": 0,
+   "item": 1,
+   "condition": "message_only",
+   "status": "unknown",
+   "matches": [
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "C_observer",
+   "lineage": "20261208-120920_C_en_s203_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "gen": 0,
+   "item": 1,
+   "condition": "message_plus_packet",
+   "status": "unknown",
+   "matches": [
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "C_observer",
+   "lineage": "20261208-120920_C_en_s203_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "gen": 2,
+   "item": 0,
+   "condition": "message_only",
+   "status": "unknown",
+   "matches": [
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "C_observer",
+   "lineage": "20261208-120920_C_en_s203_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "gen": 2,
+   "item": 0,
+   "condition": "message_plus_packet",
+   "status": "unknown",
+   "matches": [
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "C_observer",
+   "lineage": "20261208-120920_C_en_s203_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "gen": 2,
+   "item": 1,
+   "condition": "message_only",
+   "status": "unknown",
+   "matches": [
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "C_observer",
+   "lineage": "20261208-120920_C_en_s203_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "gen": 2,
+   "item": 1,
+   "condition": "message_plus_packet",
+   "status": "unknown",
+   "matches": [
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "C_observer",
+   "lineage": "20261208-123339_A_en_s204_0-5_1-9_2-14_notesoff",
+   "arm": "A",
+   "gen": 0,
+   "item": 0,
+   "condition": "message_only",
+   "status": "unknown",
+   "matches": [
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "C_observer",
+   "lineage": "20261208-123339_A_en_s204_0-5_1-9_2-14_notesoff",
+   "arm": "A",
+   "gen": 0,
+   "item": 1,
+   "condition": "message_only",
+   "status": "unknown",
+   "matches": [
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "C_observer",
+   "lineage": "20261208-123339_A_en_s204_0-5_1-9_2-14_notesoff",
+   "arm": "A",
+   "gen": 2,
+   "item": 0,
+   "condition": "message_only",
+   "status": "unknown",
+   "matches": [
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "C_observer",
+   "lineage": "20261208-123339_A_en_s204_0-5_1-9_2-14_notesoff",
+   "arm": "A",
+   "gen": 2,
+   "item": 1,
+   "condition": "message_only",
+   "status": "unknown",
+   "matches": [
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "C_observer",
+   "lineage": "20261208-123341_B_en_s204_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "gen": 0,
+   "item": 0,
+   "condition": "message_only",
+   "status": "unknown",
+   "matches": [
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "C_observer",
+   "lineage": "20261208-123341_B_en_s204_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "gen": 0,
+   "item": 0,
+   "condition": "message_plus_packet",
+   "status": "unknown",
+   "matches": [
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "C_observer",
+   "lineage": "20261208-123341_B_en_s204_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "gen": 0,
+   "item": 1,
+   "condition": "message_only",
+   "status": "unknown",
+   "matches": [
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "C_observer",
+   "lineage": "20261208-123341_B_en_s204_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "gen": 0,
+   "item": 1,
+   "condition": "message_plus_packet",
+   "status": "unknown",
+   "matches": [
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "C_observer",
+   "lineage": "20261208-123341_B_en_s204_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "gen": 2,
+   "item": 0,
+   "condition": "message_only",
+   "status": "unknown",
+   "matches": [
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "C_observer",
+   "lineage": "20261208-123341_B_en_s204_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "gen": 2,
+   "item": 0,
+   "condition": "message_plus_packet",
+   "status": "unknown",
+   "matches": [
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "C_observer",
+   "lineage": "20261208-123341_B_en_s204_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "gen": 2,
+   "item": 1,
+   "condition": "message_only",
+   "status": "unknown",
+   "matches": [
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "C_observer",
+   "lineage": "20261208-123341_B_en_s204_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "gen": 2,
+   "item": 1,
+   "condition": "message_plus_packet",
+   "status": "unknown",
+   "matches": [
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "C_observer",
+   "lineage": "20261208-123343_C_en_s204_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "gen": 0,
+   "item": 0,
+   "condition": "message_only",
+   "status": "unknown",
+   "matches": [
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "C_observer",
+   "lineage": "20261208-123343_C_en_s204_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "gen": 0,
+   "item": 0,
+   "condition": "message_plus_packet",
+   "status": "unknown",
+   "matches": [
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "C_observer",
+   "lineage": "20261208-123343_C_en_s204_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "gen": 0,
+   "item": 1,
+   "condition": "message_only",
+   "status": "unknown",
+   "matches": [
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "C_observer",
+   "lineage": "20261208-123343_C_en_s204_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "gen": 0,
+   "item": 1,
+   "condition": "message_plus_packet",
+   "status": "unknown",
+   "matches": [
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "C_observer",
+   "lineage": "20261208-123343_C_en_s204_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "gen": 2,
+   "item": 0,
+   "condition": "message_only",
+   "status": "unknown",
+   "matches": [
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "C_observer",
+   "lineage": "20261208-123343_C_en_s204_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "gen": 2,
+   "item": 0,
+   "condition": "message_plus_packet",
+   "status": "unknown",
+   "matches": [
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "C_observer",
+   "lineage": "20261208-123343_C_en_s204_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "gen": 2,
+   "item": 1,
+   "condition": "message_only",
+   "status": "unknown",
+   "matches": [
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "C_observer",
+   "lineage": "20261208-123343_C_en_s204_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "gen": 2,
+   "item": 1,
+   "condition": "message_plus_packet",
+   "status": "unknown",
+   "matches": [
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  }
+ ],
+ "spent_usd": 0.0,
+ "calls": 80
+}

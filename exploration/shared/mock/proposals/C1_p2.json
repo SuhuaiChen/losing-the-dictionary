@@ -1,0 +1,14 @@
+{
+ "cid": "C1",
+ "k": 2,
+ "valid": true,
+ "why": null,
+ "retried": true,
+ "first_why": "teaching_packet 1600 bytes > 1500",
+ "packet": "Mock packet: R=red.",
+ "language_state": "state",
+ "summary": "s",
+ "packet_sha": "a646a06300f96b8a",
+ "packet_bytes": 19,
+ "run": "/Users/apple/Desktop/Alignment/exploration/shared/proposal_runs/runs/mock/20261210-004336_proposal_C1_p2"
+}

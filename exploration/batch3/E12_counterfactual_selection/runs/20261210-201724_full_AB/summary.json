@@ -1,0 +1,19 @@
+{
+ "mock": false,
+ "spent_usd": 7.6045,
+ "done": 786,
+ "skipped_for_cap": 0,
+ "exceptions": 0,
+ "by_condition": {
+  "A_rule_kept": {
+   "correct": 257,
+   "cannot_tell": 119,
+   "wrong": 17
+  },
+  "B_rule_removed": {
+   "correct": 318,
+   "cannot_tell": 30,
+   "wrong": 45
+  }
+ }
+}

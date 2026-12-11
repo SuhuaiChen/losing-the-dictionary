@@ -1,0 +1,8 @@
+{
+ "D1": {
+  "time": "2026-12-10, after the proposals ran, before any E01/E02/E05/E07 call",
+  "what": "C1 proposal p1 was invalid (teaching_packet 1,546 B > 1,500 after the controller's one retry). The frozen design named p1 as E02 arm C and E05's packet without a fallback.",
+  "change": "Use the first valid M0 proposal in order p1, p2 (C1 -> p2; C2 -> p1). E07's C1 pool = incumbent + p2 only.",
+  "why": "Same procedure, generated before any test output was seen; the alternative (no arm C for C1) would make E02 single-community."
+ }
+}

@@ -1,0 +1,170 @@
+{
+ "generation": 2,
+ "level": 2,
+ "cold_start": {
+  "n": 4,
+  "exact": 0,
+  "over_budget": 0,
+  "abstained": 2,
+  "errors": {
+   "abstained": 2,
+   "modifier": 2
+  },
+  "mean_bytes": 7.0
+ },
+ "adaptation": {
+  "n": 14,
+  "exact": 0,
+  "over_budget": 0,
+  "abstained": 13,
+  "errors": {
+   "abstained": 13,
+   "modifier": 1
+  },
+  "mean_bytes": 9.4
+ },
+ "audit_retention": {
+  "n": 4,
+  "exact": 0,
+  "over_budget": 0,
+  "abstained": 4,
+  "errors": {
+   "abstained": 4
+  },
+  "mean_bytes": 5.8
+ },
+ "audit_novel": {
+  "n": 8,
+  "exact": 0,
+  "over_budget": 1,
+  "abstained": 7,
+  "errors": {
+   "abstained": 7,
+   "budget_violation": 1
+  },
+  "mean_bytes": 13.6
+ },
+ "audit_novel_strata": {
+  "novel_instance": {
+   "n": 8,
+   "exact": 0,
+   "over_budget": 1,
+   "abstained": 7,
+   "errors": {
+    "abstained": 7,
+    "budget_violation": 1
+   },
+   "mean_bytes": 13.6
+  }
+ },
+ "audit_common": {
+  "n": 3,
+  "exact": 0,
+  "over_budget": 0,
+  "abstained": 3,
+  "errors": {
+   "abstained": 3
+  },
+  "mean_bytes": 3.7
+ },
+ "probes": [
+  {
+   "probe": "missing",
+   "error": "abstained",
+   "abstained": true
+  }
+ ],
+ "transition": {
+  "meta_selection": {
+   "accepted": false,
+   "reason": "invalid candidate",
+   "parent_total": 8,
+   "candidate_total": null,
+   "parent": [
+    {
+     "job": "replay/2B/B_s151/g2",
+     "family": "replay",
+     "policy_sha": "7420b37dc634b1af",
+     "valid": false,
+     "why": "Draft not saved: the packet is 1599 bytes, over the limit of 1500.",
+     "actions": [
+      "inspect_records",
+      "draft_packet",
+      "draft_packet",
+      "draft_packet",
+      "draft_packet",
+      "finish"
+     ],
+     "tests": [],
+     "eval": {
+      "exact": 0,
+      "n": 8,
+      "errors": {
+       "no_packet": 8
+      }
+     },
+     "calls": 6,
+     "cost_usd": 0.008151,
+     "packet_bytes": null,
+     "packet_sha": null
+    },
+    {
+     "job": "selection/repair/39130",
+     "family": "repair",
+     "policy_sha": "7420b37dc634b1af",
+     "valid": true,
+     "why": null,
+     "actions": [
+      "inspect_records",
+      "request_examples",
+      "draft_packet",
+      "revise_packet",
+      "test_packet",
+      "finish"
+     ],
+     "tests": [
+      {
+       "exact": 2,
+       "n": 4
+      }
+     ],
+     "eval": {
+      "exact": 8,
+      "n": 8,
+      "errors": {}
+     },
+     "calls": 10,
+     "cost_usd": 0.013837,
+     "packet_bytes": 295,
+     "packet_sha": "e5d3ef4a19af1a86"
+    }
+   ],
+   "candidate": null
+  },
+  "community_selection": {
+   "accepted": false,
+   "reason": "no valid packet: Draft not saved: the packet is 1577 bytes, over the limit of 1500."
+  },
+  "self_edit": {
+   "valid": false,
+   "why": "policy 3451 bytes > 2500",
+   "sha": "6f77d65d190f6bd6",
+   "parent_sha": "7420b37dc634b1af",
+   "unchanged": false,
+   "description": "Revised for clearer procedure and attribution. Added explicit steps for extracting conventions with support thresholds, for extending to new meanings without form collisions (job 2 failures were attributions), for separating attribution errors from abstentions when testing, and for a fallback rule for uncovered scenes (job 1 had abstentions). Kept the instructions free of code-specific facts."
+  }
+ },
+ "failures": {
+  "memory_rewrites": 28,
+  "memory_rejected": 4,
+  "refusals": {},
+  "call_errors": {},
+  "invalid_sender_output": 0,
+  "invalid_receiver_output": 0,
+  "over_budget": 1,
+  "abstained": 30,
+  "wrong_answer": 3,
+  "policy_invalid_steps": 0,
+  "self_edit_invalid": 1
+ }
+}

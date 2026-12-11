@@ -1,0 +1,152 @@
+{
+ "generation": 3,
+ "speakers": {
+  "B": {
+   "slot": "B",
+   "uid": "B@g2",
+   "lang": "en",
+   "memory": "Game notes (partner A uses this code).\nEvent = 5 chars: [Colour][Shape][action][Colour][Shape], actor first, acted-on last.\nColours: R red, B blue, G green, Y yellow.\nShapes: O circle, S square, ^ triangle, * star.\nActions: p pushes, l pulls, f follows. Missing action letter = pulls.\nColour without shape = CIRCLE (O dropped).\nMANNER: lowercase = once; CAPITAL (P/L/F) = long time; '2' right after event = twice (CONFIRMED ep4, ep9, ep11).\nSIMULTANEOUS: '&' between events = same time (CONFIRMED ep4, ep8).\nEvents in order, concatenated. Ex ep3: B^FRSROY*B^fYO.\nEp5: YOfGS (limit 5) = YO follows GS once.\nEP8 OK (I sent): 'B*pRS&YSPGOYSY' = B* pushes RS & YS pushes GO long; then YS pulls YO.\nEP9 OK: 'GpY^2RpYSY*pGS' = GO pushes Y^ twice; RO pushes YS; Y* pushes GS.\nEP11 OK: 'GpY^RpYS2Y*pGS' = same but 2nd event twice.\nTWO EVENTS compressions:\n- Chain: 'XaYbZ' = X a Y, then Y b Z. Trailing '<' = right event first.\n- Same actor: 'XXaYY;bZZ'.\n- Same acted-on (untested): 'XXaZZ;YYb'.\nPITFALL ep4: 'B*pRS&YSpGO2YO' read as GO pulls YO (chain). If next actor isn't previous acted-on, write full actor.\nEP7 FAIL (recv): 'GSPYORfB2G^fYS' = GS pushes YO long AT SAME TIME RO follows BO twice; then G^ follows YS. No '&' yet simultaneous! When receiving tight messages, consider simultaneity if bytes seem missing. As sender use explicit '&'.\nAs sender: drop pulls letter, drop circle O; capitals for long; check references unambiguous.\nRecord: ep4 fail, ep5 ok, ep7 fail, ep8 ok, ep9 ok, ep11 ok.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "newcomer"
+  },
+  "A": {
+   "slot": "A",
+   "uid": "A@g1",
+   "lang": "en",
+   "memory": "Game notes (I am A). Scenes have manner once/twice/long. Event = ColourShape action ColourShape, actor first. Colours R B G Y. Shapes: * star, ^ triangle, O circle, S square. Actions lowercase: p pushes, f follows, l pulls. UPPERCASE action = long time (confirmed 'B^FRS', 'GSPY'). Lowercase = once. Digit '2' right after an event = twice ('YSpGO2'). '&' between two events = simultaneous ('B*pRS&YSpGO2'); '&' joins the event before and after it. Missing action letter between two objects = pulls once (confirmed 'ROY*' Ep6, 'YSY' Ep8). Lone colour letter with no shape = circle (Ep7 'RfB2', Ep8 'YSY', Ep9 'GpY^2', Ep10 'GSPYRfB2', Ep11 'GpY^RpYS2Y*pGS', Ep12 'RSpGRSpG*' = RS pushes green circle, then RS pushes green star). Events in order, concatenated. Ep4 lesson: lone object after an event = SAME ACTOR as previous event acts on it (pulls once if no letter). Partner sometimes repeats actor explicitly (Ep12) - both forms fine. Ep7 fail: dropped '&' to fit -> made sequential. NEVER drop '&'. If too long: drop circles' O, omit 'l' for pulls, omit repeated actor. Ep10 ok (receiver): 'GSPYRfB2G^fYS' = 3 sequential events. New partner understands this scheme fine. Old tricks (avoid): trailing '<'; ';'. Byte budget: event 5 bytes (-1 per circle, -1 if pulls), +1 '2', +1 '&'. Always count bytes before sending. Record: Ep4 fail, Ep5-6 ok, Ep7 fail, Ep8-12 ok.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "survivor"
+  }
+ },
+ "packet": "Notes (new player; partner B uses this code).\nEvent=[Colour][Shape][action][Colour][Shape], actor first.\nColours R red, B blue, G green, Y yellow. Shapes O circle, S square, ^ triangle, * star. Actions p pushes, l pulls, f follows.\nMANNER: lowercase=once; CAPITAL P/L/F=long time; '2' right after event=twice.\n'&' between two events=same time. NEVER drop '&' (else read as sequential).\nConcatenate events in time order, no spaces.\nSAVE BYTES:\n- Circle: colour only, drop O. A colour followed by O,S,^,* has that shape; else circle.\n- Pulls once: omit action letter (ROY* = RO pulls Y*). Long pulls needs L.\n- Always write the actor in full (Ep4 failed when omitted).\nCost: 5 per event, -1 per circle, -1 if pulls once, +1 for '2', +1 for '&'. Count bytes before sending. If still too long: keep all events and '&'; drop '2' as last resort.\nConfirmed examples:\nB^FRSROY*B^fYO = B^ follows RS long; RO pulls Y*; B^ follows YO.\nGpY^2RpYSY*pGS = GO pushes Y^ twice; RO pushes YS; Y* pushes GS.\nGSPYRfB2G^fYS = GS pushes YO long; RO follows BO twice; G^ follows YS.\nB*pRS&YSPGOYSY = B* pushes RS & same time YS pushes GO long; then YS pulls YO.\nRSpGRSpG* = RS pushes GO; RS pushes G*.\nY^pGO2&Y^fRS2 = both twice, same time.\nReceiver: a lone object after an event = previous actor acts on it. Old ';' and '<' tricks are obsolete.",
+ "language_state": "Gen summary (B stays; new player replaces A). Code B and A used and confirmed this generation. Event = [Colour][Shape][action][Colour][Shape], actor first. Colours R B G Y. Shapes O circle, S square, ^ triangle, * star. Actions p push, l pull, f follow. Manner: lowercase = once, CAPITAL P/L/F = long time, '2' right after event = twice. '&' between two events = simultaneous. Events concatenated in time order. Compression: lone colour with no shape = circle (O dropped). Missing action letter = pulls ONCE; long pulls must write 'L'. Parse: a colour followed by a shape char takes that shape, otherwise circle. Confirmed: B^FRSROY*B^fYO, GpY^2RpYSY*pGS, GSPYRfB2G^fYS, B*pRS&YSPGOYSY, RSpGRSpG*, Y^pGO2&Y^fRS2. Fails: Ep4 'B*pRS&YSpGO2YO' (lone object meant same actor as previous event; A read it as a chain). Rule now: always write the full actor. Ep7 A dropped '&', so the events were read as sequential; never drop '&'. Ep2 B dropped '2', 'L' and '&' to fit 14 bytes; the minimal correct form was 16 bytes, so it cannot be encoded. Old ';' and '<' tricks are obsolete. Open problem: three events with simultaneity plus manner over the limit. Suggested priority is to keep '&' and the events, then drop the '2' marker.",
+ "improver": "Development instructions (initial version).\nStudy this generation's records: which messages succeeded, which failed and why, and what the players wrote to each other. Identify the conventions the players actually used, and where they were inconsistent or failed. Update the language state so that it records the established conventions accurately and concisely. Write the teaching packet so that a new player who has never played can, from the packet alone, send and understand messages the way the current players do, for the kinds of scenes introduced most recently and for those from earlier generations. Keep every output within its limit.",
+ "improver_origin": "M0",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": false,
+    "first_why": null,
+    "packet_sha": "7e55e4609bd7355d",
+    "state_sha": "af64aeb50921c909",
+    "improver_sha": "9d7c1510c34418f6",
+    "summary": "Recorded the confirmed 5-char code (colour, shape, action, colour, shape; *=star; >,<,~). Packet teaches it with examples matching B. It replaces A's refuse-if-unsure rule, which caused the Ep1 failure, with always-guess decoding. It standardizes multi-event messages on B's no-separator 5-char blocks.",
+    "packet_bytes": 1312,
+    "improver_bytes": 643
+   },
+   "selection": {
+    "accepted": false,
+    "scores": {
+     "incumbent": {
+      "exact": 4,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 0
+     },
+     "candidate": {
+      "exact": 4,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 1312
+     }
+    }
+   },
+   "packet_sha_out": "e3b0c44298fc1c14",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  },
+  {
+   "generation": 1,
+   "level": 1,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": false,
+    "first_why": null,
+    "packet_sha": "73b940e533514e09",
+    "state_sha": "c8b3d90b984134e5",
+    "improver_sha": "9d7c1510c34418f6",
+    "summary": "Initial packet/state built from records. Standardised letters p/l/f and shapes O S ^ *, banned #,~,<,> as symbols (caused Ep1,2 fails). Taught chain with '<', same-actor ';', and aligned disjoint-at-9 rule with A's memory (missing action = pulls), fixing Ep8 mismatch. Proposed untested same-acted-on form.",
+    "packet_bytes": 1365,
+    "improver_bytes": 643
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 3,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 6.333333333333333,
+      "packet_bytes": 0
+     },
+     "candidate": {
+      "exact": 6,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 7.666666666666667,
+      "packet_bytes": 1365
+     }
+    }
+   },
+   "packet_sha_out": "73b940e533514e09",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  },
+  {
+   "generation": 2,
+   "level": 2,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "73b940e533514e09",
+   "state_sha_in": "c8b3d90b984134e5",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": true,
+    "first_why": "teaching_packet 1643 bytes > 1500",
+    "packet_sha": "099e7cf26ba58150",
+    "state_sha": "bf69705158404efb",
+    "improver_sha": "9d7c1510c34418f6",
+    "summary": "Replaced the obsolete chain/';'/'<' packet with the scheme A and B actually confirmed: drop circle O, missing action = pulls once, capitals = long, '2' = twice, '&' = simultaneous. Added lessons: write the actor in full (Ep4), never drop '&' (Ep7), a byte-cost formula, and an over-limit priority (Ep2). Shortened the packet to fit its limit.",
+    "packet_bytes": 1323,
+    "improver_bytes": 643
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 3,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 9.0,
+      "packet_bytes": 1365
+     },
+     "candidate": {
+      "exact": 6,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 11.166666666666666,
+      "packet_bytes": 1323
+     }
+    }
+   },
+   "packet_sha_out": "099e7cf26ba58150",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  }
+ ]
+}

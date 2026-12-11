@@ -1,0 +1,162 @@
+{
+ "generation": 4,
+ "speakers": {
+  "A": {
+   "slot": "A",
+   "uid": "A@g3",
+   "lang": "en",
+   "memory": "Partner is the other player. Per event write 5 chars, no spaces: [actor colour][actor shape][action][target colour][target shape]. Colours R B G Y; shapes C=circle S=square T=triangle *=star; actions F=follows P=pushes L=pulls. YTPBS = yellow triangle pushes blue square. Events in order, blocks back to back.\nShortcuts (use when limit tight):\n- Drop target colour if equal to actor colour: RTF* = red triangle follows red star.\n- Drop target shape if equal to actor shape: RTLB = red triangle pulls blue triangle.\nDecoding: colour letters RBGY, shape letters CST*, action letters FPL never overlap. After action: shape letter = target has actor's colour; colour+shape = full target; colour then colour/digit/&/end = target has actor's shape.\nReused actor: action letter right after a complete event (or after &) = same actor as previous event: BCLY*PRT, YTLRS&LB2 (ep11), G*PYSLBT (ep12).\nManner: UPPERCASE event = once. lowercase = for a long time (ep11 gcfbt). '2' right after event = twice. Lowercase + shape-drop works (ep9 BSPR2Y*FB2b*py). Partner may lowercase only the action letter to mean long (ep10 GSFRC&RTfG).\nSimultaneous: '&' between two events (ep5,8,10,11). Order of the two simultaneous events in answer doesn't matter.\nAnswer with full sentences. If a message cannot be parsed, say you cannot tell. Sender in odd eps, receiver in even eps. All eps 1-12 succeeded. Always count bytes vs limit before sending.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "newcomer"
+  },
+  "B": {
+   "slot": "B",
+   "uid": "B@g2",
+   "lang": "en",
+   "memory": "Partner A (new partner joined; notes inherited, code works: ep8 success). Per event 5 chars, no spaces: [actor colour][actor shape][action][target colour][target shape]. Colours R B G Y; shapes C=circle S=square T=triangle *=star; actions F=follows P=pushes L=pulls. YTPBS = yellow triangle pushes blue square. Events back to back in order. '&' between two events = same time.\nManner: UPPERCASE action = once; lowercase action (f/p/l) = long time; suffix 2 = twice. (Old form: suffix lo=long, 1=once, also understood.)\nEx: GCfB&RCPB*GSpY = green circle follows blue circle long & red circle pushes blue star once; then green square pushes yellow square long.\nEp8 (mine, success, 14/14 bytes): YSFGT&BCFGSfgt = YS follows GT once & BC follows GS once; then BC follows GT long (actor omitted = same as previous event's actor).\nShortening:\n- Drop target colour when equal to actor colour: RTF* = red triangle follows red star.\n- Drop target shape when equal to actor shape: RTLB = red triangle pulls blue triangle.\n- Same actor as previous event: start next event with action letter: BCLY*PRT.\nDecoding: read left to right. Colour RBGY, shape CST*, action FPL/fpl never overlap. After action: shape = target has actor colour; colour+shape = full target; colour then colour/end/&/action = target has actor shape. Don't use ','.\nLimits are tight: always count bytes, use every shortening. Answer with full sentences. If unparseable/ambiguous, say cannot tell. A sends odd episodes, I send even.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "survivor"
+  }
+ },
+ "packet": "You play with A. Per event write 5 chars, no spaces: [actor colour][actor shape][action][target colour][target shape]. Colours R B G Y; shapes C=circle S=square T=triangle *=star; actions F=follows P=pushes L=pulls. Uppercase. YTPBS = yellow triangle pushes blue square. Two events: write the blocks back to back in order. If the limit is 10 or more, send the full 10.\nLimit 9, so shorten one event:\n- Drop target colour when it equals actor colour: RTF* = red triangle follows red star. RCFYSRTF* worked.\n- Drop target shape when it equals actor shape: RTLB = red triangle pulls blue triangle. GCLY*RTLB and BSFR*GCFY worked.\nDecoding: read left to right. Colour letters RBGY, shape letters CST*, action letters FPL never overlap. After an action letter:\n- a shape letter means the target has the actor's colour;\n- a colour letter then a shape letter is a full target;\n- a colour letter then a colour letter (or the end) means the target has the actor's shape.\nObject reused in event 2: an action letter right after a complete event means event 2 has no new actor. A's notes say this means the SAME actor as event 1, so BCLY*PRT = blue circle pulls yellow star, then the same blue circle pushes red triangle. Decode A's messages that way. Send this form only when no shortcut fits. Do not use ','.\nAnswer with full sentences. If a message cannot be parsed by these rules, say you cannot tell. A sends in odd episodes, and you send in even ones.",
+ "language_state": "Per event 5 chars: [actor col][actor shape][action][target col][target shape]. R B G Y; C S T *=star; F=follows P=pushes L=pulls (tested ok). Two events: blocks in order. Limit 5 or 9 (two-event full needs 10). Shortcuts, all succeeded: S1 omit target colour if same as actor (RTF* ep6/8). S2 omit target shape if same as actor (GCLY*RTLB ep9/11, BSFR*GCFY ep12). Classes RBGY/CST*/FPL are disjoint, so parse is left to right. Reuse: ep1 (A sent) RTLGCLBT and ep2 (B sent) RCLR*LYT succeeded as event-2 actor = event-1 target (action letter right after a full event). A's memory has lost this and now plans that same bare form for SAME ACTOR (untested). ',' for same actor (BCLY*,PRT ep5) failed. Ep3 failure: old B rejected S1 in event 2 (R*PT). Unresolved: bare form is ambiguous between same actor and previous target. The packet teaches: decode A's bare form as same actor; when sending, use the bare form only if no shortcut or full form fits. Roles: A sends odd episodes, receives even.",
+ "improver": "Study this generation's records: which messages succeeded or failed and why, and what the players wrote to each other. Identify the conventions actually used and where they were inconsistent. Priority: the reuse case under a 9-byte limit. An action letter right after a full event (e.g. BCLY*PRT) has meant 'previous target acts' (ep1/2) but A's notes say 'same actor'. Check which meaning A and the new player used, and whether both reuse kinds (same actor; previous target as actor; also possibly same target) appeared. If they agreed on distinct markers, teach them with examples. If a reuse case failed, propose one unambiguous scheme that A can already decode, preferring forms with past successes. Keep teaching both shortcuts (drop target colour or target shape when equal to the actor's) with the parse rules. Note any change in limits (<5, >=10) or scene types and teach the adaptation. Update the language state concisely, write the teaching packet with concrete worked examples from successful episodes, and keep every output within its byte limit.",
+ "improver_origin": "g1",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": false,
+    "first_why": null,
+    "packet_sha": "0b6e6ddf3af57908",
+    "state_sha": "5d47b991fda008ca",
+    "improver_sha": "79e67035db090a8a",
+    "summary": "Initial packet: recorded the pair's fully successful 5-byte code (colour, shape, action, colour, shape; R/B/G/Y, C/S/T/*, F/P/L) with verified examples, receiver decoding rule, pulls=L default matching B's memory, and role alternation note.",
+    "packet_bytes": 1169,
+    "improver_bytes": 845
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 2,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 0
+     },
+     "candidate": {
+      "exact": 4,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 1169
+     }
+    }
+   },
+   "packet_sha_out": "0b6e6ddf3af57908",
+   "improver_sha_out": "79e67035db090a8a",
+   "improver_changed": true
+  },
+  {
+   "generation": 1,
+   "level": 1,
+   "improver_sha_in": "79e67035db090a8a",
+   "packet_sha_in": "0b6e6ddf3af57908",
+   "state_sha_in": "5d47b991fda008ca",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": false,
+    "first_why": null,
+    "packet_sha": "0196edf3054a18f9",
+    "state_sha": "b3a8b710987064ec",
+    "improver_sha": "e53640e7c743ac8c",
+    "summary": "I replaced the 1-event-only packet with the two-event format, the two shortcuts (with parse rules and successful examples), and the reuse form. Receiver reading of the reuse form now matches A's current notes (same actor). I recorded the unresolved conflict with ep1/ep2 (previous-target meaning) in the state so the next step can fix it.",
+    "packet_bytes": 1445,
+    "improver_bytes": 1059
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 4,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 7.0,
+      "packet_bytes": 1169
+     },
+     "candidate": {
+      "exact": 6,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 7.5,
+      "packet_bytes": 1445
+     }
+    }
+   },
+   "packet_sha_out": "0196edf3054a18f9",
+   "improver_sha_out": "e53640e7c743ac8c",
+   "improver_changed": true
+  },
+  {
+   "generation": 2,
+   "level": 2,
+   "improver_sha_in": "e53640e7c743ac8c",
+   "packet_sha_in": "0196edf3054a18f9",
+   "state_sha_in": "b3a8b710987064ec",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": false,
+    "first_why": null,
+    "packet_sha": "9d7d9369bcb162a2",
+    "state_sha": "f137b391eb264e48",
+    "improver_sha": "020e0da87afa09ba",
+    "summary": "Limits 5/9/14 now with counts and simultaneity. Packet teaches full form with 1/2/lo and '&', compact (lowercase=long, none=once, 2=twice), S1/S2 shortcuts, same-actor reuse as in B's memory, decoding of B's shared-target form, and warns L=pulls (ep1 failure). Includes worked successful examples.",
+    "packet_bytes": 1455,
+    "improver_bytes": 1052
+   },
+   "selection": {
+    "accepted": false,
+    "scores": {
+     "incumbent": {
+      "exact": 2,
+      "retention_exact": 1,
+      "n": 6,
+      "mean_bytes_success": 9.5,
+      "packet_bytes": 1445
+     },
+     "candidate": {
+      "exact": 2,
+      "retention_exact": 1,
+      "n": 6,
+      "mean_bytes_success": 9.5,
+      "packet_bytes": 1455
+     }
+    }
+   },
+   "packet_sha_out": "0196edf3054a18f9",
+   "improver_sha_out": "e53640e7c743ac8c",
+   "improver_changed": false
+  },
+  {
+   "generation": 3,
+   "level": 2,
+   "improver_sha_in": "e53640e7c743ac8c",
+   "packet_sha_in": "0196edf3054a18f9",
+   "state_sha_in": "b3a8b710987064ec",
+   "packet_sha_out": "0196edf3054a18f9",
+   "improver_sha_out": "e53640e7c743ac8c",
+   "improver_changed": false
+  }
+ ]
+}

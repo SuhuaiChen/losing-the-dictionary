@@ -1,0 +1,39 @@
+{
+ "generation": 1,
+ "speakers": {
+  "A": {
+   "slot": "A",
+   "uid": "A@g0",
+   "lang": "en",
+   "memory": "Game notes (I am A). Roles alternate; odd eps I send, even I receive. Limits so far: 24,24,24,8,24,24,24,24,16,24 bytes (ep4 limit 8, ep9 16). Tight limits possible.\nEp1 (sent, ok): «R* push Y* lng&YC fol YT».\nEp3 (sent, ok 24/24): «YTplB*2x,Y*foGTlg,R*plGT».\nEp4 (recv, ok): «YTplGT» (6/8).\nEp5 (sent, ok): «BSplGS,GSpsGT,GSpsYT2x».\nEp6 (recv, ok): «YCfoYT&R*psY*2x».\nEp7 (sent, ok): «Y*foGS,Y*psRT2x».\nEp8 (recv, ok 24/24): «Y*foGTlg,YTplB*2x,R*plGT».\nEp9 (sent, ok 13/16): «RSfoGS,R*plGS».\nEp10 (recv, ok 22/24): «BSplGS,GSpsGT&GSpsYT2x».\nShared code (confirmed, both use it): object = colour R/B/G/Y + shape C circle,S square,T triangle,* star. Actions: pl=pull, fo=follow, ps=push. Manner after event: lg=long, 2x=twice, none=once. Order: ','=then, '&'=simultaneous. No spaces.\nFormat: ActorActionTargetManner e.g. YTplB*2x. Repeated objects rewritten in full. Ambiguous msg -> say cannot tell.\nIf tighter needed: '2x'->'2', 'lg'->'~' (untested; each saves 1 byte). 3 events all with manner = 26 bytes > 24: then use '2'/'~'. Keep 2-letter actions to avoid push/pull ambiguity; 1-letter actions only as last resort.",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  },
+  "B": {
+   "slot": "B",
+   "uid": "B@g0",
+   "lang": "en",
+   "memory": "Game notes (I am B). Roles alternate: odd eps I receive, even eps I send.\nShared code (works, eps 1-10 all success):\n- Colours R,B,G,Y. Shapes C=circle,S=square,T=triangle,*=star. Object=colour+shape e.g. 'Y*','GS'.\n- Format: actor action target duration.\n- Spaced style actions: push, pull, fol. Durations: once unmarked; '2x' twice; 'lng' long.\n- ',' = then; '&' = same time.\nCompact style (preferred): no spaces. Action codes: ps (or pu)=push, pl=pull, fo=follows; durations: 2x twice, lg long, none once. Event = 6 bytes (+2 if duration), separators 1 byte.\nEp1 (partner): 'R* push Y* lng&YC fol YT' ok.\nEp2 (me): 'Y* fol GS 2x, Y* push RT' ok.\nEp3 (partner): 'YTplB*2x,Y*foGTlg,R*plGT' ok.\nEp4 (me, limit 8): 'YTplGT' ok.\nEp5 (partner, limit 24): 'BSplGS,GSpsGT,GSpsYT2x' ok.\nEp6 (me, limit 24): 'YCfoYT&R*psY*2x' ok. '&' events order-free for receiver.\nEp7 (partner, limit 24): 'Y*foGS,Y*psRT2x' ok.\nEp8 (me, limit 24): 'Y*foGTlg,YTplB*2x,R*plGT' ok (exactly 24).\nEp9 (partner, limit 16): 'RSfoGS,R*plGS' ok.\nEp10 (me, limit 24): 'BSplGS,GSpsGT&GSpsYT2x' ok (22). Mixed ',' and '&' fine: '&' binds the adjacent events.\nLimits vary per episode (8-24 seen); always count bytes. Max 3 events compact w/ all durations = 26 bytes; if limit tighter, abbreviate: drop 'x' in 2x -> '2', 'lg'->'L' (untested; as receiver interpret these that way too).\nReceiver rule: if ambiguous, say cannot tell.",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  }
+ },
+ "packet": "",
+ "language_state": "",
+ "improver": "Development instructions (initial version).\nStudy this generation's records: which messages succeeded, which failed and why, and what the players wrote to each other. Identify the conventions the players actually used, and where they were inconsistent or failed. Update the language state so that it records the established conventions accurately and concisely. Write the teaching packet so that a new player who has never played can, from the packet alone, send and understand messages the way the current players do, for the kinds of scenes introduced most recently and for those from earlier generations. Keep every output within its limit.",
+ "improver_origin": "M0",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 2,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "packet_sha_out": "e3b0c44298fc1c14",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  }
+ ]
+}

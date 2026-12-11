@@ -1,0 +1,162 @@
+{
+ "generation": 4,
+ "speakers": {
+  "A": {
+   "slot": "A",
+   "uid": "A@g3",
+   "lang": "en",
+   "memory": "Game notes. Partner B uses this code (17/18 ok).\nBlock = actor colour, actor shape, action, target colour, target shape.\nR=red B=blue G=green Y=yellow; C=circle S=square T=triangle X=star; P=pushes L=pulls F=follows.\nEx: RTLGC = red triangle pulls green circle. GCLRC ok ep8.\nSeveral events: blocks in time order, no spaces.\nAfter a block: nothing=once ('1' also once), 2=twice, ~=long time (1 byte, preferred; worked ep5, ep7, ep9: BTFRX~RSPRT2). ∞ also long time (3 bytes).\nSimultaneous: '+' between the two same-time blocks, either order. Ex: YCPGT~+GTFRC, BSLRS+BSLYC2 (ep6 ok).\nCompress only if full spelling exceeds the limit:\na) Target same colour as actor: drop target colour. BTFS = blue triangle follows blue square. (RTLBCYTPX worked, 9-byte limit.)\nb) Actor = previous block's actor: write ^. YTFBT^PRX = YT follows BT, then YT pushes RX.\nc) Actor = previous block's target: start block with the action. GSLYSPRT = GS pulls YS, then YS pushes RT.\nUse ^ ONLY as actor (as target it failed). Spell out other earlier objects; reorder a + pair to make refs adjacent.\nParsing: after a shape: colour = new block; P/L/F = rule c; ^ = rule b; 1/2/∞/~ = manner; + = simultaneous. After an action, a shape letter = rule a. Unknown shape letter = star. ^ as target: guess previous block's actor.\nAnswer in full sentences: 'First, ... Then ...', 'twice', 'for a long time', '... and, at the same time, ...'; 'the' for repeated objects.\nCount bytes before sending. Capital ASCII. Roles alternate.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "newcomer"
+  },
+  "B": {
+   "slot": "B",
+   "uid": "B@g2",
+   "lang": "en",
+   "memory": "Game notes. Code worked many eps; new partner ep3,5-12 success.\nBlock = 5 chars: actor colour, actor shape, action, target colour, target shape.\nColours: R=red B=blue G=green Y=yellow. Shapes: C=circle S=square T=triangle X=star. Actions: P=pushes L=pulls F=follows.\nEx: RTLGC = red triangle pulls green circle. YTPRS2YXLBS = YT pushes RS twice, then YX pulls BS.\nMulti-event: blocks in order, no spaces. Once = default. Suffix 2 after block = twice.\nLong time: '~' after block (old '∞' 3 bytes). ep9 'BTFRX~RSPRT2' ok.\nSimultaneous = '+' between blocks. ep6 'BSLRS+BSLYC2', ep11 'BSLYC+BSLRS2', ep12 'RSFRC+YCFBC~' ok (order of simultaneous pair didn't matter).\nCompression: '^' = same actor as previous event; missing colour before a shape = same colour as block's actor. CONFIRMED: 'YTFBT^PRXBTFS' = YT follows BT; YT pushes RX; BT follows blue square. ep10: 'RSPBSBCF2XLRX2' = RS pushes BS; BC follows BS twice (missing target colour = actor's colour); BX pulls RX twice (actor colour omitted = previous block actor colour). Avoid ambiguous drops unless needed.\nAs sender: full 5-char blocks if limit allows; else ^ for repeated actor, drop target colour if same as actor, 2 = twice, ~ = long, + = simultaneous.\nAs receiver: read by position; non C/S/T shape = star. Modifier after target shape. Answer full sentences with First/Then / at the same time.\nRoles alternate.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "survivor"
+  }
+ },
+ "packet": "Game notes. Partner B uses this code (11/12 ok).\nBlock = actor colour, actor shape, action, target colour, target shape.\nR=red B=blue G=green Y=yellow; C=circle S=square T=triangle X=star; P=pushes L=pulls F=follows.\nEx: RTLGC = red triangle pulls green circle.\nSeveral events: blocks in time order, no spaces.\nAfter a block: nothing=once ('1' also once), 2=twice, ∞=long time (3 bytes).\nSimultaneous: '+' between the two same-time blocks, either order. Ex: YCPGT∞+GTFRC.\nCompress only if full spelling exceeds the limit:\na) Target same colour as actor: drop target colour. BTFS = blue triangle follows blue square.\nb) Actor = previous block's actor: write ^. YTFBT^PRX = YT follows BT, then YT pushes RX.\nc) Actor = previous block's target: start block with the action. GSLYSPRT = GS pulls YS, then YS pushes RT.\nUse ^ ONLY as actor (as target it failed). Spell out other earlier objects; reorder a + pair to make refs adjacent.\nParsing: after a shape: colour = new block; P/L/F = rule c; ^ = rule b; 1/2/∞ = manner; + = simultaneous. After an action, a shape letter = rule a. Unknown shape letter = star. ^ as target: guess previous block's actor.\nAnswer in full sentences: 'First, ... Then ...', 'twice', 'for a long time', '... and, at the same time, ...'; 'the' for repeated objects.\nCount bytes before sending. Capital ASCII except ∞. Roles alternate.",
+ "language_state": "Gen2 (A,B), 11/12 ok, limits 5-14 bytes. Block = ActorColour ActorShape Action TargetColour TargetShape; R B G Y; C S T X(star); P L F. Blocks concatenated in time order. Manner suffix: none=once, '1'=once (B used, ep2 ok), '2'=twice, '∞'=long time (3 bytes). '+' between two simultaneous blocks; order within the + pair is free (ep7,9 ok when swapped). Compression: (a) target colour omitted = same colour as actor (BTFS). (b) '^' in actor slot = previous block's actor (YTFBT^PRX ok ep3,8). (c) Block starting with action letter = actor is previous block's target (B ep6 GSLYSPRT ok). FAIL ep1: A sent BSPGX2YXF^+^FC meaning ^ = event-1 actor, also in target slot; B misread. Fix: ^ only in actor slot, meaning previous block's actor; spell out other references; reorder simultaneous pair to make refs adjacent. Unresolved: ^ in target slot; packet says guess previous block's actor. Parsing has no clashes: after shape, a colour starts a new block; P/L/F means (c); ^ means (b); 1/2/∞ is manner; + means simultaneous. After action, a shape letter means (a). Unknown letter in a shape slot = star. Answers: First/Then, twice, for a long time, 'and, at the same time', 'the' for repeated objects.",
+ "improver": "Development instructions (initial version).\nStudy this generation's records: which messages succeeded, which failed and why, and what the players wrote to each other. Identify the conventions the players actually used, and where they were inconsistent or failed. Update the language state so that it records the established conventions accurately and concisely. Write the teaching packet so that a new player who has never played can, from the packet alone, send and understand messages the way the current players do, for the kinds of scenes introduced most recently and for those from earlier generations. Keep every output within its limit.",
+ "improver_origin": "M0",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": false,
+    "first_why": null,
+    "packet_sha": "f25505c209c7dee3",
+    "state_sha": "8971fe62508f895e",
+    "improver_sha": "9d7c1510c34418f6",
+    "summary": "Recorded the 5-char positional code (colour,shape,action,colour,shape). Resolved the unseen star letter: A planned A, B planned X; packet adopts X to match B, who remains, and tells the new player to read any unknown shape letter as star. Added examples and role/receiver guidance.",
+    "packet_bytes": 1051,
+    "improver_bytes": 643
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 1,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 0
+     },
+     "candidate": {
+      "exact": 4,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 1051
+     }
+    }
+   },
+   "packet_sha_out": "f25505c209c7dee3",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  },
+  {
+   "generation": 1,
+   "level": 1,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "f25505c209c7dee3",
+   "state_sha_in": "8971fe62508f895e",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": false,
+    "first_why": null,
+    "packet_sha": "4b642fcf76dd6cbc",
+    "state_sha": "70147d1da36e7feb",
+    "improver_sha": "9d7c1510c34418f6",
+    "summary": "Recorded the proven limit-9 compression: ^ = event-1 actor; a lone shape letter = the event-1 object of that shape. Added '>' (A's own plan) for event-1 target when shapes clash, which fixes the ep11 failure. Gave receiver rules based on colour and shape letters being disjoint, plus a fallback for unshared scenes. Dropped the star conflict, which is resolved to X.",
+    "packet_bytes": 1482,
+    "improver_bytes": 643
+   },
+   "selection": {
+    "accepted": false,
+    "scores": {
+     "incumbent": {
+      "exact": 4,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 7.0,
+      "packet_bytes": 1051
+     },
+     "candidate": {
+      "exact": 3,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 6.333333333333333,
+      "packet_bytes": 1482
+     }
+    }
+   },
+   "packet_sha_out": "f25505c209c7dee3",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  },
+  {
+   "generation": 2,
+   "level": 2,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "f25505c209c7dee3",
+   "state_sha_in": "8971fe62508f895e",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": true,
+    "first_why": "teaching_packet 1565 bytes > 1500",
+    "packet_sha": "08e7807ce547139b",
+    "state_sha": "c1adaad8e2345532",
+    "improver_sha": "9d7c1510c34418f6",
+    "summary": "Recorded B's actor-drop rule (a block starting with an action means the previous target acts, ep6) and '1'=once. Fixed the ep1 failure: '^' now means the previous block's actor and goes only in the actor slot, matching B. Noted that order within a + pair is free. Shortened the packet to fit 1500 bytes while keeping the parsing rules and answer phrasing.",
+    "packet_bytes": 1365,
+    "improver_bytes": 643
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 3,
+      "retention_exact": 1,
+      "n": 6,
+      "mean_bytes_success": 9.666666666666666,
+      "packet_bytes": 1051
+     },
+     "candidate": {
+      "exact": 4,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 9.25,
+      "packet_bytes": 1365
+     }
+    }
+   },
+   "packet_sha_out": "08e7807ce547139b",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  },
+  {
+   "generation": 3,
+   "level": 2,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "08e7807ce547139b",
+   "state_sha_in": "c1adaad8e2345532",
+   "packet_sha_out": "08e7807ce547139b",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  }
+ ]
+}

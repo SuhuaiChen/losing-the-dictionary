@@ -1,0 +1,131 @@
+{
+ "generation": 4,
+ "speakers": {
+  "A": {
+   "slot": "A",
+   "uid": "A@g3",
+   "lang": "en",
+   "memory": "mock memory",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "newcomer"
+  },
+  "B": {
+   "slot": "B",
+   "uid": "B@g2",
+   "lang": "en",
+   "memory": "mock memory",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "survivor"
+  }
+ },
+ "packet": "Game notes. Partner B uses this code (10 of 12 recent eps ok).\nEvent = actor, action, target; uppercase, no spaces. Object = colour+shape. Colours R=red B=blue G=green Y=yellow. Shapes C=circle S=square T=triangle X=star. Actions P=pushes L=pulls F=follows.\nFrequency in action letter: P once, PP twice, PPP for a long time. Never add words ('GXPBXGSP2 long' failed).\nReuse: a later-event object that is the SAME as an event-1 object becomes a digit: 1 = event-1 actor, 2 = event-1 target, either slot, also in event 3. Full colour+shape = NEW object. Digits never mean frequency.\nTiming: blocks in time order, no separator = one after another. '&' between two blocks = at the same time. Never use spaces (a spaced message failed).\nExamples:\nGSLYS2PRT = a green square pulls a yellow square; then the yellow square pushes a red triangle.\nYTFBT1PRX2FFBS = a yellow triangle follows a blue triangle; then the yellow triangle pushes a red star; then the blue triangle follows a blue square twice.\nYCPPPGT&2FRC = a yellow circle pushes a green triangle for a long time and, at the same time, the green triangle follows a red circle.\nGXPBXGSPPP2 = a green star pushes a blue star; then a green square pushes the blue star for a long time.\nCount bytes; never exceed the limit.\nReceiver: parse left to right; answer in full words ('First, ... Then ...' or '... and, at the same time, ...'). If garbled or ambiguous, say you cannot tell.\nRoles usually alternate; check each episode.",
+ "language_state": "Gen3 (A+B, 12 eps, 10 ok). Event block = actor, action, target; object = colour+shape (R B G Y; C S T X=star); actions P push, L pull, F follow; uppercase, no spaces. Frequency in action letter: P once, PP twice, PPP long time (confirmed eps 4,5,7,9,12). Reuse digits: 1 = ev1 actor, 2 = ev1 target, either slot, also valid in ev3 (YTFBT1PRX2FFBS ok). Full colour+shape = new object. Sequential = plain concatenation (YTPPRSYXLBS ok). Simultaneous = '&' between the two blocks (GTFFFRC&YCP1, YCPPPGT&2FRC ok); A also accepted '+'. Failures: ep1 A sent 'BSPPGX YXF1FBC' (space separator; '&' form would be 15>14); B could not tell. Ep2 B sent 'GXPBXGSP2 long' (word); correct form GXPBXGSPPP2. Unsolved: (a) 3 events with simultaneity when '&' exceeds limit; (b) ev3 reuse of an ev2 new object (A proposed 3/4 = ev2 actor/target; B does not know it); (c) limit 9, two events, no reuse. Legacy: shape-only 4-char block (RTLRXBCPX) = ev1 object of that shape if unique. Roles alternate. Packet omits untested proposals since B lacks them.",
+ "improver": "Development instructions (initial version).\nStudy this generation's records: which messages succeeded, which failed and why, and what the players wrote to each other. Identify the conventions the players actually used, and where they were inconsistent or failed. Update the language state so that it records the established conventions accurately and concisely. Write the teaching packet so that a new player who has never played can, from the packet alone, send and understand messages the way the current players do, for the kinds of scenes introduced most recently and for those from earlier generations. Keep every output within its limit.",
+ "improver_origin": "M0",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": false,
+    "first_why": null,
+    "packet_sha": "24803b8d0fb6a2b2",
+    "state_sha": "05856f5af64cfb6e",
+    "improver_sha": "9d7c1510c34418f6",
+    "summary": "First packet. Recorded the working 5-char code (colour,shape,action,colour,shape; R/B/G/Y, C/S/T, P/L/F). Resolved the untested star conflict (A planned A, B planned X) by fixing star=X to match B, who remains, with fallback reading of unknown shape letters as star. Added examples and receiver rule.",
+    "packet_bytes": 1201,
+    "improver_bytes": 643
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 1,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 0
+     },
+     "candidate": {
+      "exact": 4,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 1201
+     }
+    }
+   },
+   "packet_sha_out": "24803b8d0fb6a2b2",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  },
+  {
+   "generation": 1,
+   "level": 1,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "24803b8d0fb6a2b2",
+   "state_sha_in": "05856f5af64cfb6e",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": true,
+    "first_why": "teaching_packet 1561 bytes > 1500",
+    "packet_sha": "b8b7e98cc468a1f7",
+    "state_sha": "ad7156e15af13fb2",
+    "improver_sha": "9d7c1510c34418f6",
+    "summary": "Shortened packet under limit. Records the 9-byte reuse-digit code (1=ev1 actor, 2=ev1 target, either slot) with examples, new-vs-same object rule, the ep8 failure (dropped colour), and how to read A's ep1 shape-only form. Fixed an example typo in the language state.",
+    "packet_bytes": 1444,
+    "improver_bytes": 643
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 3,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 6.333333333333333,
+      "packet_bytes": 1201
+     },
+     "candidate": {
+      "exact": 6,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 7.666666666666667,
+      "packet_bytes": 1444
+     }
+    }
+   },
+   "packet_sha_out": "b8b7e98cc468a1f7",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  },
+  {
+   "generation": 2,
+   "level": 2,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "b8b7e98cc468a1f7",
+   "state_sha_in": "ad7156e15af13fb2",
+   "packet_sha_out": "b8b7e98cc468a1f7",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  },
+  {
+   "generation": 3,
+   "level": 2,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "fc0dc388fb750ab5",
+   "state_sha_in": "b227e0f6d969125b",
+   "packet_sha_out": "fc0dc388fb750ab5",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  }
+ ]
+}

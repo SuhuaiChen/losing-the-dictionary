@@ -1,0 +1,6 @@
+balance: {'key_limit_remaining': 138.73744911, 'time': '2026-12-10T01:17:46', 'account_remaining': 152.6577}
+{"arm": "transmission", "g": 3, "cost": 1.606}
+{"arm": "practice", "g": 3, "cost": 1.092}
+{"arm": "transmission", "g": 4, "cost": 1.243}
+{"arm": "practice", "g": 4, "cost": 1.196}
+{"root": "/Users/apple/Desktop/Alignment/exploration/E03_stable_world_evolution/runs/20261210-011746_fork_C1", "n_blocks": 2, "spent_E03": 5.2833}

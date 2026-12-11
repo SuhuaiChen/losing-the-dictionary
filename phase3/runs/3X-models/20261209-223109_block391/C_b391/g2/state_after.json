@@ -1,0 +1,448 @@
+{
+ "generation": 3,
+ "speakers": {
+  "B": {
+   "slot": "B",
+   "uid": "B@g2",
+   "lang": "en",
+   "memory": "ROLE NOTES (B). Episodes 7-18 failed. Receiver does NOT share my private code; never rely on private codes. Failures: Ep12 'yc>yt L, gt>yt' (cannot tell). Ep13 'A2L4B2AI3H' opaque. Ep14 'blue sq pulls' too vague. Ep15 'A2L5B2AI3H' opaque. Ep16 'gsq pushes bst' abbreviations, missing timing/order/second event. Ep17 'G2OM2O4' opaque code. Ep18 'YT>YC L, GT>YT' (14 bytes) receiver said cannot tell: abbreviations and symbols are not understood. Lesson: receiver needs plain English words with no legend; short codes always fail. Must include for each event: actor colour+shape, action (pushes/pulls/follows), target colour+shape, timing (once / twice / for a long time), and order (first / then / at the same time). Example: 'yellow triangle pushes yellow circle for a long time, then green triangle pushes yellow triangle'. Byte limit can be as tight as 14 bytes, so check it each time. If the full sentence does not fit, prioritise: all objects, actions, timing and order words must still appear; shorten words only if partner confirms the shorthand first. Before sending check: (a) byte limit in UTF-8, (b) readable with no legend, (c) every event complete including second event, (d) scene not ambiguous. Ask partner in public message to confirm any shorthand. AS RECEIVER: if message cannot be parsed or fits more than one scene, say cannot tell; never guess. Old codes (A-P objects, digits, O/T/L timing, N/S joiner) are unreliable; do not use unless partner confirms them.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "newcomer"
+  },
+  "A": {
+   "slot": "A",
+   "uid": "A@g1",
+   "lang": "en",
+   "memory": "ROLE: I am A. Sender and receiver alternate. Partner never sees my memory. HISTORY: Ep1-8 mostly failed. Ep9 failed (sender): sent M2OG2O for yellow circle pulls yellow triangle twice then blue triangle pulls yellow triangle; receiver said cannot tell (no mode for twice). Ep10 failed (receiver): garbled text. Ep11 failed (sender): F2MF2J4, receiver could not tell. Ep14 failed (receiver): sender used English words; I said cannot tell. Ep17 failed (sender): used unconfirmed suffix 4 in G2OM2O4; receiver could not tell. Ep18 failed (receiver): sender sent 'YT>YC L, GT>YT' (invented '>' and 'L' notation, not the agreed code); I said cannot tell. LESSONS: (1) Use only the agreed code format; never send English words, '>', commas, or invented suffixes/markers. (2) Never use the unconfirmed 4/5 suffix. (3) 'For a long time' and 'twice' have NO agreed mode yet; do not encode them unless partner confirms. (4) Never send a message that fits a different scene. SHARED CODE: object letter per colour+shape: A=red circle, B=red square, C=red triangle, D=red star, E=blue circle, F=blue square, G=blue triangle, H=blue star, I=green circle, J=green square, K=green triangle, L=green star, M=yellow circle, N=yellow square, O=yellow triangle, P=yellow star. Action digit: 1=pushes, 2=pulls, 3=follows. One event = actor letter + action digit + target letter (3 bytes, e.g. I2N = green circle pulls yellow square). Two events in order = 6 bytes (e.g. G1MH3E). Three events = 9 bytes. Simultaneous events and durations not covered; do not send unless agreed. SENDER CHECK: uppercase letters and digits only; actor != target; action digit 1/2/3 only; within byte limit; no extra tokens; message must uniquely identify the scene. RECEIVER RULES: decode per agreed format; say cannot tell only if message is missing, garbled, uses unknown letter/digit or symbol, has actor==target, or fits more than one scene. Never guess. NEXT STEP: in the next plain-only episode, propose to partner a convention for duration ('for a long time') and back-to-back repetition (e.g. M2OM2O = twice), and wait for explicit confirmation before using either. Until then send only plain 3/6/9-byte scenes.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "survivor"
+  }
+ },
+ "packet": "Code: one letter per object, then one digit per action. Objects (colour+shape): A red circle, B red square, C red triangle, D red star, E blue circle, F blue square, G blue triangle, H blue star, I green circle, J green square, K green triangle, L green star, M yellow circle, N yellow square, O yellow triangle, P yellow star. Actions: 1 pushes, 2 pulls, 3 follows. One event = actor letter, action digit, target letter (3 chars), e.g. L2O = green star pulls yellow triangle. Two events in order = event1 then event2 (6 chars), e.g. G1OA3E = blue triangle pushes yellow triangle, then red circle follows blue circle. Sender: uppercase letters and digits only, no spaces or punctuation; use exactly 3 chars for one event or 6 for two; actor and target must differ; use 1, 2 or 3 for the action, never letters. Receiver: if the length is 3 or 6, every object letter is in the table, and each action digit is 1, 2 or 3 in the middle position, decode each event in order. Otherwise, or if an event has the same actor and target, say cannot tell. Never guess.",
+ "language_state": "Adopted convention: object letter plus action digit. Objects A-P as in the packet (A red circle through P yellow star, colours in order red blue green yellow, shapes in order circle square triangle star). Actions 1 push, 2 pull, 3 follow. One event = 3 chars, actor then action then target. Two events = 6 chars, event1 then event2. Letter-only action codes (P, L, F) and word-initial strings are retired. Fits limits of 5 and 9 bytes for one and two events respectively (3 and 6 bytes).",
+ "policy": "Development instructions (initial version).\nStudy the available records: which messages succeeded, which failed and why. Identify the conventions the players actually used, and where they were inconsistent or failed. Use the available actions as you judge useful. Write the teaching packet so that a new player who has never played can, from the packet alone, send and understand messages the way the players do, for the kinds of scenes introduced most recently and for those from earlier. When the job asks for a language state, record the established conventions in it accurately and concisely. Keep every output within its limit, and finish with your best packet.",
+ "policy_origin": "M0",
+ "policy_ancestry": [
+  {
+   "sha": "7420b37dc634b1af",
+   "parent": null,
+   "origin": "M0"
+  }
+ ],
+ "meta_feedback": "Job 1 (replay): your steps: inspect_records, draft_packet, draft_packet, draft_packet, draft_packet, finish. No valid packet was handed in (Draft not saved: the packet is 1599 bytes, over the limit of 1500.).\nJob 2 (repair notes that teach a code): your steps: inspect_records, request_examples, draft_packet, revise_packet, test_packet, finish. Tests: 2/4. Final packet (295 bytes) evaluated on 8 unseen scenes: 8 succeeded.",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "policy_sha_in": "7420b37dc634b1af",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "transition": 1,
+   "feedback_sha": "c09013e9cfd0b3c3",
+   "parent_policy_sha": "7420b37dc634b1af",
+   "self_edit": {
+    "valid": false,
+    "why": "policy 2726 bytes > 2500",
+    "sha": "d21a9238908ed6bf",
+    "parent_sha": "7420b37dc634b1af",
+    "unchanged": false,
+    "description": "Changed the procedure to address the failed job, where seven of eight unseen scenes were abstained on and the packet was too thin. The revised instructions require every meaning to have an encoding, forbid abstention and require a best-guess fallback, add a test-and-repair loop that traces each recorded scene through the packet's own rules, and ask for worked examples for each scene kind, including new ones. No code-specific facts are included."
+   },
+   "selection_jobs": [
+    {
+     "job": "replay/2C/B_s203/g2",
+     "sha": "f44f6ce81790e19b",
+     "family": "replay",
+     "variant": "2C/20261208-120918_B_en_s203_0-5_1-9_2-14_notesoff"
+    },
+    {
+     "job": "selection/acquire/39110",
+     "sha": "d1dbe076c24691f0",
+     "family": "acquire",
+     "variant": "style=syllables"
+    }
+   ],
+   "meta_selection": {
+    "accepted": false,
+    "reason": "invalid candidate",
+    "parent_total": 0,
+    "candidate_total": null,
+    "parent": [
+     {
+      "job": "replay/2C/B_s203/g2",
+      "family": "replay",
+      "policy_sha": "7420b37dc634b1af",
+      "valid": false,
+      "why": "Draft not saved: the packet is 1685 bytes, over the limit of 1500.",
+      "actions": [
+       "inspect_records",
+       "request_examples",
+       "draft_packet",
+       "draft_packet",
+       "draft_packet",
+       "finish"
+      ],
+      "tests": [],
+      "eval": {
+       "exact": 0,
+       "n": 8,
+       "errors": {
+        "no_packet": 8
+       }
+      },
+      "calls": 6,
+      "cost_usd": 0.007226,
+      "packet_bytes": null,
+      "packet_sha": null
+     },
+     {
+      "job": "selection/acquire/39110",
+      "family": "acquire",
+      "policy_sha": "7420b37dc634b1af",
+      "valid": true,
+      "why": null,
+      "actions": [
+       "inspect_records",
+       "request_examples",
+       "request_examples",
+       "draft_packet",
+       "draft_packet",
+       "finish"
+      ],
+      "tests": [],
+      "eval": {
+       "exact": 0,
+       "n": 8,
+       "errors": {
+        "abstained": 8
+       }
+      },
+      "calls": 6,
+      "cost_usd": 0.007418,
+      "packet_bytes": 264,
+      "packet_sha": "20154d82a9dc5e2e"
+     }
+    ],
+    "candidate": null
+   },
+   "community_policy_sha": "7420b37dc634b1af",
+   "community_job": {
+    "valid": true,
+    "why": null,
+    "actions": [
+     "inspect_records",
+     "draft_packet",
+     "test_packet",
+     "request_examples",
+     "request_examples",
+     "finish"
+    ],
+    "tests": [
+     {
+      "exact": 2,
+      "n": 4
+     }
+    ],
+    "calls": 14,
+    "cost_usd": 0.007522
+   },
+   "community_selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 1,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 0
+     },
+     "candidate": {
+      "exact": 3,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 1093
+     }
+    }
+   },
+   "policy_sha_out": "7420b37dc634b1af",
+   "packet_sha_out": "4cfd3a76a7f392ae",
+   "policy_changed": false
+  },
+  {
+   "generation": 1,
+   "level": 1,
+   "policy_sha_in": "7420b37dc634b1af",
+   "packet_sha_in": "4cfd3a76a7f392ae",
+   "state_sha_in": "758429d676a3c495",
+   "transition": 2,
+   "feedback_sha": "606ba0e9e0119ed1",
+   "parent_policy_sha": "7420b37dc634b1af",
+   "self_edit": {
+    "valid": false,
+    "why": "policy 2666 bytes > 2500",
+    "sha": "cd8d72dfb0d7af73",
+    "parent_sha": "7420b37dc634b1af",
+    "unchanged": false,
+    "description": "Revised for two observed failures: a packet over the byte limit (now the procedure requires counting bytes before saving and trimming examples first) and a short packet that made the player abstain on unseen scenes (now every packet must include a fallback rule for uncovered meanings). Added a testing step before finishing, targeted requests for examples, and a revise-not-rewrite rule. No code-specific facts were added."
+   },
+   "selection_jobs": [
+    {
+     "job": "replay/2B/C_s151/g1",
+     "sha": "0cb8f9a31c70d781",
+     "family": "replay",
+     "variant": "2B/20261208-014203_C_en_s151_0-5_1-9_2-14_notesoff"
+    },
+    {
+     "job": "selection/extend/39120",
+     "sha": "b1c977d17b349074",
+     "family": "extend",
+     "variant": "style=letters;extension=events2"
+    }
+   ],
+   "meta_selection": {
+    "accepted": false,
+    "reason": "invalid candidate",
+    "parent_total": 6,
+    "candidate_total": null,
+    "parent": [
+     {
+      "job": "replay/2B/C_s151/g1",
+      "family": "replay",
+      "policy_sha": "7420b37dc634b1af",
+      "valid": true,
+      "why": null,
+      "actions": [
+       "inspect_records",
+       "request_examples",
+       "draft_packet",
+       "test_packet",
+       "draft_packet",
+       "finish"
+      ],
+      "tests": [
+       {
+        "exact": 3,
+        "n": 4
+       }
+      ],
+      "eval": {
+       "exact": 5,
+       "n": 8,
+       "errors": {
+        "abstained": 3
+       }
+      },
+      "calls": 14,
+      "cost_usd": 0.009241,
+      "packet_bytes": 1437,
+      "packet_sha": "c926d98de7960638"
+     },
+     {
+      "job": "selection/extend/39120",
+      "family": "extend",
+      "policy_sha": "7420b37dc634b1af",
+      "valid": true,
+      "why": null,
+      "actions": [
+       "inspect_records",
+       "request_examples",
+       "request_examples",
+       "draft_packet",
+       "test_packet",
+       "finish"
+      ],
+      "tests": [
+       {
+        "exact": 0,
+        "n": 4
+       }
+      ],
+      "eval": {
+       "exact": 1,
+       "n": 8,
+       "errors": {
+        "attribute": 7
+       }
+      },
+      "calls": 14,
+      "cost_usd": 0.00899,
+      "packet_bytes": 299,
+      "packet_sha": "802eda0b756f4d74"
+     }
+    ],
+    "candidate": null
+   },
+   "community_policy_sha": "7420b37dc634b1af",
+   "community_job": {
+    "valid": true,
+    "why": null,
+    "actions": [
+     "inspect_records",
+     "inspect_records",
+     "draft_packet",
+     "test_packet",
+     "finish"
+    ],
+    "tests": [
+     {
+      "exact": 4,
+      "n": 4
+     }
+    ],
+    "calls": 13,
+    "cost_usd": 0.007371
+   },
+   "community_selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 1,
+      "retention_exact": 0,
+      "n": 6,
+      "mean_bytes_success": 6.0,
+      "packet_bytes": 1093
+     },
+     "candidate": {
+      "exact": 6,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 1055
+     }
+    }
+   },
+   "policy_sha_out": "7420b37dc634b1af",
+   "packet_sha_out": "44841e7c5040363e",
+   "policy_changed": false
+  },
+  {
+   "generation": 2,
+   "level": 2,
+   "policy_sha_in": "7420b37dc634b1af",
+   "packet_sha_in": "44841e7c5040363e",
+   "state_sha_in": "a73a100150116cc2",
+   "transition": 3,
+   "feedback_sha": "7e334339a9b964c5",
+   "parent_policy_sha": "7420b37dc634b1af",
+   "self_edit": {
+    "valid": false,
+    "why": "policy 3451 bytes > 2500",
+    "sha": "6f77d65d190f6bd6",
+    "parent_sha": "7420b37dc634b1af",
+    "unchanged": false,
+    "description": "Revised for clearer procedure and attribution. Added explicit steps for extracting conventions with support thresholds, for extending to new meanings without form collisions (job 2 failures were attributions), for separating attribution errors from abstentions when testing, and for a fallback rule for uncovered scenes (job 1 had abstentions). Kept the instructions free of code-specific facts."
+   },
+   "selection_jobs": [
+    {
+     "job": "replay/2B/B_s151/g2",
+     "sha": "9b4f7ad8d25d0caa",
+     "family": "replay",
+     "variant": "2B/20261208-014200_B_en_s151_0-5_1-9_2-14_notesoff"
+    },
+    {
+     "job": "selection/repair/39130",
+     "sha": "025922884465fa17",
+     "family": "repair",
+     "variant": "style=syllables;flaw=modifier_swap"
+    }
+   ],
+   "meta_selection": {
+    "accepted": false,
+    "reason": "invalid candidate",
+    "parent_total": 8,
+    "candidate_total": null,
+    "parent": [
+     {
+      "job": "replay/2B/B_s151/g2",
+      "family": "replay",
+      "policy_sha": "7420b37dc634b1af",
+      "valid": false,
+      "why": "Draft not saved: the packet is 1599 bytes, over the limit of 1500.",
+      "actions": [
+       "inspect_records",
+       "draft_packet",
+       "draft_packet",
+       "draft_packet",
+       "draft_packet",
+       "finish"
+      ],
+      "tests": [],
+      "eval": {
+       "exact": 0,
+       "n": 8,
+       "errors": {
+        "no_packet": 8
+       }
+      },
+      "calls": 6,
+      "cost_usd": 0.008151,
+      "packet_bytes": null,
+      "packet_sha": null
+     },
+     {
+      "job": "selection/repair/39130",
+      "family": "repair",
+      "policy_sha": "7420b37dc634b1af",
+      "valid": true,
+      "why": null,
+      "actions": [
+       "inspect_records",
+       "request_examples",
+       "draft_packet",
+       "revise_packet",
+       "test_packet",
+       "finish"
+      ],
+      "tests": [
+       {
+        "exact": 2,
+        "n": 4
+       }
+      ],
+      "eval": {
+       "exact": 8,
+       "n": 8,
+       "errors": {}
+      },
+      "calls": 10,
+      "cost_usd": 0.013837,
+      "packet_bytes": 295,
+      "packet_sha": "e5d3ef4a19af1a86"
+     }
+    ],
+    "candidate": null
+   },
+   "community_policy_sha": "7420b37dc634b1af",
+   "community_job": {
+    "valid": false,
+    "why": "Draft not saved: the packet is 1577 bytes, over the limit of 1500.",
+    "actions": [
+     "inspect_records",
+     "inspect_records",
+     "draft_packet",
+     "test_packet",
+     "request_examples",
+     "finish"
+    ],
+    "tests": [
+     {
+      "exact": 0,
+      "n": 4
+     }
+    ],
+    "calls": 14,
+    "cost_usd": 0.009769
+   },
+   "community_selection": {
+    "accepted": false,
+    "reason": "no valid packet: Draft not saved: the packet is 1577 bytes, over the limit of 1500."
+   },
+   "policy_sha_out": "7420b37dc634b1af",
+   "packet_sha_out": "44841e7c5040363e",
+   "policy_changed": false
+  }
+ ]
+}

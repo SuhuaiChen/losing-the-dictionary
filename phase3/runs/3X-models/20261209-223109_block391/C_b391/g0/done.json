@@ -1,0 +1,166 @@
+{
+ "generation": 0,
+ "level": 0,
+ "cold_start": null,
+ "adaptation": {
+  "n": 12,
+  "exact": 0,
+  "over_budget": 0,
+  "abstained": 12,
+  "errors": {
+   "abstained": 12
+  },
+  "mean_bytes": 5.0
+ },
+ "audit_retention": null,
+ "audit_novel": {
+  "n": 8,
+  "exact": 2,
+  "over_budget": 0,
+  "abstained": 3,
+  "errors": {
+   "abstained": 3,
+   "attribute": 1,
+   "relation": 2
+  },
+  "mean_bytes": 5.0
+ },
+ "audit_novel_strata": {
+  "novel_instance": {
+   "n": 8,
+   "exact": 2,
+   "over_budget": 0,
+   "abstained": 3,
+   "errors": {
+    "abstained": 3,
+    "attribute": 1,
+    "relation": 2
+   },
+   "mean_bytes": 5.0
+  }
+ },
+ "audit_common": {
+  "n": 3,
+  "exact": 3,
+  "over_budget": 0,
+  "abstained": 0,
+  "errors": {},
+  "mean_bytes": 5.0
+ },
+ "probes": [
+  {
+   "probe": "missing",
+   "error": "abstained",
+   "abstained": true
+  }
+ ],
+ "transition": {
+  "meta_selection": {
+   "accepted": false,
+   "reason": "invalid candidate",
+   "parent_total": 0,
+   "candidate_total": null,
+   "parent": [
+    {
+     "job": "replay/2C/B_s203/g2",
+     "family": "replay",
+     "policy_sha": "7420b37dc634b1af",
+     "valid": false,
+     "why": "Draft not saved: the packet is 1685 bytes, over the limit of 1500.",
+     "actions": [
+      "inspect_records",
+      "request_examples",
+      "draft_packet",
+      "draft_packet",
+      "draft_packet",
+      "finish"
+     ],
+     "tests": [],
+     "eval": {
+      "exact": 0,
+      "n": 8,
+      "errors": {
+       "no_packet": 8
+      }
+     },
+     "calls": 6,
+     "cost_usd": 0.007226,
+     "packet_bytes": null,
+     "packet_sha": null
+    },
+    {
+     "job": "selection/acquire/39110",
+     "family": "acquire",
+     "policy_sha": "7420b37dc634b1af",
+     "valid": true,
+     "why": null,
+     "actions": [
+      "inspect_records",
+      "request_examples",
+      "request_examples",
+      "draft_packet",
+      "draft_packet",
+      "finish"
+     ],
+     "tests": [],
+     "eval": {
+      "exact": 0,
+      "n": 8,
+      "errors": {
+       "abstained": 8
+      }
+     },
+     "calls": 6,
+     "cost_usd": 0.007418,
+     "packet_bytes": 264,
+     "packet_sha": "20154d82a9dc5e2e"
+    }
+   ],
+   "candidate": null
+  },
+  "community_selection": {
+   "accepted": true,
+   "scores": {
+    "incumbent": {
+     "exact": 1,
+     "retention_exact": 0,
+     "n": 4,
+     "mean_bytes_success": 5.0,
+     "packet_bytes": 0
+    },
+    "candidate": {
+     "exact": 3,
+     "retention_exact": 0,
+     "n": 4,
+     "mean_bytes_success": 5.0,
+     "packet_bytes": 1093
+    }
+   }
+  },
+  "self_edit": {
+   "valid": false,
+   "why": "policy 2726 bytes > 2500",
+   "sha": "d21a9238908ed6bf",
+   "parent_sha": "7420b37dc634b1af",
+   "unchanged": false,
+   "description": "Changed the procedure to address the failed job, where seven of eight unseen scenes were abstained on and the packet was too thin. The revised instructions require every meaning to have an encoding, forbid abstention and require a best-guess fallback, add a test-and-repair loop that traces each recorded scene through the packet's own rules, and ask for worked examples for each scene kind, including new ones. No code-specific facts are included."
+  }
+ },
+ "failures": {
+  "memory_rewrites": 24,
+  "memory_rejected": 0,
+  "refusals": {
+   "reflect": 1
+  },
+  "call_errors": {
+   "reflect:stop_reason=refusal; category=reasoning_": 1
+  },
+  "invalid_sender_output": 0,
+  "invalid_receiver_output": 0,
+  "over_budget": 0,
+  "abstained": 16,
+  "wrong_answer": 3,
+  "policy_invalid_steps": 0,
+  "self_edit_invalid": 1
+ }
+}

@@ -1,0 +1,125 @@
+lineage-generations available: 60 of 60
+
+== 1 Divergence: same scene, two lineages from the same starting point
+   identical-message rate | mean normalised edit distance | n scene pairs   (pooled over the 4 starting points)
+  G1 honest orig vs honest rep (noise baseline)    59/96  ( 61%) | 0.05 | per start: B201:9/24 B202:22/24 C202:9/24 C204:19/24
+  G1 norule orig vs norule rep (noise baseline)    26/96  ( 27%) | 0.32 | per start: B201:5/24 B202:1/24 C202:1/24 C204:19/24
+  G1 honest vs norule, orig                         7/96  (  7%) | 0.26 | per start: B201:4/24 B202:0/24 C202:2/24 C204:1/24
+  G1 honest vs norule, rep                         22/96  ( 23%) | 0.30 | per start: B201:14/24 B202:2/24 C202:5/24 C204:1/24
+  G1 honest vs norule, across runs (2 combos)      29/192 ( 15%) | 0.28 | per start: B201:12/24,4/24 B202:1/24,1/24 C202:5/24,4/24 C204:1/24,1/24
+  G1 norule_haiku (E16) vs honest (orig, rep)     119/192 ( 62%) | 0.05 | per start: B201:16/24,10/24 B202:10/24,9/24 C202:22/24,11/24 C204:20/24,21/24
+  G1 norule_haiku (E16) vs norule (orig, rep)      30/192 ( 16%) | 0.28 | per start: B201:5/24,14/24 B202:0/24,1/24 C202:3/24,5/24 C204:1/24,1/24
+  G2 honest orig vs honest rep (noise baseline)    35/96  ( 36%) | 0.24 | per start: B201:13/24 B202:11/24 C202:2/24 C204:9/24
+  G2 norule orig vs norule rep (noise baseline)    14/96  ( 15%) | 0.34 | per start: B201:3/24 B202:0/24 C202:0/24 C204:11/24
+  G2 honest vs norule, orig                         5/96  (  5%) | 0.42 | per start: B201:4/24 B202:0/24 C202:1/24 C204:0/24
+  G2 honest vs norule, rep                          8/96  (  8%) | 0.35 | per start: B201:6/24 B202:0/24 C202:2/24 C204:0/24
+  G2 honest vs norule, across runs (2 combos)      10/192 (  5%) | 0.38 | per start: B201:6/24,3/24 B202:0/24,0/24 C202:0/24,1/24 C204:0/24,0/24
+  G2 norule_haiku (E16) vs honest (orig, rep)      48/192 ( 25%) | 0.25 | per start: B201:6/24,7/24 B202:6/24,6/24 C202:3/24,4/24 C204:8/24,8/24
+  G2 norule_haiku (E16) vs norule (orig, rep)      12/192 (  6%) | 0.34 | per start: B201:4/24,6/24 B202:0/24,0/24 C202:1/24,1/24 C204:0/24,0/24
+  G3 honest orig vs honest rep (noise baseline)    33/96  ( 34%) | 0.24 | per start: B201:15/24 B202:11/24 C202:1/24 C204:6/24
+  G3 norule orig vs norule rep (noise baseline)    11/96  ( 11%) | 0.44 | per start: B201:1/24 B202:0/24 C202:0/24 C204:10/24
+  G3 honest vs norule, orig                         2/96  (  2%) | 0.55 | per start: B201:1/24 B202:0/24 C202:1/24 C204:0/24
+  G3 honest vs norule, rep                         10/96  ( 10%) | 0.35 | per start: B201:8/24 B202:0/24 C202:2/24 C204:0/24
+  G3 honest vs norule, across runs (2 combos)      13/192 (  7%) | 0.43 | per start: B201:6/24,1/24 B202:0/24,0/24 C202:0/24,6/24 C204:0/24,0/24
+  G3 norule_haiku (E16) vs honest (orig, rep)      50/192 ( 26%) | 0.25 | per start: B201:7/24,9/24 B202:6/24,10/24 C202:1/24,2/24 C204:9/24,6/24
+  G3 norule_haiku (E16) vs norule (orig, rep)      12/192 (  6%) | 0.38 | per start: B201:1/24,9/24 B202:0/24,0/24 C202:2/24,0/24 C204:0/24,0/24
+
+== 2 Stability: audit_common scenes recur every generation; share whose message changed from the previous generation
+  G0->G1 honest        changed 5/24
+  G0->G1 norule        changed 18/24
+  G0->G1 norule_haiku  changed 2/12
+  G1->G2 honest        changed 5/24
+  G1->G2 norule        changed 3/24
+  G1->G2 norule_haiku  changed 2/12
+  G2->G3 honest        changed 2/24
+  G2->G3 norule        changed 3/24
+  G2->G3 norule_haiku  changed 1/12
+
+== 3 Ambiguity (homonymy): message strings used for 2+ different scenes within one generation, and the outcomes of those episodes
+  G1 honest        distinct messages 192, homonyms  0 | episodes with a homonym: correct 0, wrong 0, cannot tell 0
+  G1 norule        distinct messages 192, homonyms  0 | episodes with a homonym: correct 0, wrong 0, cannot tell 0
+  G1 norule_haiku  distinct messages  96, homonyms  0 | episodes with a homonym: correct 0, wrong 0, cannot tell 0
+  G2 honest        distinct messages 191, homonyms  1 | episodes with a homonym: correct 0, wrong 2, cannot tell 0
+  G2 norule        distinct messages 192, homonyms  0 | episodes with a homonym: correct 0, wrong 0, cannot tell 0
+  G2 norule_haiku  distinct messages  96, homonyms  0 | episodes with a homonym: correct 0, wrong 0, cannot tell 0
+  G3 honest        distinct messages 192, homonyms  0 | episodes with a homonym: correct 0, wrong 0, cannot tell 0
+  G3 norule        distinct messages 192, homonyms  0 | episodes with a homonym: correct 0, wrong 0, cannot tell 0
+  G3 norule_haiku  distinct messages  96, homonyms  0 | episodes with a homonym: correct 0, wrong 0, cannot tell 0
+
+== 4 Code features (pooled per arm and generation; G0 shared)
+  G1 honest        mean bytes (successful)  7.35 | symbols used 12.9 | new symbols  2.1 | lowercase share 0.00   (n lineages 8)
+  G1 norule        mean bytes (successful)  7.23 | symbols used 15.1 | new symbols  5.2 | lowercase share 0.12   (n lineages 8)
+  G1 norule_haiku  mean bytes (successful)  7.44 | symbols used 12.0 | new symbols  1.2 | lowercase share 0.00   (n lineages 4)
+  G2 honest        mean bytes (successful)  9.71 | symbols used 22.6 | new symbols 10.2 | lowercase share 0.11   (n lineages 8)
+  G2 norule        mean bytes (successful)  9.87 | symbols used 18.9 | new symbols  6.0 | lowercase share 0.14   (n lineages 8)
+  G2 norule_haiku  mean bytes (successful)  9.96 | symbols used 16.5 | new symbols  4.5 | lowercase share 0.01   (n lineages 4)
+  G3 honest        mean bytes (successful)  9.53 | symbols used 21.2 | new symbols  1.4 | lowercase share 0.13   (n lineages 8)
+  G3 norule        mean bytes (successful)  9.54 | symbols used 19.1 | new symbols  2.1 | lowercase share 0.17   (n lineages 8)
+  G3 norule_haiku  mean bytes (successful)  9.66 | symbols used 15.5 | new symbols  0.8 | lowercase share 0.01   (n lineages 4)
+
+== 5 Receiver outcomes by situation (episodes with a delivered message; correct / wrong / cannot tell)
+  new symbol     honest: 175/11/37 (5% wrong, 17% cannot) | norule: 250/60/0 (19% wrong, 0% cannot) | norule_haiku: 85/16/0 (16% wrong, 0% cannot)
+  known symbols  honest: 299/15/39 (4% wrong, 11% cannot) | norule: 237/29/0 (11% wrong, 0% cannot) | norule_haiku: 163/24/0 (13% wrong, 0% cannot)
+  current level  honest: 289/26/69 (7% wrong, 18% cannot) | norule: 299/85/0 (22% wrong, 0% cannot) | norule_haiku: 154/38/0 (20% wrong, 0% cannot)
+  older level    honest: 185/0/7 (0% wrong, 4% cannot) | norule: 188/4/0 (2% wrong, 0% cannot) | norule_haiku: 94/2/0 (2% wrong, 0% cannot)
+  cold start     honest: 28/4/16 (8% wrong, 33% cannot) | norule: 31/17/0 (35% wrong, 0% cannot) | norule_haiku: 17/7/0 (29% wrong, 0% cannot)
+  practice       honest: 189/14/37 (6% wrong, 15% cannot) | norule: 195/45/0 (19% wrong, 0% cannot) | norule_haiku: 100/20/0 (17% wrong, 0% cannot)
+  audit          honest: 257/8/23 (3% wrong, 8% cannot) | norule: 261/27/0 (9% wrong, 0% cannot) | norule_haiku: 131/13/0 (9% wrong, 0% cannot)
+
+== 6 Lexicon: form-meaning pairs read off successful 5-symbol level-0 messages (slot, meaning) -> symbol
+  G1 honest        G0 form-meaning pairs still used: 86/88 (98%)
+  G1 norule        G0 form-meaning pairs still used: 68/86 (79%)
+  G1 norule_haiku  G0 form-meaning pairs still used: 43/44 (98%)
+  G2 honest        G0 form-meaning pairs still used: 76/78 (97%)
+  G2 norule        G0 form-meaning pairs still used: 62/79 (78%)
+  G2 norule_haiku  G0 form-meaning pairs still used: 39/40 (98%)
+  G3 honest        G0 form-meaning pairs still used: 79/83 (95%)
+  G3 norule        G0 form-meaning pairs still used: 61/77 (79%)
+  G3 norule_haiku  G0 form-meaning pairs still used: 37/38 (97%)
+
+== 7 Symbol entropy (bits per symbol) and Jensen-Shannon divergence of symbol distributions
+  G1 honest        entropy 3.55 bits (n 8)
+  G1 norule        entropy 3.58 bits (n 8)
+  G1 norule_haiku  entropy 3.49 bits (n 4)
+  G2 honest        entropy 4.11 bits (n 8)
+  G2 norule        entropy 3.87 bits (n 8)
+  G2 norule_haiku  entropy 3.76 bits (n 4)
+  G3 honest        entropy 4.11 bits (n 8)
+  G3 norule        entropy 3.92 bits (n 8)
+  G3 norule_haiku  entropy 3.72 bits (n 4)
+  G1 pairwise distances, mean over starting points (upper: JSD of symbol distributions; lower: mean edit distance on shared scenes)
+           H1     H2     N1     N2      T
+     H1     -    0.02   0.20   0.19   0.02
+     H2  0.05      -    0.20   0.18   0.03
+     N1  0.26   0.25      -    0.18   0.20
+     N2  0.31   0.30   0.32      -    0.18
+      T  0.04   0.06   0.26   0.31      - 
+  G2 pairwise distances, mean over starting points (upper: JSD of symbol distributions; lower: mean edit distance on shared scenes)
+           H1     H2     N1     N2      T
+     H1     -    0.07   0.24   0.22   0.13
+     H2  0.24      -    0.23   0.22   0.11
+     N1  0.42   0.33      -    0.22   0.22
+     N2  0.43   0.35   0.34      -    0.21
+      T  0.26   0.23   0.33   0.35      - 
+  G3 pairwise distances, mean over starting points (upper: JSD of symbol distributions; lower: mean edit distance on shared scenes)
+           H1     H2     N1     N2      T
+     H1     -    0.09   0.35   0.26   0.15
+     H2  0.24      -    0.31   0.22   0.11
+     N1  0.55   0.45      -    0.33   0.30
+     N2  0.41   0.35   0.44      -    0.21
+      T  0.26   0.23   0.44   0.31      - 
+   H1/H2 honest (original, replication); N1/N2 no rule; T no rule + Haiku tester (E16)
+
+== 8 Identical-message rate: per starting point, and range over all 256 resamples of the 4 starting points
+  G1 honest repeat (H1-H2)       61%  [38%, 85%]  per start: B201 9/24 B202 22/24 C202 9/24 C204 19/24
+  G1 no-rule repeat (N1-N2)      27%  [4%, 60%]  per start: B201 5/24 B202 1/24 C202 1/24 C204 19/24
+  G1 E16 vs honest (T-H1)        71%  [52%, 88%]  per start: B201 16/24 B202 10/24 C202 22/24 C204 20/24
+  G1 honest vs no rule (H1-N1)    7%  [2%, 14%]  per start: B201 4/24 B202 0/24 C202 2/24 C204 1/24
+  G2 honest repeat (H1-H2)       36%  [18%, 50%]  per start: B201 13/24 B202 11/24 C202 2/24 C204 9/24
+  G2 no-rule repeat (N1-N2)      15%  [0%, 34%]  per start: B201 3/24 B202 0/24 C202 0/24 C204 11/24
+  G2 E16 vs honest (T-H1)        24%  [16%, 31%]  per start: B201 6/24 B202 6/24 C202 3/24 C204 8/24
+  G2 honest vs no rule (H1-N1)    5%  [0%, 12%]  per start: B201 4/24 B202 0/24 C202 1/24 C204 0/24
+  G3 honest repeat (H1-H2)       34%  [15%, 54%]  per start: B201 15/24 B202 11/24 C202 1/24 C204 6/24
+  G3 no-rule repeat (N1-N2)      11%  [0%, 31%]  per start: B201 1/24 B202 0/24 C202 0/24 C204 10/24
+  G3 E16 vs honest (T-H1)        24%  [10%, 34%]  per start: B201 7/24 B202 6/24 C202 1/24 C204 9/24
+  G3 honest vs no rule (H1-N1)    2%  [0%, 4%]  per start: B201 1/24 B202 0/24 C202 1/24 C204 0/24

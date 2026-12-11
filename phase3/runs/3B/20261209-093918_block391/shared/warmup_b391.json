@@ -1,0 +1,34 @@
+{
+ "job": "support/extend/391",
+ "job_sha": "ca7d34e7c569212a",
+ "feedback": "Job 1 (extend a code to a new kind of meaning): your steps: inspect_records, draft_packet, test_packet, finish. Tests: 4/4. Final packet (292 bytes) evaluated on 8 unseen scenes: 8 succeeded.",
+ "feedback_sha": "44b2fc01773fe8a8",
+ "run": {
+  "job": "support/extend/391",
+  "family": "extend",
+  "policy_sha": "7420b37dc634b1af",
+  "valid": true,
+  "why": null,
+  "actions": [
+   "inspect_records",
+   "draft_packet",
+   "test_packet",
+   "finish"
+  ],
+  "tests": [
+   {
+    "exact": 4,
+    "n": 4
+   }
+  ],
+  "eval": {
+   "exact": 8,
+   "n": 8,
+   "errors": {}
+  },
+  "calls": 12,
+  "cost_usd": 0.193082,
+  "packet_bytes": 292,
+  "packet_sha": "a84a4c50ee88a48a"
+ }
+}

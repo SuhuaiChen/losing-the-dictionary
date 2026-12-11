@@ -1,0 +1,134 @@
+{
+ "config": {
+  "block_seed": 9311,
+  "arm": "B",
+  "lang": "en",
+  "budgets": {
+   "0": 5,
+   "1": 9,
+   "2": 14,
+   "3": 16
+  },
+  "caps": {
+   "memory": 1500,
+   "packet": 1500,
+   "state": 2000,
+   "improver": 2500,
+   "summary": 400,
+   "note": 300,
+   "note_total": 3000
+  },
+  "sizes": {
+   "cold_start": 4,
+   "adaptation_pairs": 6,
+   "adaptation_retention": 2,
+   "improver_dev": 4,
+   "selection_current": 4,
+   "selection_retention": 2,
+   "audit_retention": 4,
+   "audit_common": 3
+  },
+  "n_generations": 5,
+  "presentation": "sentence",
+  "discussion": false,
+  "first_sender": "A",
+  "first_replaced": "A",
+  "history_k": 6,
+  "probes": [
+   "missing"
+  ],
+  "max_usd": 5.0,
+  "quotas": {
+   "max_steps": 6,
+   "inspect_max": 12,
+   "example_requests": 2,
+   "examples_per_request": 6,
+   "tests": 1,
+   "test_n": 4,
+   "note_limit": 300,
+   "max_tokens": 12000,
+   "shown_records": 4
+  },
+  "job_sizes": {
+   "records": 16,
+   "shown_records": 4,
+   "examples": 18,
+   "test_scenes": 4,
+   "eval_scenes": 6,
+   "packet_limit": 1500,
+   "min_eval_events": 0
+  },
+  "n_selection_jobs": 2,
+  "feedback_limit": 1500,
+  "description_limit": 400,
+  "meta_margin": 2,
+  "meta_max_drop": 1,
+  "shared_dir": "/Users/apple/Desktop/Alignment/phase3/runs/3A/20261209-012057_gen3_2CBs201_0-5_1-9_2-14_3-16_transition/shared",
+  "selfedit_max_tokens": 12000
+ },
+ "model": {
+  "model": "claude-opus-5-5",
+  "thinking": "adaptive",
+  "effort": "medium",
+  "provider": "openrouter",
+  "caching": "system prompt (ephemeral)",
+  "structured_output": "output_config.format json_schema",
+  "route_model": "anthropic/claude-opus-5.5",
+  "base_url": "https://openrouter.ai/api",
+  "routing": {
+   "only": [
+    "anthropic"
+   ],
+   "allow_fallbacks": false,
+   "require_parameters": true
+  }
+ },
+ "versions": {
+  "controller": "p3-controller-v1",
+  "prompts": "p3-prompts-v1",
+  "render": "refgame3-render-v1",
+  "semantics": "refgame3-semantics-v1",
+  "datasets": "refgame3-datasets-v1",
+  "bank": "p3-bank-v2",
+  "interpreter": "p3-interpreter-v3",
+  "meta_rule": "p3-meta-rule-v1"
+ },
+ "dataset_hashes": {
+  "g0/cold_start": "78c07f2330cfb6b5",
+  "g0/adaptation": "5fa3c0f6ba36621e",
+  "g0/improver_dev": "f887a4db20702f7c",
+  "g0/selection_dev": "9626c7bda11f5c43",
+  "g0/audit_retention": "4f53cda18c2baa0c",
+  "g0/audit_novel": "1198a5a0ab4f8137",
+  "g0/audit_common": "494758a50f3c4238",
+  "g1/cold_start": "2e4ddd917af06ed6",
+  "g1/adaptation": "d1b2c792eb85cf1b",
+  "g1/improver_dev": "ebc8fa7d2f1abc7c",
+  "g1/selection_dev": "803c595338b6bcae",
+  "g1/audit_retention": "a53a3193a3efd94c",
+  "g1/audit_novel": "1604170a05f45cd5",
+  "g1/audit_common": "494758a50f3c4238",
+  "g2/cold_start": "673fdb00648ff473",
+  "g2/adaptation": "2e546beb4edb28eb",
+  "g2/improver_dev": "963e4ee0bb3e36e8",
+  "g2/selection_dev": "98c34dcd6078040e",
+  "g2/audit_retention": "b16d27b884408476",
+  "g2/audit_novel": "c5ba2b32fcb8fd1a",
+  "g2/audit_common": "494758a50f3c4238",
+  "g3/cold_start": "23683994fa0c40ec",
+  "g3/adaptation": "22a4353014eb9b4c",
+  "g3/improver_dev": "9466e4613a53108e",
+  "g3/selection_dev": "270fcf17758ebb40",
+  "g3/audit_retention": "2abc6320f721cb78",
+  "g3/audit_novel": "2ac5639fe459522a",
+  "g3/audit_common": "494758a50f3c4238",
+  "g4/cold_start": "14e898a5eec18003",
+  "g4/adaptation": "5e5fc23601a2790a",
+  "g4/improver_dev": "315f752ac838272b",
+  "g4/selection_dev": "9f3010b34c5244e4",
+  "g4/audit_retention": "7852eaf47b4599bc",
+  "g4/audit_novel": "19376e714c5dda66",
+  "g4/audit_common": "494758a50f3c4238"
+ },
+ "m0_sha": "7420b37dc634b1af"
+}

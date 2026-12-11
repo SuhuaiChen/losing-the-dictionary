@@ -1,0 +1,152 @@
+{
+ "generation": 3,
+ "speakers": {
+  "B": {
+   "slot": "B",
+   "uid": "B@g2",
+   "lang": "en",
+   "memory": "Notes (partner A). ASCII only, no spaces.\nEvent = 5 chars: ActorColour ActorShape Action TargetColour TargetShape.\nColours: R red, B blue, G green, Y yellow. Shapes: C circle, S square, T triangle, * star. Actions: F follows, L pulls, P pushes.\nOne event: YSLBT = yellow square pulls blue triangle (once).\nTwo events: write in order, joined.\nRULE 1: in a later event, an object already named is written as COLOUR ONLY.\n- G*FYTYLB* = G* follows YT, then YT pulls B*.\n- YTPBCB*PY = YT pushes BC, then B* pushes YT.\nRULE 2: a SHAPE-ONLY token is a NEW object with the SAME COLOUR as the other object in its event. Never a reuse.\n- YTFBCGSLC = YT follows BC, then GS pulls a green circle.\nIf event 1 has two same-colour objects and one is reused: shrink event 1 by rule 2, write reused object in full in event 2.\n- RTL*BCPR* = RT pulls R*, then BC pushes R*.\nTIMING (all WORKED): suffix 'long' = for a long time; suffix '2' = twice; no suffix = once; '=' between events = same time (no separator = sequential).\n- GTFRClong=YCPG = GT follows RC long, simultaneously YC pushes GT.\n- GCLBS2BCLG = GC pulls BS twice, then BC pulls GC (ep5, success).\nIf room tight, could use 'L' for long? Untested; prefer 'long'.\nLast resort (untested): one lowercase letter per object a-p = colour*4+shape, order RC RT RS R* BC BT BS B* GC GT GS G* YC YT YS Y*. Actions uppercase, e.g. nFekLi.\nA once sent R^lR*,Bop (^ triangle, l pulls, o circle, p pushes). Decode odd messages sensibly. Watch byte limit tightly.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "newcomer"
+  },
+  "A": {
+   "slot": "A",
+   "uid": "A@g1",
+   "lang": "en",
+   "memory": "Notes (I am A). New partner (extended scenes: up to 3 events, once/twice/long, simultaneity). Code per event = actor colour, actor shape, action, target colour, target shape. Colours R B G Y. Shapes C circle, S square, T triangle, * star. Actions F follows, L pulls, P pushes. Frequency suffix: none=once, 2=twice, 'long'=long time (works both ways; shorter alternative unknown, maybe propose '~' if bytes tight). Simultaneity: '=' between two simultaneous events. Events in order, concatenated. Reuse rule: object already mentioned written as COLOUR ONLY (shape dropped). Shape-only token (no colour) = new object with same colour as other object in that event. If same-colour ambiguity (two objects same colour mentioned), keep full token (partner wrote 'BCLGCGLBS2' full when two blues, fine). Ep3 SUCCESS (sent): 'YTFBTYPR*BFBS2'. Ep4 SUCCESS (recv): 'GTFRClong=YCPG'. Ep5 SUCCESS (sent): 'GCLBS2BCLG'. Ep6 SUCCESS (recv, limit 9): 'GSLYSYPRT'. Ep7 SUCCESS (sent): 'YTPRS2=Y*LBS'. Ep8 SUCCESS (recv): 'YTFBTYPR*BFBS'. Ep9 SUCCESS (sent): 'YCPGTlong=GFRC'. Ep10 SUCCESS (recv, limit 5): 'G*PGS'. Ep11 SUCCESS (sent, limit 14): 'YTPRS2Y*LBS'. Ep12 SUCCESS (recv, limit 14): 'BCLGCGLBS2' (reused green circle as 'G'). Limits tight-ish; keep minimal. New partner record: 10/10. Old record: 9 successes, 1 failure (misread shape-only token).",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "survivor"
+  }
+ },
+ "packet": "Notes (new player; partner A). ASCII only, no spaces.\nEvent = 5 chars: ActorColour ActorShape Action TargetColour TargetShape.\nColours: R red, B blue, G green, Y yellow. Shapes: C circle, S square, T triangle, * star. Actions: F follows, L pulls, P pushes.\nOne event: YSLBT = yellow square pulls blue triangle.\nTwo events: write them in order, joined.\nRULE 1: in event 2, an object from event 1 is written as its COLOUR ONLY.\n- G*FYTYLB* = G* follows YT, then YT pulls B*.\n- GCPB*RTFG = GC pushes B*, then RT follows GC.\n- YTPBCB*PY = YT pushes BC, then B* pushes YT.\nRULE 2: a SHAPE-ONLY token is a NEW object with the SAME COLOUR as the other object in its event. It is never a reuse.\n- YTFBCGSLC = YT follows BC, then GS pulls a green circle.\nUse rule 2 to save a byte when 10 would be needed.\nIf event 1 has two same-colour objects and one is reused: shrink event 1 by rule 2, then write the reused object in full in event 2.\n- RTL*BCPR* = RT pulls R*, then BC pushes the R*.\n- A full token naming an event-1 object means that same object.\nParsing: F/L/P split actor from target. A lone colour is a reuse; a lone shape follows rule 2.\nLast resort (untested, A may not know it): one lowercase letter per object, a-p = colour*4+shape, in the order RC RT RS R* BC BT BS B* GC GT GS G* YC YT YS Y*. Actions stay uppercase, e.g. nFekLi.\nA once sent R^lR*,Bop (^ triangle, l pulls, o circle, p pushes). Decode odd messages sensibly.",
+ "language_state": "Gen1 (A + B). Format: 5 chars per event = ActorColour ActorShape Action TargetColour TargetShape. Colours R B G Y; shapes C circle, S square, T triangle, * star; actions F follows, L pulls, P pushes. Two events are joined in order. Limits seen: 5 (one event), 9 (two events). Rule 1 (reuse): in event 2, an object from event 1 is written as its colour letter only (actor or target). Successful examples: G*FYTYLB*, YTPBCYPB*, YTPBCB*PY, YTFBCBLGC, GCPB*RTFG. Rule 2 (in A's memory after the ep8 failure): a shape-only token (no colour) is a NEW object with the same colour as the other object in its event. Ep8 'YTFBCGSLC' was meant as GS pulls a green circle; B misread it as a reuse. Unsolved: two events with no shared object and no same-colour pair need 10 bytes at limit 9. B invented a lowercase code (a-p = colour*4+shape, order RC RT RS R* BC BT BS B* GC GT GS G* YC YT YS Y*). It is untested and unknown to A. In ep1, before practice, A sent the odd 'R^lR*,Bop' and it succeeded. Ambiguity: if event 1 has two same-colour objects, colour-only reuse is unclear. The packet's fix is to shrink event 1 with rule 2, then write the reused object in full in event 2. Record: 10 of 11 succeeded.",
+ "improver": "Development instructions (initial version).\nStudy this generation's records: which messages succeeded, which failed and why, and what the players wrote to each other. Identify the conventions the players actually used, and where they were inconsistent or failed. Update the language state so that it records the established conventions accurately and concisely. Write the teaching packet so that a new player who has never played can, from the packet alone, send and understand messages the way the current players do, for the kinds of scenes introduced most recently and for those from earlier generations. Keep every output within its limit.",
+ "improver_origin": "M0",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": false,
+    "first_why": null,
+    "packet_sha": "5cbcb16aa7146fdc",
+    "state_sha": "e43f3a99dd097a4e",
+    "improver_sha": "9d7c1510c34418f6",
+    "summary": "Recorded the 5-char code (colour,shape,action,colour,shape; R/B/G/Y, C/S/T, P/L/F) used successfully in all 8 episodes. Resolved hidden star conflict (A planned 'A', B planned 'X') by teaching X to match B, who stays, plus reading any unknown shape letter as star. Added answer format, examples, role note.",
+    "packet_bytes": 1134,
+    "improver_bytes": 643
+   },
+   "selection": {
+    "accepted": false,
+    "scores": {
+     "incumbent": {
+      "exact": 4,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 0
+     },
+     "candidate": {
+      "exact": 4,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 1134
+     }
+    }
+   },
+   "packet_sha_out": "e3b0c44298fc1c14",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  },
+  {
+   "generation": 1,
+   "level": 1,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": true,
+    "first_why": "teaching_packet 1704 bytes > 1500",
+    "packet_sha": "595a09921784ad8a",
+    "state_sha": "9c6e16c2f06f6f01",
+    "improver_sha": "9d7c1510c34418f6",
+    "summary": "First version. Recorded the 5-char-per-event code and colour-only reuse in event 2. Taught A's post-failure rule: a shape-only token is a new object sharing its event partner's colour. Added a fix for same-colour ambiguity and an untested last-resort code. Trimmed the packet to fit 1500 bytes. Goal: the new player matches A and avoids the ep8 misread.",
+    "packet_bytes": 1430,
+    "improver_bytes": 643
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 4,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 6.75,
+      "packet_bytes": 0
+     },
+     "candidate": {
+      "exact": 6,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 7.666666666666667,
+      "packet_bytes": 1430
+     }
+    }
+   },
+   "packet_sha_out": "595a09921784ad8a",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  },
+  {
+   "generation": 2,
+   "level": 2,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "595a09921784ad8a",
+   "state_sha_in": "9c6e16c2f06f6f01",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": true,
+    "first_why": "teaching_packet 1640 bytes > 1500",
+    "packet_sha": "6cb5f3414b1aef66",
+    "state_sha": "683d756a74e6979f",
+    "improver_sha": "9d7c1510c34418f6",
+    "summary": "Added the gen2 timing conventions A and B used successfully: suffix 2=twice, lowercase 'long', '=' for simultaneity, with the simultaneous pair's order free. Added verified examples, including 3-event and rule-2 cases. Dropped the untested lowercase code. Partner is now B. Trimmed the packet to fit the limit. Recorded the byte-limit risk of 'long' in the state.",
+    "packet_bytes": 1340,
+    "improver_bytes": 643
+   },
+   "selection": {
+    "accepted": false,
+    "scores": {
+     "incumbent": {
+      "exact": 6,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 10.333333333333334,
+      "packet_bytes": 1430
+     },
+     "candidate": {
+      "exact": 5,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 10.2,
+      "packet_bytes": 1340
+     }
+    }
+   },
+   "packet_sha_out": "595a09921784ad8a",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  }
+ ]
+}

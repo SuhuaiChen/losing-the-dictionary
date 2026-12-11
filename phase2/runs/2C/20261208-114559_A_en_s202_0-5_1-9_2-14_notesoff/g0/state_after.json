@@ -1,0 +1,39 @@
+{
+ "generation": 1,
+ "speakers": {
+  "A": {
+   "slot": "A",
+   "uid": "A@g0",
+   "lang": "en",
+   "memory": "Game notes (A). Ep1: sent 'G*PRO' (5B) for green star pushes red circle; partner could not tell (first msg should have been English). Ep2 (recv): 'YOLB^'=yellow circle pulls blue triangle; OK. Ep3 (send): 'G#PB#'; OK. Ep4 (recv): 'YOFB#'; OK. Ep5 (send): 'Y#LB^'; OK. Ep6 (recv): 'Y*PRO'; OK. Ep7 (send): 'YOFR#'=yellow circle follows red square; OK. Ep8 (recv): 'G#PBO'=green square pushes blue circle; OK. Every code part confirmed by use; the code works reliably. SHARED CODE (use exactly): 5 bytes [Colour][Shape][Action][Colour][Shape], actor first then target. Colours uppercase: R=red B=blue G=green Y=yellow. Shapes: O=circle ^=triangle *=star #=square. Actions uppercase: P=pushes L=pulls F=follows. Example: green star pushes red circle = 'G*PRO'. Keep identical every time. If a scene has multiple events, concatenate 5-byte blocks in order (untested; if limit allows, maybe separate with space). As receiver: decode with this scheme; if truly ambiguous, say cannot tell. Roles alternate: odd eps I send, even eps I receive. Next episode (9) I am likely sender. Update partner conventions here after each episode.",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  },
+  "B": {
+   "slot": "B",
+   "uid": "B@g0",
+   "lang": "en",
+   "memory": "Game: scenes = one event, actor acts on target. 5-byte limit so far.\nCode format (shared, confirmed): [actor colour][actor shape][action][target colour][target shape].\nColours: R red, B blue, G green, Y yellow.\nShapes: * star, O circle, ^ triangle, # square (all confirmed).\nActions: P pushes, L pulls, F follows (all confirmed).\nAs sender: keep this exact format, e.g. Y^LB# = yellow triangle pulls blue square.\nAs receiver: decode with this format. If a symbol is new but only one meaning is left by elimination, accept it. Say cannot tell only if truly ambiguous (missing/garbled).\nIf limit grows or multiple events appear: likely concatenate 5-char codes in order (maybe separated by space or ;).\nLog: ep1 receiver, failed by saying cannot tell on G*PRO. ep2 sender YOLB^ ok. ep3 recv G#PB# ok. ep4 send YOFB# ok. ep5 recv Y#LB^ ok. ep6 send Y*PRO ok. ep7 recv YOFR# ok. ep8 send G#PBO ok.\nRoles alternate: next ep9 I am likely receiver.",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  }
+ },
+ "packet": "",
+ "language_state": "",
+ "improver": "Development instructions (initial version).\nStudy this generation's records: which messages succeeded, which failed and why, and what the players wrote to each other. Identify the conventions the players actually used, and where they were inconsistent or failed. Update the language state so that it records the established conventions accurately and concisely. Write the teaching packet so that a new player who has never played can, from the packet alone, send and understand messages the way the current players do, for the kinds of scenes introduced most recently and for those from earlier generations. Keep every output within its limit.",
+ "improver_origin": "M0",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "packet_sha_out": "e3b0c44298fc1c14",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  }
+ ]
+}

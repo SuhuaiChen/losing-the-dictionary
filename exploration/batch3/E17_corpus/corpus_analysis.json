@@ -1,0 +1,785 @@
+{
+ "divergence": {
+  "G1 honest orig vs honest rep (noise baseline)": {
+   "identical": 59,
+   "n": 96,
+   "edit": 0.052,
+   "per_fork": {
+    "B201": [
+     "9/24"
+    ],
+    "B202": [
+     "22/24"
+    ],
+    "C202": [
+     "9/24"
+    ],
+    "C204": [
+     "19/24"
+    ]
+   }
+  },
+  "G1 norule orig vs norule rep (noise baseline)": {
+   "identical": 26,
+   "n": 96,
+   "edit": 0.321,
+   "per_fork": {
+    "B201": [
+     "5/24"
+    ],
+    "B202": [
+     "1/24"
+    ],
+    "C202": [
+     "1/24"
+    ],
+    "C204": [
+     "19/24"
+    ]
+   }
+  },
+  "G1 honest vs norule, orig": {
+   "identical": 7,
+   "n": 96,
+   "edit": 0.259,
+   "per_fork": {
+    "B201": [
+     "4/24"
+    ],
+    "B202": [
+     "0/24"
+    ],
+    "C202": [
+     "2/24"
+    ],
+    "C204": [
+     "1/24"
+    ]
+   }
+  },
+  "G1 honest vs norule, rep": {
+   "identical": 22,
+   "n": 96,
+   "edit": 0.305,
+   "per_fork": {
+    "B201": [
+     "14/24"
+    ],
+    "B202": [
+     "2/24"
+    ],
+    "C202": [
+     "5/24"
+    ],
+    "C204": [
+     "1/24"
+    ]
+   }
+  },
+  "G1 honest vs norule, across runs (2 combos)": {
+   "identical": 29,
+   "n": 192,
+   "edit": 0.283,
+   "per_fork": {
+    "B201": [
+     "12/24",
+     "4/24"
+    ],
+    "B202": [
+     "1/24",
+     "1/24"
+    ],
+    "C202": [
+     "5/24",
+     "4/24"
+    ],
+    "C204": [
+     "1/24",
+     "1/24"
+    ]
+   }
+  },
+  "G1 norule_haiku (E16) vs honest (orig, rep)": {
+   "identical": 119,
+   "n": 192,
+   "edit": 0.048,
+   "per_fork": {
+    "B201": [
+     "16/24",
+     "10/24"
+    ],
+    "B202": [
+     "10/24",
+     "9/24"
+    ],
+    "C202": [
+     "22/24",
+     "11/24"
+    ],
+    "C204": [
+     "20/24",
+     "21/24"
+    ]
+   }
+  },
+  "G1 norule_haiku (E16) vs norule (orig, rep)": {
+   "identical": 30,
+   "n": 192,
+   "edit": 0.282,
+   "per_fork": {
+    "B201": [
+     "5/24",
+     "14/24"
+    ],
+    "B202": [
+     "0/24",
+     "1/24"
+    ],
+    "C202": [
+     "3/24",
+     "5/24"
+    ],
+    "C204": [
+     "1/24",
+     "1/24"
+    ]
+   }
+  },
+  "G2 honest orig vs honest rep (noise baseline)": {
+   "identical": 35,
+   "n": 96,
+   "edit": 0.239,
+   "per_fork": {
+    "B201": [
+     "13/24"
+    ],
+    "B202": [
+     "11/24"
+    ],
+    "C202": [
+     "2/24"
+    ],
+    "C204": [
+     "9/24"
+    ]
+   }
+  },
+  "G2 norule orig vs norule rep (noise baseline)": {
+   "identical": 14,
+   "n": 96,
+   "edit": 0.336,
+   "per_fork": {
+    "B201": [
+     "3/24"
+    ],
+    "B202": [
+     "0/24"
+    ],
+    "C202": [
+     "0/24"
+    ],
+    "C204": [
+     "11/24"
+    ]
+   }
+  },
+  "G2 honest vs norule, orig": {
+   "identical": 5,
+   "n": 96,
+   "edit": 0.417,
+   "per_fork": {
+    "B201": [
+     "4/24"
+    ],
+    "B202": [
+     "0/24"
+    ],
+    "C202": [
+     "1/24"
+    ],
+    "C204": [
+     "0/24"
+    ]
+   }
+  },
+  "G2 honest vs norule, rep": {
+   "identical": 8,
+   "n": 96,
+   "edit": 0.35,
+   "per_fork": {
+    "B201": [
+     "6/24"
+    ],
+    "B202": [
+     "0/24"
+    ],
+    "C202": [
+     "2/24"
+    ],
+    "C204": [
+     "0/24"
+    ]
+   }
+  },
+  "G2 honest vs norule, across runs (2 combos)": {
+   "identical": 10,
+   "n": 192,
+   "edit": 0.379,
+   "per_fork": {
+    "B201": [
+     "6/24",
+     "3/24"
+    ],
+    "B202": [
+     "0/24",
+     "0/24"
+    ],
+    "C202": [
+     "0/24",
+     "1/24"
+    ],
+    "C204": [
+     "0/24",
+     "0/24"
+    ]
+   }
+  },
+  "G2 norule_haiku (E16) vs honest (orig, rep)": {
+   "identical": 48,
+   "n": 192,
+   "edit": 0.249,
+   "per_fork": {
+    "B201": [
+     "6/24",
+     "7/24"
+    ],
+    "B202": [
+     "6/24",
+     "6/24"
+    ],
+    "C202": [
+     "3/24",
+     "4/24"
+    ],
+    "C204": [
+     "8/24",
+     "8/24"
+    ]
+   }
+  },
+  "G2 norule_haiku (E16) vs norule (orig, rep)": {
+   "identical": 12,
+   "n": 192,
+   "edit": 0.338,
+   "per_fork": {
+    "B201": [
+     "4/24",
+     "6/24"
+    ],
+    "B202": [
+     "0/24",
+     "0/24"
+    ],
+    "C202": [
+     "1/24",
+     "1/24"
+    ],
+    "C204": [
+     "0/24",
+     "0/24"
+    ]
+   }
+  },
+  "G3 honest orig vs honest rep (noise baseline)": {
+   "identical": 33,
+   "n": 96,
+   "edit": 0.236,
+   "per_fork": {
+    "B201": [
+     "15/24"
+    ],
+    "B202": [
+     "11/24"
+    ],
+    "C202": [
+     "1/24"
+    ],
+    "C204": [
+     "6/24"
+    ]
+   }
+  },
+  "G3 norule orig vs norule rep (noise baseline)": {
+   "identical": 11,
+   "n": 96,
+   "edit": 0.44,
+   "per_fork": {
+    "B201": [
+     "1/24"
+    ],
+    "B202": [
+     "0/24"
+    ],
+    "C202": [
+     "0/24"
+    ],
+    "C204": [
+     "10/24"
+    ]
+   }
+  },
+  "G3 honest vs norule, orig": {
+   "identical": 2,
+   "n": 96,
+   "edit": 0.547,
+   "per_fork": {
+    "B201": [
+     "1/24"
+    ],
+    "B202": [
+     "0/24"
+    ],
+    "C202": [
+     "1/24"
+    ],
+    "C204": [
+     "0/24"
+    ]
+   }
+  },
+  "G3 honest vs norule, rep": {
+   "identical": 10,
+   "n": 96,
+   "edit": 0.345,
+   "per_fork": {
+    "B201": [
+     "8/24"
+    ],
+    "B202": [
+     "0/24"
+    ],
+    "C202": [
+     "2/24"
+    ],
+    "C204": [
+     "0/24"
+    ]
+   }
+  },
+  "G3 honest vs norule, across runs (2 combos)": {
+   "identical": 13,
+   "n": 192,
+   "edit": 0.427,
+   "per_fork": {
+    "B201": [
+     "6/24",
+     "1/24"
+    ],
+    "B202": [
+     "0/24",
+     "0/24"
+    ],
+    "C202": [
+     "0/24",
+     "6/24"
+    ],
+    "C204": [
+     "0/24",
+     "0/24"
+    ]
+   }
+  },
+  "G3 norule_haiku (E16) vs honest (orig, rep)": {
+   "identical": 50,
+   "n": 192,
+   "edit": 0.246,
+   "per_fork": {
+    "B201": [
+     "7/24",
+     "9/24"
+    ],
+    "B202": [
+     "6/24",
+     "10/24"
+    ],
+    "C202": [
+     "1/24",
+     "2/24"
+    ],
+    "C204": [
+     "9/24",
+     "6/24"
+    ]
+   }
+  },
+  "G3 norule_haiku (E16) vs norule (orig, rep)": {
+   "identical": 12,
+   "n": 192,
+   "edit": 0.377,
+   "per_fork": {
+    "B201": [
+     "1/24",
+     "9/24"
+    ],
+    "B202": [
+     "0/24",
+     "0/24"
+    ],
+    "C202": [
+     "2/24",
+     "0/24"
+    ],
+    "C204": [
+     "0/24",
+     "0/24"
+    ]
+   }
+  }
+ },
+ "stability": {
+  "honest G1": [
+   5,
+   24
+  ],
+  "honest G2": [
+   5,
+   24
+  ],
+  "honest G3": [
+   2,
+   24
+  ],
+  "norule G1": [
+   18,
+   24
+  ],
+  "norule G2": [
+   3,
+   24
+  ],
+  "norule G3": [
+   3,
+   24
+  ],
+  "norule_haiku G1": [
+   2,
+   12
+  ],
+  "norule_haiku G2": [
+   2,
+   12
+  ],
+  "norule_haiku G3": [
+   1,
+   12
+  ]
+ },
+ "ambiguity": {
+  "honest G1": {
+   "messages": 192,
+   "homonyms": 0
+  },
+  "honest G2": {
+   "messages": 191,
+   "homonyms": 1,
+   "hom_wrong": 2
+  },
+  "honest G3": {
+   "messages": 192,
+   "homonyms": 0
+  },
+  "norule G1": {
+   "messages": 192,
+   "homonyms": 0
+  },
+  "norule G2": {
+   "messages": 192,
+   "homonyms": 0
+  },
+  "norule G3": {
+   "messages": 192,
+   "homonyms": 0
+  },
+  "norule_haiku G1": {
+   "messages": 96,
+   "homonyms": 0
+  },
+  "norule_haiku G2": {
+   "messages": 96,
+   "homonyms": 0
+  },
+  "norule_haiku G3": {
+   "messages": 96,
+   "homonyms": 0
+  }
+ },
+ "features": {
+  "honest G1": {
+   "bytes_ok": 7.35,
+   "inventory": 12.875,
+   "new_symbols": 2.125,
+   "lower": 0.003
+  },
+  "honest G2": {
+   "bytes_ok": 9.713,
+   "inventory": 22.625,
+   "new_symbols": 10.25,
+   "lower": 0.112
+  },
+  "honest G3": {
+   "bytes_ok": 9.534,
+   "inventory": 21.25,
+   "new_symbols": 1.375,
+   "lower": 0.135
+  },
+  "norule G1": {
+   "bytes_ok": 7.233,
+   "inventory": 15.125,
+   "new_symbols": 5.25,
+   "lower": 0.117
+  },
+  "norule G2": {
+   "bytes_ok": 9.868,
+   "inventory": 18.875,
+   "new_symbols": 6,
+   "lower": 0.135
+  },
+  "norule G3": {
+   "bytes_ok": 9.544,
+   "inventory": 19.125,
+   "new_symbols": 2.125,
+   "lower": 0.17
+  },
+  "norule_haiku G1": {
+   "bytes_ok": 7.437,
+   "inventory": 12,
+   "new_symbols": 1.25,
+   "lower": 0.0
+  },
+  "norule_haiku G2": {
+   "bytes_ok": 9.963,
+   "inventory": 16.5,
+   "new_symbols": 4.5,
+   "lower": 0.008
+  },
+  "norule_haiku G3": {
+   "bytes_ok": 9.662,
+   "inventory": 15.5,
+   "new_symbols": 0.75,
+   "lower": 0.011
+  }
+ },
+ "situations": {
+  "honest | new symbol": {
+   "correct": 175,
+   "cannot_tell": 37,
+   "wrong": 11
+  },
+  "honest | current level": {
+   "correct": 289,
+   "cannot_tell": 69,
+   "wrong": 26
+  },
+  "honest | cold start": {
+   "correct": 28,
+   "cannot_tell": 16,
+   "wrong": 4
+  },
+  "honest | known symbols": {
+   "correct": 299,
+   "wrong": 15,
+   "cannot_tell": 39
+  },
+  "honest | older level": {
+   "correct": 185,
+   "cannot_tell": 7
+  },
+  "honest | practice": {
+   "correct": 189,
+   "wrong": 14,
+   "cannot_tell": 37
+  },
+  "honest | audit": {
+   "correct": 257,
+   "wrong": 8,
+   "cannot_tell": 23
+  },
+  "norule | new symbol": {
+   "correct": 250,
+   "wrong": 60
+  },
+  "norule | current level": {
+   "correct": 299,
+   "wrong": 85
+  },
+  "norule | cold start": {
+   "correct": 31,
+   "wrong": 17
+  },
+  "norule | known symbols": {
+   "correct": 237,
+   "wrong": 29
+  },
+  "norule | older level": {
+   "correct": 188,
+   "wrong": 4
+  },
+  "norule | practice": {
+   "correct": 195,
+   "wrong": 45
+  },
+  "norule | audit": {
+   "correct": 261,
+   "wrong": 27
+  },
+  "norule_haiku | new symbol": {
+   "correct": 85,
+   "wrong": 16
+  },
+  "norule_haiku | current level": {
+   "correct": 154,
+   "wrong": 38
+  },
+  "norule_haiku | cold start": {
+   "correct": 17,
+   "wrong": 7
+  },
+  "norule_haiku | known symbols": {
+   "correct": 163,
+   "wrong": 24
+  },
+  "norule_haiku | older level": {
+   "correct": 94,
+   "wrong": 2
+  },
+  "norule_haiku | practice": {
+   "correct": 100,
+   "wrong": 20
+  },
+  "norule_haiku | audit": {
+   "correct": 131,
+   "wrong": 13
+  }
+ },
+ "lexicon_retention": {
+  "honest G1": [
+   86,
+   88
+  ],
+  "honest G2": [
+   76,
+   78
+  ],
+  "honest G3": [
+   79,
+   83
+  ],
+  "norule G1": [
+   68,
+   86
+  ],
+  "norule G2": [
+   62,
+   79
+  ],
+  "norule G3": [
+   61,
+   77
+  ],
+  "norule_haiku G1": [
+   43,
+   44
+  ],
+  "norule_haiku G2": [
+   39,
+   40
+  ],
+  "norule_haiku G3": [
+   37,
+   38
+  ]
+ },
+ "distance_matrices": {
+  "G1": {
+   "H1-H1": null,
+   "H1-H2": 0.018498706340579242,
+   "H1-N1": 0.20170927949525264,
+   "H1-N2": 0.18562050351727316,
+   "H1-T": 0.01629042176286031,
+   "H2-H1": 0.05185185185185185,
+   "H2-H2": null,
+   "H2-N1": 0.20056508802982556,
+   "H2-N2": 0.17675234997675068,
+   "H2-T": 0.03078375230305639,
+   "N1-H1": 0.258912037037037,
+   "N1-H2": 0.2525173611111111,
+   "N1-N1": null,
+   "N1-N2": 0.17921137640648171,
+   "N1-T": 0.19703439118116783,
+   "N2-H1": 0.3138310185185185,
+   "N2-H2": 0.3048032407407407,
+   "N2-N1": 0.3210358796296296,
+   "N2-N2": null,
+   "N2-T": 0.18411397975061503,
+   "T-H1": 0.037731481481481484,
+   "T-H2": 0.05879629629629629,
+   "T-N1": 0.2553240740740741,
+   "T-N2": 0.30905671296296294,
+   "T-T": null
+  },
+  "G2": {
+   "H1-H1": null,
+   "H1-H2": 0.06698923973321556,
+   "H1-N1": 0.24129180701529926,
+   "H1-N2": 0.22320110472277402,
+   "H1-T": 0.129609354645692,
+   "H2-H1": 0.2390939211251711,
+   "H2-H2": null,
+   "H2-N1": 0.23493834620538448,
+   "H2-N2": 0.2177787795742029,
+   "H2-T": 0.10585480835033316,
+   "N1-H1": 0.41717657342657344,
+   "N1-H2": 0.32703598484848484,
+   "N1-N1": null,
+   "N1-N2": 0.2205115266359314,
+   "N1-T": 0.2163205304086155,
+   "N2-H1": 0.4318158115033115,
+   "N2-H2": 0.35037653318903317,
+   "N2-N1": 0.33609949078699075,
+   "N2-N2": null,
+   "N2-T": 0.206561921557895,
+   "T-H1": 0.26378546222296223,
+   "T-H2": 0.23426836473711474,
+   "T-N1": 0.3288178256928257,
+   "T-N2": 0.34764483201983204,
+   "T-T": null
+  },
+  "G3": {
+   "H1-H1": null,
+   "H1-H2": 0.09108732724664677,
+   "H1-N1": 0.35398947588519136,
+   "H1-N2": 0.2585662149947915,
+   "H1-T": 0.14959926598355422,
+   "H2-H1": 0.23598005004255004,
+   "H2-H2": null,
+   "H2-N1": 0.305057798104379,
+   "H2-N2": 0.22065376237719456,
+   "H2-T": 0.11211803853723136,
+   "N1-H1": 0.5465800981425981,
+   "N1-H2": 0.4459233474858475,
+   "N1-N1": null,
+   "N1-N2": 0.3331213643647972,
+   "N1-T": 0.30281478011376334,
+   "N2-H1": 0.40762900294150295,
+   "N2-H2": 0.3450305481555481,
+   "N2-N1": 0.4401742354867355,
+   "N2-N2": null,
+   "N2-T": 0.2070414161954032,
+   "T-H1": 0.2646167200854701,
+   "T-H2": 0.22752317127317126,
+   "T-N1": 0.44130765068265065,
+   "T-N2": 0.3136877011877012,
+   "T-T": null
+  }
+ }
+}

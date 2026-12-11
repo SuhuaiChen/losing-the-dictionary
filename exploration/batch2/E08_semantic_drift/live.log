@@ -1,0 +1,26 @@
+{"calls_per_model": 90, "forecast_total": 1.809, "cap": 4.0}
+balance: {'key_limit_remaining': 133.38183630999998, 'time': '2026-12-10T14:50:28', 'account_remaining': 213.618}
+opus {"C1/A": [6, 0], "C1/B": [6, 6], "C1/C": [6, 0], "C1/D": [6, 0], "C1/E": [6, 6], "C2/A": [6, 0], "C2/B": [6, 0], "C2/C": [6, 0], "C2/D": [6, 0], "C2/E": [6, 0]}
+Traceback (most recent call last):
+  File "/Users/apple/Desktop/Alignment/GlossoGen/../exploration/batch2/E08_semantic_drift/run_e08.py", line 64, in <module>
+    return rows
+    ^^
+  File "/Users/apple/Desktop/Alignment/GlossoGen/../exploration/batch2/E08_semantic_drift/run_e08.py", line 57, in main
+    g = AS.shuffled(grid(), f"b2/E08/order/{model}")
+               ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/apple/Desktop/Alignment/GlossoGen/../exploration/batch2/E08_semantic_drift/run_e08.py", line 40, in run_model
+    """Rows already scored for this model in earlier (possibly guard-stopped) live sessions."""
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/apple/Desktop/Alignment/exploration/batch2/assay.py", line 46, in receive
+    res = F.ask(caller, log, system=system, user=user, gs=GS[cid], truths=item["truths"],
+                seed=f"b2/{item['item_id']}", purpose="receive", who="receiver",
+                tag={**tag, "item": item["item_id"], "kind": item["kind"], "template": item["template"],
+                     "packet_sha": F.sha(packet)})
+  File "/Users/apple/Desktop/Alignment/exploration/frozen.py", line 236, in ask
+    r = caller(purpose, who, system, user, schema, **tag)
+  File "/Users/apple/Desktop/Alignment/exploration/frozen.py", line 263, in __call__
+    return super().__call__(purpose, who, system, user, schema, max_tokens=max_tokens, **meta)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/apple/Desktop/Alignment/phase2/lineage/play.py", line 154, in __call__
+    raise GuardStop(f"spent ${self.spent:.3f}; the next call could pass ${self.max_usd}")
+lineage.play.GuardStop: spent $0.493; the next call could pass $0.54

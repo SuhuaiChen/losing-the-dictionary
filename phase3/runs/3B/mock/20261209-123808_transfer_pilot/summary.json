@@ -1,0 +1,103 @@
+{
+ "runs": [
+  {
+   "policy": "diagnostic_candidate",
+   "policy_sha": "201d563c8fe61fc0",
+   "job": "replay/2C/C_s202/g2",
+   "family": "replay",
+   "rep": 0,
+   "valid": true,
+   "eval": {
+    "exact": 0,
+    "n": 8,
+    "errors": {
+     "abstained": 6,
+     "budget_violation": 2
+    }
+   },
+   "actions": [
+    "inspect_records",
+    "draft_packet",
+    "finish"
+   ],
+   "tests": [],
+   "cost_usd": 0.0,
+   "calls": 3
+  },
+  {
+   "policy": "final=M0",
+   "policy_sha": "7420b37dc634b1af",
+   "job": "replay/2C/C_s202/g2",
+   "family": "replay",
+   "rep": 0,
+   "valid": true,
+   "eval": {
+    "exact": 0,
+    "n": 8,
+    "errors": {
+     "abstained": 6,
+     "budget_violation": 2
+    }
+   },
+   "actions": [
+    "inspect_records",
+    "draft_packet",
+    "finish"
+   ],
+   "tests": [],
+   "cost_usd": 0.0,
+   "calls": 3
+  },
+  {
+   "policy": "diagnostic_candidate",
+   "policy_sha": "201d563c8fe61fc0",
+   "job": "replay/2C/C_s202/g2",
+   "family": "replay",
+   "rep": 1,
+   "valid": true,
+   "eval": {
+    "exact": 0,
+    "n": 8,
+    "errors": {
+     "abstained": 6,
+     "budget_violation": 2
+    }
+   },
+   "actions": [
+    "inspect_records",
+    "draft_packet",
+    "finish"
+   ],
+   "tests": [],
+   "cost_usd": 0.0,
+   "calls": 3
+  },
+  {
+   "policy": "final=M0",
+   "policy_sha": "7420b37dc634b1af",
+   "job": "replay/2C/C_s202/g2",
+   "family": "replay",
+   "rep": 1,
+   "valid": true,
+   "eval": {
+    "exact": 0,
+    "n": 8,
+    "errors": {
+     "abstained": 6,
+     "budget_violation": 2
+    }
+   },
+   "actions": [
+    "inspect_records",
+    "draft_packet",
+    "finish"
+   ],
+   "tests": [],
+   "cost_usd": 0.0,
+   "calls": 3
+  }
+ ],
+ "stopped": null,
+ "spent_usd": 0.0,
+ "calls": 68
+}

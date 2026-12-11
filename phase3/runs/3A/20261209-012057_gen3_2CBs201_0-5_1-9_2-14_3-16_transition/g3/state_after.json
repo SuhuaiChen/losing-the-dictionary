@@ -1,0 +1,218 @@
+{
+ "generation": 4,
+ "speakers": {
+  "A": {
+   "slot": "A",
+   "uid": "A@g3",
+   "lang": "en",
+   "memory": "Game notes. Partner uses this code (12 of 13 past episodes succeeded).\nEvent block: actor colour, actor shape, action, target colour, target shape (e.g. BSFGT = blue square follows green triangle).\nColours R=red B=blue G=green Y=yellow. Shapes C=circle S=square T=triangle X=star. Actions P=pushes L=pulls F=follows.\nManner: single action letter = once. Doubled action letter = twice (BTLLYX = blue triangle pulls yellow star twice). Long time: unseen so far; maybe tripled letter or a marker such as '~'. Decode carefully.\nEvents in sequence: blocks are concatenated. '+' between blocks = at the same time (ep 8: BTLLYX+2LLGS succeeded).\nReuse digits in event 2 (any slot): 1 = event-1 actor, 2 = event-1 target ('the ...').\nGXFYT2LBX = green star follows yellow triangle; then the yellow triangle pulls a blue star.\nYTPBCBXP1 = yellow triangle pushes blue circle; then a blue star pushes the yellow triangle.\nA full 2-char object in event 2 is a NEW object.\nA bare shape letter with no colour (RTLRXBCPX) means the earlier object of that shape, if only one has it.\nNever drop letters any other way (YTFBCGSLC failed). Never exceed the byte limit; use digits and '+' to save bytes.\nFor 3 events, probably 3 = event-2 new object; be cautious.\nReceiver: answer in full words with order and manner, e.g. 'First, a green star follows a yellow triangle once. Then the yellow triangle pulls a blue star twice.' If garbled or ambiguous, say you cannot tell.\nRoles usually alternate; check each episode.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "newcomer"
+  },
+  "B": {
+   "slot": "B",
+   "uid": "B@g2",
+   "lang": "en",
+   "memory": "Game notes. Partner code (13 of 15 past eps succeeded).\nOne event = 5 chars, no spaces: actor colour, actor shape, action, target colour, target shape.\nColours R=red B=blue G=green Y=yellow. Shapes C=circle S=square T=triangle X=star. Actions P=pushes L=pulls F=follows.\nExample: BSFGT = a blue square follows a green triangle.\nManner: plain uppercase = once. Doubled letter = twice (YTPPRS). LOWERCASE action letter = for a long time.\nEvents in order: concatenate blocks.\nTight limit: object SAME as in event 1 replaced by digit: 1 = event-1 actor, 2 = event-1 target, in either slot, also in event 3.\nEp17 BSlYSGXLL11FYC = blue square pulls yellow square long; green star pulls blue square twice; blue square follows yellow circle. (success)\nDigit + action with NO target (e.g. '1f') = same pair as event 1: ep15 YSLLRXYTFFGX1f = ...; then yellow square follows red star long.\nA full 2-char object = NEW object.\n4-char block with shape lacking colour (RTLRXBCPX) = earlier object of that shape, if unique.\nSimultaneous events: no convention seen yet; if sending, maybe '=' between blocks.\nNever drop letters otherwise (YTFBCGSLC failed). Never exceed limit.\nReceiver: answer in full words, e.g. 'First, a yellow triangle pushes a red square twice. Then a yellow star pulls a blue square for a long time.' Only say cannot tell if truly ambiguous; parse greedily with these conventions first.\nSending: use same conventions.\nRoles usually alternate; check each episode.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "survivor"
+  }
+ },
+ "packet": "Game notes. Partner A uses this code.\nEvent block = actor colour, actor shape, action, target colour, target shape, no spaces. Colours R=red B=blue G=green Y=yellow. Shapes C=circle S=square T=triangle X=star. Actions P=pushes L=pulls F=follows. BSFGT = a blue square follows a green triangle.\nManner: capital action letter = once. Doubled = twice (BTLLYX). Lowercase action letter = for a long time (BSlYS). Older forms: suffix 'lng' = long, 'x2' = twice.\nEvents in order: concatenate blocks. '+' between two blocks = at the same time (BTLLYX+2LLGS).\nReuse: an object already seen is a digit: 1 = event-1 actor, 2 = event-1 target, 3 = event-2 actor, 4 = event-2 target. Full colour+shape = a NEW object. Every event keeps both slots: BSlYSGXLL11FYC = a blue square pulls a yellow square for a long time; then a green star pulls the blue square twice; then the blue square follows a yellow circle.\nLimits 5/9/14 bytes. Count bytes. Never drop letters or cut the end off (YSLLRXYTFFGX1f failed). Save bytes only with digits and lowercase long.\nReceiver: parse token by token (object = colour+shape or digit, then action letter(s)). Answer in full words with order, manner, 'at the same time', 'the' for reused objects, e.g. 'First, a red square follows a red star twice. Then a green star follows the red square for a long time.' If incomplete or ambiguous, say you cannot tell.\nRoles alternate; check each episode.",
+ "language_state": "Blocks: actor colour+shape, action, target colour+shape. R B G Y; C S T X; P L F. Once = capital action; twice = doubled capital; long = lowercase action (older: 'lng' suffix, 'x2'). Sequence = concatenation; '+' = simultaneous. Reuse digits 1/2 = event-1 actor/target, 3/4 = event-2 actor/target (3/4 unconfirmed). Failures: truncated 3-event messages over 14 bytes (#5,#15,#16); wrong action letter (#11); lowercase used for twice (#3).",
+ "policy": "Development instructions (initial version).\nStudy the available records: which messages succeeded, which failed and why. Identify the conventions the players actually used, and where they were inconsistent or failed. Use the available actions as you judge useful. Write the teaching packet so that a new player who has never played can, from the packet alone, send and understand messages the way the players do, for the kinds of scenes introduced most recently and for those from earlier. When the job asks for a language state, record the established conventions in it accurately and concisely. Keep every output within its limit, and finish with your best packet.",
+ "policy_origin": "M0",
+ "policy_ancestry": [
+  {
+   "sha": "7420b37dc634b1af",
+   "parent": null,
+   "origin": "M0"
+  }
+ ],
+ "meta_feedback": "Job 1 (learn a code from records): your steps: inspect_records, draft_packet, draft_packet, test_packet, request_examples, finish. Tests: 4/4. Final packet (1497 bytes) evaluated on 6 unseen scenes: 6 succeeded.\nJob 2 (repair notes that teach a code): your steps: inspect_records, draft_packet, request_examples, revise_packet, test_packet, finish. Tests: 4/4. Final packet (1483 bytes) evaluated on 6 unseen scenes: 6 succeeded.",
+ "lineage": [
+  {
+   "generation": 3,
+   "level": 2,
+   "policy_sha_in": "7420b37dc634b1af",
+   "packet_sha_in": "b8b7e98cc468a1f7",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "transition": 4,
+   "feedback_sha": "ccfbde979ecf00a3",
+   "parent_policy_sha": "7420b37dc634b1af",
+   "selection_jobs": [
+    {
+     "job": "selection/acquire/931140",
+     "sha": "3ca31924d4ea5f27",
+     "variant": "style=letters"
+    },
+    {
+     "job": "selection/repair/931141",
+     "sha": "3a574d24fdbeaa00",
+     "variant": "style=digits;flaw=colour_swap"
+    }
+   ],
+   "meta_selection": {
+    "accepted": false,
+    "reason": "fixed arm",
+    "parent": [
+     {
+      "job": "selection/acquire/931140",
+      "family": "acquire",
+      "policy_sha": "7420b37dc634b1af",
+      "valid": true,
+      "why": null,
+      "actions": [
+       "inspect_records",
+       "draft_packet",
+       "draft_packet",
+       "test_packet",
+       "request_examples",
+       "finish"
+      ],
+      "tests": [
+       {
+        "exact": 4,
+        "n": 4
+       }
+      ],
+      "eval": {
+       "exact": 6,
+       "n": 6,
+       "errors": {}
+      },
+      "calls": 10,
+      "cost_usd": 0.236719,
+      "packet_bytes": 1497,
+      "packet_sha": "a2b1c11b7fe8dc23"
+     },
+     {
+      "job": "selection/repair/931141",
+      "family": "repair",
+      "policy_sha": "7420b37dc634b1af",
+      "valid": true,
+      "why": null,
+      "actions": [
+       "inspect_records",
+       "draft_packet",
+       "request_examples",
+       "revise_packet",
+       "test_packet",
+       "finish"
+      ],
+      "tests": [
+       {
+        "exact": 4,
+        "n": 4
+       }
+      ],
+      "eval": {
+       "exact": 6,
+       "n": 6,
+       "errors": {}
+      },
+      "calls": 10,
+      "cost_usd": 0.233833,
+      "packet_bytes": 1483,
+      "packet_sha": "a59596cbf742a650"
+     }
+    ],
+    "control": [
+     {
+      "job": "selection/acquire/931140",
+      "family": "acquire",
+      "policy_sha": "7420b37dc634b1af",
+      "valid": true,
+      "why": null,
+      "actions": [
+       "inspect_records",
+       "draft_packet",
+       "test_packet",
+       "finish"
+      ],
+      "tests": [
+       {
+        "exact": 4,
+        "n": 4
+       }
+      ],
+      "eval": {
+       "exact": 6,
+       "n": 6,
+       "errors": {}
+      },
+      "calls": 8,
+      "cost_usd": 0.127082,
+      "packet_bytes": 1435,
+      "packet_sha": "24e75dd23eaf6836"
+     },
+     {
+      "job": "selection/repair/931141",
+      "family": "repair",
+      "policy_sha": "7420b37dc634b1af",
+      "valid": true,
+      "why": null,
+      "actions": [
+       "inspect_records",
+       "request_examples",
+       "request_examples",
+       "draft_packet",
+       "draft_packet",
+       "finish"
+      ],
+      "tests": [],
+      "eval": {
+       "exact": 6,
+       "n": 6,
+       "errors": {}
+      },
+      "calls": 6,
+      "cost_usd": 0.17912,
+      "packet_bytes": 1444,
+      "packet_sha": "334f353660f74b0f"
+     }
+    ]
+   },
+   "community_policy_sha": "7420b37dc634b1af",
+   "community_job": {
+    "valid": true,
+    "why": null,
+    "actions": [
+     "inspect_records",
+     "inspect_records",
+     "draft_packet",
+     "draft_packet",
+     "draft_packet",
+     "finish"
+    ],
+    "tests": [],
+    "calls": 6,
+    "cost_usd": 0.321779
+   },
+   "community_selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 2,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 7.0,
+      "packet_bytes": 1444
+     },
+     "candidate": {
+      "exact": 3,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 9.0,
+      "packet_bytes": 1415
+     }
+    }
+   },
+   "policy_sha_out": "7420b37dc634b1af",
+   "packet_sha_out": "036657a006a39fb7",
+   "policy_changed": false
+  }
+ ]
+}

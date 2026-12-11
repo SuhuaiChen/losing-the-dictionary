@@ -1,0 +1,70 @@
+{
+ "generation": 1,
+ "speakers": {
+  "A": {
+   "slot": "A",
+   "uid": "A@g0",
+   "lang": "pt-BR",
+   "memory": "Formato estabelecido (ambos usam): forma1 cor1 ação forma2 cor2, 5 letras. Ex: QVSCA.\nCÓDIGO: formas C=círculo, Q=quadrado, T=triângulo, E=estrela. Cores V=vermelho, A=amarelo, Z=aZul, D=verDe. Ações P=puxa, S=segue, E=empurra (na 3a posição; posição desambigua de estrela). U também pode ser empurra se o parceiro usar.\nHistórico:\nR1 (eu rem): «TVPCV» FALHOU (V ambíguo).\nR2 (eu dest): «QVSCA» = quadrado vermelho segue círculo AMARELO; li azul, FALHOU.\nR3 (eu rem): «CDEQZ» SUCESSO.\nR4 (eu dest): «TVPCZ» SUCESSO.\nR5 (eu rem): «QDSCA» SUCESSO.\nR6 (eu dest): «QAETD» SUCESSO.\nR7 (eu rem): «CDECZ» SUCESSO.\nR8 (eu dest): «TAETD» SUCESSO.\nCódigo estável, ambos usam igual.\nComo remetente: se limite 5, usar código acima. Se houver folga, pode ser mais explícito. Vários eventos: blocos de 5 em ordem, separados por espaço se couber.\nComo destinatário: decodificar pela posição; A=amarelo. Letra nova: deduzir por eliminação. Só dizer que não sei se a ambiguidade for real. Vários eventos: blocos de 5 letras em sequência.",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  },
+  "B": {
+   "slot": "B",
+   "uid": "B@g0",
+   "lang": "pt-BR",
+   "memory": "Formato (5 bytes): FORMA COR AÇÃO FORMA COR (agente, depois paciente). Formas: T=triângulo, C=círculo, Q=quadrado, E=estrela. Ações: P=puxa, E=empurra, S=segue (a posição desfaz a ambiguidade do E). Cores: V=vermelho, D=verde, Z=azul, A=amarelo. Os quatro códigos de cor estão confirmados pelos dois. Histórico: R1 (dest) «TVPCV»: V servia para vermelho e verde, eu disse que não sabia e fracassou. R2 (rem) «QVSCA»: A=amarelo foi lido como azul e fracassou, antes de fixarmos Z=azul. R3 (dest) «CDEQZ» SUCESSO. R4 (rem) «TVPCZ» SUCESSO. R5 (dest) «QDSCA» SUCESSO. R6 (rem) «QAETD» SUCESSO. R7 (dest) «CDECZ» SUCESSO. R8 (rem) «TAETD» = triângulo amarelo empurra triângulo verde, SUCESSO. O protocolo está estável, então manter. Próxima rodada (R9): provavelmente sou destinatário. Os papéis se alternam: rodadas ímpares dest, pares rem. Como remetente, usar exatamente V, D, Z e A. Como destinatário, Z é sempre azul e A é amarelo. Se uma letra puder ser duas cores, a mensagem é ambígua e devo dizer que não sei. Se o limite for maior, mandar uma legenda curta junto. Se houver vários eventos e o limite permitir, separar os eventos com espaço, na ordem da cena.",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  }
+ },
+ "packet": "CÓDIGO DA DUPLA (B usa exatamente isto, e funcionou em 6 rodadas seguidas).\nMensagem = 5 letras maiúsculas sem espaço: FORMA1 COR1 AÇÃO FORMA2 COR2. O primeiro objeto é quem age, o segundo é quem sofre a ação.\nFormas: C=círculo, Q=quadrado, T=triângulo, E=estrela.\nCores: V=vermelho, D=verDe, Z=aZul, A=amarelo. Nunca use V para verde nem A para azul (isso causou falhas).\nAções: P=puxa, E=empurra, S=segue. A posição desfaz a ambiguidade: E na 3a letra é empurra; E na 1a ou na 4a letra é estrela.\nExemplos que deram certo:\nQDSCA = quadrado verde segue círculo amarelo\nQAETD = quadrado amarelo empurra triângulo verde\nCDECZ = círculo verde empurra círculo azul\nTVPCZ = triângulo vermelho puxa círculo azul\nComo remetente: escreva o código exatamente assim, mesmo que o limite seja maior. Se sobrar espaço, pode acrescentar depois uma legenda curta em português, mas o código vem primeiro. Se houver vários eventos, mande um bloco de 5 letras por evento, na ordem da cena, separados por espaço.\nComo destinatário: decodifique pela posição. Se a mensagem tiver vários blocos, cada bloco é um evento. Se alguma letra não estiver no código ou puder significar duas coisas, diga que não sabe em vez de chutar.\nOs papéis costumam se alternar a cada rodada.",
+ "language_state": "Geração 1 (A+B), 8 rodadas de treino com limite de 5 bytes. Convenção estável desde R3 (6 sucessos seguidos): exatamente 5 letras maiúsculas, sem espaço, na ordem FORMA1 COR1 AÇÃO FORMA2 COR2 (agente, depois paciente). Formas: C=círculo, Q=quadrado, T=triângulo, E=estrela. Cores: V=vermelho, D=verDe, Z=aZul, A=amarelo. Ações: P=puxa, E=empurra, S=segue. O E da 3a posição é ação; nas posições 1 e 4 é estrela. Falhas iniciais: R1 «TVPCV» usou V para verde e B disse que não sabia; R2 «QVSCA» teve A lido como azul. Ambas foram resolvidas com D=verde e Z=azul. Exemplos confirmados: CDEQZ, TVPCZ, QDSCA, QAETD, CDECZ, TAETD. Ainda não testados: estrela em cena real; vários eventos (ambos pretendem usar blocos de 5 letras separados por espaço, na ordem da cena); limites maiores (B pretende juntar uma legenda curta). A anotou que U poderia ser empurra, mas ninguém usou; foi descartado. B acha que rodadas ímpares são dele como destinatário.",
+ "improver": "Instruções de desenvolvimento (versão 2).\nEstude os registros desta geração: quais mensagens deram certo, quais falharam e por quê, e o que os jogadores escreveram um para o outro. Identifique as convenções que os jogadores realmente usaram e onde foram inconsistentes ou falharam. Atualize o estado da linguagem para que ele registre as convenções estabelecidas com precisão e concisão, incluindo o que ainda não foi testado.\nEscreva o pacote de ensino de modo que um novo jogador que nunca jogou consiga, só com o pacote, enviar e entender mensagens do jeito que o jogador que permanece faz, para os tipos de cena introduzidos mais recentemente e para os das gerações anteriores. Leia a memória do jogador que permanece e alinhe o pacote a ela. Ninguém a vê além de você, mas o parceiro vai agir conforme ela. Não invente códigos novos que o parceiro não conheça; se for preciso estender, escolha a extensão mais provável de ser adivinhada pelo parceiro e explique-a no próprio formato da mensagem.\nInclua no pacote exemplos confirmados e as armadilhas que já causaram falhas (até agora: V/D para vermelho/verde e A/Z para amarelo/azul; E é ação na 3a posição e estrela nas posições de forma).\nFique atento a tipos de cena novos (estrela, vários eventos, limites maiores ou menores) e registre como foram tratados.\nMantenha cada item dentro do seu limite em bytes UTF-8. Letras acentuadas ocupam 2 bytes; deixe margem.",
+ "improver_origin": "g0",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "improver_sha_in": "a06df97eb2545b78",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": false,
+    "first_why": null,
+    "packet_sha": "4b82897c1cc6d952",
+    "state_sha": "719928ac8680a549",
+    "improver_sha": "9ec3a366f8a5be23",
+    "summary": "Primeiro registro: documentei o código de 5 letras estável (formas C/Q/T/E; cores V/D/Z/A; ações P/E/S por posição) e as falhas iniciais (V e A ambíguos). O pacote ensina o código exatamente como B o usa, com exemplos confirmados e a regra para vários eventos. Descartei o U=empurra de A, que nunca foi usado, para evitar divergência.",
+    "packet_bytes": 1289,
+    "improver_bytes": 1458
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 0,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": null,
+      "packet_bytes": 0
+     },
+     "candidate": {
+      "exact": 4,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 1289
+     }
+    }
+   },
+   "packet_sha_out": "4b82897c1cc6d952",
+   "improver_sha_out": "9ec3a366f8a5be23",
+   "improver_changed": true
+  }
+ ]
+}

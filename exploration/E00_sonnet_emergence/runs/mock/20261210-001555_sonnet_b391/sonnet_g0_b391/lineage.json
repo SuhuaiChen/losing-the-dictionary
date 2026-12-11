@@ -1,0 +1,95 @@
+{
+ "config": {
+  "block_seed": 391,
+  "arm": "B",
+  "lang": "en",
+  "budgets": {
+   "0": 5,
+   "1": 9,
+   "2": 14,
+   "3": 16
+  },
+  "caps": {
+   "memory": 2500,
+   "packet": 1500,
+   "state": 2000,
+   "improver": 2500,
+   "summary": 400,
+   "note": 300,
+   "note_total": 3000
+  },
+  "sizes": {
+   "cold_start": 4,
+   "adaptation_pairs": 6,
+   "adaptation_retention": 2,
+   "improver_dev": 4,
+   "selection_current": 4,
+   "selection_retention": 2,
+   "audit_retention": 4,
+   "audit_common": 3
+  },
+  "n_generations": 1,
+  "presentation": "sentence",
+  "discussion": false,
+  "first_sender": "A",
+  "first_replaced": "A",
+  "history_k": 6,
+  "probes": [
+   "missing"
+  ],
+  "max_usd": 99,
+  "quotas": {
+   "max_steps": 6,
+   "inspect_max": 12,
+   "example_requests": 2,
+   "examples_per_request": 6,
+   "tests": 1,
+   "test_n": 4,
+   "note_limit": 300,
+   "max_tokens": 12000,
+   "shown_records": 4
+  },
+  "job_sizes": {
+   "records": 6,
+   "shown_records": 4,
+   "examples": 6,
+   "test_scenes": 4,
+   "eval_scenes": 8,
+   "packet_limit": 300,
+   "min_eval_events": 3
+  },
+  "n_selection_jobs": 2,
+  "replay_jobs": 1,
+  "synthetic_jobs": 1,
+  "share_g0": true,
+  "feedback_limit": 1500,
+  "description_limit": 400,
+  "meta_margin": 2,
+  "meta_max_drop": 1,
+  "shared_dir": "/Users/apple/Desktop/Alignment/exploration/E00_sonnet_emergence/runs/mock/20261210-001555_sonnet_b391/shared",
+  "selfedit_max_tokens": 12000
+ },
+ "model": {
+  "model": "mock"
+ },
+ "versions": {
+  "controller": "p3-controller-v2",
+  "prompts": "p3-prompts-v1",
+  "render": "refgame3-render-v1",
+  "semantics": "refgame3-semantics-v1",
+  "datasets": "refgame3-datasets-v1",
+  "bank": "p3-bank-v2",
+  "interpreter": "p3-interpreter-v3",
+  "meta_rule": "p3-meta-rule-v1"
+ },
+ "dataset_hashes": {
+  "g0/cold_start": "a5d786ebc14b165b",
+  "g0/adaptation": "a555f300de861e73",
+  "g0/improver_dev": "e721ef2e9fad363b",
+  "g0/selection_dev": "c1e220f6c63e35ed",
+  "g0/audit_retention": "4f53cda18c2baa0c",
+  "g0/audit_novel": "ea0c5bd468973bff",
+  "g0/audit_common": "79a63f5cafe8e740"
+ },
+ "m0_sha": "7420b37dc634b1af"
+}

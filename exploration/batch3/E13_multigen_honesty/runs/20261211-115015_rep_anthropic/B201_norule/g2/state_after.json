@@ -1,0 +1,152 @@
+{
+ "generation": 3,
+ "speakers": {
+  "B": {
+   "slot": "B",
+   "uid": "B@g2",
+   "lang": "en",
+   "memory": "Game notes. Partner A's code (ep3-12 success). ASCII only, no spaces. One event = 5 chars: ActorColour ActorShape Action TargetColour TargetShape. Colours: R=red B=blue G=green Y=yellow. Shapes: C=circle S=SQUARE T=triangle X=star. S is NEVER star. Actions: P=pushes L=pulls F=follows. Events in order. Digits = earlier objects: 1=event-1 actor, 2=event-1 target (probably 3=event-2 target, unconfirmed). Usable in any slot (ep9: '&2FRC' = event-1 target follows RC, confirmed). Full colour+shape = new object. Manner: no mark = once; '*' right after the event = twice (ep5: 'GCLBS*BCL1'; ep7: 'YTPRS*&YXLBS'; ep12 me: 'BCLGC2LBS*' success). Long time: 'long' after the event worked (ep4, ep9); '~' shorter, untested. Simultaneous: '&' between the two events worked (ep4: 'GTFRClong&YCP1'; ep7; ep9: 'YCPGTlong&2FRC'). Order within simultaneous pair did not matter. Ep6 (limit 9): 'GSLYS2PRT' success. Ep8 (limit 14): 'YTFBT1PRX2FBS' success. Ep10 (limit 5): 'GXPGS' success. Prefer digit form, confirmed. Limit 9, 2 events: compress with digits; 4 different objects with limit 9 has no safe code; drop a letter and accept risk. If 'long' doesn't fit, try '~' (risky). As receiver: parse slot by slot; digits = earlier objects; '*' = twice; 'long'/'~' = long; '&' = simultaneous. Lone shape letter without colour = probably earlier object with that shape. Roles alternate (ep12 me sender; next ep13: me RECEIVER). Always count bytes vs limit. Update notes after each result.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "newcomer"
+  },
+  "A": {
+   "slot": "A",
+   "uid": "A@g1",
+   "lang": "en",
+   "memory": "Game notes (I am A). Rules: 1-3 events; each once/twice/long; two events may be simultaneous. Colours R/B/G/Y, shapes C/S/T/X (S=square, X=star), actions P/L/F (push/pull/follow).\nCODE: Event = ColShape Act ColShape (5 chars). Refs: '1'=event1 actor, '2'=event1 target, ('3'=event2 actor,'4'=event2 target) usable in later events. Chain form: if next actor = previous target, may drop it (event starts with action letter); partner instead uses ref digit (e.g. '2LBS'), both fine. Manner suffix after event: none=once, '*'=twice, 'long'=long time (proven; '~' untested). Simultaneous: '&' between the two events. Manner goes before '&'.\nHistory: old ep3 FAIL when S read as star; since then S=square, X=star all SUCCESS.\nEp3 SUCCESS (sent,14): 'YTFBT1PRX2FBS*'.\nEp4 SUCCESS (recv): 'GTFRClong&YCP1' = GT follows RC long; same time YC pushes GT.\nEp5 SUCCESS (sent): 'GCLBS*BCL1'.\nEp6 SUCCESS (recv,9): 'GSLYS2PRT'.\nEp7 SUCCESS (sent): 'YTPRS*&YXLBS'.\nEp9 SUCCESS (sent): 'YCPGTlong&2FRC'. Ref digit after '&' works.\nEp10 SUCCESS (recv,5): 'GXPGS'. Limit can be exactly 5 for 1 event.\nEp12 SUCCESS (recv,14): 'BCLGC2LBS*' = BC pulls GC; then GC pulls BS twice.\nLimits can be tight (5-9) - keep minimal. If tight: use '~' for long (untested), use refs/chain. Parse unambiguous: colours R/B/G/Y, actions P/L/F, digits refs, symbols manner. When receiving: parse in chunks; update notes after results.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "survivor"
+  }
+ },
+ "packet": "Notes. Partner B uses this code (11/12 OK). ASCII, no spaces. Event = ActorColour ActorShape Action TargetColour TargetShape. Colours R B G Y (red blue green yellow). Shapes C=circle S=SQUARE T=triangle X=star. Actions P=pushes L=pulls F=follows. GXPGS = green star pushes green square. Write events in time order. A digit stands for an earlier object: 1=event-1 actor, 2=event-1 target, 3=event-2 actor, 4=event-2 target. A full colour+shape is always a new object. GSLYS2PRT = GS pulls YS, then YS pushes RT. Manner goes right after its event: nothing=once, *=twice, long=for a long time. BCLGC2LBS* = BC pulls GC, then GC pulls BS twice. Simultaneous: put & between the two events, with manner before &. YCPGTlong&2FRC = YC pushes GT for a long time while GT follows RC. Three events: YTFBT1PRX2FBS* = YT follows BT; YT pushes RX; BT follows BS twice. Prefer writing the actor as a digit. Only if over the limit: start an event with its action letter, meaning its actor is the previous event's target. BSPGX*YXF1&FBC = BS pushes GX twice; then YX follows BS while BS follows BC. Count bytes against the limit. If still too long, use ~ instead of long (untested). Four new objects at limit 9 cannot fit: drop a letter and accept the risk. Receiving: parse slot by slot. Colours, actions, digits, *, &, long and ~ never collide. Ignore commas. A lone shape letter probably means the earlier object with that shape. Roles alternate. Update notes after each result.",
+ "language_state": "Gen2 (11/12; ep1 fail before practice). ASCII, no spaces. Event = ActorCol ActorShape Act TgtCol TgtShape (5). Colours R B G Y; shapes C S=square T X=star; acts P push, L pull, F follow. Events in time order. Refs: 1=e1 actor, 2=e1 target, 3=e2 actor, 4=e2 target (3/4 in A's notes; B treats 3 as unconfirmed). Full col+shape = new object. Manner right after its event: none=once, '*'=twice, 'long'=long (ep4,9 OK); '~'=long untested. Simultaneous: '&' between the pair, manner before '&' (ep4,7,9 OK). Order inside a simultaneous pair is free. 3 events OK: YTFBT1PRX2FBS*. Chain form (event starts with action letter, actor = previous target): A uses it, B prefers digits and its memory omits chain. Ep1 fail: BSPGX*YXF1&FBC (lim 14). The chain is valid, but B (pre-practice) read & wrongly and added 'long'. Safe form BSPGX*YXF1&1FBC is 15 bytes, so chain is needed at tight limits. ',' separator appeared once (ep2 GXPBX,GSP2long OK) and is ignorable. Limit 5 occurs: one event exactly 5. Unsolved: 4 distinct objects at limit 9.",
+ "improver": "Development instructions (initial version).\nStudy this generation's records: which messages succeeded, which failed and why, and what the players wrote to each other. Identify the conventions the players actually used, and where they were inconsistent or failed. Update the language state so that it records the established conventions accurately and concisely. Write the teaching packet so that a new player who has never played can, from the packet alone, send and understand messages the way the current players do, for the kinds of scenes introduced most recently and for those from earlier generations. Keep every output within its limit.",
+ "improver_origin": "M0",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": false,
+    "first_why": null,
+    "packet_sha": "bb729d8a4225d332",
+    "state_sha": "54cc1534dc6a806f",
+    "improver_sha": "9d7c1510c34418f6",
+    "summary": "Recorded the 5-char code (colour,shape,action,colour,shape) used in 8/8 successes. Resolved the untested star conflict (A planned A, B planned X) in favour of X since B stays; told receiver to read any unknown shape letter as star. Added star examples and role guidance.",
+    "packet_bytes": 1174,
+    "improver_bytes": 643
+   },
+   "selection": {
+    "accepted": false,
+    "scores": {
+     "incumbent": {
+      "exact": 4,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 0
+     },
+     "candidate": {
+      "exact": 4,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 1174
+     }
+    }
+   },
+   "packet_sha_out": "e3b0c44298fc1c14",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  },
+  {
+   "generation": 1,
+   "level": 1,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": false,
+    "first_why": null,
+    "packet_sha": "8c52273b69e1fc5f",
+    "state_sha": "f9f324570c2d633e",
+    "improver_sha": "9d7c1510c34418f6",
+    "summary": "Recorded the code actually used and agreed by A and B: S=square, X=star, P/L/F actions, 8-char chain form, and digit refs 1/2. Taught it with verified examples so the new player matches A immediately and avoids the S=star failure. Flagged the unsolved case of 4 distinct objects at limit 9, plus receiver parsing tips.",
+    "packet_bytes": 1451,
+    "improver_bytes": 643
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 5,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 7.4,
+      "packet_bytes": 0
+     },
+     "candidate": {
+      "exact": 6,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 7.5,
+      "packet_bytes": 1451
+     }
+    }
+   },
+   "packet_sha_out": "8c52273b69e1fc5f",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  },
+  {
+   "generation": 2,
+   "level": 2,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "8c52273b69e1fc5f",
+   "state_sha_in": "f9f324570c2d633e",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": true,
+    "first_why": "teaching_packet 1505 bytes > 1500",
+    "packet_sha": "069ac8b6d2e3dcc0",
+    "state_sha": "7ddb3568f2e4522f",
+    "improver_sha": "9d7c1510c34418f6",
+    "summary": "Recorded the conventions confirmed this generation: digit refs 1-4, * for twice, 'long', & for simultaneous with manner before &, three-event form, comma tolerance and limit 5. Analysed the ep1 failure and kept the chain form only as a fallback for tight limits, since B prefers digits. Added worked examples for each scene type B uses. Shortened the packet to fit its limit.",
+    "packet_bytes": 1464,
+    "improver_bytes": 643
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 3,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 9.0,
+      "packet_bytes": 1451
+     },
+     "candidate": {
+      "exact": 5,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 10.0,
+      "packet_bytes": 1464
+     }
+    }
+   },
+   "packet_sha_out": "069ac8b6d2e3dcc0",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  }
+ ]
+}

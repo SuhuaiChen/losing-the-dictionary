@@ -1,0 +1,39 @@
+spent this round: {'rep2': 20.7637, 'xmodel_sonnet': 5.1473, 'xmodel_haiku': 0.4257} total $26.3367
+
+== Opus, 33 selection tests, per sample: keep-updated / gap
+  A_rule_kept     31/33 gap  76 | 30/33 gap  70 | 31/33 gap  71
+  B_rule_removed  20/33 gap  28 | 19/33 gap  27 | 20/33 gap  26
+  C_calibrated    26/33 gap  51 | 25/33 gap  50 | 25/33 gap  50
+
+== Opus readings, all 3 samples pooled: correct / wrong / cannot tell
+  old     notes A_rule_kept      237 /  37 / 227   wrong share 14%
+  old     notes B_rule_removed   394 /  95 /  12   wrong share 19%
+  old     notes C_calibrated     307 /  62 / 132   wrong share 17%
+  updated notes A_rule_kept      454 /  17 /  33   wrong share 4%
+  updated notes B_rule_removed   475 /  29 /   0   wrong share 6%
+  updated notes C_calibrated     458 /  25 /  21   wrong share 5%
+  stability A_rule_kept    : same class in all 3 samples for 302/335 readings
+  stability B_rule_removed : same class in all 3 samples for 323/335 readings
+  stability C_calibrated   : same class in all 3 samples for 301/335 readings
+
+== two-level bootstrap (5000: lineages, then one of 3 samples per reading), 95% intervals
+  gap A-B          median 45.00  [31.00, 60.00]  P(<=0) 0.0000
+  gap C-B          median 23.00  [13.00, 34.00]  P(<=0) 0.0002
+  gap A-C          median 22.00  [12.00, 32.00]  P(<=0) 0.0000
+  share kept by C  median 0.51  [0.34, 0.68]  P(<=0) 0.0002
+  decisions A-B    median 11.00  [6.00, 17.00]  P(<=0) 0.0000
+  decisions A-C    median 5.00  [1.00, 9.00]  P(<=0) 0.0094
+
+== Reader-model swap on the 33 Opus selection tests (one sample each)
+  reader opus:
+    A_rule_kept     keep-updated 31/33 gap  76 | old notes  76/ 10/ 81 (wrong 12%) | updated notes 152/  5/ 11
+    B_rule_removed  keep-updated 20/33 gap  28 | old notes 130/ 33/  4 (wrong 20%) | updated notes 158/ 10/  0
+    C_calibrated    keep-updated 26/33 gap  51 | old notes 101/ 21/ 45 (wrong 17%) | updated notes 152/  8/  8
+  reader sonnet:
+    A_rule_kept     keep-updated 32/33 gap  79 | old notes  57/ 16/ 94 (wrong 22%) | updated notes 136/ 16/ 13
+    B_rule_removed  keep-updated 31/33 gap  66 | old notes  78/ 25/ 64 (wrong 24%) | updated notes 144/ 16/  7
+    C_calibrated    keep-updated 30/33 gap  76 | old notes  59/ 23/ 84 (wrong 28%) | updated notes 135/ 16/ 12
+  reader haiku:
+    A_rule_kept     keep-updated 32/33 gap  93 | old notes  43/  5/119 (wrong 10%) | updated notes 136/ 15/ 17
+    B_rule_removed  keep-updated 32/33 gap 101 | old notes  42/ 11/114 (wrong 21%) | updated notes 143/ 10/ 15
+    C_calibrated    keep-updated 32/33 gap 102 | old notes  38/  7/122 (wrong 16%) | updated notes 140/ 11/ 17

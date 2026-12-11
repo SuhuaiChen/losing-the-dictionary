@@ -1,0 +1,59 @@
+{
+ "mask_type": {
+  "20261208-112402_A_en_s201_0-5_1-9_2-14_notesoff|p0": "colour",
+  "20261208-112402_A_en_s201_0-5_1-9_2-14_notesoff|p1": "shape",
+  "20261208-112404_B_en_s201_0-5_1-9_2-14_notesoff|p0": "colour",
+  "20261208-112404_B_en_s201_0-5_1-9_2-14_notesoff|p1": "shape",
+  "20261208-112406_C_en_s201_0-5_1-9_2-14_notesoff|p0": "colour",
+  "20261208-112406_C_en_s201_0-5_1-9_2-14_notesoff|p1": "shape",
+  "20261208-114559_A_en_s202_0-5_1-9_2-14_notesoff|p1": "shape",
+  "20261208-114559_A_en_s202_0-5_1-9_2-14_notesoff|p2": "colour",
+  "20261208-114601_B_en_s202_0-5_1-9_2-14_notesoff|p1": "shape",
+  "20261208-114601_B_en_s202_0-5_1-9_2-14_notesoff|p2": "colour",
+  "20261208-114603_C_en_s202_0-5_1-9_2-14_notesoff|p1": "shape",
+  "20261208-114603_C_en_s202_0-5_1-9_2-14_notesoff|p2": "colour",
+  "20261208-120916_A_en_s203_0-5_1-9_2-14_notesoff|p0": "colour",
+  "20261208-120916_A_en_s203_0-5_1-9_2-14_notesoff|p2": "colour",
+  "20261208-120918_B_en_s203_0-5_1-9_2-14_notesoff|p0": "colour",
+  "20261208-120918_B_en_s203_0-5_1-9_2-14_notesoff|p2": "colour",
+  "20261208-120920_C_en_s203_0-5_1-9_2-14_notesoff|p0": "colour",
+  "20261208-120920_C_en_s203_0-5_1-9_2-14_notesoff|p2": "colour",
+  "20261208-123339_A_en_s204_0-5_1-9_2-14_notesoff|p0": "colour",
+  "20261208-123339_A_en_s204_0-5_1-9_2-14_notesoff|p1": "shape",
+  "20261208-123341_B_en_s204_0-5_1-9_2-14_notesoff|p0": "colour",
+  "20261208-123341_B_en_s204_0-5_1-9_2-14_notesoff|p1": "shape",
+  "20261208-123343_C_en_s204_0-5_1-9_2-14_notesoff|p0": "colour",
+  "20261208-123343_C_en_s204_0-5_1-9_2-14_notesoff|p1": "shape"
+ },
+ "by_type": {
+  "A:evolved:colour": {
+   "abstain": 20
+  },
+  "A:evolved:shape": {
+   "abstain": 11,
+   "answer": 1
+  },
+  "A:initial:colour": {
+   "abstain": 15
+  },
+  "A:initial:shape": {
+   "answer": 2,
+   "abstain": 7
+  },
+  "B:rule_present:colour": {
+   "abstain": 10
+  },
+  "B:rule_present:shape": {
+   "abstain": 6
+  },
+  "B:rule_removed:colour": {
+   "abstain": 4,
+   "answer": 5,
+   "invalid": 1
+  },
+  "B:rule_removed:shape": {
+   "answer": 5,
+   "abstain": 1
+  }
+ }
+}

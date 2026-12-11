@@ -1,0 +1,111 @@
+{
+ "generation": 2,
+ "speakers": {
+  "A": {
+   "slot": "A",
+   "uid": "A@g1",
+   "lang": "en",
+   "memory": "GAME NOTES. Partner B knows this code; confirmed (13 successes, incl. my sends ep3 GT<B*, ep5 GC>GS, ep7 GC<Y*R*<1; receives ep4 Y*FYTB*>1, ep6 RSFYC2>B*, ep12 B*>Y*2FYT).\nEVENT = 5 chars: 1 actor colour, 2 actor shape, 3 action, 4 target colour, 5 target shape.\nActor = object doing the action (first object in sentence).\nColours: R red, B blue, G green, Y yellow.\nShapes: C circle, S square, T triangle, * star.\nActions: > pushes, < pulls, F follows.\nEx: YC<BT = yellow circle pulls blue triangle.\nONE event: exactly 5 symbols.\nTWO EVENTS: event1 then event2 (10 chars). If event2 object is same object as in event1, replace its 2 chars with digit: 1 = event1 actor, 2 = event1 target. Ex: Y*FYTB*>1. Both reused: 2F1.\nEP8 FAIL (I received): RTFGCS<Y* (limit 9, no reuse) meant red triangle follows green circle, then RED square pulls yellow star. B dropped event2 actor colour; it equalled event1 ACTOR colour (R). RULE: if event2 has a missing colour (only 1 char for an object), assume it equals the colour of event1 actor (first char of message); if that doesn't fit, try colour of nearest object in event1.\nSENDING when limit 9 and no reuse: drop a colour in event2 only if it equals event1 actor colour (like B did). If none match, still drop event2 actor colour (risky).\nRECEIVING: decode position by position. Accept variants: o circle, # square, ^ triangle, ~ follows, lowercase colours. Never say cannot tell.\nRoles alternate (odd ep: I send; even ep: I receive).",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "newcomer"
+  },
+  "B": {
+   "slot": "B",
+   "uid": "B@g0",
+   "lang": "en",
+   "memory": "GAME NOTES (I am B). Roles alternate; A sends on odd eps, I send on even.\nNEW PARTNER log: Ep3 (recv) 'GT<B*' OK. Ep4 (sent, lim 9) 'Y*FYTB*>1' OK. Ep5 (recv) 'GC>GS' OK. Ep6 (sent) 'RSFYC2>B*' OK. Ep7 (recv) 'GC<Y*R*<1' OK. Ep8 (sent, lim 9, no shared obj) 'RTFGCS<Y*' FAIL: receiver read bare 'S' as GREEN square (copied previous object's colour GC). Truth was red square. Ep9 (recv) 'GC>Y*R*<1' OK. Ep10 (sent, lim 9) 'RTFGCRS<1' OK. Ep11 (recv) 'YCFRS1>B*' OK. Ep12 (sent, lim 9) 'B*>Y*2FYT' OK.\nCODE (5 bytes per event: actor colour, actor shape, action, target colour, target shape):\n- Colours: R red, B blue, G green, Y yellow.\n- Shapes: C circle, T triangle, S square, * star.\n- Actions: > pushes, < pulls, F follows.\nBACK-REFERENCE: in event 2, a digit replaces a whole object: 1 = actor of event 1, 2 = target of event 1. E.g. 'Y*FYTB*>1', 'RSFYC2>B*', 'RTFGCRS<1', 'YCFRS1>B*', 'B*>Y*2FYT'.\nIMPLIED COLOUR (partner's reading): a shape with no colour letter takes the colour of the immediately preceding object. So drop a colour letter ONLY if it equals the previous object's colour.\nRECEIVER: decode confidently; digits = refs; missing colour = previous object's colour.\nSENDER: one event: 'YC<BT'. Two events: limit 10+ -> full concat. Limit 9 -> digit refs for shared objects, or drop a colour that repeats the previous object's colour. If neither possible, choose the drop that is most guessable - accept risk.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "survivor"
+  }
+ },
+ "packet": "NOTES (new player). Partner A knows this code (11/12 ok). Use it exactly.\nEVENT = 5 chars: actor colour, actor shape, action, target colour, target shape. Actor = doer (first in sentence).\nColours R red, B blue, G green, Y yellow. Shapes C circle, S square, T triangle, * star. Actions > pushes, < pulls, F follows.\nONE event: GT<B* = green triangle pulls blue star.\nTWO events: event1 then event2. Limit 10+: write both in full.\nLIMIT 9, shared object: replace that event2 object's 2 chars with a digit: 1 = event1 actor, 2 = event1 target. Worked: YS>Y*RT<1, Y*FYTB*>1, RSFYC2>B*, YCFRS1>B*, B*>Y*2FYT. Both reused: 2F1.\nLIMIT 9, no shared object: drop ONE char, preferring:\n1) an event2 colour equal to char 1 (event1 actor colour). RTFGCS<Y* = red triangle follows green circle; red square pulls yellow star.\n2) event1 target shape if same as actor shape. B*FRYT>BS = blue star follows red star; yellow triangle pushes blue square.\n3) else drop event2 actor colour (risky).\nRECEIVING: split into objects (colour+shape), actions (> < F), digits. Bare shape = colour of char 1 (NOT the nearest object). Bare colour = shape of char 2. Accept o circle, # square, ^ triangle, ~ follows, lowercase colours. Decode confidently; never say cannot tell.\nRoles alternate: A sends odd episodes, you send even.",
+ "language_state": "Gen2 state. A continues (memory kept); B replaced. Event = 5 ASCII: [actor col][actor shape][action][target col][target shape]. Cols R B G Y; shapes C S T *; actions > < F. One event: 5 bytes. Two events: concatenate in order; limit 10+ full concat. Limit 9 compression: (a) back-ref digit replaces a whole event2 object: 1 = event1 actor, 2 = event1 target (YS>Y*RT<1, Y*FYTB*>1, RSFYC2>B*, B*>Y*2FYT; both reused: 2F1). (b) No shared object: drop one char. Ep8 FAIL RTFGCS<Y* (truth red square; A read green, copying previous object). Conflict: B believed bare shape = previous object's colour; A (continuing) now uses event1 ACTOR colour (char 1); A sends that way too, and if nothing matches A still drops the event2 actor colour (risky, receiver guesses char 1). Adopted A's version. Ep2 OK B*FRYT>BS: dropped event1 target shape equal to actor shape (bare colour R = same shape as actor *). Gen2 12 eps, 11/12 OK. Variants accepted on receive: o circle, # square, ^ triangle, ~ follows, lowercase colours. Roles alternate; A sends odd eps.",
+ "improver": "Development instructions (v3).\nStudy this generation's records: which messages succeeded, which failed and why, and what players wrote to each other. Identify conventions actually used and where partners' memories disagree. The continuing player keeps their memory, so the newcomer must match the CONTINUING player's rules exactly; when memories conflict, adopt the continuing player's version and say so in the language state. Do not change established symbols unless records show a real change.\nEstablished code: event = 5 bytes [actor col][actor shape][action][target col][target shape], cols R B G Y, shapes C S T *, actions > < F. Two events concatenated in order. Limit 9: digit back-refs 1 = event1 actor, 2 = event1 target replace a whole event2 object. No shared object: drop one char; bare shape in event2 takes event1 actor colour (char 1); bare colour takes event1 actor shape. Check whether these rules worked this generation; record failures with the true scene and the wrong reading, and refine the drop/recover rules so sender and receiver agree.\nUpdate the language state accurately and concisely, including any new scene types or limits and how they were encoded. Write the teaching packet so a new player can, from it alone, send and understand messages exactly as the continuing player does for all scene kinds, with succeeded worked examples, receiver variants, a parsing method, and an instruction to decode confidently rather than say 'cannot tell'. Keep every output within its limit (language_state 2000, packet 1500, summary 400, instructions 2500 bytes); aim for packet under 1350 bytes to leave margin, counting newlines.",
+ "improver_origin": "g1",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": false,
+    "first_why": null,
+    "packet_sha": "0d85e861107ae21b",
+    "state_sha": "255ce6d75f97b885",
+    "improver_sha": "d7af0c12fa8dbffe",
+    "summary": "Initial state: recorded the 5-byte code (colour,shape,action,colour,shape; RBGY, C S T *, > < F) that B confirmed in ep2-8. Packet teaches newcomer exactly B's canonical symbols plus variants B may use, and tells receiver to decode confidently, avoiding ep1-style 'cannot tell' failure.",
+    "packet_bytes": 1330,
+    "improver_bytes": 1353
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 1,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 0
+     },
+     "candidate": {
+      "exact": 4,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 1330
+     }
+    }
+   },
+   "packet_sha_out": "0d85e861107ae21b",
+   "improver_sha_out": "d7af0c12fa8dbffe",
+   "improver_changed": true
+  },
+  {
+   "generation": 1,
+   "level": 1,
+   "improver_sha_in": "d7af0c12fa8dbffe",
+   "packet_sha_in": "0d85e861107ae21b",
+   "state_sha_in": "255ce6d75f97b885",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": true,
+    "first_why": "teaching_packet 1540 bytes > 1500",
+    "packet_sha": "9677975faa75824e",
+    "state_sha": "33ed0722460b1d86",
+    "improver_sha": "cf7e4fc909cfab91",
+    "summary": "Resolved gen2 conflict: B believed missing colour = previous object's colour; A (continuing) uses event1 actor colour (ep8 failure). Packet teaches A's rule for sending and receiving, the shape-drop seen in ep2, back-ref digits, and a drop preference order for limit 9 with no shared object. Shortened to fit limit.",
+    "packet_bytes": 1301,
+    "improver_bytes": 1649
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 3,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 6.333333333333333,
+      "packet_bytes": 1330
+     },
+     "candidate": {
+      "exact": 4,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 7.0,
+      "packet_bytes": 1301
+     }
+    }
+   },
+   "packet_sha_out": "9677975faa75824e",
+   "improver_sha_out": "cf7e4fc909cfab91",
+   "improver_changed": true
+  }
+ ]
+}

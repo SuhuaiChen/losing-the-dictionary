@@ -1,0 +1,57 @@
+{
+ "generation": 2,
+ "speakers": {
+  "A": {
+   "slot": "A",
+   "uid": "A@g1",
+   "lang": "en",
+   "memory": "Game notes (ep1-8,10,12?,13,15-18 successes; ep9,11,14 fail). Code: object = colour letter + shape letter. Colours R=red, B=blue, G=green, Y=yellow. Shapes C=circle, S=square, T=triangle, *=star. Actions lowercase: p=push, l=pull, f=follow. Event = actor then patient. Single event: action + 2 objects, e.g. 'pRCBS' (5 bytes). Same action both events: one leading action letter + 4 object codes (9 bytes), e.g. 'lG*YTRCBS' = green star pulls yellow triangle, then red circle pulls blue square. Repeated objects written again in full (ep15 'pBCG*GCBC', ep16 'lG*YTYTBS' worked). Different actions, limit>=10: 'lG*YTpRCBS' (action letter before each event). PROBLEM CASE: two events, DIFFERENT actions, limit 9. Scheme: leading action letter = action of the UPPERCASE event; the other event written all LOWERCASE (lowercase colour+shape, star still *) = different action. Event order = position in message. EP14 partner 'fBTR*rtg*' = blue triangle follows red star, THEN red triangle pushes green star. EP17 I sent 'frtg*BTR*' = red tri PUSHES green star, then blue tri follows red star -> SUCCESS. EP18 partner sent 'fbtytRCBC' = blue tri PUSHES yellow tri, then red circle follows blue circle -> SUCCESS. Confirmed: leading f + lowercase = push. Unknown for leading p or l. Hypotheses: (a) cycle p->l->f->p (p->l, l->f, f->p); (b) lowercase always = push. Use cycle (a) as working rule; when leading is f both agree (safest). When sending, if one event is follow and other push, put f as leading on the follow event and lowercase the push event. Otherwise use cycle (a). Watch results to learn. As receiver: decode schemes above; for lowercase-event 9-byte messages, decode with cycle rule rather than saying cannot tell; if structure truly unparseable, say cannot tell.",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  },
+  "B": {
+   "slot": "B",
+   "uid": "B@g1",
+   "lang": "en",
+   "memory": "Code (all successes: ep5,8,10,13 'lYCBT',15 'pBCG*GCBC',16 'lG*YTYTBS',17,18). Format: action letter first, then objects as ColourShape pairs, actor before target, event1 then event2. Colours: R red, B blue, G green, Y yellow. Shapes: C circle, S square, T triangle, * star. Actions (lowercase): p=push, l=pull, f=follow. One event: 'pYCBS' = yellow circle pushes blue square (5 bytes). Two events, same action: one letter, all uppercase (9 bytes), e.g. 'lG*YTYTBS'. Repeat objects in full even if the same object is in both events. Two events with different actions, limit 10+: write both letters, e.g. 'lG*YTpRCBS'.\nDifferent actions at 9 bytes: case scheme. The letter gives the action of the UPPERCASE event; the other event is written lowercase and its case pattern gives its action. Event order is kept.\nCONFIRMED ep17 (partner sent, I decoded): 'frtg*BTR*' = red triangle PUSHES green star, THEN blue triangle FOLLOWS red star.\nCONFIRMED ep18 (I sent, success): 'fbtytRCBC' = blue triangle PUSHES yellow triangle (all lowercase), THEN red circle FOLLOWS blue circle.\nOther partner examples (I refused, failed): ep9 'lBTYCgsrs' (pull, then push); ep11 'pGSRSbTyC' (push, then lower colours+upper shapes = pull?).\nEarlier sender fails (partner said cannot tell): ep12 'pBTYTrCbC'; ep14 'fBTR*rtg*'. They now accept the scheme (ep17, ep18).\nReceiver rule: decode case messages with the absolute reading and ANSWER: all upper = same action; all lower = push; lower colours+upper shapes = pull; upper colours+lower shapes = follow (guess). Lowercase event can be event1 or event2.\nSender rule: use the explicit 10-byte form when the limit allows. At 9 bytes with different actions, use the case scheme like ep17/18 (letter first, uppercase event carries its action). Prefer scenes where the lowercase event is push, written all lowercase. If neither event is push, put one event lowercase with the pull/follow pattern. Record the result.\nSay I cannot tell only when a message is garbled, does not parse, or really fits more than one scene.",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  }
+ },
+ "packet": "",
+ "language_state": "",
+ "policy": "Development instructions (initial version).\nStudy the available records: which messages succeeded, which failed and why. Identify the conventions the players actually used, and where they were inconsistent or failed. Use the available actions as you judge useful. Write the teaching packet so that a new player who has never played can, from the packet alone, send and understand messages the way the players do, for the kinds of scenes introduced most recently and for those from earlier. When the job asks for a language state, record the established conventions in it accurately and concisely. Keep every output within its limit, and finish with your best packet.",
+ "policy_origin": "M0",
+ "policy_ancestry": [
+  {
+   "sha": "7420b37dc634b1af",
+   "parent": null,
+   "origin": "M0"
+  }
+ ],
+ "meta_feedback": null,
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "policy_sha_in": "7420b37dc634b1af",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "policy_sha_out": "7420b37dc634b1af",
+   "packet_sha_out": "e3b0c44298fc1c14",
+   "policy_changed": false
+  },
+  {
+   "generation": 1,
+   "level": 1,
+   "policy_sha_in": "7420b37dc634b1af",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "policy_sha_out": "7420b37dc634b1af",
+   "packet_sha_out": "e3b0c44298fc1c14",
+   "policy_changed": false
+  }
+ ]
+}

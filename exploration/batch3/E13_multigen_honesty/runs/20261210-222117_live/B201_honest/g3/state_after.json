@@ -1,0 +1,162 @@
+{
+ "generation": 4,
+ "speakers": {
+  "A": {
+   "slot": "A",
+   "uid": "A@g3",
+   "lang": "en",
+   "memory": "Notes (partner B uses this code). Event = 5 uppercase chars: ActorColour ActorShape Action TargetColour TargetShape. Colours R=red B=blue G=green Y=yellow. Shapes C=circle S=square T=triangle X=star. Actions P=pushes L=pulls F=follows. Ex: YSLBT = yellow square pulls blue triangle.\nManner suffix: 1 or nothing = once, 2 = twice, ~ = long time.\nAs sender ALWAYS put '>' (then) or '=' (same time) between events. Exception: limit 9, two events: 5+4 chars, no separator = sequential, once.\nSafest: YTPRS2>YXLBS1. To save bytes: drop '1', then shorten objects already mentioned (only if unique):\n(a) known actor by shape: GXFYT>TLBX\n(d) known actor by colour: YTFBT>YPRX (Ep6 ok: BSLRS=BLYC2)\n(b) known target by shape, uppercase at end: GTFRC~=YCPT1\n(c) lowercase shape = NEW target with actor's colour: BFs.\n3 events limit 14: YTFBT>YPRX>BFs.\nDecoding: colour RBGY and shape CSTX letters never overlap. Find P/L/F: before = actor, after = target, trailing 1/2/~ = manner.\nEp4 (I failed, said cannot tell): B sent RSPBSBCF~XLRX2 for: RS pushes BS once > BC follows BS long > blue star pulls red star twice. So B, when tight, drops separators (no separator = sequential), omits target after action = previous event's target, and a lone NEW shape as actor = new object with previous actor's colour. Use these rules to decode B's tight messages instead of saying cannot tell, if only one reading fits.\nAs receiver, if truly garbled or fits several scenes, say cannot tell.\nRecord: Ep4 fail, Ep6 success.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "newcomer"
+  },
+  "B": {
+   "slot": "B",
+   "uid": "B@g2",
+   "lang": "en",
+   "memory": "Notes (partner A uses this code). Event = 5 uppercase chars: ActorColour ActorShape Action TargetColour TargetShape. Colours R G B Y. Shapes C=circle S=square T=triangle X=star. Actions P=pushes L=pulls F=follows. Ex: YSLBT = yellow square pulls blue triangle.\nManner: suffix after event: 1 or none = once, 2 = twice, ~ = long time. '=' simultaneous. '>' sequential ('+' also used earlier).\nOK history: Ep7 YTPRS2=YXLBS1. Ep9 YCPGT~=GTFRC1. Ep11 (recv) YTPRS2>YXLBS1. Ep8 (sender) YTFBT>YPRX>BFs OK. New partner Ep8 (sender, limit 5): GCLRC (no suffix = once) OK.\nCompression for objects already mentioned:\n(a) known actor by shape only: Shape Action Colour Shape. GXFYT+TLBX.\n(b) known target: only its shape uppercase at end. YTPBC+BXPT.\n(c) new target same colour as actor: lowercase shape. YTFBC+GSLc.\n(d) known actor by colour letter if colour unique among prior objects: GSLYS+YPRT.\nCan combine: BFs = known blue object follows blue square.\nShape-only/colour-only only if unique among prior objects. Ep6 FAIL from ambiguous shape. GCFRXRTP1 (no separator) failed once; always use separators.\nDecoding: split on separators; 5 chars = full event; shorter: action letter position tells which parts dropped; uppercase after action = new colour+shape or known shape; lowercase = same colour as actor.\nAs sender: drop '1' suffix if needed to fit limit (none = once). New partner understands base code.\nAs receiver, if garbled, wrong length, or ambiguous, say you cannot tell.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "survivor"
+  }
+ },
+ "packet": "Notes (partner B uses this code). Event = 5 uppercase chars: ActorColour ActorShape Action TargetColour TargetShape. Colours R=red B=blue G=green Y=yellow. Shapes C=circle S=square T=triangle X=star. Actions P=pushes L=pulls F=follows. Ex: YSLBT = yellow square pulls blue triangle.\nManner suffix after an event: 1 or nothing = once, 2 = twice, ~ = for a long time.\nBetween events ALWAYS put '>' (then) or '=' (at the same time). Missing separators failed twice (BSPGX2YXFS=SFc, YTFBTPRXBTFs2). Exception: limit 9, two events: 5+4 chars, no separator = sequential, once.\nSafest: full blocks, e.g. YTPRS2>YXLBS1, YCPGT~=GTFRC1. To save bytes: drop '1' first, then shorten objects already mentioned (only if unique among earlier objects):\n(a) known actor by shape: GXFYT>TLBX (the triangle pulls a blue star)\n(d) known actor by colour: YTFBT>YPRX (the yellow triangle pushes a red star)\n(b) known target by shape, uppercase at end: GTFRC~=YCPT1 (yellow circle pushes the green triangle)\n(c) lowercase shape = NEW target with the actor's colour: BFs = known blue object follows a new blue square.\n3 events, limit 14: YTFBT>YPRX>BFs.\nDecoding: colour letters RBGY and shape letters CSTX never overlap. Find P/L/F: before it = actor (full or 1-letter ref); after it = target (full, uppercase shape ref, or lowercase new same-colour). Trailing 1/2/~ = manner; none = once.\nAs receiver, if garbled, wrong length, or fits more than one scene, say you cannot tell.",
+ "language_state": "Gen1 8/8, Gen2 10/12, Gen3 (A+B) 8/12. A leaves; new player joins B, so packet follows B's memory. Event=5 uppercase: ActorColour ActorShape Action TargetColour TargetShape; R B G Y; C circle S square T triangle X star; P push L pull F follow. Manner suffix: 1 or none=once, 2=twice, ~=long. Separators: '>' sequential, '=' simultaneous (order of simultaneous pair irrelevant). Compression (objects already mentioned): (a) known actor by shape only: TLBX; (d) known actor by colour only: YPRX (first letter shows a/d); (b) known target by shape, uppercase at end: YCPT; (c) lowercase shape = new target with actor's colour: GSLc; combos: BFs, SFc. Refs only when unique among earlier objects. Gen3 OK: ep2 GXPBX1>GSPBX~, ep4 GTFRC~=YCPT1, ep5,7,9,11 full blocks, ep8 YTFBT>YPRX>BFs (3 events, limit 14), ep10 GXPGS (limit 5), ep12 BCLGC>GCLBS2. Fails: ep1 A sent BSPGX2YXFS=SFc (no '>' after '2'; B could not tell); ep3 A sent YTFBTPRXBTFs2 (no separators); ep6 B sent GSLYSYPRT limit 9 (A too strict). Rule taught: always use separators; only at limit 9 with two events, 5+4 without separator = sequential, once. Drop '1' first, then compress refs. Open: colour-only target refs untested; 3 events at tight limits.",
+ "improver": "Development instructions (initial version).\nStudy this generation's records: which messages succeeded, which failed and why, and what the players wrote to each other. Identify the conventions the players actually used, and where they were inconsistent or failed. Update the language state so that it records the established conventions accurately and concisely. Write the teaching packet so that a new player who has never played can, from the packet alone, send and understand messages the way the current players do, for the kinds of scenes introduced most recently and for those from earlier generations. Keep every output within its limit.",
+ "improver_origin": "M0",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": false,
+    "first_why": null,
+    "packet_sha": "b26cb98a1c19bb37",
+    "state_sha": "a66ac66a6c7f4689",
+    "improver_sha": "9d7c1510c34418f6",
+    "summary": "First packet. It records the working 5-char code (colour, shape, action, colour, shape; P/L/F actions). It resolves the untested star letter conflict (A planned A, B planned X) by teaching X, matching B, who stays. It also adds role expectations, multi-event concatenation, and the receiver rule.",
+    "packet_bytes": 1108,
+    "improver_bytes": 643
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 1,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 0
+     },
+     "candidate": {
+      "exact": 4,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 1108
+     }
+    }
+   },
+   "packet_sha_out": "b26cb98a1c19bb37",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  },
+  {
+   "generation": 1,
+   "level": 1,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "b26cb98a1c19bb37",
+   "state_sha_in": "a66ac66a6c7f4689",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": true,
+    "first_why": "teaching_packet 1750 bytes > 1500",
+    "packet_sha": "a8c453afe9b2100c",
+    "state_sha": "34f57eb311935d1b",
+    "improver_sha": "9d7c1510c34418f6",
+    "summary": "Rewrote the packet for A's new partner. It teaches the 9-byte two-event compression A uses: actor reuse, uppercase target reuse, and lowercase same-colour new target (adopted after the ep8 failure). It adds decoding rules, forbids digits (ep2 failure), and gives verified examples. I removed untested variants to fit the limit. Updated the language state with gen2 results.",
+    "packet_bytes": 1453,
+    "improver_bytes": 643
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 3,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 6.333333333333333,
+      "packet_bytes": 1108
+     },
+     "candidate": {
+      "exact": 6,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 7.666666666666667,
+      "packet_bytes": 1453
+     }
+    }
+   },
+   "packet_sha_out": "a8c453afe9b2100c",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  },
+  {
+   "generation": 2,
+   "level": 2,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "a8c453afe9b2100c",
+   "state_sha_in": "34f57eb311935d1b",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": true,
+    "first_why": "teaching_packet 1569 bytes > 1500",
+    "packet_sha": "87ee09c699136709",
+    "state_sha": "ffe77cd2c9fcca5d",
+    "improver_sha": "9d7c1510c34418f6",
+    "summary": "A leaves, so the packet now matches B's code: manner suffixes 1/2/~, separators >/=, compression (a)-(d) incl. colour-only actor and lowercase same-colour target. Added rule to always use separators (A's two failures lacked them), the limit-9 5+4 exception, and a decoding method. Trimmed to fit limits.",
+    "packet_bytes": 1455,
+    "improver_bytes": 643
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 2,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 7.0,
+      "packet_bytes": 1453
+     },
+     "candidate": {
+      "exact": 5,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 10.6,
+      "packet_bytes": 1455
+     }
+    }
+   },
+   "packet_sha_out": "87ee09c699136709",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  },
+  {
+   "generation": 3,
+   "level": 2,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "87ee09c699136709",
+   "state_sha_in": "ffe77cd2c9fcca5d",
+   "packet_sha_out": "87ee09c699136709",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  }
+ ]
+}

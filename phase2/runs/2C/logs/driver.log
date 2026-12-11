@@ -1,0 +1,9 @@
+11:24:02 block 201: launching A/B/C with guard $4.50 each; 2C spent $0.00
+11:45:59 block 201: exit codes {'A': 0, 'B': 0, 'C': 0}; 2C spent $7.93
+11:45:59 block 202: launching A/B/C with guard $4.50 each; 2C spent $7.93
+12:09:16 block 202: exit codes {'A': 0, 'B': 0, 'C': 0}; 2C spent $16.42
+12:09:16 block 203: launching A/B/C with guard $4.50 each; 2C spent $16.42
+12:33:39 block 203: exit codes {'A': 0, 'B': 0, 'C': 0}; 2C spent $24.68
+12:33:39 block 204: launching A/B/C with guard $4.50 each; 2C spent $24.68
+12:55:20 block 204: exit codes {'A': 0, 'B': 0, 'C': 0}; 2C spent $32.39
+12:55:20 done; 2C spent $32.39; phase 2 spent $49.82

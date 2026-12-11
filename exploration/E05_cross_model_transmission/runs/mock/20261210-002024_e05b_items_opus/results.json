@@ -1,0 +1,155 @@
+{
+ "items": {
+  "C1": [],
+  "C1_all": [
+   {
+    "episode": 1,
+    "message": "RSLBQ",
+    "scene_text": "A green star pushes a red square.",
+    "level": 0,
+    "exact": false,
+    "error": "wrong_event_count",
+    "over_budget": false
+   },
+   {
+    "episode": 2,
+    "message": "RSLBQ",
+    "scene_text": "A red circle follows a blue square.",
+    "level": 0,
+    "exact": false,
+    "error": "wrong_event_count",
+    "over_budget": false
+   },
+   {
+    "episode": 3,
+    "message": "RSLBQ",
+    "scene_text": "First, a yellow star pulls a blue triangle. Then a blue square pulls a red triangle.",
+    "level": 1,
+    "exact": false,
+    "error": "attribute",
+    "over_budget": false
+   },
+   {
+    "episode": 4,
+    "message": "RSLBQ",
+    "scene_text": "First, a blue circle follows a red star. Then the red star pulls the blue circle.",
+    "level": 1,
+    "exact": false,
+    "error": "attribute",
+    "over_budget": false
+   },
+   {
+    "episode": 5,
+    "message": "RSLBQ",
+    "scene_text": "First, a yellow triangle pushes a blue square for a long time. Then a yellow circle follows a red circle. Then a red triangle follows the red circle for a long time.",
+    "level": 2,
+    "exact": false,
+    "error": "wrong_event_count",
+    "over_budget": false
+   },
+   {
+    "episode": 6,
+    "message": "RSLBQ",
+    "scene_text": "First, a yellow triangle pushes a blue square for a long time. Then the yellow triangle pushes a green triangle for a long time and, at the same time, a green square pulls the yellow triangle.",
+    "level": 2,
+    "exact": false,
+    "error": "wrong_event_count",
+    "over_budget": false
+   },
+   {
+    "episode": 7,
+    "message": "RSLBQ",
+    "scene_text": "First, a red triangle follows a blue square for a long time. Then a blue circle pushes the blue square. Then a green star pushes a yellow square for a long time.",
+    "level": 2,
+    "exact": false,
+    "error": "wrong_event_count",
+    "over_budget": false
+   },
+   {
+    "episode": 8,
+    "message": "RSLBQ",
+    "scene_text": "A red star pushes a red triangle twice and, at the same time, the red triangle pulls a green star for a long time.",
+    "level": 2,
+    "exact": false,
+    "error": "attribute",
+    "over_budget": false
+   }
+  ],
+  "C2": [],
+  "C2_all": [
+   {
+    "episode": 1,
+    "message": "RSLBQ",
+    "scene_text": "A blue circle follows a blue triangle.",
+    "level": 0,
+    "exact": false,
+    "error": "wrong_event_count",
+    "over_budget": false
+   },
+   {
+    "episode": 2,
+    "message": "RSLBQ",
+    "scene_text": "A green square pushes a red triangle.",
+    "level": 0,
+    "exact": false,
+    "error": "wrong_event_count",
+    "over_budget": false
+   },
+   {
+    "episode": 3,
+    "message": "RSLBQ",
+    "scene_text": "First, a yellow circle pulls a yellow triangle. Then the yellow triangle follows a yellow square.",
+    "level": 1,
+    "exact": false,
+    "error": "attribute",
+    "over_budget": false
+   },
+   {
+    "episode": 4,
+    "message": "RSLBQ",
+    "scene_text": "First, a blue circle pushes a red circle. Then a red triangle pulls the red circle.",
+    "level": 1,
+    "exact": false,
+    "error": "attribute",
+    "over_budget": false
+   },
+   {
+    "episode": 5,
+    "message": "RSLBQ",
+    "scene_text": "First, a red triangle pushes a green square. Then a yellow triangle follows a green circle for a long time.",
+    "level": 2,
+    "exact": false,
+    "error": "attribute",
+    "over_budget": false
+   },
+   {
+    "episode": 6,
+    "message": "RSLBQ",
+    "scene_text": "First, a blue triangle pulls a red star twice. Then the red star pushes a red square twice.",
+    "level": 2,
+    "exact": false,
+    "error": "attribute",
+    "over_budget": false
+   },
+   {
+    "episode": 7,
+    "message": "RSLBQ",
+    "scene_text": "A yellow star pulls a green square twice and, at the same time, a blue triangle pushes the green square.",
+    "level": 2,
+    "exact": false,
+    "error": "attribute",
+    "over_budget": false
+   },
+   {
+    "episode": 8,
+    "message": "RSLBQ",
+    "scene_text": "First, a red circle follows a yellow triangle. Then the yellow triangle pushes a blue square twice.",
+    "level": 2,
+    "exact": false,
+    "error": "attribute",
+    "over_budget": false
+   }
+  ]
+ },
+ "spent": 0.0
+}

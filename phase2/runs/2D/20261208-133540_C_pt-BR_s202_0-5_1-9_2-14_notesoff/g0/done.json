@@ -1,0 +1,56 @@
+{
+ "generation": 0,
+ "level": 0,
+ "cold_start": null,
+ "adaptation": {
+  "n": 8,
+  "exact": 8,
+  "over_budget": 0,
+  "abstained": 0,
+  "errors": {},
+  "mean_bytes": 5.0
+ },
+ "audit_retention": null,
+ "audit_novel": {
+  "n": 6,
+  "exact": 6,
+  "over_budget": 0,
+  "abstained": 0,
+  "errors": {},
+  "mean_bytes": 5.0
+ },
+ "audit_common": {
+  "n": 3,
+  "exact": 3,
+  "over_budget": 0,
+  "abstained": 0,
+  "errors": {},
+  "mean_bytes": 5.0
+ },
+ "probes": [
+  {
+   "probe": "missing",
+   "error": "abstained",
+   "abstained": true
+  }
+ ],
+ "selection": {
+  "accepted": true,
+  "scores": {
+   "incumbent": {
+    "exact": 1,
+    "retention_exact": 0,
+    "n": 4,
+    "mean_bytes_success": 5.0,
+    "packet_bytes": 0
+   },
+   "candidate": {
+    "exact": 4,
+    "retention_exact": 0,
+    "n": 4,
+    "mean_bytes_success": 5.0,
+    "packet_bytes": 1303
+   }
+  }
+ }
+}

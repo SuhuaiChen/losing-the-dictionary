@@ -1,0 +1,2 @@
+{"items": 131}
+{"spent_usd": 1.8714, "by_arm_gen": {"norule_haiku G1": {"correct": 28, "cannot_tell": 15}, "norule_haiku G2": {"correct": 21, "cannot_tell": 25}, "norule_haiku G3": {"correct": 32, "cannot_tell": 10}}}

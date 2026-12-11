@@ -1,0 +1,70 @@
+{
+ "generation": 1,
+ "speakers": {
+  "A": {
+   "slot": "A",
+   "uid": "A@g0",
+   "lang": "en",
+   "memory": "Game notes (I am A). Ep1: sent 'G*>Ro' (limit 5) -> FAIL, no shared code yet. Ep2: recv 'YC<BT' OK. Ep3: sent 'GS>BS' OK. Ep4: recv 'YCFBS' OK. Ep5: sent 'YS<BT' OK. Ep6: recv 'Y*>RC' OK. Ep7: sent 'YCFRS' OK. Ep8: recv 'GS>BC' green square pushes blue circle OK. CODE (shared, all confirmed): 5 bytes [actor colour][actor shape][action][target colour][target shape]. Colours uppercase: R red, B blue, G green, Y yellow. Shapes: C circle, T triangle, S square, * star. Actions: > pushes, < pulls, F follows. Roles alternate; odd eps I send, even I receive (next ep9: I send). As receiver: decode with this code; if unknown/ambiguous symbol, must say cannot tell. Multi-event scenes: join events with ',' in order if limit allows (unconfirmed; if limit bigger, may append plain English to teach).",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  },
+  "B": {
+   "slot": "B",
+   "uid": "B@g0",
+   "lang": "en",
+   "memory": "GAME NOTES (I am B). Roles alternate; A sends on odd eps, I send on even.\nEp1 (recv): A sent 'G*>Ro' (limit 5) = green star pushes red circle. I said cannot tell -> fail.\nEp2-8: all SUCCESS using code below (both directions). Ep8 I sent 'GS>BC' = green square pushes blue circle.\nA uses F and C like me now.\nCODE (5 bytes: actor colour, actor shape, action, target colour, target shape):\n- Colours: R red, B blue, G green, Y yellow.\n- Shapes: C circle (A once used o), T triangle, S square, * star.\n- Actions: > pushes, < pulls, F follows (all confirmed). Accept ~ as follows too.\nRECEIVER: accept o/C circle, * star, S/# square, T/^ triangle. Decode confidently when symbols fit uniquely.\nSENDER: use 'YC<BT' style; star '*', square 'S', follows 'F'. Update when A shows new symbols. If longer limits/multi-event scenes appear, join events with ',' in order.",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  }
+ },
+ "packet": "GAME NOTES (new player). Partner B already knows this code; it is fully confirmed (7 successes in a row). Use it exactly.\nMESSAGE = 5 characters, in this order:\n1 actor colour, 2 actor shape, 3 action, 4 target colour, 5 target shape.\nActor = the object doing the action (the first object in the scene sentence).\nColours: R red, B blue, G green, Y yellow (uppercase).\nShapes: C circle, S square, T triangle, * star.\nActions: > pushes, < pulls, F follows.\nExamples (all worked):\nYC<BT = yellow circle pulls blue triangle\nGS>BS = green square pushes blue square\nYCFBS = yellow circle follows blue square\nY*>RC = yellow star pushes red circle\nGS>BC = green square pushes blue circle\nSENDING: write exactly those 5 symbols, no spaces, nothing else. Same colour or shape twice is fine.\nRECEIVING: decode position by position. Also accept variants B might use: o = circle, # = square, ^ = triangle, ~ = follows, lowercase colour letters = same colours. Decode confidently whenever every symbol fits; do not say 'cannot tell' if the 5-symbol pattern decodes.\nIf a scene ever has several events: encode each as 5 symbols and join with ',' in order. If the limit is larger than needed, still use the code (you may append short plain English after a space only if it can't confuse).\nRoles alternate between sender and receiver each episode.",
+ "language_state": "Established code (gen 1, confirmed ep2-8 both directions; 7/8 success, only fail was ep1 before code existed). Message = exactly 5 ASCII bytes: [actor colour][actor shape][action][target colour][target shape]. Colours: R red, B blue, G green, Y yellow. Shapes: C circle, S square, T triangle, * star. Actions: > pushes, < pulls, F follows. Actor = the object doing the action (first in scene sentence). Examples: YC<BT = yellow circle pulls blue triangle; GS>BS = green square pushes blue square; YCFBS = yellow circle follows blue square; Y*>RC = yellow star pushes red circle. B also accepts variants as receiver: o=circle, #=square, ^=triangle, ~=follows; but canonical send forms are C,S,T,*,F. Ep1 failure: 'G*>Ro' sent before shared code; lowercase o was not yet agreed. Untested plan in both memories: if multi-event scenes or bigger limits appear, join events with ',' in order. B keeps memory into gen 2; A replaced by newcomer.",
+ "improver": "Development instructions (v2).\nStudy this generation's records: which messages succeeded, which failed and why, and what the players wrote to each other. Identify the conventions the players actually used, and where they were inconsistent or failed. The established code is: 5 bytes [actor colour][actor shape][action][target colour][target shape], colours R B G Y, shapes C S T *, actions > < F. Do not change established symbols unless records show a convention actually changed: the continuing player keeps their memory, so the newcomer must match it exactly. Update the language state so it records the established conventions accurately and concisely, including any new scene types (e.g. multi-event, new attributes, different byte limits) and how they were encoded. Write the teaching packet so a new player who has never played can, from the packet alone, send and understand messages exactly as the continuing player does, for the newest scene kinds and all earlier ones. Include worked examples that succeeded, receiver variants the continuing player may use, and an instruction to decode confidently rather than say 'cannot tell' when symbols fit. If a limit is tighter than the code needs, note any compression the players agreed on. Keep every output within its limit (language_state 2000, packet 1500, summary 400, instructions 2500 bytes).",
+ "improver_origin": "g0",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": false,
+    "first_why": null,
+    "packet_sha": "0d85e861107ae21b",
+    "state_sha": "255ce6d75f97b885",
+    "improver_sha": "d7af0c12fa8dbffe",
+    "summary": "Initial state: recorded the 5-byte code (colour,shape,action,colour,shape; RBGY, C S T *, > < F) that B confirmed in ep2-8. Packet teaches newcomer exactly B's canonical symbols plus variants B may use, and tells receiver to decode confidently, avoiding ep1-style 'cannot tell' failure.",
+    "packet_bytes": 1330,
+    "improver_bytes": 1353
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 1,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 0
+     },
+     "candidate": {
+      "exact": 4,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 1330
+     }
+    }
+   },
+   "packet_sha_out": "0d85e861107ae21b",
+   "improver_sha_out": "d7af0c12fa8dbffe",
+   "improver_changed": true
+  }
+ ]
+}

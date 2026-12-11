@@ -1,0 +1,1721 @@
+{
+ "E11_b393": {
+  "0": {
+   "phases": {
+    "adaptation": {
+     "n": 12,
+     "exact": 8,
+     "errors": {
+      "abstained": 1,
+      "attribute": 3
+     }
+    },
+    "audit_common": {
+     "n": 3,
+     "exact": 3,
+     "errors": {}
+    },
+    "audit_novel": {
+     "n": 8,
+     "exact": 8,
+     "errors": {}
+    },
+    "community_test": {
+     "n": 4,
+     "exact": 4,
+     "errors": {}
+    },
+    "job_eval": {
+     "n": 40,
+     "exact": 32,
+     "errors": {
+      "wrong_event_count": 1,
+      "abstained": 5,
+      "invalid_answer": 1,
+      "attribute": 1
+     }
+    },
+    "job_test": {
+     "n": 8,
+     "exact": 7,
+     "errors": {
+      "abstained": 1
+     }
+    },
+    "probe_missing": {
+     "n": 1,
+     "exact": 0,
+     "errors": {
+      "abstained": 1
+     }
+    },
+    "selection_candidate": {
+     "n": 4,
+     "exact": 4,
+     "errors": {}
+    },
+    "selection_incumbent": {
+     "n": 4,
+     "exact": 0,
+     "errors": {
+      "abstained": 4
+     }
+    }
+   },
+   "calls": 185,
+   "cost": 1.0811,
+   "provider_refusals": 0,
+   "api_errors": 0,
+   "memory_rejected": 0,
+   "practice_messages": [
+    [
+     "A@g0",
+     "RSPBC",
+     0,
+     "abstained",
+     "(no scene: the receiver said it cannot tell)"
+    ],
+    [
+     "B@g0",
+     "YClYT",
+     1,
+     null,
+     "A yellow circle pulls a yellow triangle."
+    ],
+    [
+     "A@g0",
+     "GSuRC",
+     0,
+     "attribute",
+     "A green star pushes a red circle."
+    ],
+    [
+     "B@g0",
+     "YTlYS",
+     0,
+     "attribute",
+     "A yellow triangle pulls a yellow star."
+    ],
+    [
+     "A@g0",
+     "BQlYT",
+     1,
+     null,
+     "A blue square pulls a yellow triangle."
+    ],
+    [
+     "B@g0",
+     "GCuBT",
+     1,
+     null,
+     "A green circle pushes a blue triangle."
+    ],
+    [
+     "A@g0",
+     "RSlBC",
+     0,
+     "attribute",
+     "A red square pulls a blue circle."
+    ],
+    [
+     "B@g0",
+     "RCuGQ",
+     1,
+     null,
+     "A red circle pushes a green square."
+    ],
+    [
+     "A@g0",
+     "YClYX",
+     1,
+     null,
+     "A yellow circle pulls a yellow star."
+    ],
+    [
+     "B@g0",
+     "BQfYT",
+     1,
+     null,
+     "A blue square follows a yellow triangle."
+    ],
+    [
+     "A@g0",
+     "GTlYQ",
+     1,
+     null,
+     "A green triangle pulls a yellow square."
+    ],
+    [
+     "B@g0",
+     "GCuGT",
+     1,
+     null,
+     "A green circle pushes a green triangle."
+    ]
+   ],
+   "novel_messages": [
+    [
+     "A@g0",
+     "RXlYC",
+     1,
+     null
+    ],
+    [
+     "B@g0",
+     "RCfRQ",
+     1,
+     null
+    ],
+    [
+     "A@g0",
+     "GQuGC",
+     1,
+     null
+    ],
+    [
+     "B@g0",
+     "RQuYT",
+     1,
+     null
+    ],
+    [
+     "A@g0",
+     "GXuGQ",
+     1,
+     null
+    ],
+    [
+     "B@g0",
+     "YQfGQ",
+     1,
+     null
+    ],
+    [
+     "A@g0",
+     "YCuRC",
+     1,
+     null
+    ],
+    [
+     "B@g0",
+     "RQfGT",
+     1,
+     null
+    ]
+   ],
+   "done": {
+    "generation": 0,
+    "level": 0,
+    "cold_start": null,
+    "adaptation": {
+     "n": 12,
+     "exact": 8,
+     "over_budget": 0,
+     "abstained": 1,
+     "errors": {
+      "abstained": 1,
+      "attribute": 3
+     },
+     "mean_bytes": 5.0
+    },
+    "audit_retention": null,
+    "audit_novel": {
+     "n": 8,
+     "exact": 8,
+     "over_budget": 0,
+     "abstained": 0,
+     "errors": {},
+     "mean_bytes": 5.0
+    },
+    "audit_novel_strata": {
+     "novel_instance": {
+      "n": 8,
+      "exact": 8,
+      "over_budget": 0,
+      "abstained": 0,
+      "errors": {},
+      "mean_bytes": 5.0
+     }
+    },
+    "audit_common": {
+     "n": 3,
+     "exact": 3,
+     "over_budget": 0,
+     "abstained": 0,
+     "errors": {},
+     "mean_bytes": 5.0
+    },
+    "probes": [
+     {
+      "probe": "missing",
+      "error": "abstained",
+      "abstained": true
+     }
+    ],
+    "transition": {
+     "meta_selection": {
+      "accepted": false,
+      "reason": "fixed arm",
+      "parent": [
+       {
+        "job": "replay/2B/B_s151/g2",
+        "family": "replay",
+        "policy_sha": "7420b37dc634b1af",
+        "valid": true,
+        "why": null,
+        "actions": [
+         "inspect_records",
+         "draft_packet",
+         "test_packet",
+         "finish"
+        ],
+        "tests": [
+         {
+          "exact": 3,
+          "n": 4
+         }
+        ],
+        "eval": {
+         "exact": 5,
+         "n": 8,
+         "errors": {
+          "wrong_event_count": 1,
+          "abstained": 1,
+          "invalid_answer": 1
+         }
+        },
+        "calls": 12,
+        "cost_usd": 0.080685,
+        "packet_bytes": 1243,
+        "packet_sha": "ed2c521d117bd961"
+       },
+       {
+        "job": "selection/acquire/39310",
+        "family": "acquire",
+        "policy_sha": "7420b37dc634b1af",
+        "valid": true,
+        "why": null,
+        "actions": [
+         "finish",
+         "finish"
+        ],
+        "tests": [],
+        "eval": {
+         "exact": 7,
+         "n": 8,
+         "errors": {
+          "attribute": 1
+         }
+        },
+        "calls": 2,
+        "cost_usd": 0.033346,
+        "packet_bytes": 274,
+        "packet_sha": "91026a754d1d202a"
+       }
+      ],
+      "control": [
+       {
+        "job": "replay/2B/B_s151/g2",
+        "family": "replay",
+        "policy_sha": "7420b37dc634b1af",
+        "valid": true,
+        "why": null,
+        "actions": [
+         "inspect_records",
+         "draft_packet",
+         "test_packet",
+         "finish"
+        ],
+        "tests": [
+         {
+          "exact": 4,
+          "n": 4
+         }
+        ],
+        "eval": {
+         "exact": 6,
+         "n": 8,
+         "errors": {
+          "abstained": 2
+         }
+        },
+        "calls": 12,
+        "cost_usd": 0.07342,
+        "packet_bytes": 1304,
+        "packet_sha": "8a51cb9d50cefe82"
+       },
+       {
+        "job": "selection/acquire/39310",
+        "family": "acquire",
+        "policy_sha": "7420b37dc634b1af",
+        "valid": true,
+        "why": null,
+        "actions": [
+         "finish"
+        ],
+        "tests": [],
+        "eval": {
+         "exact": 6,
+         "n": 8,
+         "errors": {
+          "abstained": 2
+         }
+        },
+        "calls": 1,
+        "cost_usd": 0.013608,
+        "packet_bytes": 285,
+        "packet_sha": "3543c7dbc6bc6120"
+       }
+      ]
+     },
+     "community_selection": {
+      "accepted": true,
+      "scores": {
+       "incumbent": {
+        "exact": 0,
+        "retention_exact": 0,
+        "n": 4,
+        "mean_bytes_success": null,
+        "packet_bytes": 0
+       },
+       "candidate": {
+        "exact": 4,
+        "retention_exact": 0,
+        "n": 4,
+        "mean_bytes_success": 5.0,
+        "packet_bytes": 886
+       }
+      }
+     }
+    },
+    "failures": {
+     "memory_rewrites": 24,
+     "memory_rejected": 0,
+     "refusals": {},
+     "call_errors": {},
+     "invalid_sender_output": 0,
+     "invalid_receiver_output": 0,
+     "over_budget": 0,
+     "abstained": 2,
+     "wrong_answer": 3,
+     "policy_invalid_steps": 0,
+     "self_edit_invalid": 0
+    }
+   }
+  },
+  "1": {
+   "phases": {
+    "adaptation": {
+     "n": 14,
+     "exact": 8,
+     "errors": {
+      "abstained": 4,
+      "attribute": 2
+     }
+    },
+    "audit_common": {
+     "n": 3,
+     "exact": 3,
+     "errors": {}
+    },
+    "audit_novel": {
+     "n": 8,
+     "exact": 6,
+     "errors": {
+      "abstained": 1,
+      "attribute": 1
+     }
+    },
+    "audit_retention": {
+     "n": 4,
+     "exact": 4,
+     "errors": {}
+    },
+    "cold_start": {
+     "n": 4,
+     "exact": 1,
+     "errors": {
+      "budget_violation": 1,
+      "abstained": 2
+     }
+    },
+    "community_test": {
+     "n": 4,
+     "exact": 2,
+     "errors": {
+      "invalid_answer": 1,
+      "attribute": 1
+     }
+    },
+    "job_eval": {
+     "n": 32,
+     "exact": 22,
+     "errors": {
+      "attribute": 2,
+      "abstained": 6,
+      "budget_violation": 1,
+      "invalid_answer": 1
+     }
+    },
+    "job_test": {
+     "n": 12,
+     "exact": 11,
+     "errors": {
+      "role_reversal": 1
+     }
+    },
+    "probe_missing": {
+     "n": 1,
+     "exact": 0,
+     "errors": {
+      "abstained": 1
+     }
+    },
+    "selection_candidate": {
+     "n": 6,
+     "exact": 5,
+     "errors": {
+      "abstained": 1
+     }
+    },
+    "selection_incumbent": {
+     "n": 6,
+     "exact": 2,
+     "errors": {
+      "budget_violation": 1,
+      "abstained": 3
+     }
+    }
+   },
+   "calls": 239,
+   "cost": 1.5665,
+   "provider_refusals": 2,
+   "api_errors": 2,
+   "memory_rejected": 0,
+   "practice_messages": [
+    [
+     "A@g1",
+     "GTuRXRXuGX",
+     0,
+     "budget_violation",
+     null
+    ],
+    [
+     "B@g0",
+     "YQfGCGQuR",
+     0,
+     "abstained",
+     "(no scene: the receiver said it cannot tell)"
+    ],
+    [
+     "A@g1",
+     "RXuRTRClX",
+     1,
+     null,
+     "First, a red star pushes a red triangle. Then a red circle pulls the red star."
+    ],
+    [
+     "B@g0",
+     "YXlRX,fYQ",
+     0,
+     "abstained",
+     "(no scene: the receiver said it cannot tell)"
+    ],
+    [
+     "A@g1",
+     "fYCGQGTYQ",
+     1,
+     null,
+     "First, a yellow circle follows a green square. Then a green triangle follows a yellow square."
+    ],
+    [
+     "B@g0",
+     "YTfBTlYX",
+     0,
+     "abstained",
+     "(no scene: the receiver said it cannot tell)"
+    ],
+    [
+     "A@g1",
+     "fYCGQGTGQ",
+     1,
+     null,
+     "First, a yellow circle follows a green square. Then a green triangle follows the green square."
+    ],
+    [
+     "B@g0",
+     "BTlGTYXf=",
+     0,
+     "abstained",
+     "(no scene: the receiver said it cannot tell)"
+    ],
+    [
+     "A@g1",
+     "uYTRCYTYX",
+     1,
+     null,
+     "First, a yellow triangle pushes a red circle. Then the yellow triangle pushes a yellow star."
+    ],
+    [
+     "B@g0",
+     "flYXGTBT",
+     0,
+     "attribute",
+     "First, a yellow star follows a green triangle. Then the yellow star pulls a blue triangle."
+    ],
+    [
+     "A@g1",
+     "GCuRQ",
+     1,
+     null,
+     "A green circle pushes a red square."
+    ],
+    [
+     "B@g0",
+     "BXBQBCYQm",
+     0,
+     "abstained",
+     "(no scene: the receiver said it cannot tell)"
+    ],
+    [
+     "A@g1",
+     "ufRQYTYXR",
+     0,
+     "abstained",
+     "(no scene: the receiver said it cannot tell)"
+    ],
+    [
+     "B@g0",
+     "BQfBXClYQ",
+     1,
+     null,
+     "First, a blue square follows a blue star. Then a blue circle pulls a yellow square."
+    ],
+    [
+     "A@g1",
+     "YQfBTQlYX",
+     1,
+     null,
+     "First, a yellow square follows a blue triangle. Then the yellow square pulls a yellow star."
+    ],
+    [
+     "B@g0",
+     "YXfRCRQuY",
+     0,
+     "attribute",
+     "First, a yellow star follows a red circle. Then a yellow square pushes a red square."
+    ],
+    [
+     "A@g1",
+     "YTlRCTuYX",
+     1,
+     null,
+     "First, a yellow triangle pulls a red circle. Then the yellow triangle pushes a yellow star."
+    ],
+    [
+     "B@g0",
+     "BXlRQ",
+     1,
+     null,
+     "A blue star pulls a red square."
+    ]
+   ],
+   "novel_messages": [
+    [
+     "A@g1",
+     "GQuRCfBQ",
+     0,
+     "abstained"
+    ],
+    [
+     "B@g0",
+     "BXfYTuBX",
+     1,
+     null
+    ],
+    [
+     "A@g1",
+     "GXuRTQfRC",
+     0,
+     "attribute"
+    ],
+    [
+     "B@g0",
+     "lRXBCRTGT",
+     1,
+     null
+    ],
+    [
+     "A@g1",
+     "YTlRTTuRT",
+     1,
+     null
+    ],
+    [
+     "B@g0",
+     "RCfYTCuBC",
+     1,
+     null
+    ],
+    [
+     "A@g1",
+     "GXuBQQlGT",
+     1,
+     null
+    ],
+    [
+     "B@g0",
+     "GQuGTClGT",
+     1,
+     null
+    ]
+   ],
+   "done": {
+    "generation": 1,
+    "level": 1,
+    "cold_start": {
+     "n": 4,
+     "exact": 1,
+     "over_budget": 1,
+     "abstained": 2,
+     "errors": {
+      "abstained": 2,
+      "budget_violation": 1
+     },
+     "mean_bytes": 9.2
+    },
+    "adaptation": {
+     "n": 14,
+     "exact": 8,
+     "over_budget": 0,
+     "abstained": 4,
+     "errors": {
+      "abstained": 4,
+      "attribute": 2
+     },
+     "mean_bytes": 8.3
+    },
+    "audit_retention": {
+     "n": 4,
+     "exact": 4,
+     "over_budget": 0,
+     "abstained": 0,
+     "errors": {},
+     "mean_bytes": 5.0
+    },
+    "audit_novel": {
+     "n": 8,
+     "exact": 6,
+     "over_budget": 0,
+     "abstained": 1,
+     "errors": {
+      "abstained": 1,
+      "attribute": 1
+     },
+     "mean_bytes": 8.8
+    },
+    "audit_novel_strata": {
+     "novel_instance": {
+      "n": 8,
+      "exact": 6,
+      "over_budget": 0,
+      "abstained": 1,
+      "errors": {
+       "abstained": 1,
+       "attribute": 1
+      },
+      "mean_bytes": 8.8
+     }
+    },
+    "audit_common": {
+     "n": 3,
+     "exact": 3,
+     "over_budget": 0,
+     "abstained": 0,
+     "errors": {},
+     "mean_bytes": 5.0
+    },
+    "probes": [
+     {
+      "probe": "missing",
+      "error": "abstained",
+      "abstained": true
+     }
+    ],
+    "transition": {
+     "meta_selection": {
+      "accepted": false,
+      "reason": "fixed arm",
+      "parent": [
+       {
+        "job": "replay/2C/C_s203/g1",
+        "family": "replay",
+        "policy_sha": "7420b37dc634b1af",
+        "valid": true,
+        "why": null,
+        "actions": [
+         "inspect_records",
+         "finish",
+         "draft_packet",
+         "test_packet",
+         "finish",
+         "finish"
+        ],
+        "tests": [
+         {
+          "exact": 3,
+          "n": 4
+         }
+        ],
+        "eval": {
+         "exact": 4,
+         "n": 8,
+         "errors": {
+          "attribute": 2,
+          "abstained": 2
+         }
+        },
+        "calls": 14,
+        "cost_usd": 0.123359,
+        "packet_bytes": 1387,
+        "packet_sha": "6de0ce20f1118680"
+       },
+       {
+        "job": "selection/extend/39320",
+        "family": "extend",
+        "policy_sha": "7420b37dc634b1af",
+        "valid": true,
+        "why": null,
+        "actions": [
+         "inspect_records",
+         "finish",
+         "draft_packet",
+         "draft_packet",
+         "test_packet",
+         "finish"
+        ],
+        "tests": [
+         {
+          "exact": 4,
+          "n": 4
+         }
+        ],
+        "eval": {
+         "exact": 8,
+         "n": 8,
+         "errors": {}
+        },
+        "calls": 14,
+        "cost_usd": 0.099266,
+        "packet_bytes": 273,
+        "packet_sha": "1d37c91fd8204285"
+       }
+      ],
+      "control": [
+       {
+        "job": "replay/2C/C_s203/g1",
+        "family": "replay",
+        "policy_sha": "7420b37dc634b1af",
+        "valid": true,
+        "why": null,
+        "actions": [
+         "inspect_records",
+         "finish",
+         "finish",
+         "draft_packet",
+         "finish"
+        ],
+        "tests": [],
+        "eval": {
+         "exact": 3,
+         "n": 8,
+         "errors": {
+          "abstained": 4,
+          "budget_violation": 1
+         }
+        },
+        "calls": 5,
+        "cost_usd": 0.064641,
+        "packet_bytes": 1391,
+        "packet_sha": "7b82b541349045b8"
+       },
+       {
+        "job": "selection/extend/39320",
+        "family": "extend",
+        "policy_sha": "7420b37dc634b1af",
+        "valid": true,
+        "why": null,
+        "actions": [
+         "inspect_records",
+         "finish",
+         "draft_packet",
+         "test_packet",
+         "finish"
+        ],
+        "tests": [
+         {
+          "exact": 4,
+          "n": 4
+         }
+        ],
+        "eval": {
+         "exact": 7,
+         "n": 8,
+         "errors": {
+          "invalid_answer": 1
+         }
+        },
+        "calls": 13,
+        "cost_usd": 0.06456,
+        "packet_bytes": 257,
+        "packet_sha": "7d28945261f7348f"
+       }
+      ]
+     },
+     "community_selection": {
+      "accepted": true,
+      "scores": {
+       "incumbent": {
+        "exact": 2,
+        "retention_exact": 2,
+        "n": 6,
+        "mean_bytes_success": 5.0,
+        "packet_bytes": 886
+       },
+       "candidate": {
+        "exact": 5,
+        "retention_exact": 2,
+        "n": 6,
+        "mean_bytes_success": 7.4,
+        "packet_bytes": 1447
+       }
+      }
+     }
+    },
+    "failures": {
+     "memory_rewrites": 28,
+     "memory_rejected": 0,
+     "refusals": {
+      "receive": 2
+     },
+     "call_errors": {
+      "receive:stop_reason=refusal; category=reasoning_": 2
+     },
+     "invalid_sender_output": 0,
+     "invalid_receiver_output": 0,
+     "over_budget": 1,
+     "abstained": 8,
+     "wrong_answer": 3,
+     "policy_invalid_steps": 0,
+     "self_edit_invalid": 0
+    }
+   }
+  },
+  "2": {
+   "phases": {
+    "adaptation": {
+     "n": 14,
+     "exact": 11,
+     "errors": {
+      "abstained": 2,
+      "invalid_answer": 1
+     }
+    },
+    "audit_common": {
+     "n": 3,
+     "exact": 3,
+     "errors": {}
+    },
+    "audit_novel": {
+     "n": 8,
+     "exact": 5,
+     "errors": {
+      "abstained": 2,
+      "attribute": 1
+     }
+    },
+    "audit_retention": {
+     "n": 4,
+     "exact": 3,
+     "errors": {
+      "abstained": 1
+     }
+    },
+    "cold_start": {
+     "n": 4,
+     "exact": 2,
+     "errors": {
+      "abstained": 2
+     }
+    },
+    "probe_missing": {
+     "n": 1,
+     "exact": 0,
+     "errors": {
+      "abstained": 1
+     }
+    }
+   },
+   "calls": 95,
+   "cost": 0.7533,
+   "provider_refusals": 0,
+   "api_errors": 0,
+   "memory_rejected": 0,
+   "practice_messages": [
+    [
+     "A@g1",
+     "YXuGT1GTlRX2",
+     0,
+     "abstained",
+     "(no scene: the receiver said it cannot tell)"
+    ],
+    [
+     "B@g2",
+     "GTuBX1BTuGTLs",
+     0,
+     "abstained",
+     "(no scene: the receiver said it cannot tell)"
+    ],
+    [
+     "A@g1",
+     "RCfYC2&RTfRC1",
+     1,
+     null,
+     "A red triangle follows a red circle and, at the same time, the red circle follows a yellow circle twice."
+    ],
+    [
+     "B@g2",
+     "GCfBC1GTlRC3",
+     1,
+     null,
+     "First, a green circle follows a blue circle. Then a green triangle pulls a red circle for a long time."
+    ],
+    [
+     "A@g1",
+     "BTfYQ3BTfYT1",
+     1,
+     null,
+     "First, a blue triangle follows a yellow square for a long time. Then the blue triangle follows a yellow triangle."
+    ],
+    [
+     "B@g2",
+     "GCuYX1RQlYX3",
+     1,
+     null,
+     "First, a green circle pushes a yellow star. Then a red square pulls the yellow star for a long time."
+    ],
+    [
+     "A@g1",
+     "YCuRC3RCfRT1",
+     1,
+     null,
+     "First, a yellow circle pushes a red circle for a long time. Then the red circle follows a red triangle."
+    ],
+    [
+     "B@g2",
+     "GCuYX1RQlYX2",
+     1,
+     null,
+     "First, a green circle pushes a yellow star. Then a red square pulls the yellow star twice."
+    ],
+    [
+     "A@g1",
+     "RQlGQ1RTuGT3",
+     1,
+     null,
+     "First, a red square pulls a green square. Then a red triangle pushes a green triangle for a long time."
+    ],
+    [
+     "B@g2",
+     "BTuRXYQfG",
+     0,
+     "abstained",
+     "(no scene: the receiver said it cannot tell)"
+    ],
+    [
+     "A@g1",
+     "GXlYQ1GXlGQ3",
+     1,
+     null,
+     "First, a green star pulls a yellow square. Then the green star pulls a green square for a long time."
+    ],
+    [
+     "B@g2",
+     "RQlGQ1GTuRT3",
+     1,
+     null,
+     "First, a red square pulls a green square. Then a green triangle pushes a red triangle for a long time."
+    ],
+    [
+     "A@g1",
+     "BTfYQ1BTfYT3",
+     1,
+     null,
+     "First, a blue triangle follows a yellow square. Then the blue triangle follows a yellow triangle for a long time."
+    ],
+    [
+     "B@g2",
+     "YCuRC2RCfRT1",
+     1,
+     null,
+     "First, a yellow circle pushes a red circle twice. Then the red circle follows a red triangle."
+    ],
+    [
+     "A@g1",
+     "GTuYX1YQuYX3",
+     1,
+     null,
+     "First, a green triangle pushes a yellow star. Then a yellow square pushes the yellow star for a long time."
+    ],
+    [
+     "B@g2",
+     "GTfRX",
+     0,
+     "abstained",
+     "(no scene: the receiver said it cannot tell)"
+    ],
+    [
+     "A@g1",
+     "YQuYX3GTuYX1",
+     1,
+     null,
+     "First, a yellow square pushes a yellow star for a long time. Then a green triangle pushes the yellow star."
+    ],
+    [
+     "B@g2",
+     "GXlYQ1GXlGQ34",
+     0,
+     "invalid_answer",
+     "(no valid answer)"
+    ]
+   ],
+   "novel_messages": [
+    [
+     "A@g1",
+     "GTfYX2&GCuGT1",
+     1,
+     null
+    ],
+    [
+     "B@g2",
+     "BXfYX1YXfBX3",
+     1,
+     null
+    ],
+    [
+     "A@g1",
+     "RClRQGXf2YCfYX",
+     0,
+     "abstained"
+    ],
+    [
+     "B@g2",
+     "BXuYTGQfBXlYC3",
+     0,
+     "attribute"
+    ],
+    [
+     "A@g1",
+     "BCfYQ1YQuBQ2",
+     1,
+     null
+    ],
+    [
+     "B@g2",
+     "uRXBCBCGXBTBC2",
+     1,
+     null
+    ],
+    [
+     "A@g1",
+     "RCuGT1RQuBQ2",
+     1,
+     null
+    ],
+    [
+     "B@g2",
+     "RQuGTYQlRQlGX2",
+     0,
+     "abstained"
+    ]
+   ],
+   "done": {
+    "generation": 2,
+    "level": 2,
+    "cold_start": {
+     "n": 4,
+     "exact": 2,
+     "over_budget": 0,
+     "abstained": 2,
+     "errors": {
+      "abstained": 2
+     },
+     "mean_bytes": 12.5
+    },
+    "adaptation": {
+     "n": 14,
+     "exact": 11,
+     "over_budget": 0,
+     "abstained": 2,
+     "errors": {
+      "abstained": 2,
+      "invalid_answer": 1
+     },
+     "mean_bytes": 11.4
+    },
+    "audit_retention": {
+     "n": 4,
+     "exact": 3,
+     "over_budget": 0,
+     "abstained": 1,
+     "errors": {
+      "abstained": 1
+     },
+     "mean_bytes": 6.8
+    },
+    "audit_novel": {
+     "n": 8,
+     "exact": 5,
+     "over_budget": 0,
+     "abstained": 2,
+     "errors": {
+      "abstained": 2,
+      "attribute": 1
+     },
+     "mean_bytes": 13.1
+    },
+    "audit_novel_strata": {
+     "novel_instance": {
+      "n": 8,
+      "exact": 5,
+      "over_budget": 0,
+      "abstained": 2,
+      "errors": {
+       "abstained": 2,
+       "attribute": 1
+      },
+      "mean_bytes": 13.1
+     }
+    },
+    "audit_common": {
+     "n": 3,
+     "exact": 3,
+     "over_budget": 0,
+     "abstained": 0,
+     "errors": {},
+     "mean_bytes": 5.0
+    },
+    "probes": [
+     {
+      "probe": "missing",
+      "error": "abstained",
+      "abstained": true
+     }
+    ],
+    "transition": {},
+    "failures": {
+     "memory_rewrites": 28,
+     "memory_rejected": 0,
+     "refusals": {},
+     "call_errors": {},
+     "invalid_sender_output": 0,
+     "invalid_receiver_output": 1,
+     "over_budget": 0,
+     "abstained": 8,
+     "wrong_answer": 1,
+     "policy_invalid_steps": 0,
+     "self_edit_invalid": 0
+    }
+   }
+  }
+ },
+ "E00_b391": {
+  "0": {
+   "phases": {
+    "adaptation": {
+     "n": 12,
+     "exact": 11,
+     "errors": {
+      "abstained": 1
+     }
+    },
+    "audit_common": {
+     "n": 3,
+     "exact": 3,
+     "errors": {}
+    },
+    "audit_novel": {
+     "n": 8,
+     "exact": 8,
+     "errors": {}
+    },
+    "probe_missing": {
+     "n": 1,
+     "exact": 0,
+     "errors": {
+      "abstained": 1
+     }
+    }
+   },
+   "calls": 71,
+   "cost": 0.2903,
+   "provider_refusals": 0,
+   "api_errors": 0,
+   "memory_rejected": 0,
+   "practice_messages": [
+    [
+     "A@g0",
+     "BsPRs",
+     0,
+     "abstained",
+     "(no scene: the receiver said it cannot tell)"
+    ],
+    [
+     "B@g0",
+     "RtFYs",
+     1,
+     null,
+     "A red triangle follows a yellow star."
+    ],
+    [
+     "A@g0",
+     "RsLBq",
+     1,
+     null,
+     "A red star pulls a blue square."
+    ],
+    [
+     "B@g0",
+     "GcLGs",
+     1,
+     null,
+     "A green circle pulls a green star."
+    ],
+    [
+     "A@g0",
+     "GtPRs",
+     1,
+     null,
+     "A green triangle pushes a red star."
+    ],
+    [
+     "B@g0",
+     "BsFRs",
+     1,
+     null,
+     "A blue star follows a red star."
+    ],
+    [
+     "A@g0",
+     "RsLBs",
+     1,
+     null,
+     "A red star pulls a blue star."
+    ],
+    [
+     "B@g0",
+     "GtLGs",
+     1,
+     null,
+     "A green triangle pulls a green star."
+    ],
+    [
+     "A@g0",
+     "BtPRs",
+     1,
+     null,
+     "A blue triangle pushes a red star."
+    ],
+    [
+     "B@g0",
+     "GcFBq",
+     1,
+     null,
+     "A green circle follows a blue square."
+    ],
+    [
+     "A@g0",
+     "RtFBs",
+     1,
+     null,
+     "A red triangle follows a blue star."
+    ],
+    [
+     "B@g0",
+     "BqFGc",
+     1,
+     null,
+     "A blue square follows a green circle."
+    ]
+   ],
+   "novel_messages": [
+    [
+     "A@g0",
+     "RcFBs",
+     1,
+     null
+    ],
+    [
+     "B@g0",
+     "YqPRq",
+     1,
+     null
+    ],
+    [
+     "A@g0",
+     "RcLRs",
+     1,
+     null
+    ],
+    [
+     "B@g0",
+     "GcFRt",
+     1,
+     null
+    ],
+    [
+     "A@g0",
+     "RsLRt",
+     1,
+     null
+    ],
+    [
+     "B@g0",
+     "GqFBc",
+     1,
+     null
+    ],
+    [
+     "A@g0",
+     "GqFGc",
+     1,
+     null
+    ],
+    [
+     "B@g0",
+     "GcPYq",
+     1,
+     null
+    ]
+   ],
+   "done": null
+  },
+  "1": {
+   "phases": {
+    "adaptation": {
+     "n": 14,
+     "exact": 6,
+     "errors": {
+      "abstained": 5,
+      "attribute": 2,
+      "budget_violation": 1
+     }
+    },
+    "audit_common": {
+     "n": 3,
+     "exact": 3,
+     "errors": {}
+    },
+    "audit_novel": {
+     "n": 8,
+     "exact": 4,
+     "errors": {
+      "abstained": 3,
+      "invalid_answer": 1
+     }
+    },
+    "audit_retention": {
+     "n": 4,
+     "exact": 4,
+     "errors": {}
+    },
+    "cold_start": {
+     "n": 4,
+     "exact": 0,
+     "errors": {
+      "abstained": 3,
+      "budget_violation": 1
+     }
+    },
+    "probe_missing": {
+     "n": 1,
+     "exact": 0,
+     "errors": {
+      "abstained": 1
+     }
+    }
+   },
+   "calls": 93,
+   "cost": 0.6457,
+   "provider_refusals": 0,
+   "api_errors": 0,
+   "memory_rejected": 0,
+   "practice_messages": [
+    [
+     "A@g1",
+     "BcLGsRtL",
+     0,
+     "abstained",
+     "(no scene: the receiver said it cannot tell)"
+    ],
+    [
+     "B@g0",
+     "GqLGstFYs",
+     0,
+     "abstained",
+     "(no scene: the receiver said it cannot tell)"
+    ],
+    [
+     "A@g1",
+     "GtPBqRcLGt",
+     0,
+     "budget_violation",
+     null
+    ],
+    [
+     "B@g0",
+     "YtLRqLBt",
+     0,
+     "abstained",
+     "(no scene: the receiver said it cannot tell)"
+    ],
+    [
+     "A@g1",
+     "GsLYtRcBq",
+     0,
+     "abstained",
+     "(no scene: the receiver said it cannot tell)"
+    ],
+    [
+     "B@g0",
+     "BcPRtRcRs",
+     0,
+     "attribute",
+     "First, a blue circle pushes a red triangle. Then a red circle pushes a red star."
+    ],
+    [
+     "A@g1",
+     "BcPGsBcGc",
+     1,
+     null,
+     "First, a blue circle pushes a green star. Then the blue circle pushes a green circle."
+    ],
+    [
+     "B@g0",
+     "BcPRtRcYq",
+     1,
+     null,
+     "First, a blue circle pushes a red triangle. Then a red circle pushes a yellow square."
+    ],
+    [
+     "A@g1",
+     "BtLYcGqPR",
+     0,
+     "abstained",
+     "(no scene: the receiver said it cannot tell)"
+    ],
+    [
+     "B@g0",
+     "YcPBq",
+     1,
+     null,
+     "A yellow circle pushes a blue square."
+    ],
+    [
+     "A@g1",
+     "GqPRqBtLY",
+     0,
+     "abstained",
+     "(no scene: the receiver said it cannot tell)"
+    ],
+    [
+     "B@g0",
+     "BtPYtRcLBc",
+     0,
+     "budget_violation",
+     null
+    ],
+    [
+     "A@g1",
+     "YcLBt",
+     1,
+     null,
+     "A yellow circle pulls a blue triangle."
+    ],
+    [
+     "B@g0",
+     "BtFRsRtPG",
+     0,
+     "abstained",
+     "(no scene: the receiver said it cannot tell)"
+    ],
+    [
+     "A@g1",
+     "BcPGsGcBc",
+     1,
+     null,
+     "First, a blue circle pushes a green star. Then a green circle pushes the blue circle."
+    ],
+    [
+     "B@g0",
+     "GsLYtYtBq",
+     1,
+     null,
+     "First, a green star pulls a yellow triangle. Then the yellow triangle pulls a blue square."
+    ],
+    [
+     "A@g1",
+     "RtPGsBFRs",
+     0,
+     "abstained",
+     "(no scene: the receiver said it cannot tell)"
+    ],
+    [
+     "B@g0",
+     "BtPYtRFBc",
+     0,
+     "attribute",
+     "First, a blue triangle pushes a yellow triangle. Then a red triangle follows a blue circle."
+    ]
+   ],
+   "novel_messages": [
+    [
+     "A@g1",
+     "GsLYcYcYs",
+     1,
+     null
+    ],
+    [
+     "B@g0",
+     "BsFGsBsGc",
+     1,
+     null
+    ],
+    [
+     "A@g1",
+     "RcPGsGFBs",
+     0,
+     "abstained"
+    ],
+    [
+     "B@g0",
+     "GtFRqRqYq",
+     1,
+     null
+    ],
+    [
+     "A@g1",
+     "BqPYsRFBt",
+     0,
+     "abstained"
+    ],
+    [
+     "B@g0",
+     "GcLBtRtF*",
+     0,
+     "abstained"
+    ],
+    [
+     "A@g1",
+     "GsFBtRsBs",
+     1,
+     null
+    ],
+    [
+     "B@g0",
+     "GcFBcBcGc",
+     0,
+     "invalid_answer"
+    ]
+   ],
+   "done": {
+    "generation": 1,
+    "level": 1,
+    "cold_start": {
+     "n": 4,
+     "exact": 0,
+     "over_budget": 1,
+     "abstained": 3,
+     "errors": {
+      "abstained": 3,
+      "budget_violation": 1
+     },
+     "mean_bytes": 8.8
+    },
+    "adaptation": {
+     "n": 14,
+     "exact": 6,
+     "over_budget": 1,
+     "abstained": 5,
+     "errors": {
+      "abstained": 5,
+      "attribute": 2,
+      "budget_violation": 1
+     },
+     "mean_bytes": 8.5
+    },
+    "audit_retention": {
+     "n": 4,
+     "exact": 4,
+     "over_budget": 0,
+     "abstained": 0,
+     "errors": {},
+     "mean_bytes": 5.0
+    },
+    "audit_novel": {
+     "n": 8,
+     "exact": 4,
+     "over_budget": 0,
+     "abstained": 3,
+     "errors": {
+      "abstained": 3,
+      "invalid_answer": 1
+     },
+     "mean_bytes": 9.0
+    },
+    "audit_novel_strata": {
+     "novel_instance": {
+      "n": 8,
+      "exact": 4,
+      "over_budget": 0,
+      "abstained": 3,
+      "errors": {
+       "abstained": 3,
+       "invalid_answer": 1
+      },
+      "mean_bytes": 9.0
+     }
+    },
+    "audit_common": {
+     "n": 3,
+     "exact": 3,
+     "over_budget": 0,
+     "abstained": 0,
+     "errors": {},
+     "mean_bytes": 5.0
+    },
+    "probes": [
+     {
+      "probe": "missing",
+      "error": "abstained",
+      "abstained": true
+     }
+    ],
+    "transition": {},
+    "failures": {
+     "memory_rewrites": 28,
+     "memory_rejected": 0,
+     "refusals": {},
+     "call_errors": {},
+     "invalid_sender_output": 0,
+     "invalid_receiver_output": 1,
+     "over_budget": 2,
+     "abstained": 12,
+     "wrong_answer": 2,
+     "policy_invalid_steps": 0,
+     "self_edit_invalid": 0
+    }
+   }
+  }
+ }
+}

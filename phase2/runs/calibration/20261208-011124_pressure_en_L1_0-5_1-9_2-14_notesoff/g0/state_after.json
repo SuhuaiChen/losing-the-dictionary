@@ -1,0 +1,39 @@
+{
+ "generation": 1,
+ "speakers": {
+  "A": {
+   "slot": "A",
+   "uid": "A@g0",
+   "lang": "en",
+   "memory": "LOG. Ep1 (S, lim9): 'BS<RC>GC' chain FAILED. Ep2 (R): 'YSfB*,<RC' = YSfB*, YS<RC. OK. Ep3 (S, lim5) OK. Ep4 (R) OK. Ep5 (S): sent 'YS<B*,BS>' for YS<B*,BS>YS: FAILED, receiver read the missing end object as B*. Ep6 (R): 'B*>,BS>G*' = B*>G*, BS>G*. OK. Ep7 (S): 'YTfB*S<RC' FAILED, the bare S took colour B. Ep8 (R): 'BS<,GC>RC' = BS<RC, GC>RC. OK. Ep9 (S): 'B*>,BS<G*' for B*>G*, BS<G*. OK. Ep10 (R): 'BS>YS<B*' meant BS>YS, then YS<B*. I answered BS<B*: FAILED. The partner uses the CHAIN form.\n\nSHARED CODE. Colours R B G Y. Shapes C=circle S=square T=triangle *=star. Actions, actor first: > pushes, < pulls, f follows. Event = 5 bytes. Events in order, separated by ','; the comma may be dropped when short. Missing actor in event 2 (',<RC') = event 1's actor. Missing end object in event 2 = event 1's object. Missing object in event 1 ('BS<,') = event 2's object. CHAIN (no comma): 'X>Y<Z' = X>Y, then Y<Z (the middle object acts in event 2). Use the chain as sender when event 1's object acts in event 2. A bare shape takes the colour of the object just before it (risky).\nAt lim9, 4 distinct objects need 10 bytes, so there is no exact way. If event 2 reverses roles (X<Y, Y>X), use the chain 'X<Y>X' (8 bytes). As receiver: apply these rules; say cannot tell if ambiguous. Adopt the partner's conventions after each result.",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  },
+  "B": {
+   "slot": "B",
+   "uid": "B@g0",
+   "lang": "en",
+   "memory": "Ep1 (recv) FAILED: 'BS<RC>GC' = BS pulls RC, then RC pushes GC. I wrongly said cannot tell. Ep2 (send) OK: 'YSfB*,<RC'. Ep3 (recv) OK: 'B*<G*'. Ep4 (send) OK: 'G*fRS'. Ep5 (recv) FAILED: 'YS<B*,BS>' = YS pulls B*, then BS pushes YS (blank = event1 ACTOR); I guessed B*. Ep6 (send) OK: 'B*>,BS>G*'. Ep7 (recv) FAILED: 'YTfB*S<RC' = YT follows B*, then YELLOW square pulls RC. Lone shape letter with no colour = same colour as event1 ACTOR. Ep8 (send) OK: 'BS<,GC>RC'. Ep9 (recv) OK: 'B*>,BS<G*'. Ep10 (send) FAILED: 'BS>YS<B*' meant BS pushes YS, YS pulls B*; partner read event2 actor as BS (event1 actor). So partner's chain reading is unreliable when 2nd op differs; chain with same structure as ep1 ('<' then '>') worked for them. If limit allows, write full: 'BS>YS,YS<B*' (11). At limit 9, chain is risky; still best guess, maybe try 'BS>YS,<B*'? NO, that means BS pulls B*. Consider repeating patient: 'BS>YSYS<B*'... too long. Watch partner's own messages for their chain convention.\nSHARED CODE: object = Colour+Shape (R/B/G/Y + C circle, S square, T triangle, * star). '<' pulls, '>' pushes, 'f' follows. A<B = A pulls B. ',' separates events. Blank slot = shared object: 'A>B,<C' = A pushes B, A pulls C. 'A>B,C<' = C pulls A. 'A>,C<B' = A pushes B, C pulls B. Unrelated full: 'A>B,C<D' (11).\nCompression for unrelated at 9-10: drop comma; drop colour letter repeating event1 actor colour.\nAs receiver: decode confidently; only say cannot tell if truly ambiguous.",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  }
+ },
+ "packet": "",
+ "language_state": "",
+ "improver": "Development instructions (initial version).\nStudy this generation's records: which messages succeeded, which failed and why, and what the players wrote to each other. Identify the conventions the players actually used, and where they were inconsistent or failed. Update the language state so that it records the established conventions accurately and concisely. Write the teaching packet so that a new player who has never played can, from the packet alone, send and understand messages the way the current players do, for the kinds of scenes introduced most recently and for those from earlier generations. Keep every output within its limit.",
+ "improver_origin": "M0",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 1,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "packet_sha_out": "e3b0c44298fc1c14",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  }
+ ]
+}

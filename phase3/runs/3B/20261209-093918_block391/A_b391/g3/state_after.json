@@ -1,0 +1,77 @@
+{
+ "generation": 4,
+ "speakers": {
+  "A": {
+   "slot": "A",
+   "uid": "A@g3",
+   "lang": "en",
+   "memory": "Game notes (I am A).\nEp5 (me sender, 14): FAIL 'gcprc&LbcgtLbt'; I dropped action letters.\nEp6 (me receiver): FAIL 'bcFgs,r*plyc2'; I missed that capital F meant long.\nEp7 (me sender, 14): SUCCESS 'b*lrc2gcLrcFbc'.\nEp8 (me receiver): SUCCESS 'r*lyc2&bcFgs' = same time.\nEp9 (me sender, 9): FAIL 'rcltysfgc'; I dropped a colour. Never drop a colour or shape letter.\nEp10 (me receiver): FAIL; I said cannot tell, but the message was decodable. 'g*Py*&ysfpbc2' = g* pushes y* long & ys follows [y*] once; then [ys] pushes bc twice.\nEp11 (me sender, 14): SUCCESS 'b*LrcgcLrcFbc'.\nEp12 (me receiver): SUCCESS 'r*pbt2gslbtrsL'; omitted object at the end = previous object.\nEp13 (me sender, 14): SUCCESS 'gcPrc&lbcgtLbt'.\nEp14 (me receiver): SUCCESS 'b*pys2rcfys2'. The partner writes full objects when bytes allow.\nEp15 (me sender, 5): SUCCESS 'yspg*' (one event, once).\nEp16 (me receiver): SUCCESS 'gslbtr*pbt2rsL' = gs pulls bt; r* pushes bt twice; rs pulls [bt] long.\nEp17 (me sender, 14): SUCCESS 'yspb*2rcfys2'.\nEp18 (me receiver): SUCCESS 'g*Py*&ysfy*Pbc' = g* pushes y* long & ys follows y*; then [ys] pushes bc long.\n\nSHARED CODE (works, keep it):\n- Object = colour letter + shape: r/b/g/y, then c=circle, s=square, t=triangle, *=star.\n- Action: f=follows, l=pulls, p=pushes.\n- Manner: a CAPITAL action letter means a long time (F, L, P). A trailing 2 means twice. No mark means once.\n- Event = subject + action + object (+2).\n- Events are written in order. No separator means then. '&' means same time.\n- An omitted subject = the previous subject (an action letter directly after the previous event or after '&'). An omitted object = the previous object (an action letter followed by another subject, another action letter, '2', or the end).\n\nParsing method: tokens are colour+shape pairs (2 bytes), action letters (f/l/p/F/L/P), '2' and '&'. The colour letters never clash with the action letters. Each event needs a subject, an action and an object; fill the gaps with the previous event's values. Try this parse before saying I cannot tell.\nAs sender: keep every action and manner mark and every colour+shape pair. Use the full form if it fits the limit; otherwise save bytes with the omitted-subject and omitted-object shortcuts. Count the bytes and decode the message myself before sending.\nAs receiver: watch for case, '2', '&', and omitted subjects or objects. Say I cannot tell only if the message is truly ambiguous.",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  },
+  "B": {
+   "slot": "B",
+   "uid": "B@g3",
+   "lang": "en",
+   "memory": "Game notes (I am B). Shared code (confirmed ep5,7,9,11,13,15,17 partner sender; ep8,12,14,16,18 me sender SUCCESS): object = colour letter (r,b,g,y) + shape letter (c=circle,s=square,t=triangle,*=star). Verb p=push, l=pull, f=follow. lowercase verb = once; UPPERCASE verb = long; '2' right AFTER the object = twice. Events concatenated = sequential (no separator). '&' before an event = simultaneous with previous event. Subject omitted = same subject as the previous event (works both after & and in sequence). Order per event: [subject(2)] verb(1) object(2) [2]. Ep7 'b*lrc2gcLrcFbc' SUCCESS. Ep11 'b*LrcgcLrcFbc' SUCCESS. Ep13 'gcPrc&lbcgtLbt' SUCCESS. Ep15 'yspg*' SUCCESS. Ep17 'yspb*2rcfys2' SUCCESS. Ep12 (me) 'r*pbt2gslbtrsL' SUCCESS: object omitted at end = same object as previous event. Ep14 (me) 'b*pys2rcfys2' SUCCESS. Ep16 (me) 'gslbtr*pbt2rsL' SUCCESS. Ep18 (me) 'g*Py*&ysfy*Pbc' SUCCESS (14/14): reordered simultaneous pair so last event's subject (ys) is omitted after ys event. Ep5, Ep9 I WRONGLY said cannot tell. LESSON: if greedy parse gives exactly one consistent scene, ANSWER IT. Only say cannot tell if truly unparseable or multiple parses. Ep6 (me sender) FAILED with ',' separator. Ep8 (me) 'r*lyc2&bcFgs' SUCCESS. Ep10 (me) FAILED: over byte limit. To save bytes: drop repeated subject or drop object only at END when equals previous object. Reordering simultaneous pair can help. Always count bytes vs limit before sending. Decode greedily: 2-char object then verb letter; verb where subject expected = previous subject; message ends after verb = previous object. Shape letters c,s,t,* never collide with verbs p,l,f.",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  }
+ },
+ "packet": "",
+ "language_state": "",
+ "policy": "Development instructions (initial version).\nStudy the available records: which messages succeeded, which failed and why. Identify the conventions the players actually used, and where they were inconsistent or failed. Use the available actions as you judge useful. Write the teaching packet so that a new player who has never played can, from the packet alone, send and understand messages the way the players do, for the kinds of scenes introduced most recently and for those from earlier. When the job asks for a language state, record the established conventions in it accurately and concisely. Keep every output within its limit, and finish with your best packet.",
+ "policy_origin": "M0",
+ "policy_ancestry": [
+  {
+   "sha": "7420b37dc634b1af",
+   "parent": null,
+   "origin": "M0"
+  }
+ ],
+ "meta_feedback": null,
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "policy_sha_in": "7420b37dc634b1af",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "policy_sha_out": "7420b37dc634b1af",
+   "packet_sha_out": "e3b0c44298fc1c14",
+   "policy_changed": false
+  },
+  {
+   "generation": 1,
+   "level": 1,
+   "policy_sha_in": "7420b37dc634b1af",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "policy_sha_out": "7420b37dc634b1af",
+   "packet_sha_out": "e3b0c44298fc1c14",
+   "policy_changed": false
+  },
+  {
+   "generation": 2,
+   "level": 2,
+   "policy_sha_in": "7420b37dc634b1af",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "policy_sha_out": "7420b37dc634b1af",
+   "packet_sha_out": "e3b0c44298fc1c14",
+   "policy_changed": false
+  },
+  {
+   "generation": 3,
+   "level": 2,
+   "policy_sha_in": "7420b37dc634b1af",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "policy_sha_out": "7420b37dc634b1af",
+   "packet_sha_out": "e3b0c44298fc1c14",
+   "policy_changed": false
+  }
+ ]
+}

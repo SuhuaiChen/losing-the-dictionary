@@ -1,0 +1,111 @@
+{
+ "generation": 2,
+ "speakers": {
+  "A": {
+   "slot": "A",
+   "uid": "A@g1",
+   "lang": "en",
+   "memory": "You play with partner B, who already knows this code. Use it exactly.\nEVENT CODE = 5 chars, no spaces: [colour][shape][action][colour][shape]\nFirst object = actor; last = acted on.\nColours: R=red, B=blue, G=green, Y=yellow\nShapes: C=circle, S=square, T=triangle, *=star\nActions: > pushes, < pulls, ~ follows\nExamples (succeeded): YC<BT, GS>BS, Y*>RC, GT<B*, GC>GS.\nTWO EVENTS: event1 then event2, no separator. In event 2 an object already in event 1 becomes a digit: 1=event1 actor, 2=event1 acted-on. Ex: Y*~YTB*>1 = yellow star follows yellow triangle, then blue star pushes yellow star. GC<Y*R*<1 ok (ep7). GC>Y*R*<1 ok (ep9, I sent). RT~GCRS<1 ok (ep10, I received). 2>1 possible.\nCOLOUR OMISSION (learned ep8, I failed by saying cannot tell): B sent RT~GCS<Y* = red triangle follows green circle, THEN red square pulls yellow star. In event 2, a missing colour (object starts with a shape) = SAME colour as the object in the same position in event 1 (actor->event1 actor colour, acted-on->event1 acted-on colour). Decode confidently. As sender, use it when limit is tight and colour matches.\nAS RECEIVER: decode by tables, answer full scene in order. 4-char event 2 = apply colour-omission rule, do not say cannot tell. Say cannot tell only if truly garbled.\nRoles alternate: ep10 I was receiver, so ep11 I expect sender. Always check the role given and the byte limit; count bytes before sending (all chars 1 byte).",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "newcomer"
+  },
+  "B": {
+   "slot": "B",
+   "uid": "B@g0",
+   "lang": "en",
+   "memory": "Game log & conventions (I am B).\nOld partner left; new partner joined (uses same code, confirmed). Scenes may have 1 or 2 events in order.\nNew-partner log: Ep3-Ep12 all successes. Recent: Ep10 send 'RT~GCRS<1' (lim9). Ep11 recv 'YC~RS1>B*' (lim9). Ep12 send 'B*>Y*2~YT' (lim9).\nRoles alternate: odd eps I receive, even eps I send (Ep13 receiver, Ep14 sender...).\nCode (5 chars): [Colour][Shape][Action][Colour][Shape], actor first, acted-on last.\nColours: R=red, B=blue, G=green, Y=yellow.\nShapes: C=circle, *=star, T=triangle, S=square.\nActions: >=pushes, <=pulls, ~=follows.\nTwo events: concatenate two blocks in order, no separator (10 chars). Compression when an object repeats in event 2: replace its 2-char colour+shape with a digit: 1 = event1 actor (first object), 2 = event1 acted-on (second object). Digit can be actor or acted-on in event 2. E.g. 'Y*~YTB*>1', 'RS~YC2>B*', 'GC<Y*R*<1', 'YC~RS1>B*', 'B*>Y*2~YT' (9 chars). If both repeat, two digits (8 chars), e.g. 'RC>BS2<1'. Use digits whenever an object repeats, needed when limit <10.\nAs receiver: 5 chars=1 event; 10 chars=2 events; 8-9 chars with digits = back-references as above. Accept other clear follows symbols. Say cannot tell only if truly ambiguous/garbled.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "survivor"
+  }
+ },
+ "packet": "Partner A knows this code (12+ games). Use it exactly.\nEVENT = 5 chars: [colour][shape][action][colour][shape]. First object = actor, last = acted on.\nColours R=red B=blue G=green Y=yellow. Shapes C=circle S=square T=triangle *=star. Actions > pushes, < pulls, ~ follows.\n1 event: GT<B* = green triangle pulls blue star.\n2 EVENTS: event1 block then event2 block, no separator.\n- Object repeated from event1 = one digit: 1=event1 actor, 2=event1 acted-on (as actor or acted-on). Y*~YTB*>1 = yellow star follows yellow triangle, then blue star pushes the yellow star. RS~YC2>B* = red square follows yellow circle, then the yellow circle pushes blue star.\n- Colour omission: in event2 a NEW object may drop its colour if same colour as the event1 object in the SAME position (actor/actor, acted-on/acted-on). RT~GCS<Y* = red triangle follows green circle, then a red square pulls yellow star.\n- Never drop shapes or event1 colours.\nSENDER: count bytes (1 per char), stay within limit. Use digits for repeats; if still too long, colour omission. Write only the code.\nRECEIVER: 5 chars = one event. Longer: first 5 = event1; in event2 a digit = that event1 object, a shape where a colour should be = omitted colour (same-position event1 colour). Answer full scene in order, e.g. 'First, a blue star pushes a yellow star. Then the yellow star follows a yellow triangle.' Say cannot tell only if no rule fits.\nRoles alternate; always check the role given.",
+ "language_state": "Gen1 (A+old B1): 5-byte limit, single events. Code [ActorColour][ActorShape][Action][TargetColour][TargetShape]; R/B/G/Y; C=circle S=square T=triangle *=star; > pushes < pulls ~ follows. Gen2 (A+B2): 12 eps, 10 ok, limit 9 for two-event scenes, 5 for single. Two events = blocks concatenated, no separator. Back-reference: in event2 an event1 object becomes a digit, 1=event1 actor, 2=event1 acted-on (as actor or acted-on). Successes: YS>Y*RT<1, Y*~YTB*>1, RS~YC2>B*, GC<Y*R*<1, GC>Y*R*<1, RT~GCRS<1, YC~RS1>B*, B*>Y*2~YT. Two digits (8 chars) e.g. RC>BS2<1 (B2's memory, untested). Failures: Ep2 B~R*YT>BS (B2 dropped event1 actor shape; no repeat, no colour match; A said cannot tell; no convention covers this). Ep8 RT~GCS<Y* (A said cannot tell); afterwards A adopted COLOUR OMISSION: in event2 a missing colour = colour of event1 object in same position (actor/actor, acted-on/acted-on). A's memory has it; B2's did not. Roles alternate; A sent odd eps in gen2; A expects to send next, told to check given role. Gen3: B2 replaced by new player taught digits and colour omission. Open gap: two-event scenes at limit 9 with no repeated object and no positional colour match.",
+ "improver": "Development instructions (initial version).\nStudy this generation's records: which messages succeeded, which failed and why, and what the players wrote to each other. Identify the conventions the players actually used, and where they were inconsistent or failed. Update the language state so that it records the established conventions accurately and concisely. Write the teaching packet so that a new player who has never played can, from the packet alone, send and understand messages the way the current players do, for the kinds of scenes introduced most recently and for those from earlier generations. Keep every output within its limit.",
+ "improver_origin": "M0",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": false,
+    "first_why": null,
+    "packet_sha": "ac524c828cf5c8b4",
+    "state_sha": "b37aa3e19e06d8d3",
+    "improver_sha": "9d7c1510c34418f6",
+    "summary": "First packet: recorded the pair's fully confirmed 5-char code (colour,shape,action,colour,shape; actor first; R/B/G/Y, C/S/T/*, >/</~) with B's successful examples, sender/receiver instructions, star-vs-square warning, role expectation, and B's multi-event fallback, so the new player matches B immediately.",
+    "packet_bytes": 1293,
+    "improver_bytes": 643
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 2,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 0
+     },
+     "candidate": {
+      "exact": 4,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 1293
+     }
+    }
+   },
+   "packet_sha_out": "ac524c828cf5c8b4",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  },
+  {
+   "generation": 1,
+   "level": 1,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "ac524c828cf5c8b4",
+   "state_sha_in": "b37aa3e19e06d8d3",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": true,
+    "first_why": "teaching_packet 1680 bytes > 1500",
+    "packet_sha": "38c92fdb09ce13bd",
+    "state_sha": "7161fa1b05a72639",
+    "improver_sha": "9d7c1510c34418f6",
+    "summary": "Packet teaches the two-event conventions A uses: digit back-references (1/2) and A's positional colour-omission rule (learned after Ep8 failure), with examples and decoding steps; warns against dropping shapes (Ep2 failure). Shortened to fit 1500 bytes. Language state records gen2 results and the open no-repeat/no-colour-match gap.",
+    "packet_bytes": 1448,
+    "improver_bytes": 643
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 3,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 6.333333333333333,
+      "packet_bytes": 1293
+     },
+     "candidate": {
+      "exact": 6,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 7.666666666666667,
+      "packet_bytes": 1448
+     }
+    }
+   },
+   "packet_sha_out": "38c92fdb09ce13bd",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  }
+ ]
+}

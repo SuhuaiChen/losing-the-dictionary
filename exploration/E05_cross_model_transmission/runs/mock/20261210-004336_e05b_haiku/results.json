@@ -1,0 +1,38 @@
+{
+ "model": "haiku",
+ "why": {
+  "forced": "test"
+ },
+ "notes": {
+  "C1": {
+   "text": "Mock successor notes: R=red.",
+   "valid": true,
+   "retried": false,
+   "bytes": 28,
+   "examples": [
+    "YTFBT1PRX2FFBS",
+    "GTFFFRC&YCP1",
+    "GCLLBSBCL1",
+    "GSLYS2PRT",
+    "YTPPRS&YXLBS",
+    "YTFBT1PRX2FBS"
+   ]
+  },
+  "C2": {
+   "text": "Mock successor notes: R=red.",
+   "valid": true,
+   "retried": false,
+   "bytes": 28,
+   "examples": [
+    "RT<GS YQ<GS∞",
+    "BT>GC+GC>YT2",
+    "BS~YT",
+    "YQ>GS2RC<BYSC2",
+    "RT<GS∞ YQ<GS",
+    "GC>YT2 BT>GC"
+   ]
+  }
+ },
+ "rows": [],
+ "spent": 0.0
+}

@@ -1,0 +1,2 @@
+stage B choice: haiku {'haiku': {'gains': {'C1': 7, 'C2': 7}, 'with_packet': 14}}
+haiku {'C1/original': {'correct': 3, 'false_abstain': 1}, 'C2/original': {'correct': 6}} {'C1': (False, 1826), 'C2': (False, 1639)}

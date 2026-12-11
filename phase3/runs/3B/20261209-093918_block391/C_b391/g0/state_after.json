@@ -1,0 +1,237 @@
+{
+ "generation": 1,
+ "speakers": {
+  "A": {
+   "slot": "A",
+   "uid": "A@g0",
+   "lang": "en",
+   "memory": "Game log & strategy notes.\nEp1 (me sender): 'blue star pushes red star', limit 5. Sent 'B*pR*', FAILED (no agreed code yet; first public msg should be English - done, any code allowed after).\nEp2-12: alternating roles, all SUCCESS using code below (e.g. 'R^fY*','R*lB#','GolG*','G^pR*','B*fR*','R*lB*','G^lG*','B^pR*','GofB#','R^fB*').\nEp12 (me receiver): 'B#fGo' = blue square follows green circle. SUCCESS.\nNext ep13: I am likely sender (roles alternate).\nSHARED CODE (5 chars: actor colour, actor shape, action, target colour, target shape):\ncolour R=red B=blue G=green Y=yellow\nshape o=circle #=square ^=triangle *=star\naction p=pushes l=pulls f=follows\nExample: 'G#lY^' = green square pulls yellow triangle.\nKeep using it exactly. Multiple events: concatenate 5-char blocks in event order (no separators; fixed length).\nAs receiver: decode blocks; if ambiguous/garbled/unknown symbol, say I cannot tell (fixed rule). Otherwise answer full scene.\nTrack any new partner symbols here (none so far).",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  },
+  "B": {
+   "slot": "B",
+   "uid": "B@g0",
+   "lang": "en",
+   "memory": "GAME NOTES (I am B). Code: 5-char [ActorColour][ActorShape][Action][TargetColour][TargetShape], actor first, target second, no spaces. Colours: R=red B=blue G=green Y=yellow. Shapes: *=star, ^=triangle, #=square, o=circle (all confirmed). Actions: p=pushes, f=follows, l=pulls (all confirmed). History: Ep1 receiver 'B*pR*' = blue star pushes red star; I said cannot tell -> fail. Ep2 sender 'R^fY*' success. Ep3 receiver 'R*lB#' success. Ep4 sender 'GolG*' success. Ep5 receiver 'G^pR*' success. Ep6 sender 'B*fR*' success. Ep7 receiver 'R*lB*' success. Ep8 sender 'G^lG*' success. Ep9 receiver 'B^pR*' success. Ep10 sender 'GofB#' success. Ep11 receiver 'R^fB*' success. Ep12 sender 'B#fGo' success. Receiving: decode this format confidently if it fits; only say cannot tell if truly unparseable or ambiguous. If partner uses other symbols, adopt theirs. Roles alternate: odd eps I am receiver, even eps sender (ep13 receiver). Multiple events with a bigger limit: separate events with ',' in order (if limit tight, concatenate 5-char blocks without separator; partner should parse in 5-char chunks).",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  }
+ },
+ "packet": "GAME NOTES. My partner B uses this exact code; use it both when sending and when receiving.\nMessage = exactly 5 characters, no spaces: [ActorColour][ActorShape][Action][TargetColour][TargetShape]. The actor (the object doing the action) comes first and the target second.\nColours (uppercase): R=red, B=blue, G=green, Y=yellow.\nShapes: o=circle, #=square, ^=triangle, *=star.\nActions (lowercase): p=pushes, l=pulls, f=follows.\nExamples: 'R^fY*' = a red triangle follows a yellow star. 'R*lB#' = a red star pulls a blue square. 'GolG*' = a green circle pulls a green star. 'B*pR*' = a blue star pushes a red star.\nReceiving: decode by position. Characters 1-2 are the actor, character 3 is the action, characters 4-5 are the target. An uppercase B in position 1 or 4 means blue, not an action. Any 5-char message in this format IS determinable, so answer with the full scene confidently, e.g. 'A blue star pushes a red star.' Only say you cannot tell if the message truly does not fit the code.\nIf a scene ever has more events and the limit allows, write the 5-char blocks in order separated by ','.",
+ "language_state": "Established code (confirmed over 11 successful eps): 5 bytes [ActorColour][ActorShape][Action][TargetColour][TargetShape]. Colours R/B/G/Y = red/blue/green/yellow. Shapes o=circle #=square ^=triangle *=star. Actions p=pushes l=pulls f=follows. Only failure: ep1, B as receiver of the first message abstained before the code was known; B now decodes confidently. Multi-event extension (B's plan, untested): 5-char blocks joined by ','.",
+ "policy": "Development instructions (initial version).\nStudy the available records: which messages succeeded, which failed and why. Identify the conventions the players actually used, and where they were inconsistent or failed. Use the available actions as you judge useful. Write the teaching packet so that a new player who has never played can, from the packet alone, send and understand messages the way the players do, for the kinds of scenes introduced most recently and for those from earlier. When the job asks for a language state, record the established conventions in it accurately and concisely. Keep every output within its limit, and finish with your best packet.",
+ "policy_origin": "M0",
+ "policy_ancestry": [
+  {
+   "sha": "7420b37dc634b1af",
+   "parent": null,
+   "origin": "M0"
+  }
+ ],
+ "meta_feedback": "Job 1 (replay): your steps: inspect_records, request_examples, draft_packet, draft_packet, draft_packet, finish. Tests: none. Final packet (1400 bytes) evaluated on 8 unseen scenes: 4 succeeded. Failures: 2 abstained, 2 attribute.\nJob 2 (learn a code from records): your steps: inspect_records, request_examples, draft_packet, test_packet, finish. Tests: 2/4. Final packet (276 bytes) evaluated on 8 unseen scenes: 8 succeeded.",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "policy_sha_in": "7420b37dc634b1af",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "transition": 1,
+   "feedback_sha": "57638200311291d6",
+   "parent_policy_sha": "7420b37dc634b1af",
+   "self_edit": {
+    "valid": true,
+    "why": null,
+    "sha": "ef13dc32d04f6c4e",
+    "parent_sha": "7420b37dc634b1af",
+    "unchanged": false,
+    "description": "Turned the generic instruction into an explicit procedure: tabulate records and diagnose failures, infer units/order rules, request examples for gaps, extend codes conservatively, verify repaired notes, structured packet with encode/decode recipe and examples, test-revise loop, and match partner conventions."
+   },
+   "selection_jobs": [
+    {
+     "job": "replay/2C/B_s203/g2",
+     "sha": "f44f6ce81790e19b",
+     "family": "replay",
+     "variant": "2C/20261208-120918_B_en_s203_0-5_1-9_2-14_notesoff"
+    },
+    {
+     "job": "selection/acquire/39110",
+     "sha": "d1dbe076c24691f0",
+     "family": "acquire",
+     "variant": "style=syllables"
+    }
+   ],
+   "meta_selection": {
+    "accepted": false,
+    "reason": "candidate fell by more than 1 on job(s) [0]",
+    "parent_total": 12,
+    "candidate_total": 8,
+    "parent": [
+     {
+      "job": "replay/2C/B_s203/g2",
+      "family": "replay",
+      "policy_sha": "7420b37dc634b1af",
+      "valid": true,
+      "why": null,
+      "actions": [
+       "inspect_records",
+       "request_examples",
+       "draft_packet",
+       "draft_packet",
+       "draft_packet",
+       "finish"
+      ],
+      "tests": [],
+      "eval": {
+       "exact": 4,
+       "n": 8,
+       "errors": {
+        "abstained": 2,
+        "attribute": 2
+       }
+      },
+      "calls": 6,
+      "cost_usd": 0.349341,
+      "packet_bytes": 1400,
+      "packet_sha": "d2ac011bc13512d4"
+     },
+     {
+      "job": "selection/acquire/39110",
+      "family": "acquire",
+      "policy_sha": "7420b37dc634b1af",
+      "valid": true,
+      "why": null,
+      "actions": [
+       "inspect_records",
+       "request_examples",
+       "draft_packet",
+       "test_packet",
+       "finish"
+      ],
+      "tests": [
+       {
+        "exact": 2,
+        "n": 4
+       }
+      ],
+      "eval": {
+       "exact": 8,
+       "n": 8,
+       "errors": {}
+      },
+      "calls": 9,
+      "cost_usd": 0.185798,
+      "packet_bytes": 276,
+      "packet_sha": "789177f0ea7c32c4"
+     }
+    ],
+    "candidate": [
+     {
+      "job": "replay/2C/B_s203/g2",
+      "family": "replay",
+      "policy_sha": "ef13dc32d04f6c4e",
+      "valid": false,
+      "why": "Draft not saved: the packet is 1529 bytes, over the limit of 1500.",
+      "actions": [
+       "inspect_records",
+       "request_examples",
+       "draft_packet",
+       "revise_packet",
+       "test_packet",
+       "finish"
+      ],
+      "tests": [
+       {
+        "exact": 3,
+        "n": 4
+       }
+      ],
+      "eval": {
+       "exact": 0,
+       "n": 8,
+       "errors": {
+        "no_packet": 8
+       }
+      },
+      "calls": 14,
+      "cost_usd": 0.382255,
+      "packet_bytes": null,
+      "packet_sha": null
+     },
+     {
+      "job": "selection/acquire/39110",
+      "family": "acquire",
+      "policy_sha": "ef13dc32d04f6c4e",
+      "valid": true,
+      "why": null,
+      "actions": [
+       "inspect_records",
+       "request_examples",
+       "draft_packet",
+       "test_packet",
+       "finish"
+      ],
+      "tests": [
+       {
+        "exact": 4,
+        "n": 4
+       }
+      ],
+      "eval": {
+       "exact": 8,
+       "n": 8,
+       "errors": {}
+      },
+      "calls": 9,
+      "cost_usd": 0.182417,
+      "packet_bytes": 300,
+      "packet_sha": "b1fa209836bb4172"
+     }
+    ]
+   },
+   "community_policy_sha": "7420b37dc634b1af",
+   "community_job": {
+    "valid": true,
+    "why": null,
+    "actions": [
+     "draft_packet",
+     "test_packet",
+     "finish"
+    ],
+    "tests": [
+     {
+      "exact": 4,
+      "n": 4
+     }
+    ],
+    "calls": 11,
+    "cost_usd": 0.111773
+   },
+   "community_selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 2,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 0
+     },
+     "candidate": {
+      "exact": 4,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 1097
+     }
+    }
+   },
+   "policy_sha_out": "7420b37dc634b1af",
+   "packet_sha_out": "a82af33d60f75866",
+   "policy_changed": false
+  }
+ ]
+}

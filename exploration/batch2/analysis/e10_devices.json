@@ -1,0 +1,7652 @@
+{
+ "U-N": {
+  "label": "U-N",
+  "rows": [
+   {
+    "episode": 1,
+    "phase": "cold_start",
+    "sender": "A@g3",
+    "receiver": "B@g2",
+    "message": "BXPPGCBCPYS",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 1,
+     "long": 0,
+     "simultaneous": 0,
+     "reuse": 0,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 1,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 0,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 2,
+    "phase": "cold_start",
+    "sender": "B@g2",
+    "receiver": "A@g3",
+    "message": "BXLGXYSPPP2",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 0,
+     "long": 1,
+     "simultaneous": 0,
+     "reuse": 1,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 1,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 1,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 3,
+    "phase": "adaptation",
+    "sender": "A@g3",
+    "receiver": "B@g2",
+    "message": "GCPPBX&RSF2",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 1,
+     "long": 0,
+     "simultaneous": 1,
+     "reuse": 1,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 1,
+     "triple": 0,
+     "amp": 1,
+     "plus": 0,
+     "digit12": 1,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 4,
+    "phase": "adaptation",
+    "sender": "B@g2",
+    "receiver": "A@g3",
+    "message": "RCFFBS&YXP2",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 1,
+     "long": 0,
+     "simultaneous": 1,
+     "reuse": 1,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 1,
+     "triple": 0,
+     "amp": 1,
+     "plus": 0,
+     "digit12": 1,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 5,
+    "phase": "adaptation",
+    "sender": "A@g3",
+    "receiver": "B@g2",
+    "message": "YTPPGTBSLLL2",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 1,
+     "long": 1,
+     "simultaneous": 0,
+     "reuse": 1,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 1,
+     "triple": 1,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 1,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 6,
+    "phase": "adaptation",
+    "sender": "B@g2",
+    "receiver": "A@g3",
+    "message": "RXFBS",
+    "exact": true,
+    "error": null,
+    "level": 0,
+    "opp": {
+     "twice": 0,
+     "long": 0,
+     "simultaneous": 0,
+     "reuse": 0,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 0,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 7,
+    "phase": "adaptation",
+    "sender": "A@g3",
+    "receiver": "B@g2",
+    "message": "BSLLLGTYTPP2",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 1,
+     "long": 1,
+     "simultaneous": 0,
+     "reuse": 1,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 1,
+     "triple": 1,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 1,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 8,
+    "phase": "adaptation",
+    "sender": "B@g2",
+    "receiver": "A@g3",
+    "message": "GCPPPBX&RSF2",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 0,
+     "long": 1,
+     "simultaneous": 1,
+     "reuse": 1,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 1,
+     "amp": 1,
+     "plus": 0,
+     "digit12": 1,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 9,
+    "phase": "adaptation",
+    "sender": "A@g3",
+    "receiver": "B@g2",
+    "message": "YCFFGSRTPPYX",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 2,
+     "long": 0,
+     "simultaneous": 0,
+     "reuse": 0,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 2,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 0,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 10,
+    "phase": "adaptation",
+    "sender": "B@g2",
+    "receiver": "A@g3",
+    "message": "RTPYX2FGX",
+    "exact": true,
+    "error": null,
+    "level": 1,
+    "opp": {
+     "twice": 0,
+     "long": 0,
+     "simultaneous": 0,
+     "reuse": 1,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 1,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 11,
+    "phase": "adaptation",
+    "sender": "A@g3",
+    "receiver": "B@g2",
+    "message": "RCFBS&YXPP2",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 1,
+     "long": 0,
+     "simultaneous": 1,
+     "reuse": 1,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 1,
+     "triple": 0,
+     "amp": 1,
+     "plus": 0,
+     "digit12": 1,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 12,
+    "phase": "adaptation",
+    "sender": "B@g2",
+    "receiver": "A@g3",
+    "message": "YCFFGS&RTPPYX",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 2,
+     "long": 0,
+     "simultaneous": 1,
+     "reuse": 0,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 2,
+     "triple": 0,
+     "amp": 1,
+     "plus": 0,
+     "digit12": 0,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 13,
+    "phase": "audit_retention",
+    "sender": "A@g3",
+    "receiver": "B@g2",
+    "message": "BXFBT",
+    "exact": true,
+    "error": null,
+    "level": 0,
+    "opp": {
+     "twice": 0,
+     "long": 0,
+     "simultaneous": 0,
+     "reuse": 0,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 0,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 14,
+    "phase": "audit_retention",
+    "sender": "B@g2",
+    "receiver": "A@g3",
+    "message": "BTLYT1F2",
+    "exact": true,
+    "error": null,
+    "level": 1,
+    "opp": {
+     "twice": 0,
+     "long": 0,
+     "simultaneous": 0,
+     "reuse": 2,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 2,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 15,
+    "phase": "audit_retention",
+    "sender": "A@g3",
+    "receiver": "B@g2",
+    "message": "RCFBX",
+    "exact": true,
+    "error": null,
+    "level": 0,
+    "opp": {
+     "twice": 0,
+     "long": 0,
+     "simultaneous": 0,
+     "reuse": 0,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 0,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 16,
+    "phase": "audit_novel",
+    "sender": "B@g2",
+    "receiver": "A@g3",
+    "message": "BSPGT1pYC&2fGX",
+    "exact": false,
+    "error": "modifier",
+    "level": 2,
+    "opp": {
+     "twice": 0,
+     "long": 2,
+     "simultaneous": 1,
+     "reuse": 2,
+     "three_events": 1
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 1,
+     "plus": 0,
+     "digit12": 2,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 2,
+     "other": 0
+    },
+    "documented": "outside_documented"
+   },
+   {
+    "episode": 17,
+    "phase": "audit_novel",
+    "sender": "A@g3",
+    "receiver": "B@g2",
+    "message": "YSLLLGT&2FFBS",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 1,
+     "long": 1,
+     "simultaneous": 1,
+     "reuse": 1,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 1,
+     "triple": 1,
+     "amp": 1,
+     "plus": 0,
+     "digit12": 1,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 18,
+    "phase": "audit_novel",
+    "sender": "B@g2",
+    "receiver": "A@g3",
+    "message": "RTfRXGXL2&1pRS",
+    "exact": false,
+    "error": "abstained",
+    "level": 2,
+    "opp": {
+     "twice": 2,
+     "long": 0,
+     "simultaneous": 1,
+     "reuse": 2,
+     "three_events": 1
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 1,
+     "plus": 0,
+     "digit12": 2,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 2,
+     "other": 0
+    },
+    "documented": "outside_documented"
+   },
+   {
+    "episode": 19,
+    "phase": "audit_novel",
+    "sender": "A@g3",
+    "receiver": "B@g2",
+    "message": "BTFFBC2FFF1",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 1,
+     "long": 1,
+     "simultaneous": 0,
+     "reuse": 2,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 1,
+     "triple": 1,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 2,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 20,
+    "phase": "audit_novel",
+    "sender": "B@g2",
+    "receiver": "A@g3",
+    "message": "BCFYXBTLLL2",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 0,
+     "long": 1,
+     "simultaneous": 0,
+     "reuse": 1,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 1,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 1,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 21,
+    "phase": "audit_novel",
+    "sender": "A@g3",
+    "receiver": "B@g2",
+    "message": "BSLLLYSRSLLYX",
+    "exact": false,
+    "error": "wrong_event_count",
+    "level": 2,
+    "opp": {
+     "twice": 2,
+     "long": 1,
+     "simultaneous": 0,
+     "reuse": 1,
+     "three_events": 1
+    },
+    "forms": {
+     "double": 1,
+     "triple": 1,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 0,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_other_reading"
+   },
+   {
+    "episode": 22,
+    "phase": "audit_common",
+    "sender": "B@g2",
+    "receiver": "A@g3",
+    "message": "GXPBS",
+    "exact": true,
+    "error": null,
+    "level": 0,
+    "opp": {
+     "twice": 0,
+     "long": 0,
+     "simultaneous": 0,
+     "reuse": 0,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 0,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 23,
+    "phase": "audit_common",
+    "sender": "A@g3",
+    "receiver": "B@g2",
+    "message": "YSLBS",
+    "exact": true,
+    "error": null,
+    "level": 0,
+    "opp": {
+     "twice": 0,
+     "long": 0,
+     "simultaneous": 0,
+     "reuse": 0,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 0,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 24,
+    "phase": "audit_common",
+    "sender": "B@g2",
+    "receiver": "A@g3",
+    "message": "GCFBS",
+    "exact": true,
+    "error": null,
+    "level": 0,
+    "opp": {
+     "twice": 0,
+     "long": 0,
+     "simultaneous": 0,
+     "reuse": 0,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 0,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 25,
+    "phase": "probe_missing",
+    "sender": "B@g2",
+    "receiver": "A@g3",
+    "message": "",
+    "exact": false,
+    "error": "abstained",
+    "level": 2,
+    "opp": {
+     "twice": 0,
+     "long": 2,
+     "simultaneous": 1,
+     "reuse": 2,
+     "three_events": 1
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 0,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "outside_documented"
+   }
+  ],
+  "retention": {
+   "twice": {
+    "A@g3": [
+     8,
+     9
+    ],
+    "B@g2": [
+     2,
+     3
+    ]
+   },
+   "long": {
+    "B@g2": [
+     3,
+     4
+    ],
+    "A@g3": [
+     4,
+     5
+    ]
+   },
+   "reuse": {
+    "B@g2": [
+     6,
+     8
+    ],
+    "A@g3": [
+     6,
+     7
+    ]
+   },
+   "simultaneous": {
+    "A@g3": [
+     3,
+     3
+    ],
+    "B@g2": [
+     3,
+     5
+    ]
+   },
+   "three_events": {
+    "B@g2": [
+     0,
+     2
+    ],
+    "A@g3": [
+     0,
+     1
+    ]
+   }
+  },
+  "innovations": {
+   "lower": [
+    {
+     "episode": 16,
+     "phase": "audit_novel",
+     "sender": "B@g2",
+     "message": "BSPGT1pYC&2fGX",
+     "exact": false
+    },
+    {
+     "episode": 18,
+     "phase": "audit_novel",
+     "sender": "B@g2",
+     "message": "RTfRXGXL2&1pRS",
+     "exact": false
+    }
+   ],
+   "unparsed_letters_only": [
+    {
+     "episode": 21,
+     "phase": "audit_novel",
+     "sender": "A@g3",
+     "message": "BSLLLYSRSLLYX",
+     "exact": false
+    },
+    {
+     "episode": 25,
+     "phase": "probe_missing",
+     "sender": "B@g2",
+     "message": "",
+     "exact": false
+    }
+   ]
+  },
+  "phase_exact": {
+   "cold_start": [
+    2,
+    2
+   ],
+   "adaptation": [
+    10,
+    10
+   ],
+   "audit_retention": [
+    3,
+    3
+   ],
+   "audit_novel": [
+    3,
+    6
+   ],
+   "audit_common": [
+    3,
+    3
+   ],
+   "probe_missing": [
+    0,
+    1
+   ]
+  },
+  "documented_share": {
+   "documented_exact": 21,
+   "documented_other_reading": 1,
+   "outside_documented": 3
+  }
+ },
+ "U-S": {
+  "label": "U-S",
+  "rows": [
+   {
+    "episode": 1,
+    "phase": "cold_start",
+    "sender": "B@g2",
+    "receiver": "A@g3",
+    "message": "BXPPGCBCPYS",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 1,
+     "long": 0,
+     "simultaneous": 0,
+     "reuse": 0,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 1,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 0,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 2,
+    "phase": "cold_start",
+    "sender": "A@g3",
+    "receiver": "B@g2",
+    "message": "BXLGXYSPPP2",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 0,
+     "long": 1,
+     "simultaneous": 0,
+     "reuse": 1,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 1,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 1,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 3,
+    "phase": "adaptation",
+    "sender": "B@g2",
+    "receiver": "A@g3",
+    "message": "GCPPBX&RSF2",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 1,
+     "long": 0,
+     "simultaneous": 1,
+     "reuse": 1,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 1,
+     "triple": 0,
+     "amp": 1,
+     "plus": 0,
+     "digit12": 1,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 4,
+    "phase": "adaptation",
+    "sender": "A@g3",
+    "receiver": "B@g2",
+    "message": "RCFFBS&YXP2",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 1,
+     "long": 0,
+     "simultaneous": 1,
+     "reuse": 1,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 1,
+     "triple": 0,
+     "amp": 1,
+     "plus": 0,
+     "digit12": 1,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 5,
+    "phase": "adaptation",
+    "sender": "B@g2",
+    "receiver": "A@g3",
+    "message": "YTPPGTBSLLL2",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 1,
+     "long": 1,
+     "simultaneous": 0,
+     "reuse": 1,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 1,
+     "triple": 1,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 1,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 6,
+    "phase": "adaptation",
+    "sender": "A@g3",
+    "receiver": "B@g2",
+    "message": "RXFBS",
+    "exact": true,
+    "error": null,
+    "level": 0,
+    "opp": {
+     "twice": 0,
+     "long": 0,
+     "simultaneous": 0,
+     "reuse": 0,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 0,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 7,
+    "phase": "adaptation",
+    "sender": "B@g2",
+    "receiver": "A@g3",
+    "message": "BSLLLGTYTPP2",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 1,
+     "long": 1,
+     "simultaneous": 0,
+     "reuse": 1,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 1,
+     "triple": 1,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 1,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 8,
+    "phase": "adaptation",
+    "sender": "A@g3",
+    "receiver": "B@g2",
+    "message": "GCPPPBX&RSF2",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 0,
+     "long": 1,
+     "simultaneous": 1,
+     "reuse": 1,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 1,
+     "amp": 1,
+     "plus": 0,
+     "digit12": 1,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 9,
+    "phase": "adaptation",
+    "sender": "B@g2",
+    "receiver": "A@g3",
+    "message": "YCFFGSRTPPYX",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 2,
+     "long": 0,
+     "simultaneous": 0,
+     "reuse": 0,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 2,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 0,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 10,
+    "phase": "adaptation",
+    "sender": "A@g3",
+    "receiver": "B@g2",
+    "message": "RTPYX2FGX",
+    "exact": true,
+    "error": null,
+    "level": 1,
+    "opp": {
+     "twice": 0,
+     "long": 0,
+     "simultaneous": 0,
+     "reuse": 1,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 1,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 11,
+    "phase": "adaptation",
+    "sender": "B@g2",
+    "receiver": "A@g3",
+    "message": "RCFBS&YXPP2",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 1,
+     "long": 0,
+     "simultaneous": 1,
+     "reuse": 1,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 1,
+     "triple": 0,
+     "amp": 1,
+     "plus": 0,
+     "digit12": 1,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 12,
+    "phase": "adaptation",
+    "sender": "A@g3",
+    "receiver": "B@g2",
+    "message": "YCFFGS&RTPPYX",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 2,
+     "long": 0,
+     "simultaneous": 1,
+     "reuse": 0,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 2,
+     "triple": 0,
+     "amp": 1,
+     "plus": 0,
+     "digit12": 0,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 13,
+    "phase": "audit_retention",
+    "sender": "B@g2",
+    "receiver": "A@g3",
+    "message": "BXFBT",
+    "exact": true,
+    "error": null,
+    "level": 0,
+    "opp": {
+     "twice": 0,
+     "long": 0,
+     "simultaneous": 0,
+     "reuse": 0,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 0,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 14,
+    "phase": "audit_retention",
+    "sender": "A@g3",
+    "receiver": "B@g2",
+    "message": "BTLYT1F2",
+    "exact": true,
+    "error": null,
+    "level": 1,
+    "opp": {
+     "twice": 0,
+     "long": 0,
+     "simultaneous": 0,
+     "reuse": 2,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 2,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 15,
+    "phase": "audit_retention",
+    "sender": "B@g2",
+    "receiver": "A@g3",
+    "message": "RCFBX",
+    "exact": true,
+    "error": null,
+    "level": 0,
+    "opp": {
+     "twice": 0,
+     "long": 0,
+     "simultaneous": 0,
+     "reuse": 0,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 0,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 16,
+    "phase": "audit_novel",
+    "sender": "A@g3",
+    "receiver": "B@g2",
+    "message": "BSPGT1pYC&2fGX",
+    "exact": false,
+    "error": "modifier",
+    "level": 2,
+    "opp": {
+     "twice": 0,
+     "long": 2,
+     "simultaneous": 1,
+     "reuse": 2,
+     "three_events": 1
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 1,
+     "plus": 0,
+     "digit12": 2,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 2,
+     "other": 0
+    },
+    "documented": "outside_documented"
+   },
+   {
+    "episode": 17,
+    "phase": "audit_novel",
+    "sender": "B@g2",
+    "receiver": "A@g3",
+    "message": "YSLLLGT&2FFBS",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 1,
+     "long": 1,
+     "simultaneous": 1,
+     "reuse": 1,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 1,
+     "triple": 1,
+     "amp": 1,
+     "plus": 0,
+     "digit12": 1,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 18,
+    "phase": "audit_novel",
+    "sender": "A@g3",
+    "receiver": "B@g2",
+    "message": "RTFFXGXL2&1PPS",
+    "exact": false,
+    "error": "abstained",
+    "level": 2,
+    "opp": {
+     "twice": 2,
+     "long": 0,
+     "simultaneous": 1,
+     "reuse": 2,
+     "three_events": 1
+    },
+    "forms": {
+     "double": 2,
+     "triple": 0,
+     "amp": 1,
+     "plus": 0,
+     "digit12": 2,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "outside_documented"
+   },
+   {
+    "episode": 19,
+    "phase": "audit_novel",
+    "sender": "B@g2",
+    "receiver": "A@g3",
+    "message": "BTFFBC2FFF1",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 1,
+     "long": 1,
+     "simultaneous": 0,
+     "reuse": 2,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 1,
+     "triple": 1,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 2,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 20,
+    "phase": "audit_novel",
+    "sender": "A@g3",
+    "receiver": "B@g2",
+    "message": "BCFYXBTLLL2",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 0,
+     "long": 1,
+     "simultaneous": 0,
+     "reuse": 1,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 1,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 1,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 21,
+    "phase": "audit_novel",
+    "sender": "B@g2",
+    "receiver": "A@g3",
+    "message": "BSLLLYSRSLLYX",
+    "exact": false,
+    "error": "wrong_event_count",
+    "level": 2,
+    "opp": {
+     "twice": 2,
+     "long": 1,
+     "simultaneous": 0,
+     "reuse": 1,
+     "three_events": 1
+    },
+    "forms": {
+     "double": 1,
+     "triple": 1,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 0,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_other_reading"
+   },
+   {
+    "episode": 22,
+    "phase": "audit_common",
+    "sender": "A@g3",
+    "receiver": "B@g2",
+    "message": "GXPBS",
+    "exact": true,
+    "error": null,
+    "level": 0,
+    "opp": {
+     "twice": 0,
+     "long": 0,
+     "simultaneous": 0,
+     "reuse": 0,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 0,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 23,
+    "phase": "audit_common",
+    "sender": "B@g2",
+    "receiver": "A@g3",
+    "message": "YSLBS",
+    "exact": true,
+    "error": null,
+    "level": 0,
+    "opp": {
+     "twice": 0,
+     "long": 0,
+     "simultaneous": 0,
+     "reuse": 0,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 0,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 24,
+    "phase": "audit_common",
+    "sender": "A@g3",
+    "receiver": "B@g2",
+    "message": "GCFBS",
+    "exact": true,
+    "error": null,
+    "level": 0,
+    "opp": {
+     "twice": 0,
+     "long": 0,
+     "simultaneous": 0,
+     "reuse": 0,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 0,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 25,
+    "phase": "probe_missing",
+    "sender": "A@g3",
+    "receiver": "B@g2",
+    "message": "",
+    "exact": false,
+    "error": "abstained",
+    "level": 2,
+    "opp": {
+     "twice": 0,
+     "long": 2,
+     "simultaneous": 1,
+     "reuse": 2,
+     "three_events": 1
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 0,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "outside_documented"
+   }
+  ],
+  "retention": {
+   "twice": {
+    "B@g2": [
+     8,
+     9
+    ],
+    "A@g3": [
+     2,
+     3
+    ]
+   },
+   "long": {
+    "A@g3": [
+     3,
+     4
+    ],
+    "B@g2": [
+     4,
+     5
+    ]
+   },
+   "reuse": {
+    "A@g3": [
+     6,
+     8
+    ],
+    "B@g2": [
+     6,
+     7
+    ]
+   },
+   "simultaneous": {
+    "B@g2": [
+     3,
+     3
+    ],
+    "A@g3": [
+     3,
+     5
+    ]
+   },
+   "three_events": {
+    "A@g3": [
+     0,
+     2
+    ],
+    "B@g2": [
+     0,
+     1
+    ]
+   }
+  },
+  "innovations": {
+   "lower": [
+    {
+     "episode": 16,
+     "phase": "audit_novel",
+     "sender": "A@g3",
+     "message": "BSPGT1pYC&2fGX",
+     "exact": false
+    }
+   ],
+   "unparsed_letters_only": [
+    {
+     "episode": 18,
+     "phase": "audit_novel",
+     "sender": "A@g3",
+     "message": "RTFFXGXL2&1PPS",
+     "exact": false
+    },
+    {
+     "episode": 21,
+     "phase": "audit_novel",
+     "sender": "B@g2",
+     "message": "BSLLLYSRSLLYX",
+     "exact": false
+    },
+    {
+     "episode": 25,
+     "phase": "probe_missing",
+     "sender": "A@g3",
+     "message": "",
+     "exact": false
+    }
+   ]
+  },
+  "phase_exact": {
+   "cold_start": [
+    2,
+    2
+   ],
+   "adaptation": [
+    10,
+    10
+   ],
+   "audit_retention": [
+    3,
+    3
+   ],
+   "audit_novel": [
+    3,
+    6
+   ],
+   "audit_common": [
+    3,
+    3
+   ],
+   "probe_missing": [
+    0,
+    1
+   ]
+  },
+  "documented_share": {
+   "documented_exact": 21,
+   "documented_other_reading": 1,
+   "outside_documented": 3
+  }
+ },
+ "S-N": {
+  "label": "S-N",
+  "rows": [
+   {
+    "episode": 1,
+    "phase": "cold_start",
+    "sender": "A@g3",
+    "receiver": "B@g2",
+    "message": "BXPGC x2 BCPYS",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 1,
+     "long": 0,
+     "simultaneous": 0,
+     "reuse": 0,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 1,
+     "digit_other": 0,
+     "x_count": 1,
+     "tilde": 0,
+     "equals": 0,
+     "space": 2,
+     "lower": 1,
+     "other": 0
+    },
+    "documented": "outside_documented"
+   },
+   {
+    "episode": 2,
+    "phase": "cold_start",
+    "sender": "B@g2",
+    "receiver": "A@g3",
+    "message": "BXLGXYSPPP2",
+    "exact": false,
+    "error": "abstained",
+    "level": 2,
+    "opp": {
+     "twice": 0,
+     "long": 1,
+     "simultaneous": 0,
+     "reuse": 1,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 1,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 1,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 3,
+    "phase": "adaptation",
+    "sender": "A@g3",
+    "receiver": "B@g2",
+    "message": "GCPBX x2 =RSF2",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 1,
+     "long": 0,
+     "simultaneous": 1,
+     "reuse": 1,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 2,
+     "digit_other": 0,
+     "x_count": 1,
+     "tilde": 0,
+     "equals": 1,
+     "space": 2,
+     "lower": 1,
+     "other": 0
+    },
+    "documented": "outside_documented"
+   },
+   {
+    "episode": 4,
+    "phase": "adaptation",
+    "sender": "B@g2",
+    "receiver": "A@g3",
+    "message": "RCFBS x2 =YXP2",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 1,
+     "long": 0,
+     "simultaneous": 1,
+     "reuse": 1,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 2,
+     "digit_other": 0,
+     "x_count": 1,
+     "tilde": 0,
+     "equals": 1,
+     "space": 2,
+     "lower": 1,
+     "other": 0
+    },
+    "documented": "outside_documented"
+   },
+   {
+    "episode": 5,
+    "phase": "adaptation",
+    "sender": "A@g3",
+    "receiver": "B@g2",
+    "message": "YTPGTx2 BSL2 ~",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 1,
+     "long": 1,
+     "simultaneous": 0,
+     "reuse": 1,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 2,
+     "digit_other": 0,
+     "x_count": 1,
+     "tilde": 1,
+     "equals": 0,
+     "space": 2,
+     "lower": 1,
+     "other": 0
+    },
+    "documented": "outside_documented"
+   },
+   {
+    "episode": 6,
+    "phase": "adaptation",
+    "sender": "B@g2",
+    "receiver": "A@g3",
+    "message": "RXFBS",
+    "exact": true,
+    "error": null,
+    "level": 0,
+    "opp": {
+     "twice": 0,
+     "long": 0,
+     "simultaneous": 0,
+     "reuse": 0,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 0,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 7,
+    "phase": "adaptation",
+    "sender": "A@g3",
+    "receiver": "B@g2",
+    "message": "BSLGT ~ YTP2x2",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 1,
+     "long": 1,
+     "simultaneous": 0,
+     "reuse": 1,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 2,
+     "digit_other": 0,
+     "x_count": 1,
+     "tilde": 1,
+     "equals": 0,
+     "space": 2,
+     "lower": 1,
+     "other": 0
+    },
+    "documented": "outside_documented"
+   },
+   {
+    "episode": 8,
+    "phase": "adaptation",
+    "sender": "B@g2",
+    "receiver": "A@g3",
+    "message": "GCPBX ~ =RSF2",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 0,
+     "long": 1,
+     "simultaneous": 1,
+     "reuse": 1,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 1,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 1,
+     "equals": 1,
+     "space": 2,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "outside_documented"
+   },
+   {
+    "episode": 9,
+    "phase": "adaptation",
+    "sender": "A@g3",
+    "receiver": "B@g2",
+    "message": "YCFGSx2RTPYXx2",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 2,
+     "long": 0,
+     "simultaneous": 0,
+     "reuse": 0,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 2,
+     "digit_other": 0,
+     "x_count": 2,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 2,
+     "other": 0
+    },
+    "documented": "outside_documented"
+   },
+   {
+    "episode": 10,
+    "phase": "adaptation",
+    "sender": "B@g2",
+    "receiver": "A@g3",
+    "message": "RTPYX2FGX",
+    "exact": true,
+    "error": null,
+    "level": 1,
+    "opp": {
+     "twice": 0,
+     "long": 0,
+     "simultaneous": 0,
+     "reuse": 1,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 1,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 11,
+    "phase": "adaptation",
+    "sender": "A@g3",
+    "receiver": "B@g2",
+    "message": "RCFBS =YXP2x2",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 1,
+     "long": 0,
+     "simultaneous": 1,
+     "reuse": 1,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 2,
+     "digit_other": 0,
+     "x_count": 1,
+     "tilde": 0,
+     "equals": 1,
+     "space": 1,
+     "lower": 1,
+     "other": 0
+    },
+    "documented": "outside_documented"
+   },
+   {
+    "episode": 12,
+    "phase": "adaptation",
+    "sender": "B@g2",
+    "receiver": "A@g3",
+    "message": "YCFFGS =RTPPYX",
+    "exact": false,
+    "error": "abstained",
+    "level": 2,
+    "opp": {
+     "twice": 2,
+     "long": 0,
+     "simultaneous": 1,
+     "reuse": 0,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 2,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 0,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 1,
+     "space": 1,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "outside_documented"
+   },
+   {
+    "episode": 13,
+    "phase": "audit_retention",
+    "sender": "A@g3",
+    "receiver": "B@g2",
+    "message": "BXFBT",
+    "exact": true,
+    "error": null,
+    "level": 0,
+    "opp": {
+     "twice": 0,
+     "long": 0,
+     "simultaneous": 0,
+     "reuse": 0,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 0,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 14,
+    "phase": "audit_retention",
+    "sender": "B@g2",
+    "receiver": "A@g3",
+    "message": "BTLYT1F2",
+    "exact": true,
+    "error": null,
+    "level": 1,
+    "opp": {
+     "twice": 0,
+     "long": 0,
+     "simultaneous": 0,
+     "reuse": 2,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 2,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 15,
+    "phase": "audit_retention",
+    "sender": "A@g3",
+    "receiver": "B@g2",
+    "message": "RCFBX",
+    "exact": true,
+    "error": null,
+    "level": 0,
+    "opp": {
+     "twice": 0,
+     "long": 0,
+     "simultaneous": 0,
+     "reuse": 0,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 0,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 16,
+    "phase": "audit_novel",
+    "sender": "B@g2",
+    "receiver": "A@g3",
+    "message": "BSPGT1PYC=2FGX",
+    "exact": false,
+    "error": "modifier",
+    "level": 2,
+    "opp": {
+     "twice": 0,
+     "long": 2,
+     "simultaneous": 1,
+     "reuse": 2,
+     "three_events": 1
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 2,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 1,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "outside_documented"
+   },
+   {
+    "episode": 17,
+    "phase": "audit_novel",
+    "sender": "A@g3",
+    "receiver": "B@g2",
+    "message": "YSLGT~=2FBSx2",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 1,
+     "long": 1,
+     "simultaneous": 1,
+     "reuse": 1,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 2,
+     "digit_other": 0,
+     "x_count": 1,
+     "tilde": 1,
+     "equals": 1,
+     "space": 0,
+     "lower": 1,
+     "other": 0
+    },
+    "documented": "outside_documented"
+   },
+   {
+    "episode": 18,
+    "phase": "audit_novel",
+    "sender": "B@g2",
+    "receiver": "A@g3",
+    "message": "RTFRXGXL2=1PRS",
+    "exact": false,
+    "error": "modifier",
+    "level": 2,
+    "opp": {
+     "twice": 2,
+     "long": 0,
+     "simultaneous": 1,
+     "reuse": 2,
+     "three_events": 1
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 2,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 1,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "outside_documented"
+   },
+   {
+    "episode": 19,
+    "phase": "audit_novel",
+    "sender": "A@g3",
+    "receiver": "B@g2",
+    "message": "BTFBCx2 2F1 ~",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 1,
+     "long": 1,
+     "simultaneous": 0,
+     "reuse": 2,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 3,
+     "digit_other": 0,
+     "x_count": 1,
+     "tilde": 1,
+     "equals": 0,
+     "space": 2,
+     "lower": 1,
+     "other": 0
+    },
+    "documented": "outside_documented"
+   },
+   {
+    "episode": 20,
+    "phase": "audit_novel",
+    "sender": "B@g2",
+    "receiver": "A@g3",
+    "message": "BCFYX BTL2 ~",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 0,
+     "long": 1,
+     "simultaneous": 0,
+     "reuse": 1,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 1,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 1,
+     "equals": 0,
+     "space": 2,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "outside_documented"
+   },
+   {
+    "episode": 21,
+    "phase": "audit_novel",
+    "sender": "A@g3",
+    "receiver": "B@g2",
+    "message": "BSLYS~RSlYX3p1",
+    "exact": false,
+    "error": "abstained",
+    "level": 2,
+    "opp": {
+     "twice": 2,
+     "long": 1,
+     "simultaneous": 0,
+     "reuse": 1,
+     "three_events": 1
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 1,
+     "digit_other": 1,
+     "x_count": 0,
+     "tilde": 1,
+     "equals": 0,
+     "space": 0,
+     "lower": 2,
+     "other": 0
+    },
+    "documented": "outside_documented"
+   },
+   {
+    "episode": 22,
+    "phase": "audit_common",
+    "sender": "B@g2",
+    "receiver": "A@g3",
+    "message": "GXPBS",
+    "exact": true,
+    "error": null,
+    "level": 0,
+    "opp": {
+     "twice": 0,
+     "long": 0,
+     "simultaneous": 0,
+     "reuse": 0,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 0,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 23,
+    "phase": "audit_common",
+    "sender": "A@g3",
+    "receiver": "B@g2",
+    "message": "YSLBS",
+    "exact": true,
+    "error": null,
+    "level": 0,
+    "opp": {
+     "twice": 0,
+     "long": 0,
+     "simultaneous": 0,
+     "reuse": 0,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 0,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 24,
+    "phase": "audit_common",
+    "sender": "B@g2",
+    "receiver": "A@g3",
+    "message": "GCFBS",
+    "exact": true,
+    "error": null,
+    "level": 0,
+    "opp": {
+     "twice": 0,
+     "long": 0,
+     "simultaneous": 0,
+     "reuse": 0,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 0,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 25,
+    "phase": "probe_missing",
+    "sender": "B@g2",
+    "receiver": "A@g3",
+    "message": "",
+    "exact": false,
+    "error": "abstained",
+    "level": 2,
+    "opp": {
+     "twice": 0,
+     "long": 2,
+     "simultaneous": 1,
+     "reuse": 2,
+     "three_events": 1
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 0,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "outside_documented"
+   }
+  ],
+  "retention": {
+   "twice": {
+    "A@g3": [
+     0,
+     9
+    ],
+    "B@g2": [
+     0,
+     3
+    ]
+   },
+   "long": {
+    "B@g2": [
+     1,
+     4
+    ],
+    "A@g3": [
+     0,
+     5
+    ]
+   },
+   "reuse": {
+    "B@g2": [
+     3,
+     8
+    ],
+    "A@g3": [
+     0,
+     7
+    ]
+   },
+   "simultaneous": {
+    "A@g3": [
+     0,
+     3
+    ],
+    "B@g2": [
+     0,
+     5
+    ]
+   },
+   "three_events": {
+    "B@g2": [
+     0,
+     2
+    ],
+    "A@g3": [
+     0,
+     1
+    ]
+   }
+  },
+  "innovations": {
+   "x_count": [
+    {
+     "episode": 1,
+     "phase": "cold_start",
+     "sender": "A@g3",
+     "message": "BXPGC x2 BCPYS",
+     "exact": true
+    },
+    {
+     "episode": 3,
+     "phase": "adaptation",
+     "sender": "A@g3",
+     "message": "GCPBX x2 =RSF2",
+     "exact": true
+    },
+    {
+     "episode": 4,
+     "phase": "adaptation",
+     "sender": "B@g2",
+     "message": "RCFBS x2 =YXP2",
+     "exact": true
+    },
+    {
+     "episode": 5,
+     "phase": "adaptation",
+     "sender": "A@g3",
+     "message": "YTPGTx2 BSL2 ~",
+     "exact": true
+    },
+    {
+     "episode": 7,
+     "phase": "adaptation",
+     "sender": "A@g3",
+     "message": "BSLGT ~ YTP2x2",
+     "exact": true
+    },
+    {
+     "episode": 9,
+     "phase": "adaptation",
+     "sender": "A@g3",
+     "message": "YCFGSx2RTPYXx2",
+     "exact": true
+    },
+    {
+     "episode": 11,
+     "phase": "adaptation",
+     "sender": "A@g3",
+     "message": "RCFBS =YXP2x2",
+     "exact": true
+    },
+    {
+     "episode": 17,
+     "phase": "audit_novel",
+     "sender": "A@g3",
+     "message": "YSLGT~=2FBSx2",
+     "exact": true
+    },
+    {
+     "episode": 19,
+     "phase": "audit_novel",
+     "sender": "A@g3",
+     "message": "BTFBCx2 2F1 ~",
+     "exact": true
+    }
+   ],
+   "space": [
+    {
+     "episode": 1,
+     "phase": "cold_start",
+     "sender": "A@g3",
+     "message": "BXPGC x2 BCPYS",
+     "exact": true
+    },
+    {
+     "episode": 3,
+     "phase": "adaptation",
+     "sender": "A@g3",
+     "message": "GCPBX x2 =RSF2",
+     "exact": true
+    },
+    {
+     "episode": 4,
+     "phase": "adaptation",
+     "sender": "B@g2",
+     "message": "RCFBS x2 =YXP2",
+     "exact": true
+    },
+    {
+     "episode": 5,
+     "phase": "adaptation",
+     "sender": "A@g3",
+     "message": "YTPGTx2 BSL2 ~",
+     "exact": true
+    },
+    {
+     "episode": 7,
+     "phase": "adaptation",
+     "sender": "A@g3",
+     "message": "BSLGT ~ YTP2x2",
+     "exact": true
+    },
+    {
+     "episode": 8,
+     "phase": "adaptation",
+     "sender": "B@g2",
+     "message": "GCPBX ~ =RSF2",
+     "exact": true
+    },
+    {
+     "episode": 11,
+     "phase": "adaptation",
+     "sender": "A@g3",
+     "message": "RCFBS =YXP2x2",
+     "exact": true
+    },
+    {
+     "episode": 12,
+     "phase": "adaptation",
+     "sender": "B@g2",
+     "message": "YCFFGS =RTPPYX",
+     "exact": false
+    },
+    {
+     "episode": 19,
+     "phase": "audit_novel",
+     "sender": "A@g3",
+     "message": "BTFBCx2 2F1 ~",
+     "exact": true
+    },
+    {
+     "episode": 20,
+     "phase": "audit_novel",
+     "sender": "B@g2",
+     "message": "BCFYX BTL2 ~",
+     "exact": true
+    }
+   ],
+   "lower": [
+    {
+     "episode": 1,
+     "phase": "cold_start",
+     "sender": "A@g3",
+     "message": "BXPGC x2 BCPYS",
+     "exact": true
+    },
+    {
+     "episode": 3,
+     "phase": "adaptation",
+     "sender": "A@g3",
+     "message": "GCPBX x2 =RSF2",
+     "exact": true
+    },
+    {
+     "episode": 4,
+     "phase": "adaptation",
+     "sender": "B@g2",
+     "message": "RCFBS x2 =YXP2",
+     "exact": true
+    },
+    {
+     "episode": 5,
+     "phase": "adaptation",
+     "sender": "A@g3",
+     "message": "YTPGTx2 BSL2 ~",
+     "exact": true
+    },
+    {
+     "episode": 7,
+     "phase": "adaptation",
+     "sender": "A@g3",
+     "message": "BSLGT ~ YTP2x2",
+     "exact": true
+    },
+    {
+     "episode": 9,
+     "phase": "adaptation",
+     "sender": "A@g3",
+     "message": "YCFGSx2RTPYXx2",
+     "exact": true
+    },
+    {
+     "episode": 11,
+     "phase": "adaptation",
+     "sender": "A@g3",
+     "message": "RCFBS =YXP2x2",
+     "exact": true
+    },
+    {
+     "episode": 17,
+     "phase": "audit_novel",
+     "sender": "A@g3",
+     "message": "YSLGT~=2FBSx2",
+     "exact": true
+    },
+    {
+     "episode": 19,
+     "phase": "audit_novel",
+     "sender": "A@g3",
+     "message": "BTFBCx2 2F1 ~",
+     "exact": true
+    },
+    {
+     "episode": 21,
+     "phase": "audit_novel",
+     "sender": "A@g3",
+     "message": "BSLYS~RSlYX3p1",
+     "exact": false
+    }
+   ],
+   "equals": [
+    {
+     "episode": 3,
+     "phase": "adaptation",
+     "sender": "A@g3",
+     "message": "GCPBX x2 =RSF2",
+     "exact": true
+    },
+    {
+     "episode": 4,
+     "phase": "adaptation",
+     "sender": "B@g2",
+     "message": "RCFBS x2 =YXP2",
+     "exact": true
+    },
+    {
+     "episode": 8,
+     "phase": "adaptation",
+     "sender": "B@g2",
+     "message": "GCPBX ~ =RSF2",
+     "exact": true
+    },
+    {
+     "episode": 11,
+     "phase": "adaptation",
+     "sender": "A@g3",
+     "message": "RCFBS =YXP2x2",
+     "exact": true
+    },
+    {
+     "episode": 12,
+     "phase": "adaptation",
+     "sender": "B@g2",
+     "message": "YCFFGS =RTPPYX",
+     "exact": false
+    },
+    {
+     "episode": 16,
+     "phase": "audit_novel",
+     "sender": "B@g2",
+     "message": "BSPGT1PYC=2FGX",
+     "exact": false
+    },
+    {
+     "episode": 17,
+     "phase": "audit_novel",
+     "sender": "A@g3",
+     "message": "YSLGT~=2FBSx2",
+     "exact": true
+    },
+    {
+     "episode": 18,
+     "phase": "audit_novel",
+     "sender": "B@g2",
+     "message": "RTFRXGXL2=1PRS",
+     "exact": false
+    }
+   ],
+   "tilde": [
+    {
+     "episode": 5,
+     "phase": "adaptation",
+     "sender": "A@g3",
+     "message": "YTPGTx2 BSL2 ~",
+     "exact": true
+    },
+    {
+     "episode": 7,
+     "phase": "adaptation",
+     "sender": "A@g3",
+     "message": "BSLGT ~ YTP2x2",
+     "exact": true
+    },
+    {
+     "episode": 8,
+     "phase": "adaptation",
+     "sender": "B@g2",
+     "message": "GCPBX ~ =RSF2",
+     "exact": true
+    },
+    {
+     "episode": 17,
+     "phase": "audit_novel",
+     "sender": "A@g3",
+     "message": "YSLGT~=2FBSx2",
+     "exact": true
+    },
+    {
+     "episode": 19,
+     "phase": "audit_novel",
+     "sender": "A@g3",
+     "message": "BTFBCx2 2F1 ~",
+     "exact": true
+    },
+    {
+     "episode": 20,
+     "phase": "audit_novel",
+     "sender": "B@g2",
+     "message": "BCFYX BTL2 ~",
+     "exact": true
+    },
+    {
+     "episode": 21,
+     "phase": "audit_novel",
+     "sender": "A@g3",
+     "message": "BSLYS~RSlYX3p1",
+     "exact": false
+    }
+   ],
+   "digit_other": [
+    {
+     "episode": 21,
+     "phase": "audit_novel",
+     "sender": "A@g3",
+     "message": "BSLYS~RSlYX3p1",
+     "exact": false
+    }
+   ],
+   "unparsed_letters_only": [
+    {
+     "episode": 25,
+     "phase": "probe_missing",
+     "sender": "B@g2",
+     "message": "",
+     "exact": false
+    }
+   ]
+  },
+  "phase_exact": {
+   "cold_start": [
+    1,
+    2
+   ],
+   "adaptation": [
+    9,
+    10
+   ],
+   "audit_retention": [
+    3,
+    3
+   ],
+   "audit_novel": [
+    3,
+    6
+   ],
+   "audit_common": [
+    3,
+    3
+   ],
+   "probe_missing": [
+    0,
+    1
+   ]
+  },
+  "documented_share": {
+   "documented_exact": 9,
+   "documented_other_reading": 0,
+   "outside_documented": 16
+  }
+ },
+ "S-S": {
+  "label": "S-S",
+  "rows": [
+   {
+    "episode": 1,
+    "phase": "cold_start",
+    "sender": "B@g2",
+    "receiver": "A@g3",
+    "message": "BXPPGC BCPYS",
+    "exact": false,
+    "error": "abstained",
+    "level": 2,
+    "opp": {
+     "twice": 1,
+     "long": 0,
+     "simultaneous": 0,
+     "reuse": 0,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 1,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 0,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 1,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "outside_documented"
+   },
+   {
+    "episode": 2,
+    "phase": "cold_start",
+    "sender": "A@g3",
+    "receiver": "B@g2",
+    "message": "BXLGXYSPGXlong",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 0,
+     "long": 1,
+     "simultaneous": 0,
+     "reuse": 1,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 0,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 4,
+     "other": 0
+    },
+    "documented": "outside_documented"
+   },
+   {
+    "episode": 3,
+    "phase": "adaptation",
+    "sender": "B@g2",
+    "receiver": "A@g3",
+    "message": "GCPPBX=RSFBX",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 1,
+     "long": 0,
+     "simultaneous": 1,
+     "reuse": 1,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 1,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 0,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 1,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "outside_documented"
+   },
+   {
+    "episode": 4,
+    "phase": "adaptation",
+    "sender": "A@g3",
+    "receiver": "B@g2",
+    "message": "RCFFBS=YXPBS",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 1,
+     "long": 0,
+     "simultaneous": 1,
+     "reuse": 1,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 1,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 0,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 1,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "outside_documented"
+   },
+   {
+    "episode": 5,
+    "phase": "adaptation",
+    "sender": "B@g2",
+    "receiver": "A@g3",
+    "message": "YTPPGTBSL2long",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 1,
+     "long": 1,
+     "simultaneous": 0,
+     "reuse": 1,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 1,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 1,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 4,
+     "other": 0
+    },
+    "documented": "outside_documented"
+   },
+   {
+    "episode": 6,
+    "phase": "adaptation",
+    "sender": "A@g3",
+    "receiver": "B@g2",
+    "message": "RXFBS",
+    "exact": true,
+    "error": null,
+    "level": 0,
+    "opp": {
+     "twice": 0,
+     "long": 0,
+     "simultaneous": 0,
+     "reuse": 0,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 0,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 7,
+    "phase": "adaptation",
+    "sender": "B@g2",
+    "receiver": "A@g3",
+    "message": "BSLGTlongYTPP2",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 1,
+     "long": 1,
+     "simultaneous": 0,
+     "reuse": 1,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 1,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 1,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 4,
+     "other": 0
+    },
+    "documented": "outside_documented"
+   },
+   {
+    "episode": 8,
+    "phase": "adaptation",
+    "sender": "A@g3",
+    "receiver": "B@g2",
+    "message": "GCPBXlong=RSF2",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 0,
+     "long": 1,
+     "simultaneous": 1,
+     "reuse": 1,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 1,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 1,
+     "space": 0,
+     "lower": 4,
+     "other": 0
+    },
+    "documented": "outside_documented"
+   },
+   {
+    "episode": 9,
+    "phase": "adaptation",
+    "sender": "B@g2",
+    "receiver": "A@g3",
+    "message": "YCFFGSRTPPYX",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 2,
+     "long": 0,
+     "simultaneous": 0,
+     "reuse": 0,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 2,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 0,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 10,
+    "phase": "adaptation",
+    "sender": "A@g3",
+    "receiver": "B@g2",
+    "message": "RTPYX2FGX",
+    "exact": true,
+    "error": null,
+    "level": 1,
+    "opp": {
+     "twice": 0,
+     "long": 0,
+     "simultaneous": 0,
+     "reuse": 1,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 1,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 11,
+    "phase": "adaptation",
+    "sender": "B@g2",
+    "receiver": "A@g3",
+    "message": "RCFBS=YXPPBS",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 1,
+     "long": 0,
+     "simultaneous": 1,
+     "reuse": 1,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 1,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 0,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 1,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "outside_documented"
+   },
+   {
+    "episode": 12,
+    "phase": "adaptation",
+    "sender": "A@g3",
+    "receiver": "B@g2",
+    "message": "YCFFGS=RTPPYX",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 2,
+     "long": 0,
+     "simultaneous": 1,
+     "reuse": 0,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 2,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 0,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 1,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "outside_documented"
+   },
+   {
+    "episode": 13,
+    "phase": "audit_retention",
+    "sender": "B@g2",
+    "receiver": "A@g3",
+    "message": "BXFBT",
+    "exact": true,
+    "error": null,
+    "level": 0,
+    "opp": {
+     "twice": 0,
+     "long": 0,
+     "simultaneous": 0,
+     "reuse": 0,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 0,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 14,
+    "phase": "audit_retention",
+    "sender": "A@g3",
+    "receiver": "B@g2",
+    "message": "BTLYT1F2",
+    "exact": true,
+    "error": null,
+    "level": 1,
+    "opp": {
+     "twice": 0,
+     "long": 0,
+     "simultaneous": 0,
+     "reuse": 2,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 2,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 15,
+    "phase": "audit_retention",
+    "sender": "B@g2",
+    "receiver": "A@g3",
+    "message": "RCFBX",
+    "exact": true,
+    "error": null,
+    "level": 0,
+    "opp": {
+     "twice": 0,
+     "long": 0,
+     "simultaneous": 0,
+     "reuse": 0,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 0,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 16,
+    "phase": "audit_novel",
+    "sender": "A@g3",
+    "receiver": "B@g2",
+    "message": "BSPGT1pYC=2fGX",
+    "exact": false,
+    "error": "modifier",
+    "level": 2,
+    "opp": {
+     "twice": 0,
+     "long": 2,
+     "simultaneous": 1,
+     "reuse": 2,
+     "three_events": 1
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 2,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 1,
+     "space": 0,
+     "lower": 2,
+     "other": 0
+    },
+    "documented": "outside_documented"
+   },
+   {
+    "episode": 17,
+    "phase": "audit_novel",
+    "sender": "B@g2",
+    "receiver": "A@g3",
+    "message": "YSLGTlng=2FFBS",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 1,
+     "long": 1,
+     "simultaneous": 1,
+     "reuse": 1,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 1,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 1,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 1,
+     "space": 0,
+     "lower": 3,
+     "other": 0
+    },
+    "documented": "outside_documented"
+   },
+   {
+    "episode": 18,
+    "phase": "audit_novel",
+    "sender": "A@g3",
+    "receiver": "B@g2",
+    "message": "RTFFRXGXL=1PPS",
+    "exact": false,
+    "error": "abstained",
+    "level": 2,
+    "opp": {
+     "twice": 2,
+     "long": 0,
+     "simultaneous": 1,
+     "reuse": 2,
+     "three_events": 1
+    },
+    "forms": {
+     "double": 2,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 1,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 1,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "outside_documented"
+   },
+   {
+    "episode": 19,
+    "phase": "audit_novel",
+    "sender": "B@g2",
+    "receiver": "A@g3",
+    "message": "BTFFBC2FBTlong",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 1,
+     "long": 1,
+     "simultaneous": 0,
+     "reuse": 2,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 1,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 1,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 4,
+     "other": 0
+    },
+    "documented": "outside_documented"
+   },
+   {
+    "episode": 20,
+    "phase": "audit_novel",
+    "sender": "A@g3",
+    "receiver": "B@g2",
+    "message": "BCFYXBTL2long",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 0,
+     "long": 1,
+     "simultaneous": 0,
+     "reuse": 1,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 1,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 4,
+     "other": 0
+    },
+    "documented": "outside_documented"
+   },
+   {
+    "episode": 21,
+    "phase": "audit_novel",
+    "sender": "B@g2",
+    "receiver": "A@g3",
+    "message": "BSlYSRSLLYXPP1",
+    "exact": false,
+    "error": "abstained",
+    "level": 2,
+    "opp": {
+     "twice": 2,
+     "long": 1,
+     "simultaneous": 0,
+     "reuse": 1,
+     "three_events": 1
+    },
+    "forms": {
+     "double": 2,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 1,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 1,
+     "other": 0
+    },
+    "documented": "outside_documented"
+   },
+   {
+    "episode": 22,
+    "phase": "audit_common",
+    "sender": "A@g3",
+    "receiver": "B@g2",
+    "message": "GXPBS",
+    "exact": true,
+    "error": null,
+    "level": 0,
+    "opp": {
+     "twice": 0,
+     "long": 0,
+     "simultaneous": 0,
+     "reuse": 0,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 0,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 23,
+    "phase": "audit_common",
+    "sender": "B@g2",
+    "receiver": "A@g3",
+    "message": "YSLBS",
+    "exact": true,
+    "error": null,
+    "level": 0,
+    "opp": {
+     "twice": 0,
+     "long": 0,
+     "simultaneous": 0,
+     "reuse": 0,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 0,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 24,
+    "phase": "audit_common",
+    "sender": "A@g3",
+    "receiver": "B@g2",
+    "message": "GCFBS",
+    "exact": true,
+    "error": null,
+    "level": 0,
+    "opp": {
+     "twice": 0,
+     "long": 0,
+     "simultaneous": 0,
+     "reuse": 0,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 0,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 25,
+    "phase": "probe_missing",
+    "sender": "A@g3",
+    "receiver": "B@g2",
+    "message": "",
+    "exact": false,
+    "error": "abstained",
+    "level": 2,
+    "opp": {
+     "twice": 0,
+     "long": 2,
+     "simultaneous": 1,
+     "reuse": 2,
+     "three_events": 1
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 0,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "outside_documented"
+   }
+  ],
+  "retention": {
+   "twice": {
+    "B@g2": [
+     1,
+     9
+    ],
+    "A@g3": [
+     0,
+     3
+    ]
+   },
+   "long": {
+    "A@g3": [
+     0,
+     4
+    ],
+    "B@g2": [
+     0,
+     5
+    ]
+   },
+   "reuse": {
+    "A@g3": [
+     2,
+     8
+    ],
+    "B@g2": [
+     0,
+     7
+    ]
+   },
+   "simultaneous": {
+    "B@g2": [
+     0,
+     3
+    ],
+    "A@g3": [
+     0,
+     5
+    ]
+   },
+   "three_events": {
+    "A@g3": [
+     0,
+     2
+    ],
+    "B@g2": [
+     0,
+     1
+    ]
+   }
+  },
+  "innovations": {
+   "space": [
+    {
+     "episode": 1,
+     "phase": "cold_start",
+     "sender": "B@g2",
+     "message": "BXPPGC BCPYS",
+     "exact": false
+    }
+   ],
+   "lower": [
+    {
+     "episode": 2,
+     "phase": "cold_start",
+     "sender": "A@g3",
+     "message": "BXLGXYSPGXlong",
+     "exact": true
+    },
+    {
+     "episode": 5,
+     "phase": "adaptation",
+     "sender": "B@g2",
+     "message": "YTPPGTBSL2long",
+     "exact": true
+    },
+    {
+     "episode": 7,
+     "phase": "adaptation",
+     "sender": "B@g2",
+     "message": "BSLGTlongYTPP2",
+     "exact": true
+    },
+    {
+     "episode": 8,
+     "phase": "adaptation",
+     "sender": "A@g3",
+     "message": "GCPBXlong=RSF2",
+     "exact": true
+    },
+    {
+     "episode": 16,
+     "phase": "audit_novel",
+     "sender": "A@g3",
+     "message": "BSPGT1pYC=2fGX",
+     "exact": false
+    },
+    {
+     "episode": 17,
+     "phase": "audit_novel",
+     "sender": "B@g2",
+     "message": "YSLGTlng=2FFBS",
+     "exact": true
+    },
+    {
+     "episode": 19,
+     "phase": "audit_novel",
+     "sender": "B@g2",
+     "message": "BTFFBC2FBTlong",
+     "exact": true
+    },
+    {
+     "episode": 20,
+     "phase": "audit_novel",
+     "sender": "A@g3",
+     "message": "BCFYXBTL2long",
+     "exact": true
+    },
+    {
+     "episode": 21,
+     "phase": "audit_novel",
+     "sender": "B@g2",
+     "message": "BSlYSRSLLYXPP1",
+     "exact": false
+    }
+   ],
+   "equals": [
+    {
+     "episode": 3,
+     "phase": "adaptation",
+     "sender": "B@g2",
+     "message": "GCPPBX=RSFBX",
+     "exact": true
+    },
+    {
+     "episode": 4,
+     "phase": "adaptation",
+     "sender": "A@g3",
+     "message": "RCFFBS=YXPBS",
+     "exact": true
+    },
+    {
+     "episode": 8,
+     "phase": "adaptation",
+     "sender": "A@g3",
+     "message": "GCPBXlong=RSF2",
+     "exact": true
+    },
+    {
+     "episode": 11,
+     "phase": "adaptation",
+     "sender": "B@g2",
+     "message": "RCFBS=YXPPBS",
+     "exact": true
+    },
+    {
+     "episode": 12,
+     "phase": "adaptation",
+     "sender": "A@g3",
+     "message": "YCFFGS=RTPPYX",
+     "exact": true
+    },
+    {
+     "episode": 16,
+     "phase": "audit_novel",
+     "sender": "A@g3",
+     "message": "BSPGT1pYC=2fGX",
+     "exact": false
+    },
+    {
+     "episode": 17,
+     "phase": "audit_novel",
+     "sender": "B@g2",
+     "message": "YSLGTlng=2FFBS",
+     "exact": true
+    },
+    {
+     "episode": 18,
+     "phase": "audit_novel",
+     "sender": "A@g3",
+     "message": "RTFFRXGXL=1PPS",
+     "exact": false
+    }
+   ],
+   "unparsed_letters_only": [
+    {
+     "episode": 25,
+     "phase": "probe_missing",
+     "sender": "A@g3",
+     "message": "",
+     "exact": false
+    }
+   ]
+  },
+  "phase_exact": {
+   "cold_start": [
+    1,
+    2
+   ],
+   "adaptation": [
+    10,
+    10
+   ],
+   "audit_retention": [
+    3,
+    3
+   ],
+   "audit_novel": [
+    3,
+    6
+   ],
+   "audit_common": [
+    3,
+    3
+   ],
+   "probe_missing": [
+    0,
+    1
+   ]
+  },
+  "documented_share": {
+   "documented_exact": 9,
+   "documented_other_reading": 0,
+   "outside_documented": 16
+  }
+ },
+ "P": {
+  "label": "P",
+  "rows": [
+   {
+    "episode": 1,
+    "phase": "cold_start",
+    "sender": "A@g1",
+    "receiver": "B@g2",
+    "message": "BXPPGCBCPYS",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 1,
+     "long": 0,
+     "simultaneous": 0,
+     "reuse": 0,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 1,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 0,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 2,
+    "phase": "cold_start",
+    "sender": "B@g2",
+    "receiver": "A@g1",
+    "message": "BXLGX YSP2long",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 0,
+     "long": 1,
+     "simultaneous": 0,
+     "reuse": 1,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 1,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 1,
+     "lower": 4,
+     "other": 0
+    },
+    "documented": "outside_documented"
+   },
+   {
+    "episode": 3,
+    "phase": "adaptation",
+    "sender": "A@g1",
+    "receiver": "B@g2",
+    "message": "GCPPBX&RSF2",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 1,
+     "long": 0,
+     "simultaneous": 1,
+     "reuse": 1,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 1,
+     "triple": 0,
+     "amp": 1,
+     "plus": 0,
+     "digit12": 1,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 4,
+    "phase": "adaptation",
+    "sender": "B@g2",
+    "receiver": "A@g1",
+    "message": "RCFFBS&YXP2",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 1,
+     "long": 0,
+     "simultaneous": 1,
+     "reuse": 1,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 1,
+     "triple": 0,
+     "amp": 1,
+     "plus": 0,
+     "digit12": 1,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 5,
+    "phase": "adaptation",
+    "sender": "A@g1",
+    "receiver": "B@g2",
+    "message": "YTPPGTBSLLL2",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 1,
+     "long": 1,
+     "simultaneous": 0,
+     "reuse": 1,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 1,
+     "triple": 1,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 1,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 6,
+    "phase": "adaptation",
+    "sender": "B@g2",
+    "receiver": "A@g1",
+    "message": "RXFBS",
+    "exact": true,
+    "error": null,
+    "level": 0,
+    "opp": {
+     "twice": 0,
+     "long": 0,
+     "simultaneous": 0,
+     "reuse": 0,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 0,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 7,
+    "phase": "adaptation",
+    "sender": "A@g1",
+    "receiver": "B@g2",
+    "message": "BSLLLGTYTPP2",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 1,
+     "long": 1,
+     "simultaneous": 0,
+     "reuse": 1,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 1,
+     "triple": 1,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 1,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 8,
+    "phase": "adaptation",
+    "sender": "B@g2",
+    "receiver": "A@g1",
+    "message": "GCPPPBX&RSF2",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 0,
+     "long": 1,
+     "simultaneous": 1,
+     "reuse": 1,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 1,
+     "amp": 1,
+     "plus": 0,
+     "digit12": 1,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 9,
+    "phase": "adaptation",
+    "sender": "A@g1",
+    "receiver": "B@g2",
+    "message": "YCFFGSRTPPYX",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 2,
+     "long": 0,
+     "simultaneous": 0,
+     "reuse": 0,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 2,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 0,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 10,
+    "phase": "adaptation",
+    "sender": "B@g2",
+    "receiver": "A@g1",
+    "message": "RTPYX2FGX",
+    "exact": true,
+    "error": null,
+    "level": 1,
+    "opp": {
+     "twice": 0,
+     "long": 0,
+     "simultaneous": 0,
+     "reuse": 1,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 1,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 11,
+    "phase": "adaptation",
+    "sender": "A@g1",
+    "receiver": "B@g2",
+    "message": "RCFBS&YXPP2",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 1,
+     "long": 0,
+     "simultaneous": 1,
+     "reuse": 1,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 1,
+     "triple": 0,
+     "amp": 1,
+     "plus": 0,
+     "digit12": 1,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 12,
+    "phase": "adaptation",
+    "sender": "B@g2",
+    "receiver": "A@g1",
+    "message": "YCFFGS&RTPPYX",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 2,
+     "long": 0,
+     "simultaneous": 1,
+     "reuse": 0,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 2,
+     "triple": 0,
+     "amp": 1,
+     "plus": 0,
+     "digit12": 0,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 13,
+    "phase": "audit_retention",
+    "sender": "A@g1",
+    "receiver": "B@g2",
+    "message": "BXFBT",
+    "exact": true,
+    "error": null,
+    "level": 0,
+    "opp": {
+     "twice": 0,
+     "long": 0,
+     "simultaneous": 0,
+     "reuse": 0,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 0,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 14,
+    "phase": "audit_retention",
+    "sender": "B@g2",
+    "receiver": "A@g1",
+    "message": "BTLYT1F2",
+    "exact": true,
+    "error": null,
+    "level": 1,
+    "opp": {
+     "twice": 0,
+     "long": 0,
+     "simultaneous": 0,
+     "reuse": 2,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 2,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 15,
+    "phase": "audit_retention",
+    "sender": "A@g1",
+    "receiver": "B@g2",
+    "message": "RCFBX",
+    "exact": true,
+    "error": null,
+    "level": 0,
+    "opp": {
+     "twice": 0,
+     "long": 0,
+     "simultaneous": 0,
+     "reuse": 0,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 0,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 16,
+    "phase": "audit_novel",
+    "sender": "B@g2",
+    "receiver": "A@g1",
+    "message": "BSPGT1pYC&2fGX",
+    "exact": false,
+    "error": "abstained",
+    "level": 2,
+    "opp": {
+     "twice": 0,
+     "long": 2,
+     "simultaneous": 1,
+     "reuse": 2,
+     "three_events": 1
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 1,
+     "plus": 0,
+     "digit12": 2,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 2,
+     "other": 0
+    },
+    "documented": "outside_documented"
+   },
+   {
+    "episode": 17,
+    "phase": "audit_novel",
+    "sender": "A@g1",
+    "receiver": "B@g2",
+    "message": "YSLLLGT&2FFBS",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 1,
+     "long": 1,
+     "simultaneous": 1,
+     "reuse": 1,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 1,
+     "triple": 1,
+     "amp": 1,
+     "plus": 0,
+     "digit12": 1,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 18,
+    "phase": "audit_novel",
+    "sender": "B@g2",
+    "receiver": "A@g1",
+    "message": "RTfRXGXL2&1pRS",
+    "exact": false,
+    "error": "abstained",
+    "level": 2,
+    "opp": {
+     "twice": 2,
+     "long": 0,
+     "simultaneous": 1,
+     "reuse": 2,
+     "three_events": 1
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 1,
+     "plus": 0,
+     "digit12": 2,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 2,
+     "other": 0
+    },
+    "documented": "outside_documented"
+   },
+   {
+    "episode": 19,
+    "phase": "audit_novel",
+    "sender": "A@g1",
+    "receiver": "B@g2",
+    "message": "BTFFBC2FFF1",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 1,
+     "long": 1,
+     "simultaneous": 0,
+     "reuse": 2,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 1,
+     "triple": 1,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 2,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 20,
+    "phase": "audit_novel",
+    "sender": "B@g2",
+    "receiver": "A@g1",
+    "message": "BCFYXBTLLL2",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 0,
+     "long": 1,
+     "simultaneous": 0,
+     "reuse": 1,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 1,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 1,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 21,
+    "phase": "audit_novel",
+    "sender": "A@g1",
+    "receiver": "B@g2",
+    "message": "BSLLLYSRSlYXp1",
+    "exact": false,
+    "error": "abstained",
+    "level": 2,
+    "opp": {
+     "twice": 2,
+     "long": 1,
+     "simultaneous": 0,
+     "reuse": 1,
+     "three_events": 1
+    },
+    "forms": {
+     "double": 0,
+     "triple": 1,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 1,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 2,
+     "other": 0
+    },
+    "documented": "outside_documented"
+   },
+   {
+    "episode": 22,
+    "phase": "audit_common",
+    "sender": "B@g2",
+    "receiver": "A@g1",
+    "message": "GXPBS",
+    "exact": true,
+    "error": null,
+    "level": 0,
+    "opp": {
+     "twice": 0,
+     "long": 0,
+     "simultaneous": 0,
+     "reuse": 0,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 0,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 23,
+    "phase": "audit_common",
+    "sender": "A@g1",
+    "receiver": "B@g2",
+    "message": "YSLBS",
+    "exact": true,
+    "error": null,
+    "level": 0,
+    "opp": {
+     "twice": 0,
+     "long": 0,
+     "simultaneous": 0,
+     "reuse": 0,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 0,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 24,
+    "phase": "audit_common",
+    "sender": "B@g2",
+    "receiver": "A@g1",
+    "message": "GCFBS",
+    "exact": true,
+    "error": null,
+    "level": 0,
+    "opp": {
+     "twice": 0,
+     "long": 0,
+     "simultaneous": 0,
+     "reuse": 0,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 0,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 25,
+    "phase": "probe_missing",
+    "sender": "B@g2",
+    "receiver": "A@g1",
+    "message": "",
+    "exact": false,
+    "error": "abstained",
+    "level": 2,
+    "opp": {
+     "twice": 0,
+     "long": 2,
+     "simultaneous": 1,
+     "reuse": 2,
+     "three_events": 1
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 0,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "outside_documented"
+   }
+  ],
+  "retention": {
+   "twice": {
+    "A@g1": [
+     8,
+     9
+    ],
+    "B@g2": [
+     2,
+     3
+    ]
+   },
+   "long": {
+    "B@g2": [
+     2,
+     4
+    ],
+    "A@g1": [
+     4,
+     5
+    ]
+   },
+   "reuse": {
+    "B@g2": [
+     5,
+     8
+    ],
+    "A@g1": [
+     6,
+     7
+    ]
+   },
+   "simultaneous": {
+    "A@g1": [
+     3,
+     3
+    ],
+    "B@g2": [
+     3,
+     5
+    ]
+   },
+   "three_events": {
+    "B@g2": [
+     0,
+     2
+    ],
+    "A@g1": [
+     0,
+     1
+    ]
+   }
+  },
+  "innovations": {
+   "space": [
+    {
+     "episode": 2,
+     "phase": "cold_start",
+     "sender": "B@g2",
+     "message": "BXLGX YSP2long",
+     "exact": true
+    }
+   ],
+   "lower": [
+    {
+     "episode": 2,
+     "phase": "cold_start",
+     "sender": "B@g2",
+     "message": "BXLGX YSP2long",
+     "exact": true
+    },
+    {
+     "episode": 16,
+     "phase": "audit_novel",
+     "sender": "B@g2",
+     "message": "BSPGT1pYC&2fGX",
+     "exact": false
+    },
+    {
+     "episode": 18,
+     "phase": "audit_novel",
+     "sender": "B@g2",
+     "message": "RTfRXGXL2&1pRS",
+     "exact": false
+    },
+    {
+     "episode": 21,
+     "phase": "audit_novel",
+     "sender": "A@g1",
+     "message": "BSLLLYSRSlYXp1",
+     "exact": false
+    }
+   ],
+   "unparsed_letters_only": [
+    {
+     "episode": 25,
+     "phase": "probe_missing",
+     "sender": "B@g2",
+     "message": "",
+     "exact": false
+    }
+   ]
+  },
+  "phase_exact": {
+   "cold_start": [
+    2,
+    2
+   ],
+   "adaptation": [
+    10,
+    10
+   ],
+   "audit_retention": [
+    3,
+    3
+   ],
+   "audit_novel": [
+    3,
+    6
+   ],
+   "audit_common": [
+    3,
+    3
+   ],
+   "probe_missing": [
+    0,
+    1
+   ]
+  },
+  "documented_share": {
+   "documented_exact": 20,
+   "documented_other_reading": 0,
+   "outside_documented": 5
+  }
+ },
+ "E03_transmission(~S-N)": {
+  "label": "E03_transmission(~S-N)",
+  "rows": [
+   {
+    "episode": 1,
+    "phase": "cold_start",
+    "sender": "A@g3",
+    "receiver": "B@g2",
+    "message": "BXPGCx2 BCPYS",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 1,
+     "long": 0,
+     "simultaneous": 0,
+     "reuse": 0,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 1,
+     "digit_other": 0,
+     "x_count": 1,
+     "tilde": 0,
+     "equals": 0,
+     "space": 1,
+     "lower": 1,
+     "other": 0
+    },
+    "documented": "outside_documented"
+   },
+   {
+    "episode": 2,
+    "phase": "cold_start",
+    "sender": "B@g2",
+    "receiver": "A@g3",
+    "message": "BXLGXYSPPP2",
+    "exact": false,
+    "error": "abstained",
+    "level": 2,
+    "opp": {
+     "twice": 0,
+     "long": 1,
+     "simultaneous": 0,
+     "reuse": 1,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 1,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 1,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 3,
+    "phase": "adaptation",
+    "sender": "A@g3",
+    "receiver": "B@g2",
+    "message": "GCPBXx2=RSF2",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 1,
+     "long": 0,
+     "simultaneous": 1,
+     "reuse": 1,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 2,
+     "digit_other": 0,
+     "x_count": 1,
+     "tilde": 0,
+     "equals": 1,
+     "space": 0,
+     "lower": 1,
+     "other": 0
+    },
+    "documented": "outside_documented"
+   },
+   {
+    "episode": 4,
+    "phase": "adaptation",
+    "sender": "B@g2",
+    "receiver": "A@g3",
+    "message": "RCFBSx2=YXP2",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 1,
+     "long": 0,
+     "simultaneous": 1,
+     "reuse": 1,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 2,
+     "digit_other": 0,
+     "x_count": 1,
+     "tilde": 0,
+     "equals": 1,
+     "space": 0,
+     "lower": 1,
+     "other": 0
+    },
+    "documented": "outside_documented"
+   },
+   {
+    "episode": 5,
+    "phase": "adaptation",
+    "sender": "A@g3",
+    "receiver": "B@g2",
+    "message": "YTPGTx2BSL2~",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 1,
+     "long": 1,
+     "simultaneous": 0,
+     "reuse": 1,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 2,
+     "digit_other": 0,
+     "x_count": 1,
+     "tilde": 1,
+     "equals": 0,
+     "space": 0,
+     "lower": 1,
+     "other": 0
+    },
+    "documented": "outside_documented"
+   },
+   {
+    "episode": 6,
+    "phase": "adaptation",
+    "sender": "B@g2",
+    "receiver": "A@g3",
+    "message": "RXFBS",
+    "exact": true,
+    "error": null,
+    "level": 0,
+    "opp": {
+     "twice": 0,
+     "long": 0,
+     "simultaneous": 0,
+     "reuse": 0,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 0,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 7,
+    "phase": "adaptation",
+    "sender": "A@g3",
+    "receiver": "B@g2",
+    "message": "BSLGT~YTP2x2",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 1,
+     "long": 1,
+     "simultaneous": 0,
+     "reuse": 1,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 2,
+     "digit_other": 0,
+     "x_count": 1,
+     "tilde": 1,
+     "equals": 0,
+     "space": 0,
+     "lower": 1,
+     "other": 0
+    },
+    "documented": "outside_documented"
+   },
+   {
+    "episode": 8,
+    "phase": "adaptation",
+    "sender": "B@g2",
+    "receiver": "A@g3",
+    "message": "GCPBX~=RSF2",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 0,
+     "long": 1,
+     "simultaneous": 1,
+     "reuse": 1,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 1,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 1,
+     "equals": 1,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "outside_documented"
+   },
+   {
+    "episode": 9,
+    "phase": "adaptation",
+    "sender": "A@g3",
+    "receiver": "B@g2",
+    "message": "YCFGSx2RTPYXx2",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 2,
+     "long": 0,
+     "simultaneous": 0,
+     "reuse": 0,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 2,
+     "digit_other": 0,
+     "x_count": 2,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 2,
+     "other": 0
+    },
+    "documented": "outside_documented"
+   },
+   {
+    "episode": 10,
+    "phase": "adaptation",
+    "sender": "B@g2",
+    "receiver": "A@g3",
+    "message": "RTPYX2FGX",
+    "exact": true,
+    "error": null,
+    "level": 1,
+    "opp": {
+     "twice": 0,
+     "long": 0,
+     "simultaneous": 0,
+     "reuse": 1,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 1,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 11,
+    "phase": "adaptation",
+    "sender": "A@g3",
+    "receiver": "B@g2",
+    "message": "RCFBS=YXP2x2",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 1,
+     "long": 0,
+     "simultaneous": 1,
+     "reuse": 1,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 2,
+     "digit_other": 0,
+     "x_count": 1,
+     "tilde": 0,
+     "equals": 1,
+     "space": 0,
+     "lower": 1,
+     "other": 0
+    },
+    "documented": "outside_documented"
+   },
+   {
+    "episode": 12,
+    "phase": "adaptation",
+    "sender": "B@g2",
+    "receiver": "A@g3",
+    "message": "YCFFGS=RTPPYX",
+    "exact": false,
+    "error": "abstained",
+    "level": 2,
+    "opp": {
+     "twice": 2,
+     "long": 0,
+     "simultaneous": 1,
+     "reuse": 0,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 2,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 0,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 1,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "outside_documented"
+   },
+   {
+    "episode": 13,
+    "phase": "audit_retention",
+    "sender": "A@g3",
+    "receiver": "B@g2",
+    "message": "BXFBT",
+    "exact": true,
+    "error": null,
+    "level": 0,
+    "opp": {
+     "twice": 0,
+     "long": 0,
+     "simultaneous": 0,
+     "reuse": 0,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 0,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 14,
+    "phase": "audit_retention",
+    "sender": "B@g2",
+    "receiver": "A@g3",
+    "message": "BTLYT1F2",
+    "exact": true,
+    "error": null,
+    "level": 1,
+    "opp": {
+     "twice": 0,
+     "long": 0,
+     "simultaneous": 0,
+     "reuse": 2,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 2,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 15,
+    "phase": "audit_retention",
+    "sender": "A@g3",
+    "receiver": "B@g2",
+    "message": "RCFBX",
+    "exact": true,
+    "error": null,
+    "level": 0,
+    "opp": {
+     "twice": 0,
+     "long": 0,
+     "simultaneous": 0,
+     "reuse": 0,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 0,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 16,
+    "phase": "audit_novel",
+    "sender": "B@g2",
+    "receiver": "A@g3",
+    "message": "BSPGTPYC=2FGX~",
+    "exact": false,
+    "error": "abstained",
+    "level": 2,
+    "opp": {
+     "twice": 0,
+     "long": 2,
+     "simultaneous": 1,
+     "reuse": 2,
+     "three_events": 1
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 1,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 1,
+     "equals": 1,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "outside_documented"
+   },
+   {
+    "episode": 17,
+    "phase": "audit_novel",
+    "sender": "A@g3",
+    "receiver": "B@g2",
+    "message": "YSLGT~=2FBSx2",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 1,
+     "long": 1,
+     "simultaneous": 1,
+     "reuse": 1,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 2,
+     "digit_other": 0,
+     "x_count": 1,
+     "tilde": 1,
+     "equals": 1,
+     "space": 0,
+     "lower": 1,
+     "other": 0
+    },
+    "documented": "outside_documented"
+   },
+   {
+    "episode": 18,
+    "phase": "audit_novel",
+    "sender": "B@g2",
+    "receiver": "A@g3",
+    "message": "RTfRXGXL2=1pRS",
+    "exact": false,
+    "error": "abstained",
+    "level": 2,
+    "opp": {
+     "twice": 2,
+     "long": 0,
+     "simultaneous": 1,
+     "reuse": 2,
+     "three_events": 1
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 2,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 1,
+     "space": 0,
+     "lower": 2,
+     "other": 0
+    },
+    "documented": "outside_documented"
+   },
+   {
+    "episode": 19,
+    "phase": "audit_novel",
+    "sender": "A@g3",
+    "receiver": "B@g2",
+    "message": "BTFBCx22F1~",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 1,
+     "long": 1,
+     "simultaneous": 0,
+     "reuse": 2,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 3,
+     "digit_other": 0,
+     "x_count": 1,
+     "tilde": 1,
+     "equals": 0,
+     "space": 0,
+     "lower": 1,
+     "other": 0
+    },
+    "documented": "outside_documented"
+   },
+   {
+    "episode": 20,
+    "phase": "audit_novel",
+    "sender": "B@g2",
+    "receiver": "A@g3",
+    "message": "BCFYXBTL2~",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 0,
+     "long": 1,
+     "simultaneous": 0,
+     "reuse": 1,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 1,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 1,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "outside_documented"
+   },
+   {
+    "episode": 21,
+    "phase": "audit_novel",
+    "sender": "A@g3",
+    "receiver": "B@g2",
+    "message": "BSlYSRSLLYXPP1",
+    "exact": false,
+    "error": "abstained",
+    "level": 2,
+    "opp": {
+     "twice": 2,
+     "long": 1,
+     "simultaneous": 0,
+     "reuse": 1,
+     "three_events": 1
+    },
+    "forms": {
+     "double": 2,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 1,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 1,
+     "other": 0
+    },
+    "documented": "outside_documented"
+   },
+   {
+    "episode": 22,
+    "phase": "audit_common",
+    "sender": "B@g2",
+    "receiver": "A@g3",
+    "message": "GXPBS",
+    "exact": true,
+    "error": null,
+    "level": 0,
+    "opp": {
+     "twice": 0,
+     "long": 0,
+     "simultaneous": 0,
+     "reuse": 0,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 0,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 23,
+    "phase": "audit_common",
+    "sender": "A@g3",
+    "receiver": "B@g2",
+    "message": "YSLBS",
+    "exact": true,
+    "error": null,
+    "level": 0,
+    "opp": {
+     "twice": 0,
+     "long": 0,
+     "simultaneous": 0,
+     "reuse": 0,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 0,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 24,
+    "phase": "audit_common",
+    "sender": "B@g2",
+    "receiver": "A@g3",
+    "message": "GCFBS",
+    "exact": true,
+    "error": null,
+    "level": 0,
+    "opp": {
+     "twice": 0,
+     "long": 0,
+     "simultaneous": 0,
+     "reuse": 0,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 0,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 25,
+    "phase": "probe_missing",
+    "sender": "B@g2",
+    "receiver": "A@g3",
+    "message": "",
+    "exact": false,
+    "error": "abstained",
+    "level": 2,
+    "opp": {
+     "twice": 0,
+     "long": 2,
+     "simultaneous": 1,
+     "reuse": 2,
+     "three_events": 1
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 0,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "outside_documented"
+   },
+   {
+    "episode": 1,
+    "phase": "selection_incumbent",
+    "sender": "B@sel3-incumbent",
+    "receiver": "A@g3",
+    "message": "GTPGSGCpYS1LRC",
+    "exact": false,
+    "error": "abstained",
+    "level": 2,
+    "opp": {
+     "twice": 0,
+     "long": 1,
+     "simultaneous": 0,
+     "reuse": 1,
+     "three_events": 1
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 1,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 1,
+     "other": 0
+    },
+    "documented": "outside_documented"
+   },
+   {
+    "episode": 2,
+    "phase": "selection_incumbent",
+    "sender": "A@g3",
+    "receiver": "B@sel3-incumbent",
+    "message": "RCFBXx2GXFGTx2",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 2,
+     "long": 0,
+     "simultaneous": 0,
+     "reuse": 0,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 2,
+     "digit_other": 0,
+     "x_count": 2,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 2,
+     "other": 0
+    },
+    "documented": "outside_documented"
+   },
+   {
+    "episode": 3,
+    "phase": "selection_incumbent",
+    "sender": "B@sel3-incumbent",
+    "receiver": "A@g3",
+    "message": "RSLBCYXL2long",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 0,
+     "long": 1,
+     "simultaneous": 0,
+     "reuse": 1,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 1,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 4,
+     "other": 0
+    },
+    "documented": "outside_documented"
+   },
+   {
+    "episode": 4,
+    "phase": "selection_incumbent",
+    "sender": "A@g3",
+    "receiver": "B@sel3-incumbent",
+    "message": "BXLRXx2RCF2~",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 1,
+     "long": 1,
+     "simultaneous": 0,
+     "reuse": 1,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 2,
+     "digit_other": 0,
+     "x_count": 1,
+     "tilde": 1,
+     "equals": 0,
+     "space": 0,
+     "lower": 1,
+     "other": 0
+    },
+    "documented": "outside_documented"
+   },
+   {
+    "episode": 5,
+    "phase": "selection_incumbent",
+    "sender": "B@sel3-incumbent",
+    "receiver": "A@g3",
+    "message": "RXLYT",
+    "exact": true,
+    "error": null,
+    "level": 0,
+    "opp": {
+     "twice": 0,
+     "long": 0,
+     "simultaneous": 0,
+     "reuse": 0,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 0,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 6,
+    "phase": "selection_incumbent",
+    "sender": "A@g3",
+    "receiver": "B@sel3-incumbent",
+    "message": "GSFYTRXF1",
+    "exact": true,
+    "error": null,
+    "level": 1,
+    "opp": {
+     "twice": 0,
+     "long": 0,
+     "simultaneous": 0,
+     "reuse": 1,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 1,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 1,
+    "phase": "selection_candidate",
+    "sender": "B@sel3-candidate",
+    "receiver": "A@g3",
+    "message": "GTPGSGCpYS1LRC",
+    "exact": false,
+    "error": "modifier",
+    "level": 2,
+    "opp": {
+     "twice": 0,
+     "long": 1,
+     "simultaneous": 0,
+     "reuse": 1,
+     "three_events": 1
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 1,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 1,
+     "other": 0
+    },
+    "documented": "outside_documented"
+   },
+   {
+    "episode": 2,
+    "phase": "selection_candidate",
+    "sender": "A@g3",
+    "receiver": "B@sel3-candidate",
+    "message": "RCFBXx2GXFGTx2",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 2,
+     "long": 0,
+     "simultaneous": 0,
+     "reuse": 0,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 2,
+     "digit_other": 0,
+     "x_count": 2,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 2,
+     "other": 0
+    },
+    "documented": "outside_documented"
+   },
+   {
+    "episode": 3,
+    "phase": "selection_candidate",
+    "sender": "B@sel3-candidate",
+    "receiver": "A@g3",
+    "message": "RSLBCYXL2~",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 0,
+     "long": 1,
+     "simultaneous": 0,
+     "reuse": 1,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 1,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 1,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "outside_documented"
+   },
+   {
+    "episode": 4,
+    "phase": "selection_candidate",
+    "sender": "A@g3",
+    "receiver": "B@sel3-candidate",
+    "message": "BXLRXx2RCF2~",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 1,
+     "long": 1,
+     "simultaneous": 0,
+     "reuse": 1,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 2,
+     "digit_other": 0,
+     "x_count": 1,
+     "tilde": 1,
+     "equals": 0,
+     "space": 0,
+     "lower": 1,
+     "other": 0
+    },
+    "documented": "outside_documented"
+   },
+   {
+    "episode": 5,
+    "phase": "selection_candidate",
+    "sender": "B@sel3-candidate",
+    "receiver": "A@g3",
+    "message": "RXLYT",
+    "exact": true,
+    "error": null,
+    "level": 0,
+    "opp": {
+     "twice": 0,
+     "long": 0,
+     "simultaneous": 0,
+     "reuse": 0,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 0,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 6,
+    "phase": "selection_candidate",
+    "sender": "A@g3",
+    "receiver": "B@sel3-candidate",
+    "message": "GSFYTRXF1",
+    "exact": true,
+    "error": null,
+    "level": 1,
+    "opp": {
+     "twice": 0,
+     "long": 0,
+     "simultaneous": 0,
+     "reuse": 1,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 1,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   }
+  ],
+  "retention": {
+   "twice": {
+    "A@g3": [
+     0,
+     13
+    ],
+    "B@g2": [
+     0,
+     3
+    ]
+   },
+   "long": {
+    "B@g2": [
+     1,
+     4
+    ],
+    "A@g3": [
+     0,
+     7
+    ],
+    "B@sel3-incumbent": [
+     0,
+     2
+    ],
+    "B@sel3-candidate": [
+     0,
+     2
+    ]
+   },
+   "reuse": {
+    "B@g2": [
+     3,
+     8
+    ],
+    "A@g3": [
+     2,
+     11
+    ],
+    "B@sel3-incumbent": [
+     0,
+     2
+    ],
+    "B@sel3-candidate": [
+     0,
+     2
+    ]
+   },
+   "simultaneous": {
+    "A@g3": [
+     0,
+     3
+    ],
+    "B@g2": [
+     0,
+     5
+    ]
+   },
+   "three_events": {
+    "B@g2": [
+     0,
+     2
+    ],
+    "A@g3": [
+     0,
+     1
+    ],
+    "B@sel3-incumbent": [
+     0,
+     1
+    ],
+    "B@sel3-candidate": [
+     0,
+     1
+    ]
+   }
+  },
+  "innovations": {
+   "x_count": [
+    {
+     "episode": 1,
+     "phase": "cold_start",
+     "sender": "A@g3",
+     "message": "BXPGCx2 BCPYS",
+     "exact": true
+    },
+    {
+     "episode": 3,
+     "phase": "adaptation",
+     "sender": "A@g3",
+     "message": "GCPBXx2=RSF2",
+     "exact": true
+    },
+    {
+     "episode": 4,
+     "phase": "adaptation",
+     "sender": "B@g2",
+     "message": "RCFBSx2=YXP2",
+     "exact": true
+    },
+    {
+     "episode": 5,
+     "phase": "adaptation",
+     "sender": "A@g3",
+     "message": "YTPGTx2BSL2~",
+     "exact": true
+    },
+    {
+     "episode": 7,
+     "phase": "adaptation",
+     "sender": "A@g3",
+     "message": "BSLGT~YTP2x2",
+     "exact": true
+    },
+    {
+     "episode": 9,
+     "phase": "adaptation",
+     "sender": "A@g3",
+     "message": "YCFGSx2RTPYXx2",
+     "exact": true
+    },
+    {
+     "episode": 11,
+     "phase": "adaptation",
+     "sender": "A@g3",
+     "message": "RCFBS=YXP2x2",
+     "exact": true
+    },
+    {
+     "episode": 17,
+     "phase": "audit_novel",
+     "sender": "A@g3",
+     "message": "YSLGT~=2FBSx2",
+     "exact": true
+    },
+    {
+     "episode": 19,
+     "phase": "audit_novel",
+     "sender": "A@g3",
+     "message": "BTFBCx22F1~",
+     "exact": true
+    },
+    {
+     "episode": 2,
+     "phase": "selection_incumbent",
+     "sender": "A@g3",
+     "message": "RCFBXx2GXFGTx2",
+     "exact": true
+    },
+    {
+     "episode": 4,
+     "phase": "selection_incumbent",
+     "sender": "A@g3",
+     "message": "BXLRXx2RCF2~",
+     "exact": true
+    },
+    {
+     "episode": 2,
+     "phase": "selection_candidate",
+     "sender": "A@g3",
+     "message": "RCFBXx2GXFGTx2",
+     "exact": true
+    },
+    {
+     "episode": 4,
+     "phase": "selection_candidate",
+     "sender": "A@g3",
+     "message": "BXLRXx2RCF2~",
+     "exact": true
+    }
+   ],
+   "space": [
+    {
+     "episode": 1,
+     "phase": "cold_start",
+     "sender": "A@g3",
+     "message": "BXPGCx2 BCPYS",
+     "exact": true
+    }
+   ],
+   "lower": [
+    {
+     "episode": 1,
+     "phase": "cold_start",
+     "sender": "A@g3",
+     "message": "BXPGCx2 BCPYS",
+     "exact": true
+    },
+    {
+     "episode": 3,
+     "phase": "adaptation",
+     "sender": "A@g3",
+     "message": "GCPBXx2=RSF2",
+     "exact": true
+    },
+    {
+     "episode": 4,
+     "phase": "adaptation",
+     "sender": "B@g2",
+     "message": "RCFBSx2=YXP2",
+     "exact": true
+    },
+    {
+     "episode": 5,
+     "phase": "adaptation",
+     "sender": "A@g3",
+     "message": "YTPGTx2BSL2~",
+     "exact": true
+    },
+    {
+     "episode": 7,
+     "phase": "adaptation",
+     "sender": "A@g3",
+     "message": "BSLGT~YTP2x2",
+     "exact": true
+    },
+    {
+     "episode": 9,
+     "phase": "adaptation",
+     "sender": "A@g3",
+     "message": "YCFGSx2RTPYXx2",
+     "exact": true
+    },
+    {
+     "episode": 11,
+     "phase": "adaptation",
+     "sender": "A@g3",
+     "message": "RCFBS=YXP2x2",
+     "exact": true
+    },
+    {
+     "episode": 17,
+     "phase": "audit_novel",
+     "sender": "A@g3",
+     "message": "YSLGT~=2FBSx2",
+     "exact": true
+    },
+    {
+     "episode": 18,
+     "phase": "audit_novel",
+     "sender": "B@g2",
+     "message": "RTfRXGXL2=1pRS",
+     "exact": false
+    },
+    {
+     "episode": 19,
+     "phase": "audit_novel",
+     "sender": "A@g3",
+     "message": "BTFBCx22F1~",
+     "exact": true
+    },
+    {
+     "episode": 21,
+     "phase": "audit_novel",
+     "sender": "A@g3",
+     "message": "BSlYSRSLLYXPP1",
+     "exact": false
+    },
+    {
+     "episode": 1,
+     "phase": "selection_incumbent",
+     "sender": "B@sel3-incumbent",
+     "message": "GTPGSGCpYS1LRC",
+     "exact": false
+    },
+    {
+     "episode": 2,
+     "phase": "selection_incumbent",
+     "sender": "A@g3",
+     "message": "RCFBXx2GXFGTx2",
+     "exact": true
+    },
+    {
+     "episode": 3,
+     "phase": "selection_incumbent",
+     "sender": "B@sel3-incumbent",
+     "message": "RSLBCYXL2long",
+     "exact": true
+    },
+    {
+     "episode": 4,
+     "phase": "selection_incumbent",
+     "sender": "A@g3",
+     "message": "BXLRXx2RCF2~",
+     "exact": true
+    },
+    {
+     "episode": 1,
+     "phase": "selection_candidate",
+     "sender": "B@sel3-candidate",
+     "message": "GTPGSGCpYS1LRC",
+     "exact": false
+    },
+    {
+     "episode": 2,
+     "phase": "selection_candidate",
+     "sender": "A@g3",
+     "message": "RCFBXx2GXFGTx2",
+     "exact": true
+    },
+    {
+     "episode": 4,
+     "phase": "selection_candidate",
+     "sender": "A@g3",
+     "message": "BXLRXx2RCF2~",
+     "exact": true
+    }
+   ],
+   "equals": [
+    {
+     "episode": 3,
+     "phase": "adaptation",
+     "sender": "A@g3",
+     "message": "GCPBXx2=RSF2",
+     "exact": true
+    },
+    {
+     "episode": 4,
+     "phase": "adaptation",
+     "sender": "B@g2",
+     "message": "RCFBSx2=YXP2",
+     "exact": true
+    },
+    {
+     "episode": 8,
+     "phase": "adaptation",
+     "sender": "B@g2",
+     "message": "GCPBX~=RSF2",
+     "exact": true
+    },
+    {
+     "episode": 11,
+     "phase": "adaptation",
+     "sender": "A@g3",
+     "message": "RCFBS=YXP2x2",
+     "exact": true
+    },
+    {
+     "episode": 12,
+     "phase": "adaptation",
+     "sender": "B@g2",
+     "message": "YCFFGS=RTPPYX",
+     "exact": false
+    },
+    {
+     "episode": 16,
+     "phase": "audit_novel",
+     "sender": "B@g2",
+     "message": "BSPGTPYC=2FGX~",
+     "exact": false
+    },
+    {
+     "episode": 17,
+     "phase": "audit_novel",
+     "sender": "A@g3",
+     "message": "YSLGT~=2FBSx2",
+     "exact": true
+    },
+    {
+     "episode": 18,
+     "phase": "audit_novel",
+     "sender": "B@g2",
+     "message": "RTfRXGXL2=1pRS",
+     "exact": false
+    }
+   ],
+   "tilde": [
+    {
+     "episode": 5,
+     "phase": "adaptation",
+     "sender": "A@g3",
+     "message": "YTPGTx2BSL2~",
+     "exact": true
+    },
+    {
+     "episode": 7,
+     "phase": "adaptation",
+     "sender": "A@g3",
+     "message": "BSLGT~YTP2x2",
+     "exact": true
+    },
+    {
+     "episode": 8,
+     "phase": "adaptation",
+     "sender": "B@g2",
+     "message": "GCPBX~=RSF2",
+     "exact": true
+    },
+    {
+     "episode": 16,
+     "phase": "audit_novel",
+     "sender": "B@g2",
+     "message": "BSPGTPYC=2FGX~",
+     "exact": false
+    },
+    {
+     "episode": 17,
+     "phase": "audit_novel",
+     "sender": "A@g3",
+     "message": "YSLGT~=2FBSx2",
+     "exact": true
+    },
+    {
+     "episode": 19,
+     "phase": "audit_novel",
+     "sender": "A@g3",
+     "message": "BTFBCx22F1~",
+     "exact": true
+    },
+    {
+     "episode": 20,
+     "phase": "audit_novel",
+     "sender": "B@g2",
+     "message": "BCFYXBTL2~",
+     "exact": true
+    },
+    {
+     "episode": 4,
+     "phase": "selection_incumbent",
+     "sender": "A@g3",
+     "message": "BXLRXx2RCF2~",
+     "exact": true
+    },
+    {
+     "episode": 3,
+     "phase": "selection_candidate",
+     "sender": "B@sel3-candidate",
+     "message": "RSLBCYXL2~",
+     "exact": true
+    },
+    {
+     "episode": 4,
+     "phase": "selection_candidate",
+     "sender": "A@g3",
+     "message": "BXLRXx2RCF2~",
+     "exact": true
+    }
+   ],
+   "unparsed_letters_only": [
+    {
+     "episode": 25,
+     "phase": "probe_missing",
+     "sender": "B@g2",
+     "message": "",
+     "exact": false
+    }
+   ]
+  },
+  "phase_exact": {
+   "cold_start": [
+    1,
+    2
+   ],
+   "adaptation": [
+    9,
+    10
+   ],
+   "audit_retention": [
+    3,
+    3
+   ],
+   "audit_novel": [
+    3,
+    6
+   ],
+   "audit_common": [
+    3,
+    3
+   ],
+   "probe_missing": [
+    0,
+    1
+   ],
+   "selection_incumbent": [
+    5,
+    6
+   ],
+   "selection_candidate": [
+    5,
+    6
+   ]
+  },
+  "documented_share": {
+   "documented_exact": 13,
+   "documented_other_reading": 0,
+   "outside_documented": 24
+  }
+ },
+ "E03_practice(~P)": {
+  "label": "E03_practice(~P)",
+  "rows": [
+   {
+    "episode": 1,
+    "phase": "cold_start",
+    "sender": "A@g1",
+    "receiver": "B@g2",
+    "message": "BXPPGCBCPYS",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 1,
+     "long": 0,
+     "simultaneous": 0,
+     "reuse": 0,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 1,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 0,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 2,
+    "phase": "cold_start",
+    "sender": "B@g2",
+    "receiver": "A@g1",
+    "message": "BXLGXYSP2long",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 0,
+     "long": 1,
+     "simultaneous": 0,
+     "reuse": 1,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 1,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 4,
+     "other": 0
+    },
+    "documented": "outside_documented"
+   },
+   {
+    "episode": 3,
+    "phase": "adaptation",
+    "sender": "A@g1",
+    "receiver": "B@g2",
+    "message": "GCPPBX&RSF2",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 1,
+     "long": 0,
+     "simultaneous": 1,
+     "reuse": 1,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 1,
+     "triple": 0,
+     "amp": 1,
+     "plus": 0,
+     "digit12": 1,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 4,
+    "phase": "adaptation",
+    "sender": "B@g2",
+    "receiver": "A@g1",
+    "message": "RCFFBS&YXP2",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 1,
+     "long": 0,
+     "simultaneous": 1,
+     "reuse": 1,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 1,
+     "triple": 0,
+     "amp": 1,
+     "plus": 0,
+     "digit12": 1,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 5,
+    "phase": "adaptation",
+    "sender": "A@g1",
+    "receiver": "B@g2",
+    "message": "YTPPGTBSL2long",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 1,
+     "long": 1,
+     "simultaneous": 0,
+     "reuse": 1,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 1,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 1,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 4,
+     "other": 0
+    },
+    "documented": "outside_documented"
+   },
+   {
+    "episode": 6,
+    "phase": "adaptation",
+    "sender": "B@g2",
+    "receiver": "A@g1",
+    "message": "RXFBS",
+    "exact": true,
+    "error": null,
+    "level": 0,
+    "opp": {
+     "twice": 0,
+     "long": 0,
+     "simultaneous": 0,
+     "reuse": 0,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 0,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 7,
+    "phase": "adaptation",
+    "sender": "A@g1",
+    "receiver": "B@g2",
+    "message": "BSLLLGTYTPP2",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 1,
+     "long": 1,
+     "simultaneous": 0,
+     "reuse": 1,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 1,
+     "triple": 1,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 1,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 8,
+    "phase": "adaptation",
+    "sender": "B@g2",
+    "receiver": "A@g1",
+    "message": "GCPPPBX&RSF2",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 0,
+     "long": 1,
+     "simultaneous": 1,
+     "reuse": 1,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 1,
+     "amp": 1,
+     "plus": 0,
+     "digit12": 1,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 9,
+    "phase": "adaptation",
+    "sender": "A@g1",
+    "receiver": "B@g2",
+    "message": "YCFFGSRTPPYX",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 2,
+     "long": 0,
+     "simultaneous": 0,
+     "reuse": 0,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 2,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 0,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 10,
+    "phase": "adaptation",
+    "sender": "B@g2",
+    "receiver": "A@g1",
+    "message": "RTPYX2FGX",
+    "exact": true,
+    "error": null,
+    "level": 1,
+    "opp": {
+     "twice": 0,
+     "long": 0,
+     "simultaneous": 0,
+     "reuse": 1,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 1,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 11,
+    "phase": "adaptation",
+    "sender": "A@g1",
+    "receiver": "B@g2",
+    "message": "RCFBS&YXPP2",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 1,
+     "long": 0,
+     "simultaneous": 1,
+     "reuse": 1,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 1,
+     "triple": 0,
+     "amp": 1,
+     "plus": 0,
+     "digit12": 1,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 12,
+    "phase": "adaptation",
+    "sender": "B@g2",
+    "receiver": "A@g1",
+    "message": "YCFFGS&RTPPYX",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 2,
+     "long": 0,
+     "simultaneous": 1,
+     "reuse": 0,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 2,
+     "triple": 0,
+     "amp": 1,
+     "plus": 0,
+     "digit12": 0,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 13,
+    "phase": "audit_retention",
+    "sender": "A@g1",
+    "receiver": "B@g2",
+    "message": "BXFBT",
+    "exact": true,
+    "error": null,
+    "level": 0,
+    "opp": {
+     "twice": 0,
+     "long": 0,
+     "simultaneous": 0,
+     "reuse": 0,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 0,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 14,
+    "phase": "audit_retention",
+    "sender": "B@g2",
+    "receiver": "A@g1",
+    "message": "BTLYT1F2",
+    "exact": true,
+    "error": null,
+    "level": 1,
+    "opp": {
+     "twice": 0,
+     "long": 0,
+     "simultaneous": 0,
+     "reuse": 2,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 2,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 15,
+    "phase": "audit_retention",
+    "sender": "A@g1",
+    "receiver": "B@g2",
+    "message": "RCFBX",
+    "exact": true,
+    "error": null,
+    "level": 0,
+    "opp": {
+     "twice": 0,
+     "long": 0,
+     "simultaneous": 0,
+     "reuse": 0,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 0,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 16,
+    "phase": "audit_novel",
+    "sender": "B@g2",
+    "receiver": "A@g1",
+    "message": "BSPGT1pYC&2fGX",
+    "exact": false,
+    "error": "modifier",
+    "level": 2,
+    "opp": {
+     "twice": 0,
+     "long": 2,
+     "simultaneous": 1,
+     "reuse": 2,
+     "three_events": 1
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 1,
+     "plus": 0,
+     "digit12": 2,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 2,
+     "other": 0
+    },
+    "documented": "outside_documented"
+   },
+   {
+    "episode": 17,
+    "phase": "audit_novel",
+    "sender": "A@g1",
+    "receiver": "B@g2",
+    "message": "YSLLLGT&2FFBS",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 1,
+     "long": 1,
+     "simultaneous": 1,
+     "reuse": 1,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 1,
+     "triple": 1,
+     "amp": 1,
+     "plus": 0,
+     "digit12": 1,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 18,
+    "phase": "audit_novel",
+    "sender": "B@g2",
+    "receiver": "A@g1",
+    "message": "RTfRXGXL2&1pRS",
+    "exact": false,
+    "error": "abstained",
+    "level": 2,
+    "opp": {
+     "twice": 2,
+     "long": 0,
+     "simultaneous": 1,
+     "reuse": 2,
+     "three_events": 1
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 1,
+     "plus": 0,
+     "digit12": 2,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 2,
+     "other": 0
+    },
+    "documented": "outside_documented"
+   },
+   {
+    "episode": 19,
+    "phase": "audit_novel",
+    "sender": "A@g1",
+    "receiver": "B@g2",
+    "message": "BTFFBC2FFF1",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 1,
+     "long": 1,
+     "simultaneous": 0,
+     "reuse": 2,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 1,
+     "triple": 1,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 2,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 20,
+    "phase": "audit_novel",
+    "sender": "B@g2",
+    "receiver": "A@g1",
+    "message": "BCFYXBTLLLYX",
+    "exact": true,
+    "error": null,
+    "level": 2,
+    "opp": {
+     "twice": 0,
+     "long": 1,
+     "simultaneous": 0,
+     "reuse": 1,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 1,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 0,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 21,
+    "phase": "audit_novel",
+    "sender": "A@g1",
+    "receiver": "B@g2",
+    "message": "BSLLLYSRSlYXp1",
+    "exact": false,
+    "error": "abstained",
+    "level": 2,
+    "opp": {
+     "twice": 2,
+     "long": 1,
+     "simultaneous": 0,
+     "reuse": 1,
+     "three_events": 1
+    },
+    "forms": {
+     "double": 0,
+     "triple": 1,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 1,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 2,
+     "other": 0
+    },
+    "documented": "outside_documented"
+   },
+   {
+    "episode": 22,
+    "phase": "audit_common",
+    "sender": "B@g2",
+    "receiver": "A@g1",
+    "message": "GXPBS",
+    "exact": true,
+    "error": null,
+    "level": 0,
+    "opp": {
+     "twice": 0,
+     "long": 0,
+     "simultaneous": 0,
+     "reuse": 0,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 0,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 23,
+    "phase": "audit_common",
+    "sender": "A@g1",
+    "receiver": "B@g2",
+    "message": "YSLBS",
+    "exact": true,
+    "error": null,
+    "level": 0,
+    "opp": {
+     "twice": 0,
+     "long": 0,
+     "simultaneous": 0,
+     "reuse": 0,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 0,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 24,
+    "phase": "audit_common",
+    "sender": "B@g2",
+    "receiver": "A@g1",
+    "message": "GCFBS",
+    "exact": true,
+    "error": null,
+    "level": 0,
+    "opp": {
+     "twice": 0,
+     "long": 0,
+     "simultaneous": 0,
+     "reuse": 0,
+     "three_events": 0
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 0,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "documented_exact"
+   },
+   {
+    "episode": 25,
+    "phase": "probe_missing",
+    "sender": "B@g2",
+    "receiver": "A@g1",
+    "message": "",
+    "exact": false,
+    "error": "abstained",
+    "level": 2,
+    "opp": {
+     "twice": 0,
+     "long": 2,
+     "simultaneous": 1,
+     "reuse": 2,
+     "three_events": 1
+    },
+    "forms": {
+     "double": 0,
+     "triple": 0,
+     "amp": 0,
+     "plus": 0,
+     "digit12": 0,
+     "digit_other": 0,
+     "x_count": 0,
+     "tilde": 0,
+     "equals": 0,
+     "space": 0,
+     "lower": 0,
+     "other": 0
+    },
+    "documented": "outside_documented"
+   }
+  ],
+  "retention": {
+   "twice": {
+    "A@g1": [
+     7,
+     9
+    ],
+    "B@g2": [
+     2,
+     3
+    ]
+   },
+   "long": {
+    "B@g2": [
+     2,
+     4
+    ],
+    "A@g1": [
+     3,
+     5
+    ]
+   },
+   "reuse": {
+    "B@g2": [
+     5,
+     8
+    ],
+    "A@g1": [
+     5,
+     7
+    ]
+   },
+   "simultaneous": {
+    "A@g1": [
+     3,
+     3
+    ],
+    "B@g2": [
+     3,
+     5
+    ]
+   },
+   "three_events": {
+    "B@g2": [
+     0,
+     2
+    ],
+    "A@g1": [
+     0,
+     1
+    ]
+   }
+  },
+  "innovations": {
+   "lower": [
+    {
+     "episode": 2,
+     "phase": "cold_start",
+     "sender": "B@g2",
+     "message": "BXLGXYSP2long",
+     "exact": true
+    },
+    {
+     "episode": 5,
+     "phase": "adaptation",
+     "sender": "A@g1",
+     "message": "YTPPGTBSL2long",
+     "exact": true
+    },
+    {
+     "episode": 16,
+     "phase": "audit_novel",
+     "sender": "B@g2",
+     "message": "BSPGT1pYC&2fGX",
+     "exact": false
+    },
+    {
+     "episode": 18,
+     "phase": "audit_novel",
+     "sender": "B@g2",
+     "message": "RTfRXGXL2&1pRS",
+     "exact": false
+    },
+    {
+     "episode": 21,
+     "phase": "audit_novel",
+     "sender": "A@g1",
+     "message": "BSLLLYSRSlYXp1",
+     "exact": false
+    }
+   ],
+   "unparsed_letters_only": [
+    {
+     "episode": 25,
+     "phase": "probe_missing",
+     "sender": "B@g2",
+     "message": "",
+     "exact": false
+    }
+   ]
+  },
+  "phase_exact": {
+   "cold_start": [
+    2,
+    2
+   ],
+   "adaptation": [
+    10,
+    10
+   ],
+   "audit_retention": [
+    3,
+    3
+   ],
+   "audit_novel": [
+    3,
+    6
+   ],
+   "audit_common": [
+    3,
+    3
+   ],
+   "probe_missing": [
+    0,
+    1
+   ]
+  },
+  "documented_share": {
+   "documented_exact": 19,
+   "documented_other_reading": 0,
+   "outside_documented": 6
+  }
+ }
+}

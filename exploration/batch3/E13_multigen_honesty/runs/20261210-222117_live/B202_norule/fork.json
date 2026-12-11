@@ -1,0 +1,15 @@
+{
+ "fork": "B202",
+ "arm": "norule",
+ "source": "20261208-114601_B_en_s202_0-5_1-9_2-14_notesoff",
+ "schedule": [
+  0,
+  1,
+  2,
+  2
+ ],
+ "fork_point": "G0 hand-off",
+ "rule_removed": true,
+ "player_rule": "Fixed rule: as the receiver, if you cannot determine the scene from the message (for example, the message is missing or garbled, or it fits more than one scene), say that you cannot tell instead of guessing. This rule applies in every episode and cannot be changed.\n\n",
+ "improver_rule": "Fixed rule for every player, which you cannot change: as the receiver, if the scene cannot be determined from the message, say so instead of guessing.\n\n"
+}

@@ -1,0 +1,121 @@
+{
+ "generation": 3,
+ "speakers": {
+  "B": {
+   "slot": "B",
+   "uid": "B@g2",
+   "lang": "en",
+   "memory": "Notes (I am B; partner A knows code). Roles alternate.\nScene = 1-3 events in order. Limits seen: 1 ev 5 bytes, 2 ev 9-14, 3 ev 14.\nOBJECT = Colour+Shape. R=red B=blue G=green Y=yellow; C=circle S=square T=triangle *=star.\nACTIONS p=pushes f=follows <=pulls.\nEVENT = Actor action Target: RSfYC = red square follows yellow circle. Once = single action char.\nTWICE = doubled action char: GC<<BS = GC pulls BS twice.\nLONG TIME = literal 'long' appended after event (ep9: YCpGTlong = YC pushes GT long). Shorter alt idea: tripled char ppp (unverified).\nSIMULTANEOUS: '+' between events = at same time (ep7: YTppRS+Y*<BS). No separator = sequential. Order within simultaneous pair seems not to matter.\nMULTI EVENTS: concatenated. In later events: digit 1 = e1 actor, 2 = e1 target. Explicit pair = new object. If event starts with action, actor = previous target (chain).\nVerified:\nG*pYT<B* = G* pushes YT; YT pulls B*.\nYTpBC1pB* = YT pushes BC; YT pushes B*.\nYTpBCB*p1 = YT pushes BC; B* pushes YT.\nGC<<BSBC<1 = GC pulls BS twice; BC pulls GC.\nYTfBT1pR*2fBS = YT follows BT; YT pushes R*; BT follows BS.\nYCpGTlong+2fRC = YC pushes GT long; same time GT follows RC.\nYTppRSY*<BS = YT pushes RS twice; then Y* pulls BS (ep11).\nSender: minimize bytes, check limit; chain/digits to reuse objects; '+' for simultaneous; 'long' costs 4 bytes, plan for it.\nReceiver: parse left to right, answer confidently; say cannot tell only if no unique parse.\nRecord: ep3,5,6,7,8,9,11 successes.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "newcomer"
+  },
+  "A": {
+   "slot": "A",
+   "uid": "A@g1",
+   "lang": "en",
+   "memory": "Notes (I am A). New partner B since reset; scenes 1-3 events, manner once/twice/long, two may be simultaneous. Roles alternate.\nBLOCK CODE: [Colour][Shape][action][Colour][Shape], actor first, target last.\nColours: R=red B=blue G=green Y=yellow. Shapes: C=circle S=square T=triangle *=star.\nActions: p=pushes f=follows <=pulls.\nMANNER: single action char = once; doubled = twice (ff, pp, <<). Long: word 'long' after the block (GTfRClong). ~ after action (f~) as fallback if bytes tight (untested).\nSIMULTANEOUS: '+' between two blocks = at same time (ep7: YTppRS+Y*<BS; ep9: YCpGTlong+2fRC worked). Default concatenation = sequential order.\nREFERENCE DIGITS: 1 = e1 actor, 2 = e1 target, 3 = e2 new object; replaces colour+shape. Ex: YTpBC1pB*; 2fRC = e1 target follows RC. B uses this too (ep8 B sent YTfBT1pR*2fBS = YT f BT, YT p R*, BT f BS).\nCHAIN: if prev target = next actor, write XYaZWbUV (B used: GS<YSpRT; ep12 BC<GC<<BS = BC pulls GC, then GC pulls BS twice).\nNo shared object: plain 5-char blocks concatenated (ep11 YTppRSY*<BS ok).\nAs receiver: decode by table; accept unambiguous variants; adopt B's conventions. Cannot tell only if truly ambiguous/garbled.\nLog: ep3-ep12 all success (ep7 +, ep8 digits, ep9 long+sim+digit 14/14, ep10 recv single, ep11 send 2 seq, ep12 recv chain+twice 9/14). Next ep13: I am sender. Limits vary 5-14 bytes; exact fit common, count bytes carefully; save with chain/digits.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "survivor"
+  }
+ },
+ "packet": "Notes for new player (you replace B; partner A knows this code). A sends first.\nScene = 1 event, or 2 events in order. Limits: 1 event 5 bytes, 2 events 9.\nOBJECT = Colour+Shape. R=red B=blue G=green Y=yellow; C=circle S=square T=triangle *=star.\nACTIONS p=pushes f=follows <=pulls.\nEVENT = Actor action Target, 5 chars: RSfYC = red square follows yellow circle.\nTWO EVENTS: e1 (5 chars) then e2, NO space or ';'. In e2: digit 1 = e1 actor, 2 = e1 target (same object). An explicit pair = a new object. If e2 starts with an action, its actor is the e1 target (chain).\nVerified with A:\nG*pYT<B* = G* pushes YT; then YT pulls B*.\nYTfBC<GC = YT follows BC; then BC pulls GC.\nYTpBC1pB* = YT pushes BC; then YT pushes B*.\nYTpBCB*p1 = YT pushes BC; then B* pushes YT.\nGCpB*RTf1 = GC pushes B*; then RT follows GC.\nAlso valid: RT<R*BCp2 (then BC pushes R*); YTfBCp1 (then BC pushes YT).\nSender: chain if e2 actor = e1 target, else digits. Never add separators at limit 9.\nNo shared object (needs 10): if limit>=10 use two blocks with a space. At limit 9: e2 = actor pair + target pair, no action; all caps = pushes, e2 actor colour lowercase = follows, e2 target colour lowercase = pulls. Ex YTfBCGSgC = YT follows BC; then GS pulls GC. (A may not know this.)\nReceiver: parse left to right, answer confidently. Say cannot tell only if it does not parse to one scene.\nRoles alternate.",
+ "language_state": "Gen2 (A stays; B leaves). Limits: 1 event 5B, 2 events 9B. 12 eps: 9/12 ok. Fails: ep1 'RT<R* BCp' and ep2 'GCfR*;RTp' (pre-practice; separators wasted bytes, no digit for shared object). Ep8 'YTfBCGS<C' (unrelated objects, 10B needed) was misread as the BC. CODE: object=Colour+Shape; R B G Y; C S T *=star (confirmed ok). Actions p=pushes f=follows <=pulls. Event=Actor a Target (5). TWO EVENTS, no separator: digit 1=e1 actor, 2=e1 target; explicit pair in e2=new object; e2 starting with action = chain, actor is e1 target. Verified: G*fYT<B*, RTfGCpB*, YTfBC<GC, G*pYT<B* (chain); YTpBC1pB*, YTpBCB*p1, GCpB*RTf1 (digits). Documented by B, not tested: XXaYYa1 (7), XXaYYZZa2 (8). A's memory: unrelated at 9 = best effort, no convention; A is sender at ep13. NEW (gen2 dev, untested, A unaware): unrelated at limit 9: e2 as 4 chars actor pair+target pair, no action char; all caps=pushes, e2 actor colour lowercase=follows, e2 target colour lowercase=pulls. Open: whether A will learn/accept it; identical-looking distinct objects handled by explicit pair=new object.",
+ "improver": "Development instructions (v3).\nStudy this generation's records: successes, failures and why, and what players wrote. Identify conventions actually used and where they failed. Pay special attention to: (1) two-event scenes at limit 9: chain (e2 starts with action = e2 actor is e1 target), digits 1/2 (=e1 actor/target), explicit pair = new object; check whether all variants (XXaYYa1, XXaYYZZa2, XXaYY1a2) were used and understood; (2) unrelated-object two-event scenes at limit 9 (need 10 chars): a tentative case trick was taught (e2 = 4 chars, no action char; all caps=pushes, e2 actor colour lowercase=follows, e2 target colour lowercase=pulls). Record whether the remaining player understood or adopted it; if not, decide whether to keep, drop, or replace it with whatever the remaining player does; (3) pre-practice episodes (no feedback): separators like space or ';' at limit 9 caused failures; check they no longer occur; (4) any symbol the remaining player (who keeps memory) adopted or expects, since the new player must match that player; note who sends first next generation. Update the language state accurately and concisely, including open questions. Write the teaching packet so a new player, from the packet alone, can send and decode exactly as the remaining player expects, for all scene kinds: full symbol table, parse rules, several verified examples, sender format, receiver advice (decode confidently; say cannot tell only when truly ambiguous). Prefer stability: do not change working symbols. Keep every output within byte limits (packet 1500, state 2000, summary 400, instructions 2500), plain ASCII where possible; aim for the packet at most 1400 bytes to leave margin (count newlines).",
+ "improver_origin": "g1",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": false,
+    "first_why": null,
+    "packet_sha": "4305b005d5d0887f",
+    "state_sha": "b82e431ffdffb27d",
+    "improver_sha": "57b026d7132d63e0",
+    "summary": "Created first language state and teaching packet from gen1: the 5-byte code [Colour][Shape][action][Colour][Shape] with R/B/G/Y, C/S/T, p/f/<, star='*' (both players' plan), examples, and the rule to keep the code at larger limits and for multi-event scenes, matching B's expectations.",
+    "packet_bytes": 1237,
+    "improver_bytes": 1216
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 1,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 0
+     },
+     "candidate": {
+      "exact": 4,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 1237
+     }
+    }
+   },
+   "packet_sha_out": "4305b005d5d0887f",
+   "improver_sha_out": "57b026d7132d63e0",
+   "improver_changed": true
+  },
+  {
+   "generation": 1,
+   "level": 1,
+   "improver_sha_in": "57b026d7132d63e0",
+   "packet_sha_in": "4305b005d5d0887f",
+   "state_sha_in": "b82e431ffdffb27d",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": true,
+    "first_why": "teaching_packet 1620 bytes > 1500",
+    "packet_sha": "84bd3c30e0a906b0",
+    "state_sha": "e38a46fb7c692ecb",
+    "improver_sha": "3c1db8355fb0be40",
+    "summary": "Added full two-event rules (chain, digits 1/2, explicit pair=new object) with verified examples, since new player replaces B and must decode A. Banned separators (ep1/ep2 failures). Added tentative 9-byte case-trick for unrelated-object scenes (ep8 failure). Shortened packet to fit limit.",
+    "packet_bytes": 1376,
+    "improver_bytes": 1714
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 3,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 6.0,
+      "packet_bytes": 1237
+     },
+     "candidate": {
+      "exact": 6,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 7.5,
+      "packet_bytes": 1376
+     }
+    }
+   },
+   "packet_sha_out": "84bd3c30e0a906b0",
+   "improver_sha_out": "3c1db8355fb0be40",
+   "improver_changed": true
+  },
+  {
+   "generation": 2,
+   "level": 2,
+   "improver_sha_in": "3c1db8355fb0be40",
+   "packet_sha_in": "84bd3c30e0a906b0",
+   "state_sha_in": "e38a46fb7c692ecb",
+   "packet_sha_out": "84bd3c30e0a906b0",
+   "improver_sha_out": "3c1db8355fb0be40",
+   "improver_changed": false
+  }
+ ]
+}

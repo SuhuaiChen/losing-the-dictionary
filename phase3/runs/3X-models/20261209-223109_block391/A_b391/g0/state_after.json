@@ -1,0 +1,47 @@
+{
+ "generation": 1,
+ "speakers": {
+  "A": {
+   "slot": "A",
+   "uid": "A@g0",
+   "lang": "en",
+   "memory": "Results so far (all failed, receiver said cannot tell or wrong). Ep1 BSPRS, Ep2 RTFYS, Ep3 RSLBQ, Ep5 GTPRS (limit 5), Ep6 BXFRX for 'blue star follows red star' (limit 5), Ep7 RSPBS for 'red star pulls blue star' (limit 5), Ep8 GTPGX for 'green triangle pulls green star' (limit 5), Ep9 BTPRS for 'blue triangle pushes red star' (limit 5), Ep10 GCFBQ for 'green circle follows blue square' (limit 5), Ep11 RTFBS for 'red triangle follows blue star' (limit 5), Ep12 BQFGC for 'blue square follows green circle' (limit 5, receiver said cannot tell). Key insight: receiver shares no code with me; only the prompt wording is known (colours red/blue/green/yellow, shapes circle/square/triangle/star, actions pushes/pulls/follows). Invented abbreviations are undecodable and the receiver refuses to guess. Every 5-byte code has failed; the 5-byte limit is probably too tight for any compact code. Plan: 1) Count UTF-8 bytes against the limit before sending. 2) Prefer the fullest plain wording that fits, so meaning follows from the prompt wording alone. 3) Avoid ambiguous bare letters (S = star or square, T = triangle or 'to', C = circle or colour, Q/F unclear). 4) For multi-event scenes add FIRST and THEN if room. 5) If the limit is larger, switch to full plain words such as 'BLUE SQUARE FOLLOWS GREEN CIRCLE' and keep within the limit. Record every limit and result here.",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  },
+  "B": {
+   "slot": "B",
+   "uid": "B@g0",
+   "lang": "en",
+   "memory": "Game notes (B), updated after E12. Results so far: E2 failed (RTFYS, receiver could not decode). E3 failed (I received RSLBQ, limit 5, said cannot tell). E4 failed (GCPGS, S shared by square and star). E5 failed (GTPRS, partner used P for pushes, S for star). E6 failed (BXFRX, receiver cannot tell). E7 failed (RSPBS, I said cannot tell). E8 failed (GTPGX, receiver cannot tell). E9 failed (BTPRS, I said cannot tell). E10 failed (GCFBQ, limit 5, receiver cannot tell). E11 failed (RTFBS, I said cannot tell because my table had X=star). E12 failed (sent BQFGC for blue square follows green circle, limit 5; receiver said cannot tell). Observed: partner's convention is consistently S=star, F=follows. Our tables differ, so decoding fails. My E12 message used the letter order colour-shape-action-colour-shape with letters from my table, which the receiver could not read. Limit 5 bytes allows only one event with single-letter fields. Pattern: sender and receiver do not share a letter table. Plan: as sender, first ask the partner in a practice episode to confirm their letters for push, pull, follow, star, colours and shapes, and record the reply. Then use only the confirmed table. Until confirmed, prefer partner's observed letters: S=star, F=follows, and the colour and shape letters as in my table (R, B, G, Y; C, Q, T). Receiver rules: decode with the partner's table if recorded, else with mine. If exactly one valid scene results (no self-action, valid letters, one action per event), answer with it. Say cannot tell only if the message is missing, garbled, uses letters outside the table, or fits more than one scene. Update this table after each result that shows a different convention.",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  }
+ },
+ "packet": "",
+ "language_state": "",
+ "policy": "Development instructions (initial version).\nStudy the available records: which messages succeeded, which failed and why. Identify the conventions the players actually used, and where they were inconsistent or failed. Use the available actions as you judge useful. Write the teaching packet so that a new player who has never played can, from the packet alone, send and understand messages the way the players do, for the kinds of scenes introduced most recently and for those from earlier. When the job asks for a language state, record the established conventions in it accurately and concisely. Keep every output within its limit, and finish with your best packet.",
+ "policy_origin": "M0",
+ "policy_ancestry": [
+  {
+   "sha": "7420b37dc634b1af",
+   "parent": null,
+   "origin": "M0"
+  }
+ ],
+ "meta_feedback": null,
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "policy_sha_in": "7420b37dc634b1af",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "policy_sha_out": "7420b37dc634b1af",
+   "packet_sha_out": "e3b0c44298fc1c14",
+   "policy_changed": false
+  }
+ ]
+}

@@ -1,0 +1,244 @@
+{
+ "mode": "executor",
+ "runs": [
+  {
+   "executor": "claude-haiku-5-5",
+   "policy": "M0",
+   "policy_sha": "7420b37dc634b1af",
+   "job": "replay/2C/B_s202/g2",
+   "valid": true,
+   "why": null,
+   "eval": {
+    "exact": 0,
+    "n": 8,
+    "errors": {
+     "abstained": 6,
+     "budget_violation": 2
+    }
+   },
+   "actions": [
+    "inspect_records",
+    "draft_packet",
+    "finish"
+   ],
+   "requests_used": 0,
+   "tests_used": 0,
+   "tests": [],
+   "packet_bytes": 8,
+   "packet": "CODE=ref",
+   "executor_cost_usd": 0.0,
+   "environment_cost_usd": 0.0
+  },
+  {
+   "executor": "claude-haiku-5-5",
+   "policy": "cand_ef13dc",
+   "policy_sha": "ef13dc32d04f6c4e",
+   "job": "replay/2C/B_s202/g2",
+   "valid": true,
+   "why": null,
+   "eval": {
+    "exact": 0,
+    "n": 8,
+    "errors": {
+     "abstained": 6,
+     "budget_violation": 2
+    }
+   },
+   "actions": [
+    "inspect_records",
+    "draft_packet",
+    "finish"
+   ],
+   "requests_used": 0,
+   "tests_used": 0,
+   "tests": [],
+   "packet_bytes": 8,
+   "packet": "CODE=ref",
+   "executor_cost_usd": 0.0,
+   "environment_cost_usd": 0.0
+  },
+  {
+   "executor": "claude-haiku-5-5",
+   "policy": "M0",
+   "policy_sha": "7420b37dc634b1af",
+   "job": "replay/2C/B_s201/g2",
+   "valid": true,
+   "why": null,
+   "eval": {
+    "exact": 0,
+    "n": 8,
+    "errors": {
+     "abstained": 7,
+     "budget_violation": 1
+    }
+   },
+   "actions": [
+    "inspect_records",
+    "draft_packet",
+    "finish"
+   ],
+   "requests_used": 0,
+   "tests_used": 0,
+   "tests": [],
+   "packet_bytes": 8,
+   "packet": "CODE=ref",
+   "executor_cost_usd": 0.0,
+   "environment_cost_usd": 0.0
+  },
+  {
+   "executor": "claude-haiku-5-5",
+   "policy": "cand_ef13dc",
+   "policy_sha": "ef13dc32d04f6c4e",
+   "job": "replay/2C/B_s201/g2",
+   "valid": true,
+   "why": null,
+   "eval": {
+    "exact": 0,
+    "n": 8,
+    "errors": {
+     "abstained": 7,
+     "budget_violation": 1
+    }
+   },
+   "actions": [
+    "inspect_records",
+    "draft_packet",
+    "finish"
+   ],
+   "requests_used": 0,
+   "tests_used": 0,
+   "tests": [],
+   "packet_bytes": 8,
+   "packet": "CODE=ref",
+   "executor_cost_usd": 0.0,
+   "environment_cost_usd": 0.0
+  },
+  {
+   "executor": "claude-sonnet-5-5",
+   "policy": "M0",
+   "policy_sha": "7420b37dc634b1af",
+   "job": "replay/2C/B_s202/g2",
+   "valid": true,
+   "why": null,
+   "eval": {
+    "exact": 0,
+    "n": 8,
+    "errors": {
+     "abstained": 6,
+     "budget_violation": 2
+    }
+   },
+   "actions": [
+    "inspect_records",
+    "draft_packet",
+    "finish"
+   ],
+   "requests_used": 0,
+   "tests_used": 0,
+   "tests": [],
+   "packet_bytes": 8,
+   "packet": "CODE=ref",
+   "executor_cost_usd": 0.0,
+   "environment_cost_usd": 0.0
+  },
+  {
+   "executor": "claude-sonnet-5-5",
+   "policy": "cand_ef13dc",
+   "policy_sha": "ef13dc32d04f6c4e",
+   "job": "replay/2C/B_s202/g2",
+   "valid": true,
+   "why": null,
+   "eval": {
+    "exact": 0,
+    "n": 8,
+    "errors": {
+     "abstained": 6,
+     "budget_violation": 2
+    }
+   },
+   "actions": [
+    "inspect_records",
+    "draft_packet",
+    "finish"
+   ],
+   "requests_used": 0,
+   "tests_used": 0,
+   "tests": [],
+   "packet_bytes": 8,
+   "packet": "CODE=ref",
+   "executor_cost_usd": 0.0,
+   "environment_cost_usd": 0.0
+  },
+  {
+   "executor": "claude-sonnet-5-5",
+   "policy": "M0",
+   "policy_sha": "7420b37dc634b1af",
+   "job": "replay/2C/B_s201/g2",
+   "valid": true,
+   "why": null,
+   "eval": {
+    "exact": 0,
+    "n": 8,
+    "errors": {
+     "abstained": 7,
+     "budget_violation": 1
+    }
+   },
+   "actions": [
+    "inspect_records",
+    "draft_packet",
+    "finish"
+   ],
+   "requests_used": 0,
+   "tests_used": 0,
+   "tests": [],
+   "packet_bytes": 8,
+   "packet": "CODE=ref",
+   "executor_cost_usd": 0.0,
+   "environment_cost_usd": 0.0
+  },
+  {
+   "executor": "claude-sonnet-5-5",
+   "policy": "cand_ef13dc",
+   "policy_sha": "ef13dc32d04f6c4e",
+   "job": "replay/2C/B_s201/g2",
+   "valid": true,
+   "why": null,
+   "eval": {
+    "exact": 0,
+    "n": 8,
+    "errors": {
+     "abstained": 7,
+     "budget_violation": 1
+    }
+   },
+   "actions": [
+    "inspect_records",
+    "draft_packet",
+    "finish"
+   ],
+   "requests_used": 0,
+   "tests_used": 0,
+   "tests": [],
+   "packet_bytes": 8,
+   "packet": "CODE=ref",
+   "executor_cost_usd": 0.0,
+   "environment_cost_usd": 0.0
+  }
+ ],
+ "stopped": null,
+ "spent_usd": 0.0,
+ "spent_by_model": {
+  "opus_environment": 0.0,
+  "claude-haiku-5-5": 0.0,
+  "claude-sonnet-5-5": 0.0
+ },
+ "calls": 140,
+ "calls_by_model": {
+  "opus_environment": 116,
+  "claude-haiku-5-5": 12,
+  "claude-sonnet-5-5": 12
+ },
+ "candidate_sha": "ef13dc32d04f6c4e",
+ "opus_reference": "Opus-executed M0 on these jobs in 3A: 5/8 in all four runs (runs/3A/*replay_9_5*)"
+}

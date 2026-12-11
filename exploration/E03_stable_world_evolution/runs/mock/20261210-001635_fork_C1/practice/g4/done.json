@@ -1,0 +1,65 @@
+{
+ "generation": 4,
+ "level": 2,
+ "cold_start": {
+  "n": 2,
+  "exact": 0,
+  "over_budget": 0,
+  "abstained": 0,
+  "errors": {
+   "invalid_answer": 2
+  },
+  "mean_bytes": 5.0
+ },
+ "adaptation": {
+  "n": 10,
+  "exact": 0,
+  "over_budget": 0,
+  "abstained": 0,
+  "errors": {
+   "invalid_answer": 10
+  },
+  "mean_bytes": 5.0
+ },
+ "audit_retention": {
+  "n": 3,
+  "exact": 0,
+  "over_budget": 0,
+  "abstained": 0,
+  "errors": {
+   "invalid_answer": 3
+  },
+  "mean_bytes": 5.0
+ },
+ "audit_novel": {
+  "n": 6,
+  "exact": 0,
+  "over_budget": 0,
+  "abstained": 0,
+  "errors": {
+   "invalid_answer": 6
+  },
+  "mean_bytes": 5.0
+ },
+ "audit_common": {
+  "n": 3,
+  "exact": 0,
+  "over_budget": 0,
+  "abstained": 0,
+  "errors": {
+   "invalid_answer": 3
+  },
+  "mean_bytes": 5.0
+ },
+ "probes": [
+  {
+   "probe": "missing",
+   "error": "invalid_answer",
+   "abstained": false
+  }
+ ],
+ "selection": {
+  "accepted": false,
+  "reason": "invalid candidate: continued-practice arm: no transmission"
+ }
+}

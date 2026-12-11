@@ -1,0 +1,3 @@
+# Only needed for paid runs; every analysis script uses the standard library only.
+anthropic==2.14.0
+python-dotenv==1.2.4

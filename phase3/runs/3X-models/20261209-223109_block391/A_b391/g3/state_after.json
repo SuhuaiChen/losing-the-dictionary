@@ -1,0 +1,77 @@
+{
+ "generation": 4,
+ "speakers": {
+  "A": {
+   "slot": "A",
+   "uid": "A@g3",
+   "lang": "en",
+   "memory": "SCHEME v9 (replaces v8). Facts: partner never sees my memory; receiver knows only public rules and the message. Failures so far (ep14-18) came from messages too ambiguous or with codes/abbreviations the receiver could not decode (ep18: 'ysfyt&gspytL' was undecodable, so receiver said cannot tell). Rules: 1) Check the byte limit first; limits vary (ep16-17 were 14 bytes, ep18 was 14). 2) Use plain English words only, no symbols, no codes, no ampersands, no letter-strings. Write whole scene if it fits: 'yellow square follows yellow star while green star pushes yellow star for long then yellow square pushes blue circle for long'. 3) If too long, drop only optional words (articles, 'for long' if needed), never colours, shapes, actors, targets, verbs, or order words. 4) Use 'then' for sequence and 'while' for simultaneous events; 'twice' for repetition. 5) Count UTF-8 bytes before sending; if over limit, shorten by dropping filler words, not content. 6) Never send symbols, codes, or table references. 7) As receiver: decode by plain meaning; if unclear or ambiguous, say cannot tell. Short fallback forms: 'Y sq follows Y st while G st pushes Y st' is NOT allowed; use full colour and shape words instead, even if it means fewer events per message.",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  },
+  "B": {
+   "slot": "B",
+   "uid": "B@g3",
+   "lang": "en",
+   "memory": "Role B notes (receiver and sender). Episodes mostly failed so far. History: Ep11 (20 bytes) failed; Ep12 free text failed; Ep13 partner message IoAL+IpE;KpGL undecodable; Ep14 my code HP2N;AF2N failed; Ep15 partner 'ys>g*' for yellow square pushes green star, I wrongly said cannot tell; Ep16 my 'gs<btrs>2rs<*' (13 bytes) failed, receiver could not tell; Ep17 partner 'yel sq pushes' for a two-event scene, I said cannot tell, failure; Ep18 my 'ysfyt&gspytL' (12 bytes) failed: receiver said cannot tell (likely because '&' and 'L' and the token boundaries were unclear, and the scene had a simultaneous pair plus a long-duration push). Lessons: as receiver, before saying cannot tell, check whether the message fully fixes the scene under the convention; guessing is only forbidden when truly ambiguous. As sender, make each token self-delimiting and always include both colour and shape for every object. Problems to avoid: '<' and '>' ambiguous between push/pull, '*' ambiguous with star shape, free words and long words eat bytes, unclear separators and order, '&' for simultaneity may be misread. Plan as sender: fixed compact format: colour initial (r,b,g,y) + shape initial (c,s,t,a for star) for each object, e.g. ys = yellow star, bc = blue circle; action letter p=push, l=pull, f=follow; duration/count as separate fixed tags, e.g. 'x2' for twice and 'L' for long time, written with a space after each action; events separated by '|' in stated order; a simultaneous pair marked with a distinct word or symbol that is spelled out consistently (e.g. '+'). Always count bytes against the limit and check that subject differs from object. Track encodings that repeatedly fail and do not repeat them.",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  }
+ },
+ "packet": "",
+ "language_state": "",
+ "policy": "Development instructions (initial version).\nStudy the available records: which messages succeeded, which failed and why. Identify the conventions the players actually used, and where they were inconsistent or failed. Use the available actions as you judge useful. Write the teaching packet so that a new player who has never played can, from the packet alone, send and understand messages the way the players do, for the kinds of scenes introduced most recently and for those from earlier. When the job asks for a language state, record the established conventions in it accurately and concisely. Keep every output within its limit, and finish with your best packet.",
+ "policy_origin": "M0",
+ "policy_ancestry": [
+  {
+   "sha": "7420b37dc634b1af",
+   "parent": null,
+   "origin": "M0"
+  }
+ ],
+ "meta_feedback": null,
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "policy_sha_in": "7420b37dc634b1af",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "policy_sha_out": "7420b37dc634b1af",
+   "packet_sha_out": "e3b0c44298fc1c14",
+   "policy_changed": false
+  },
+  {
+   "generation": 1,
+   "level": 1,
+   "policy_sha_in": "7420b37dc634b1af",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "policy_sha_out": "7420b37dc634b1af",
+   "packet_sha_out": "e3b0c44298fc1c14",
+   "policy_changed": false
+  },
+  {
+   "generation": 2,
+   "level": 2,
+   "policy_sha_in": "7420b37dc634b1af",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "policy_sha_out": "7420b37dc634b1af",
+   "packet_sha_out": "e3b0c44298fc1c14",
+   "policy_changed": false
+  },
+  {
+   "generation": 3,
+   "level": 2,
+   "policy_sha_in": "7420b37dc634b1af",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "policy_sha_out": "7420b37dc634b1af",
+   "packet_sha_out": "e3b0c44298fc1c14",
+   "policy_changed": false
+  }
+ ]
+}

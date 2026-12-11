@@ -1,0 +1,30 @@
+{
+ "C1_p1": {
+  "valid": false,
+  "why": "teaching_packet 1546 bytes > 1500",
+  "retried": true,
+  "packet_bytes": null,
+  "packet_sha": null
+ },
+ "C1_p2": {
+  "valid": true,
+  "why": null,
+  "retried": true,
+  "packet_bytes": 1474,
+  "packet_sha": "fc0dc388fb750ab5"
+ },
+ "C2_p1": {
+  "valid": true,
+  "why": null,
+  "retried": false,
+  "packet_bytes": 1484,
+  "packet_sha": "7e0c70c801f0f478"
+ },
+ "C2_p2": {
+  "valid": true,
+  "why": null,
+  "retried": true,
+  "packet_bytes": 1408,
+  "packet_sha": "680b40e07e4f4c03"
+ }
+}

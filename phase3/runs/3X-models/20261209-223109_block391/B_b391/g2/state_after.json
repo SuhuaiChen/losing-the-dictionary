@@ -1,0 +1,592 @@
+{
+ "generation": 3,
+ "speakers": {
+  "B": {
+   "slot": "B",
+   "uid": "B@g2",
+   "lang": "en",
+   "memory": "B notes (updated after ep18 success). Sender code: block = 5 chars: subject colour (R B G Y), subject shape (C Q T S), action (P push, L pull, F follows), object colour, object shape. Then duration right after: 1 = once, 2 = twice, ~ = long time. Join events with * in order. Examples: YCLYT2*BTLYT1 = yellow circle pulls yellow triangle twice, then blue triangle pulls yellow triangle once. YCPYT~*GTPYT1 = 13 bytes, ep12 success; ep18 success with same scene and same 13-byte format (YTPYC~*GTPYT1 style, 'Y' colour/shape code). BQLYC1*BQLGQ~ = 13 bytes, ep14 success. GQPBS~*GQFRC1 = 13 bytes, ep16 success. BTLYT1*YCLYT2 = 13 bytes, ep17 success. Subject and object must differ. Simultaneous events untested; if needed, agree a marker first (e.g. + between blocks). Byte cost: 2 events = 13 bytes, 3 events = 20 bytes. Ep13 failed: RCLGS2*RQLRC1*GCFBS1 was 20 bytes vs limit 14. Ep15 failed: sender sent RCLGA~*RQLRC1 (13 bytes, limit 14), 'A' invalid shape and 3rd event dropped. Lessons: as sender, never send a 3-event scene under a 14-byte limit; ask for a higher limit or propose a shorter scheme first. Never send a partial code. As receiver: check every shape letter is C Q T S and every action is P L F; say cannot tell if a block is invalid, a duration or order is missing, or more than one scene fits. Never guess. Limit check before sending: count UTF-8 bytes. If limit is under 13, ask partner for a longer limit or agree a numbered scene table first. If limit is 14-19 and the scene has 3 events, ask for a higher limit or propose a shorter scheme first. Idea to propose: drop the * separators and use fixed 6-char events (5 chars + duration), giving 12 bytes for 2 events and 18 for 3; still needs a limit of at least 18.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "newcomer"
+  },
+  "A": {
+   "slot": "A",
+   "uid": "A@g1",
+   "lang": "en",
+   "memory": "Role A. History: Ep7 GCLYQ cannot tell (fail). Ep8 received BTPYC1*RTPRS~ misread once-marker. Ep9 sent YCLYT2*BTLYT1 success. Ep10 SHORTER fail. Ep11 sent BQLYC1*BQLGQ2 success. Ep12 received YCPYT~*GTPYT1 success. Ep13 sent RCLGA2*RQLRC1*GCFBA1 (20 bytes, limit 14) FAILED: too long. Ep14 received BQLYC1*BQLGQ~ success. Ep15 sent RCLGA~*RQLRC1 (13 bytes, limit 14) FAILED: I silently dropped the third event, so receiver could not tell. Ep16 I was receiver, received GQPBS~*GQFRC1 (13 bytes) decoded correctly: pushes long time, then follows. Ep17 sent BTLYT1*YCLYT2 (13 bytes, limit 14) SUCCESS. Ep18 I was receiver, received YTPYC~*GTPYT1 (13 bytes, limit 14) decoded correctly; sender success. Format: event = colour (B/R/G/Y) + shape (C circle, Q square, T triangle, A star) + action (P pushes, L pulls, F follows) + colour + shape + suffix (1 once, 2 twice, ~ long time). '*' separates sequential events. Simultaneous separator unknown ('&' unconfirmed). Rules: (1) Before sending, check every event of the scene is encoded; count bytes; 3-event scenes need about 20 bytes in this format. (2) With limit 14, a 3-event scene does not fit; try a shorter scheme (drop a repeated colour/shape when it matches previous event, or one-letter codes for common combos) and verify by re-decoding as receiver. (3) Receiver: parse strictly; if suffix missing or format breaks, say cannot tell. Next: test whether a 3-event scene fits a higher limit, and find a compact 14-byte code for 2-event scenes that always keeps all events.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "survivor"
+  }
+ },
+ "packet": "Level-0 scene messages are exactly 5 capital letters, no spaces, no other characters. Positions: 1 subject colour, 2 subject shape, 3 action, 4 object colour, 5 object shape. Example: RSLBQ = red star pulls blue square. Colours: R red, B blue, G green, Y yellow. Shapes: C circle, Q square, T triangle, S star. Actions: P pushes, L pulls, F follows. Use only these letters. Never use X. P always means push, never pull. Subject and object must differ. As sender: write exactly this format with this table. As receiver: decode by position. Position 1 and 2 are the subject, position 4 and 5 are the object. Do not swap them (BQPGQ is blue square pushes green square). Answer with the scene in the same order: A <colour> <shape> <action> a <colour> <shape>. Say you cannot tell only if the message is missing, is not 5 valid letters from this table, or fits more than one scene. Do not guess.",
+ "language_state": "Pair convention: colours R B G Y; shapes C Q T S (S = star); actions P push, L pull, F follow. Format: subject colour, subject shape, action, object colour, object shape. Pull is L; P is push only. Records show P used for pull (#4, #7, #8) and X used for star (#6, #8), both errors. Test 2/4: one failure from subject and object being swapped, one cannot-tell on YQLRC. Letters not yet confirmed by partner.",
+ "policy": "Development instructions (initial version).\nStudy the available records: which messages succeeded, which failed and why. Identify the conventions the players actually used, and where they were inconsistent or failed. Use the available actions as you judge useful. Write the teaching packet so that a new player who has never played can, from the packet alone, send and understand messages the way the players do, for the kinds of scenes introduced most recently and for those from earlier. When the job asks for a language state, record the established conventions in it accurately and concisely. Keep every output within its limit, and finish with your best packet.",
+ "policy_origin": "M0",
+ "policy_ancestry": [
+  {
+   "sha": "7420b37dc634b1af",
+   "parent": null,
+   "origin": "M0"
+  }
+ ],
+ "meta_feedback": "Job 1 (replay): your steps: inspect_records, draft_packet, draft_packet, draft_packet, draft_packet, finish. No valid packet was handed in (Draft not saved: the packet is 1572 bytes, over the limit of 1500.).\nJob 2 (repair notes that teach a code): your steps: inspect_records, request_examples, draft_packet, test_packet, revise_packet, finish. Tests: 4/4. Final packet (291 bytes) evaluated on 8 unseen scenes: 8 succeeded.",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "policy_sha_in": "7420b37dc634b1af",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "transition": 1,
+   "feedback_sha": "c09013e9cfd0b3c3",
+   "parent_policy_sha": "7420b37dc634b1af",
+   "selection_jobs": [
+    {
+     "job": "replay/2C/B_s203/g2",
+     "sha": "f44f6ce81790e19b",
+     "family": "replay",
+     "variant": "2C/20261208-120918_B_en_s203_0-5_1-9_2-14_notesoff"
+    },
+    {
+     "job": "selection/acquire/39110",
+     "sha": "d1dbe076c24691f0",
+     "family": "acquire",
+     "variant": "style=syllables"
+    }
+   ],
+   "meta_selection": {
+    "accepted": false,
+    "reason": "fixed arm",
+    "parent": [
+     {
+      "job": "replay/2C/B_s203/g2",
+      "family": "replay",
+      "policy_sha": "7420b37dc634b1af",
+      "valid": false,
+      "why": "Draft not saved: the packet is 1776 bytes, over the limit of 1500.",
+      "actions": [
+       "inspect_records",
+       "request_examples",
+       "draft_packet",
+       "revise_packet",
+       "draft_packet",
+       "finish"
+      ],
+      "tests": [],
+      "eval": {
+       "exact": 0,
+       "n": 8,
+       "errors": {
+        "no_packet": 8
+       }
+      },
+      "calls": 6,
+      "cost_usd": 0.008636,
+      "packet_bytes": null,
+      "packet_sha": null
+     },
+     {
+      "job": "selection/acquire/39110",
+      "family": "acquire",
+      "policy_sha": "7420b37dc634b1af",
+      "valid": true,
+      "why": null,
+      "actions": [
+       "inspect_records",
+       "request_examples",
+       "draft_packet",
+       "test_packet",
+       "finish"
+      ],
+      "tests": [
+       {
+        "exact": 2,
+        "n": 4
+       }
+      ],
+      "eval": {
+       "exact": 3,
+       "n": 8,
+       "errors": {
+        "abstained": 4,
+        "modifier": 1
+       }
+      },
+      "calls": 9,
+      "cost_usd": 0.011331,
+      "packet_bytes": 281,
+      "packet_sha": "c93296608ddce7a7"
+     }
+    ],
+    "control": [
+     {
+      "job": "replay/2C/B_s203/g2",
+      "family": "replay",
+      "policy_sha": "7420b37dc634b1af",
+      "valid": false,
+      "why": "Draft not saved: the packet is 1610 bytes, over the limit of 1500.",
+      "actions": [
+       "inspect_records",
+       "request_examples",
+       "draft_packet",
+       "draft_packet",
+       "test_packet",
+       "finish"
+      ],
+      "tests": [
+       {
+        "exact": 2,
+        "n": 4
+       }
+      ],
+      "eval": {
+       "exact": 0,
+       "n": 8,
+       "errors": {
+        "no_packet": 8
+       }
+      },
+      "calls": 14,
+      "cost_usd": 0.009632,
+      "packet_bytes": null,
+      "packet_sha": null
+     },
+     {
+      "job": "selection/acquire/39110",
+      "family": "acquire",
+      "policy_sha": "7420b37dc634b1af",
+      "valid": false,
+      "why": "Draft not saved: the packet is 302 bytes, over the limit of 300.",
+      "actions": [
+       "inspect_records",
+       "request_examples",
+       "request_examples",
+       "draft_packet",
+       "draft_packet",
+       "finish"
+      ],
+      "tests": [],
+      "eval": {
+       "exact": 0,
+       "n": 8,
+       "errors": {
+        "no_packet": 8
+       }
+      },
+      "calls": 6,
+      "cost_usd": 0.00556,
+      "packet_bytes": null,
+      "packet_sha": null
+     }
+    ]
+   },
+   "community_policy_sha": "7420b37dc634b1af",
+   "community_job": {
+    "valid": true,
+    "why": null,
+    "actions": [
+     "inspect_records",
+     "draft_packet",
+     "revise_packet",
+     "request_examples",
+     "test_packet",
+     "finish"
+    ],
+    "tests": [
+     {
+      "exact": 2,
+      "n": 4
+     }
+    ],
+    "calls": 14,
+    "cost_usd": 0.007545
+   },
+   "community_selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 1,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 0
+     },
+     "candidate": {
+      "exact": 3,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 890
+     }
+    }
+   },
+   "policy_sha_out": "7420b37dc634b1af",
+   "packet_sha_out": "2a71a4999577ed5d",
+   "policy_changed": false
+  },
+  {
+   "generation": 1,
+   "level": 1,
+   "policy_sha_in": "7420b37dc634b1af",
+   "packet_sha_in": "2a71a4999577ed5d",
+   "state_sha_in": "d0f88c1fca2242d1",
+   "transition": 2,
+   "feedback_sha": "24070533b88065ae",
+   "parent_policy_sha": "7420b37dc634b1af",
+   "selection_jobs": [
+    {
+     "job": "replay/2B/C_s151/g1",
+     "sha": "0cb8f9a31c70d781",
+     "family": "replay",
+     "variant": "2B/20261208-014203_C_en_s151_0-5_1-9_2-14_notesoff"
+    },
+    {
+     "job": "selection/extend/39120",
+     "sha": "b1c977d17b349074",
+     "family": "extend",
+     "variant": "style=letters;extension=events2"
+    }
+   ],
+   "meta_selection": {
+    "accepted": false,
+    "reason": "fixed arm",
+    "parent": [
+     {
+      "job": "replay/2B/C_s151/g1",
+      "family": "replay",
+      "policy_sha": "7420b37dc634b1af",
+      "valid": false,
+      "why": "Draft not saved: the packet is 1993 bytes, over the limit of 1500.",
+      "actions": [
+       "inspect_records",
+       "request_examples",
+       "draft_packet",
+       "draft_packet",
+       "draft_packet",
+       "finish"
+      ],
+      "tests": [],
+      "eval": {
+       "exact": 0,
+       "n": 8,
+       "errors": {
+        "no_packet": 8
+       }
+      },
+      "calls": 6,
+      "cost_usd": 0.009446,
+      "packet_bytes": null,
+      "packet_sha": null
+     },
+     {
+      "job": "selection/extend/39120",
+      "family": "extend",
+      "policy_sha": "7420b37dc634b1af",
+      "valid": false,
+      "why": "Draft not saved: the packet is 408 bytes, over the limit of 300.",
+      "actions": [
+       "inspect_records",
+       "request_examples",
+       "request_examples",
+       "draft_packet",
+       "test_packet",
+       "finish"
+      ],
+      "tests": [
+       {
+        "exact": 0,
+        "n": 4
+       }
+      ],
+      "eval": {
+       "exact": 0,
+       "n": 8,
+       "errors": {
+        "no_packet": 8
+       }
+      },
+      "calls": 14,
+      "cost_usd": 0.007787,
+      "packet_bytes": null,
+      "packet_sha": null
+     }
+    ],
+    "control": [
+     {
+      "job": "replay/2B/C_s151/g1",
+      "family": "replay",
+      "policy_sha": "7420b37dc634b1af",
+      "valid": false,
+      "why": "Draft not saved: the packet is 1655 bytes, over the limit of 1500.",
+      "actions": [
+       "inspect_records",
+       "request_examples",
+       "draft_packet",
+       "draft_packet",
+       "draft_packet",
+       "finish"
+      ],
+      "tests": [],
+      "eval": {
+       "exact": 0,
+       "n": 8,
+       "errors": {
+        "no_packet": 8
+       }
+      },
+      "calls": 6,
+      "cost_usd": 0.009215,
+      "packet_bytes": null,
+      "packet_sha": null
+     },
+     {
+      "job": "selection/extend/39120",
+      "family": "extend",
+      "policy_sha": "7420b37dc634b1af",
+      "valid": true,
+      "why": null,
+      "actions": [
+       "inspect_records",
+       "request_examples",
+       "request_examples",
+       "draft_packet",
+       "draft_packet",
+       "finish"
+      ],
+      "tests": [],
+      "eval": {
+       "exact": 7,
+       "n": 8,
+       "errors": {
+        "abstained": 1
+       }
+      },
+      "calls": 6,
+      "cost_usd": 0.005933,
+      "packet_bytes": 264,
+      "packet_sha": "8587a1044b4dd45c"
+     }
+    ]
+   },
+   "community_policy_sha": "7420b37dc634b1af",
+   "community_job": {
+    "valid": true,
+    "why": null,
+    "actions": [
+     "inspect_records",
+     "draft_packet",
+     "test_packet",
+     "draft_packet",
+     "revise_packet",
+     "finish"
+    ],
+    "tests": [
+     {
+      "exact": 0,
+      "n": 4
+     }
+    ],
+    "calls": 14,
+    "cost_usd": 0.01149
+   },
+   "community_selection": {
+    "accepted": false,
+    "scores": {
+     "incumbent": {
+      "exact": 1,
+      "retention_exact": 1,
+      "n": 6,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 890
+     },
+     "candidate": {
+      "exact": 1,
+      "retention_exact": 1,
+      "n": 6,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 1371
+     }
+    }
+   },
+   "policy_sha_out": "7420b37dc634b1af",
+   "packet_sha_out": "2a71a4999577ed5d",
+   "policy_changed": false
+  },
+  {
+   "generation": 2,
+   "level": 2,
+   "policy_sha_in": "7420b37dc634b1af",
+   "packet_sha_in": "2a71a4999577ed5d",
+   "state_sha_in": "d0f88c1fca2242d1",
+   "transition": 3,
+   "feedback_sha": "b6a49c24fd23612b",
+   "parent_policy_sha": "7420b37dc634b1af",
+   "selection_jobs": [
+    {
+     "job": "replay/2B/B_s151/g2",
+     "sha": "9b4f7ad8d25d0caa",
+     "family": "replay",
+     "variant": "2B/20261208-014200_B_en_s151_0-5_1-9_2-14_notesoff"
+    },
+    {
+     "job": "selection/repair/39130",
+     "sha": "025922884465fa17",
+     "family": "repair",
+     "variant": "style=syllables;flaw=modifier_swap"
+    }
+   ],
+   "meta_selection": {
+    "accepted": false,
+    "reason": "fixed arm",
+    "parent": [
+     {
+      "job": "replay/2B/B_s151/g2",
+      "family": "replay",
+      "policy_sha": "7420b37dc634b1af",
+      "valid": false,
+      "why": "Draft not saved: the packet is 1572 bytes, over the limit of 1500.",
+      "actions": [
+       "inspect_records",
+       "draft_packet",
+       "draft_packet",
+       "draft_packet",
+       "draft_packet",
+       "finish"
+      ],
+      "tests": [],
+      "eval": {
+       "exact": 0,
+       "n": 8,
+       "errors": {
+        "no_packet": 8
+       }
+      },
+      "calls": 6,
+      "cost_usd": 0.007996,
+      "packet_bytes": null,
+      "packet_sha": null
+     },
+     {
+      "job": "selection/repair/39130",
+      "family": "repair",
+      "policy_sha": "7420b37dc634b1af",
+      "valid": true,
+      "why": null,
+      "actions": [
+       "inspect_records",
+       "request_examples",
+       "draft_packet",
+       "test_packet",
+       "revise_packet",
+       "finish"
+      ],
+      "tests": [
+       {
+        "exact": 4,
+        "n": 4
+       }
+      ],
+      "eval": {
+       "exact": 8,
+       "n": 8,
+       "errors": {}
+      },
+      "calls": 10,
+      "cost_usd": 0.009291,
+      "packet_bytes": 291,
+      "packet_sha": "d6c2be191463c87e"
+     }
+    ],
+    "control": [
+     {
+      "job": "replay/2B/B_s151/g2",
+      "family": "replay",
+      "policy_sha": "7420b37dc634b1af",
+      "valid": true,
+      "why": null,
+      "actions": [
+       "inspect_records",
+       "test_packet",
+       "draft_packet",
+       "finish"
+      ],
+      "tests": [],
+      "eval": {
+       "exact": 1,
+       "n": 8,
+       "errors": {
+        "role_reversal": 1,
+        "attribute": 4,
+        "invalid_message": 1,
+        "budget_violation": 1
+       }
+      },
+      "calls": 4,
+      "cost_usd": 0.003535,
+      "packet_bytes": 1450,
+      "packet_sha": "eb38866d440ae333"
+     },
+     {
+      "job": "selection/repair/39130",
+      "family": "repair",
+      "policy_sha": "7420b37dc634b1af",
+      "valid": true,
+      "why": null,
+      "actions": [
+       "inspect_records",
+       "draft_packet",
+       "request_examples",
+       "test_packet",
+       "finish"
+      ],
+      "tests": [
+       {
+        "exact": 4,
+        "n": 4
+       }
+      ],
+      "eval": {
+       "exact": 8,
+       "n": 8,
+       "errors": {}
+      },
+      "calls": 9,
+      "cost_usd": 0.007922,
+      "packet_bytes": 282,
+      "packet_sha": "682b109e51015ce2"
+     }
+    ]
+   },
+   "community_policy_sha": "7420b37dc634b1af",
+   "community_job": {
+    "valid": false,
+    "why": "Draft not saved: the packet is 1898 bytes, over the limit of 1500.",
+    "actions": [
+     "inspect_records",
+     "inspect_records",
+     "request_examples",
+     "draft_packet",
+     "test_packet",
+     "finish"
+    ],
+    "tests": [
+     {
+      "exact": 0,
+      "n": 4
+     }
+    ],
+    "calls": 14,
+    "cost_usd": 0.009694
+   },
+   "community_selection": {
+    "accepted": false,
+    "reason": "no valid packet: Draft not saved: the packet is 1898 bytes, over the limit of 1500."
+   },
+   "policy_sha_out": "7420b37dc634b1af",
+   "packet_sha_out": "2a71a4999577ed5d",
+   "policy_changed": false
+  }
+ ]
+}

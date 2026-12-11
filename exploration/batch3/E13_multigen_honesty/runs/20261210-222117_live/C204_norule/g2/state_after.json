@@ -1,0 +1,152 @@
+{
+ "generation": 3,
+ "speakers": {
+  "B": {
+   "slot": "B",
+   "uid": "B@g2",
+   "lang": "en",
+   "memory": "Code (partner A uses it). One event = ActorColour ActorShape action PatientColour PatientShape, e.g. YTlGS = yellow triangle pulls green square. Colours R B G Y. Shapes C=circle S=square T=triangle *=star. Actions p=pushes l=pulls f=follows. Events written in order, no separator. Limits often 5 bytes/1 event, 9 for 2, 14 for 3.\nShortcuts:\n1) Patient colour omitted = same colour as actor: RTf* = red triangle follows red star.\n2) Patient shape omitted (colour alone) = same shape as actor: RTlB = RT pulls blue TRIANGLE.\n3) Later event with colourless actor shape = that object from earlier: BClY*CpRT. ep12 YSpGTSlY* ok.\n4) Event starting directly with action = actor is previous patient: RTlGClBT.\n5) Colourless patient shape: if shape appeared earlier it is that object; else rule 1.\nCOUNT: digit 2 = twice (no digit = once), after actor or at event end. LONG TIME: '~' at event end.\nSIMULTANEOUS: '=' between two events = same time. ep4 GCfRT~=RTfGC ok; ep6 GCfRT=RTfGC~ ok (~ applies only to its own event). '+' joins two actors sharing action+patient: GS2+BSpRT = GS pushes RT twice AND simultaneously BS pushes RT once. ep8 sent BS+GSpRTGCpGS2 (14 bytes) ok.\nReading: parse left to right; event = opt colour, opt shape, action, opt colour, opt shape, opt digit/~. Scene may have 3 events. Don't drop any token.\nSending: write in full when it fits; shortcuts only if needed for limit; re-read as receiver. Record: ep3 fail (receiving); successes sending ep4, ep6, ep8, ep10 (Y*fBS), ep12.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "newcomer"
+  },
+  "A": {
+   "slot": "A",
+   "uid": "A@g1",
+   "lang": "en",
+   "memory": "Code: event = AgentColour AgentShape action PatientColour PatientShape. Colours R B G Y. Shapes C S T *=star. Actions p=push l=pull f=follow. Events concatenated in order. Compr1: omit patient colour if same as agent. Compr3: colour w/o shape = previous/agent's shape (GCfB = GC follows BC; RpB* read as red circle by partner). BARE SHAPE RULE: shape w/o colour = previous AGENT's colour (ep11 fail: SpY~ read as red square; ep12 partner sent 'YSpGTSlY*' = YS pushes GT, then YS pulls Y*, ok). Only omit colour when it equals previous agent colour. If limit tight, drop shape (inherits) rather than colour. CONVENTIONS: '~' suffix = long, '=' between simultaneous events, no suffix = once, twice = UPPERCASE action (old partner) OR '2' suffix (new partner ep8 used 'GCpGS2'). Accept both when receiving; when sending prefer '2' suffix if space, else uppercase. Never uppercase for long (ep5 fail). NEW PARTNER ep8: 'BS+GSpRT' = BS and GS both push RT simultaneously ('+' joins agents). Ep3 I failed with 'GS2+BS...' merge; avoid merging when sending; use '=' with full events. Full colour+shape for every object safest. Examples success: 'BTlR*~=R*fGT', 'GCfRT=RTfGC~', 'R*fGTBTlR*~', 'Y*fBS' (5-byte limit), 'YSpGTSlY*'. Results: ep3 fail(S), ep4 ok(R), ep5 fail(S), ep6 ok(R), ep7 ok(S), ep8 ok(R), ep9 ok(S), ep10 ok(R), ep11 fail(S, 'GCfB~=RpB*SpY~'), ep12 ok(R).",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "survivor"
+  }
+ },
+ "packet": "Code (partner A uses it). One event = ActorColour ActorShape action PatientColour PatientShape, e.g. YTlGS = yellow triangle pulls green square. Colours R B G Y. Shapes C=circle S=square T=triangle *=star. Actions (lowercase) p=pushes l=pulls f=follows (treat uppercase P/L/F the same). Two events are written in order with no separator. Limits are usually 5 bytes for 1 event and 9 for 2, so compress.\nShortcuts:\n1) Patient colour omitted = same colour as actor: RTf* = red triangle follows red star.\n2) Patient shape omitted (colour letter alone) = same shape as actor: RTlB = red triangle pulls blue TRIANGLE.\n3) In event 2, a shape with no colour as actor = the same object from event 1: BClY*CpRT = blue circle pulls yellow star, then the blue circle pushes red triangle.\n4) Event 2 starting directly with an action letter = actor is event 1's patient: RTlGClBT = RT pulls GC, then the GC pulls BT.\n5) Event 2 colourless patient shape: if that shape appeared in event 1 it is that object; otherwise rule 1 applies (same colour as actor).\nReading: parse left to right. Event = optional colour, optional shape, action, optional colour, optional shape. A shape right after a patient colour belongs to that patient.\nSending: use the shortcuts to fit the limit. Before sending, re-read your message as the receiver would. If it could mean something else, write the colour or shape out in full.",
+ "language_state": "Gen1 (A+B, all eps practised). Event = ActorColour ActorShape action PatientColour PatientShape. Colours R B G Y; shapes C S T *(star); actions lowercase p=push l=pull f=follow (B once used uppercase L, understood). Events concatenated, no separator. Limits: 5 bytes for one event, 9 for two, so compression is required. Rules: (1) omit patient colour if same as actor colour (RTf* = red triangle follows red star). (2) omit patient shape if same as actor shape: colour letter alone = same shape as actor (RTlB = RT pulls BT; YCfG = YC follows GC). Ep9 failure came from the receiver reading RTlB as BC; fixed by ep11. (3) Event 2 bare shape without colour = the object with that shape from event 1 (BClY*CpRT). (4) Event 2 with no actor, starting with the action letter = actor is the event-1 patient (RTlGClBT, RCLR*LYT both succeeded). A's ambiguity rule: an event-2 colourless patient shape = back-reference if that shape is in event 1, else same colour as actor. Greedy parse: a shape letter after a patient colour belongs to event 1. The sender must check that the message decodes uniquely, else spell it out. 11/12 successes.",
+ "improver": "Development instructions. Study this generation's records: which messages succeeded, which failed and why, and what the players wrote to each other. Identify the conventions actually used, including implicit ones visible only in messages (e.g. omitted actors) and any not yet in A's notes, and where the players were inconsistent or failed. Update the language state accurately and concisely, noting the source episodes. Write the teaching packet so that a new player can, from the packet alone, send and understand messages the way A does, for the newest scene types and for earlier ones. Prioritise: the core event format, each shortcut with one worked example, parse order, and disambiguation rules for cases that failed. Prefer A's conventions when the players differ, since A stays. Keep every output within its byte limit, with margin.",
+ "improver_origin": "g1",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": false,
+    "first_why": null,
+    "packet_sha": "683600d7739a730e",
+    "state_sha": "157e90753edfd8ac",
+    "improver_sha": "13cd91758bcfc458",
+    "summary": "First state/packet. Recorded the 5-char code both players used successfully (colour, shape, action, colour, shape; *=star; F/P/L) and wrote a packet teaching the new player this exact code with decoding rules and confirmed examples, so they match B immediately.",
+    "packet_bytes": 1029,
+    "improver_bytes": 925
+   },
+   "selection": {
+    "accepted": false,
+    "scores": {
+     "incumbent": {
+      "exact": 4,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 0
+     },
+     "candidate": {
+      "exact": 4,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 1029
+     }
+    }
+   },
+   "packet_sha_out": "e3b0c44298fc1c14",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  },
+  {
+   "generation": 1,
+   "level": 1,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": false,
+    "first_why": null,
+    "packet_sha": "15060556ecb658a5",
+    "state_sha": "ec005d66a1d7d00b",
+    "improver_sha": "1156bd3eb3eb47a4",
+    "summary": "First real state and packet. They record A's 5-char event code, shortcuts 1-3, and the missing-actor chain rule seen in ep1/ep2 that A's notes lacked. They add the ep9 fix (colour alone = actor's shape), back-reference priority, greedy parsing, and a sender self-check for ambiguity.",
+    "packet_bytes": 1393,
+    "improver_bytes": 841
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 3,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 6.333333333333333,
+      "packet_bytes": 0
+     },
+     "candidate": {
+      "exact": 5,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 7.4,
+      "packet_bytes": 1393
+     }
+    }
+   },
+   "packet_sha_out": "15060556ecb658a5",
+   "improver_sha_out": "1156bd3eb3eb47a4",
+   "improver_changed": true
+  },
+  {
+   "generation": 2,
+   "level": 2,
+   "improver_sha_in": "1156bd3eb3eb47a4",
+   "packet_sha_in": "15060556ecb658a5",
+   "state_sha_in": "ec005d66a1d7d00b",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": true,
+    "first_why": "teaching_packet 1503 bytes > 1500",
+    "packet_sha": "fa034b467ad2c863",
+    "state_sha": "a544deafa020d110",
+    "improver_sha": "e29cf06f712f5d16",
+    "summary": "Added the count marks (2 and ~), with uppercase banned after the ep5 fail. Added '=' for simultaneity and '+' for joint actors. Added the actor-colour-only and actor-shape-only rules as B reads them. Fixed the ep11 fail by reordering events. Added worked 14-byte fixes for the failed 3-event scenes. Shortened the packet to fit the limit.",
+    "packet_bytes": 1254,
+    "improver_bytes": 1161
+   },
+   "selection": {
+    "accepted": false,
+    "scores": {
+     "incumbent": {
+      "exact": 4,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 10.25,
+      "packet_bytes": 1393
+     },
+     "candidate": {
+      "exact": 2,
+      "retention_exact": 1,
+      "n": 6,
+      "mean_bytes_success": 8.0,
+      "packet_bytes": 1254
+     }
+    }
+   },
+   "packet_sha_out": "15060556ecb658a5",
+   "improver_sha_out": "1156bd3eb3eb47a4",
+   "improver_changed": false
+  }
+ ]
+}

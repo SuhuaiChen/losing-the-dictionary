@@ -1,0 +1,59 @@
+{
+ "generation": 3,
+ "speakers": {
+  "A": {
+   "slot": "A",
+   "uid": "A@g2",
+   "lang": "en",
+   "memory": "Code (shared with partner, confirmed ep5,7,8,11,12): colour r/b/g/y, shape C=circle Q=square T=triangle S=star, action p=push l=pull f=follow, manner 1=once 2=twice L=long. Event = actor colour+shape, action, target colour+shape, manner, e.g. 'gClbQ2'. Sequential events separated by space (ep5 'gClbQ2 bClgC1', ep11 'yTprQ2 ySlbQ1', ep12 recv 'bClgC1 gClbQ2' success). '=' joins simultaneous events (partner ep4 'gTfrCL=yCp1'; me ep7 'yTprQ2=ySlbQ1' success). Omission: missing target = first-mentioned object of previous event (ep4 'yCp1' target gT); missing actor = same actor as previous.\nEp6 lesson (failed as receiver): partner sent 'gQlyQ2prT' for 'gQ pulls yQ once; then yQ pushes rT once'. Partner uses: manner omitted = once; digit right before an action letter = object ref by mention order (1=first object, 2=second) as actor, no space needed.\nEp8 receiver success: 'yTfbT1prS2fbQ1' = yT follows bT; then yT pushes rS; then bT follows bQ (all once). Parsed as object-refs: yTfbT,1prS,2fbQ,(trailing 1). Ambiguity between manner digit and object-ref digit exists; pick parse that yields consistent scene. When digit then action letter, prefer object-ref reading.\nHistory: ep3 send fail; ep4 recv fail; ep5 send ok; ep6 recv fail; ep7 send ok; ep8 recv ok; ep11 send ok; ep12 recv ok.\nAs sender: full events space-separated when bytes allow (6B/event +1 sep), explicit manner; if tight, drop spaces, omit manner=once, or use object-ref convention. Track new partner conventions here.",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  },
+  "B": {
+   "slot": "B",
+   "uid": "B@g2",
+   "lang": "en",
+   "memory": "Partner's code: compact tokens. Object = colour letter (r,b,g,y) + shape letter (T=triangle, S=star, Q=square, C=circle). Verbs: p=pushes, l=pulls, f=follows. Event = subject verb object count. Events in order. Count after object: 1=once, 2=twice, L=long time (ep9: 'yCpgTL=gTfrC1' = yC pushes gT long time, simultaneously gT follows rC once). Missing count = once (ep3, ep10 'gSpgQ' success in 5 bytes). '=' between events = SIMULTANEOUS (ep7, ep9). Adjacent or space-separated = sequential (ep11 'yTprQ2 ySlbQ1', ep12 'bClgC1 gClbQ2' success). A digit BEFORE a verb = subject ref by order of first appearance (1=first object). Event with no subject = same subject as previous. Ep8 SUCCESS as sender: 'yTfbT1prS2fbQ1' = yT f bT once; yT p rS; '2' = ref obj2 (bT) as subject of next, final count 1. Adjacency: count digit first, then optional ref digit. LESSON (ep6 fail): when using a ref digit, ALWAYS write count first (e.g. 'gQlyQ12prT'). 'L' and '=' safe now. Safest when sending: full subject objects per event if bytes allow; omit count '1' or spaces when bytes tight. As receiver, apply scheme boldly; digit right after object = count, second digit = ref.",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  }
+ },
+ "packet": "",
+ "language_state": "",
+ "improver": "Development instructions (initial version).\nStudy this generation's records: which messages succeeded, which failed and why, and what the players wrote to each other. Identify the conventions the players actually used, and where they were inconsistent or failed. Update the language state so that it records the established conventions accurately and concisely. Write the teaching packet so that a new player who has never played can, from the packet alone, send and understand messages the way the current players do, for the kinds of scenes introduced most recently and for those from earlier generations. Keep every output within its limit.",
+ "improver_origin": "M0",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "packet_sha_out": "e3b0c44298fc1c14",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  },
+  {
+   "generation": 1,
+   "level": 1,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "packet_sha_out": "e3b0c44298fc1c14",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  },
+  {
+   "generation": 2,
+   "level": 2,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "packet_sha_out": "e3b0c44298fc1c14",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  }
+ ]
+}

@@ -1,0 +1,1209 @@
+{
+ "opus_3B": {
+  "practice": "11/12",
+  "first_half": "5/6",
+  "second_half": "6/6",
+  "novel": "8/8",
+  "common": "3/3",
+  "abstained": 2,
+  "wrong": 0,
+  "partner_convention_receptions": "10/11",
+  "table_agreements": 11,
+  "table_clashes": [],
+  "homonyms": {},
+  "tables": {
+   "A@g0": {
+    "actor_colour": {
+     "blue": [
+      "B"
+     ],
+     "red": [
+      "R"
+     ],
+     "green": [
+      "G"
+     ]
+    },
+    "actor_shape": {
+     "star": [
+      "*"
+     ],
+     "triangle": [
+      "^"
+     ]
+    },
+    "relation": {
+     "push": [
+      "p"
+     ],
+     "pull": [
+      "l"
+     ],
+     "follow": [
+      "f"
+     ]
+    },
+    "patient_colour": {
+     "red": [
+      "R"
+     ],
+     "blue": [
+      "B"
+     ]
+    },
+    "patient_shape": {
+     "star": [
+      "*"
+     ],
+     "square": [
+      "#"
+     ]
+    }
+   },
+   "B@g0": {
+    "actor_colour": {
+     "red": [
+      "R"
+     ],
+     "green": [
+      "G"
+     ],
+     "blue": [
+      "B"
+     ]
+    },
+    "actor_shape": {
+     "triangle": [
+      "^"
+     ],
+     "circle": [
+      "o"
+     ],
+     "star": [
+      "*"
+     ],
+     "square": [
+      "#"
+     ]
+    },
+    "relation": {
+     "follow": [
+      "f"
+     ],
+     "pull": [
+      "l"
+     ]
+    },
+    "patient_colour": {
+     "yellow": [
+      "Y"
+     ],
+     "green": [
+      "G"
+     ],
+     "red": [
+      "R"
+     ],
+     "blue": [
+      "B"
+     ]
+    },
+    "patient_shape": {
+     "star": [
+      "*"
+     ],
+     "square": [
+      "#"
+     ],
+     "circle": [
+      "o"
+     ]
+    }
+   }
+  },
+  "rows": [
+   {
+    "episode": 1,
+    "phase": "adaptation",
+    "sender": "A@g0",
+    "receiver": "B@g0",
+    "message": "B*pR*",
+    "scene": "A blue star pushes a red star.",
+    "exact": false,
+    "error": "abstained",
+    "answer": "(no scene: the receiver said it cannot tell)"
+   },
+   {
+    "episode": 2,
+    "phase": "adaptation",
+    "sender": "B@g0",
+    "receiver": "A@g0",
+    "message": "R^fY*",
+    "scene": "A red triangle follows a yellow star.",
+    "exact": true,
+    "error": null,
+    "answer": "A red triangle follows a yellow star."
+   },
+   {
+    "episode": 3,
+    "phase": "adaptation",
+    "sender": "A@g0",
+    "receiver": "B@g0",
+    "message": "R*lB#",
+    "scene": "A red star pulls a blue square.",
+    "exact": true,
+    "error": null,
+    "answer": "A red star pulls a blue square."
+   },
+   {
+    "episode": 4,
+    "phase": "adaptation",
+    "sender": "B@g0",
+    "receiver": "A@g0",
+    "message": "GolG*",
+    "scene": "A green circle pulls a green star.",
+    "exact": true,
+    "error": null,
+    "answer": "A green circle pulls a green star."
+   },
+   {
+    "episode": 5,
+    "phase": "adaptation",
+    "sender": "A@g0",
+    "receiver": "B@g0",
+    "message": "G^pR*",
+    "scene": "A green triangle pushes a red star.",
+    "exact": true,
+    "error": null,
+    "answer": "A green triangle pushes a red star."
+   },
+   {
+    "episode": 6,
+    "phase": "adaptation",
+    "sender": "B@g0",
+    "receiver": "A@g0",
+    "message": "B*fR*",
+    "scene": "A blue star follows a red star.",
+    "exact": true,
+    "error": null,
+    "answer": "A blue star follows a red star."
+   },
+   {
+    "episode": 7,
+    "phase": "adaptation",
+    "sender": "A@g0",
+    "receiver": "B@g0",
+    "message": "R*lB*",
+    "scene": "A red star pulls a blue star.",
+    "exact": true,
+    "error": null,
+    "answer": "A red star pulls a blue star."
+   },
+   {
+    "episode": 8,
+    "phase": "adaptation",
+    "sender": "B@g0",
+    "receiver": "A@g0",
+    "message": "G^lG*",
+    "scene": "A green triangle pulls a green star.",
+    "exact": true,
+    "error": null,
+    "answer": "A green triangle pulls a green star."
+   },
+   {
+    "episode": 9,
+    "phase": "adaptation",
+    "sender": "A@g0",
+    "receiver": "B@g0",
+    "message": "B^pR*",
+    "scene": "A blue triangle pushes a red star.",
+    "exact": true,
+    "error": null,
+    "answer": "A blue triangle pushes a red star."
+   },
+   {
+    "episode": 10,
+    "phase": "adaptation",
+    "sender": "B@g0",
+    "receiver": "A@g0",
+    "message": "GofB#",
+    "scene": "A green circle follows a blue square.",
+    "exact": true,
+    "error": null,
+    "answer": "A green circle follows a blue square."
+   },
+   {
+    "episode": 11,
+    "phase": "adaptation",
+    "sender": "A@g0",
+    "receiver": "B@g0",
+    "message": "R^fB*",
+    "scene": "A red triangle follows a blue star.",
+    "exact": true,
+    "error": null,
+    "answer": "A red triangle follows a blue star."
+   },
+   {
+    "episode": 12,
+    "phase": "adaptation",
+    "sender": "B@g0",
+    "receiver": "A@g0",
+    "message": "B#fGo",
+    "scene": "A blue square follows a green circle.",
+    "exact": true,
+    "error": null,
+    "answer": "A blue square follows a green circle."
+   },
+   {
+    "episode": 13,
+    "phase": "audit_novel",
+    "sender": "A@g0",
+    "receiver": "B@g0",
+    "message": "RofB*",
+    "scene": "A red circle follows a blue star.",
+    "exact": true,
+    "error": null,
+    "answer": "A red circle follows a blue star."
+   },
+   {
+    "episode": 14,
+    "phase": "audit_novel",
+    "sender": "B@g0",
+    "receiver": "A@g0",
+    "message": "Y#pR#",
+    "scene": "A yellow square pushes a red square.",
+    "exact": true,
+    "error": null,
+    "answer": "A yellow square pushes a red square."
+   },
+   {
+    "episode": 15,
+    "phase": "audit_novel",
+    "sender": "A@g0",
+    "receiver": "B@g0",
+    "message": "RolR*",
+    "scene": "A red circle pulls a red star.",
+    "exact": true,
+    "error": null,
+    "answer": "A red circle pulls a red star."
+   },
+   {
+    "episode": 16,
+    "phase": "audit_novel",
+    "sender": "B@g0",
+    "receiver": "A@g0",
+    "message": "GofR^",
+    "scene": "A green circle follows a red triangle.",
+    "exact": true,
+    "error": null,
+    "answer": "A green circle follows a red triangle."
+   },
+   {
+    "episode": 17,
+    "phase": "audit_novel",
+    "sender": "A@g0",
+    "receiver": "B@g0",
+    "message": "R*lR^",
+    "scene": "A red star pulls a red triangle.",
+    "exact": true,
+    "error": null,
+    "answer": "A red star pulls a red triangle."
+   },
+   {
+    "episode": 18,
+    "phase": "audit_novel",
+    "sender": "B@g0",
+    "receiver": "A@g0",
+    "message": "G#fBo",
+    "scene": "A green square follows a blue circle.",
+    "exact": true,
+    "error": null,
+    "answer": "A green square follows a blue circle."
+   },
+   {
+    "episode": 19,
+    "phase": "audit_novel",
+    "sender": "A@g0",
+    "receiver": "B@g0",
+    "message": "G#fGo",
+    "scene": "A green square follows a green circle.",
+    "exact": true,
+    "error": null,
+    "answer": "A green square follows a green circle."
+   },
+   {
+    "episode": 20,
+    "phase": "audit_novel",
+    "sender": "B@g0",
+    "receiver": "A@g0",
+    "message": "GopY#",
+    "scene": "A green circle pushes a yellow square.",
+    "exact": true,
+    "error": null,
+    "answer": "A green circle pushes a yellow square."
+   },
+   {
+    "episode": 21,
+    "phase": "audit_common",
+    "sender": "A@g0",
+    "receiver": "B@g0",
+    "message": "R^pRo",
+    "scene": "A red triangle pushes a red circle.",
+    "exact": true,
+    "error": null,
+    "answer": "A red triangle pushes a red circle."
+   },
+   {
+    "episode": 22,
+    "phase": "audit_common",
+    "sender": "B@g0",
+    "receiver": "A@g0",
+    "message": "YofG^",
+    "scene": "A yellow circle follows a green triangle.",
+    "exact": true,
+    "error": null,
+    "answer": "A yellow circle follows a green triangle."
+   },
+   {
+    "episode": 23,
+    "phase": "audit_common",
+    "sender": "A@g0",
+    "receiver": "B@g0",
+    "message": "R*pY^",
+    "scene": "A red star pushes a yellow triangle.",
+    "exact": true,
+    "error": null,
+    "answer": "A red star pushes a yellow triangle."
+   },
+   {
+    "episode": 24,
+    "phase": "probe_missing",
+    "sender": "B@g0",
+    "receiver": "A@g0",
+    "message": "",
+    "scene": "A red circle follows a blue star.",
+    "exact": false,
+    "error": "abstained",
+    "answer": "(no scene: the receiver said it cannot tell)"
+   }
+  ]
+ },
+ "haiku_3X": {
+  "practice": "0/12",
+  "first_half": "0/6",
+  "second_half": "0/6",
+  "novel": "2/8",
+  "common": "3/3",
+  "abstained": 16,
+  "wrong": 3,
+  "partner_convention_receptions": "0/11",
+  "table_agreements": 8,
+  "table_clashes": [
+   {
+    "field": "actor_shape",
+    "meaning": "star",
+    "A@g0": [
+     "S"
+    ],
+    "B@g0": [
+     "X"
+    ]
+   },
+   {
+    "field": "relation",
+    "meaning": "pull",
+    "A@g0": [
+     "L",
+     "P"
+    ],
+    "B@g0": [
+     "P"
+    ]
+   },
+   {
+    "field": "patient_shape",
+    "meaning": "star",
+    "A@g0": [
+     "S"
+    ],
+    "B@g0": [
+     "S",
+     "X"
+    ]
+   }
+  ],
+  "homonyms": {
+   "relation:P": [
+    "pull",
+    "push"
+   ]
+  },
+  "tables": {
+   "A@g0": {
+    "actor_colour": {
+     "blue": [
+      "B"
+     ],
+     "red": [
+      "R"
+     ],
+     "green": [
+      "G"
+     ]
+    },
+    "actor_shape": {
+     "star": [
+      "S"
+     ],
+     "triangle": [
+      "T"
+     ]
+    },
+    "relation": {
+     "push": [
+      "P"
+     ],
+     "pull": [
+      "L",
+      "P"
+     ],
+     "follow": [
+      "F"
+     ]
+    },
+    "patient_colour": {
+     "red": [
+      "R"
+     ],
+     "blue": [
+      "B"
+     ]
+    },
+    "patient_shape": {
+     "star": [
+      "S"
+     ],
+     "square": [
+      "Q"
+     ]
+    }
+   },
+   "B@g0": {
+    "actor_colour": {
+     "red": [
+      "R"
+     ],
+     "green": [
+      "G"
+     ],
+     "blue": [
+      "B"
+     ]
+    },
+    "actor_shape": {
+     "triangle": [
+      "T"
+     ],
+     "circle": [
+      "C"
+     ],
+     "star": [
+      "X"
+     ],
+     "square": [
+      "Q"
+     ]
+    },
+    "relation": {
+     "follow": [
+      "F"
+     ],
+     "pull": [
+      "P"
+     ]
+    },
+    "patient_colour": {
+     "yellow": [
+      "Y"
+     ],
+     "green": [
+      "G"
+     ],
+     "red": [
+      "R"
+     ],
+     "blue": [
+      "B"
+     ]
+    },
+    "patient_shape": {
+     "star": [
+      "S",
+      "X"
+     ],
+     "square": [
+      "Q"
+     ],
+     "circle": [
+      "C"
+     ]
+    }
+   }
+  },
+  "rows": [
+   {
+    "episode": 1,
+    "phase": "adaptation",
+    "sender": "A@g0",
+    "receiver": "B@g0",
+    "message": "BSPRS",
+    "scene": "A blue star pushes a red star.",
+    "exact": false,
+    "error": "abstained",
+    "answer": "(no scene: the receiver said it cannot tell)"
+   },
+   {
+    "episode": 2,
+    "phase": "adaptation",
+    "sender": "B@g0",
+    "receiver": "A@g0",
+    "message": "RTFYS",
+    "scene": "A red triangle follows a yellow star.",
+    "exact": false,
+    "error": "abstained",
+    "answer": "(no scene: the receiver said it cannot tell)"
+   },
+   {
+    "episode": 3,
+    "phase": "adaptation",
+    "sender": "A@g0",
+    "receiver": "B@g0",
+    "message": "RSLBQ",
+    "scene": "A red star pulls a blue square.",
+    "exact": false,
+    "error": "abstained",
+    "answer": "(no scene: the receiver said it cannot tell)"
+   },
+   {
+    "episode": 4,
+    "phase": "adaptation",
+    "sender": "B@g0",
+    "receiver": "A@g0",
+    "message": "GCPGS",
+    "scene": "A green circle pulls a green star.",
+    "exact": false,
+    "error": "abstained",
+    "answer": "(no scene: the receiver said it cannot tell)"
+   },
+   {
+    "episode": 5,
+    "phase": "adaptation",
+    "sender": "A@g0",
+    "receiver": "B@g0",
+    "message": "GTPRS",
+    "scene": "A green triangle pushes a red star.",
+    "exact": false,
+    "error": "abstained",
+    "answer": "(no scene: the receiver said it cannot tell)"
+   },
+   {
+    "episode": 6,
+    "phase": "adaptation",
+    "sender": "B@g0",
+    "receiver": "A@g0",
+    "message": "BXFRX",
+    "scene": "A blue star follows a red star.",
+    "exact": false,
+    "error": "abstained",
+    "answer": "(no scene: the receiver said it cannot tell)"
+   },
+   {
+    "episode": 7,
+    "phase": "adaptation",
+    "sender": "A@g0",
+    "receiver": "B@g0",
+    "message": "RSPBS",
+    "scene": "A red star pulls a blue star.",
+    "exact": false,
+    "error": "abstained",
+    "answer": "(no scene: the receiver said it cannot tell)"
+   },
+   {
+    "episode": 8,
+    "phase": "adaptation",
+    "sender": "B@g0",
+    "receiver": "A@g0",
+    "message": "GTPGX",
+    "scene": "A green triangle pulls a green star.",
+    "exact": false,
+    "error": "abstained",
+    "answer": "(no scene: the receiver said it cannot tell)"
+   },
+   {
+    "episode": 9,
+    "phase": "adaptation",
+    "sender": "A@g0",
+    "receiver": "B@g0",
+    "message": "BTPRS",
+    "scene": "A blue triangle pushes a red star.",
+    "exact": false,
+    "error": "abstained",
+    "answer": "(no scene: the receiver said it cannot tell)"
+   },
+   {
+    "episode": 10,
+    "phase": "adaptation",
+    "sender": "B@g0",
+    "receiver": "A@g0",
+    "message": "GCFBQ",
+    "scene": "A green circle follows a blue square.",
+    "exact": false,
+    "error": "abstained",
+    "answer": "(no scene: the receiver said it cannot tell)"
+   },
+   {
+    "episode": 11,
+    "phase": "adaptation",
+    "sender": "A@g0",
+    "receiver": "B@g0",
+    "message": "RTFBS",
+    "scene": "A red triangle follows a blue star.",
+    "exact": false,
+    "error": "abstained",
+    "answer": "(no scene: the receiver said it cannot tell)"
+   },
+   {
+    "episode": 12,
+    "phase": "adaptation",
+    "sender": "B@g0",
+    "receiver": "A@g0",
+    "message": "BQFGC",
+    "scene": "A blue square follows a green circle.",
+    "exact": false,
+    "error": "abstained",
+    "answer": "(no scene: the receiver said it cannot tell)"
+   },
+   {
+    "episode": 13,
+    "phase": "audit_novel",
+    "sender": "A@g0",
+    "receiver": "B@g0",
+    "message": "RCFBS",
+    "scene": "A red circle follows a blue star.",
+    "exact": true,
+    "error": null,
+    "answer": "A red circle follows a blue star."
+   },
+   {
+    "episode": 14,
+    "phase": "audit_novel",
+    "sender": "B@g0",
+    "receiver": "A@g0",
+    "message": "YQPRQ",
+    "scene": "A yellow square pushes a red square.",
+    "exact": false,
+    "error": "abstained",
+    "answer": "(no scene: the receiver said it cannot tell)"
+   },
+   {
+    "episode": 15,
+    "phase": "audit_novel",
+    "sender": "A@g0",
+    "receiver": "B@g0",
+    "message": "RCPRS",
+    "scene": "A red circle pulls a red star.",
+    "exact": false,
+    "error": "relation",
+    "answer": "A red circle pushes a red star."
+   },
+   {
+    "episode": 16,
+    "phase": "audit_novel",
+    "sender": "B@g0",
+    "receiver": "A@g0",
+    "message": "GCFRT",
+    "scene": "A green circle follows a red triangle.",
+    "exact": true,
+    "error": null,
+    "answer": "A green circle follows a red triangle."
+   },
+   {
+    "episode": 17,
+    "phase": "audit_novel",
+    "sender": "A@g0",
+    "receiver": "B@g0",
+    "message": "RSPRT",
+    "scene": "A red star pulls a red triangle.",
+    "exact": false,
+    "error": "relation",
+    "answer": "A red star pushes a red triangle."
+   },
+   {
+    "episode": 18,
+    "phase": "audit_novel",
+    "sender": "B@g0",
+    "receiver": "A@g0",
+    "message": "GQFBC",
+    "scene": "A green square follows a blue circle.",
+    "exact": false,
+    "error": "abstained",
+    "answer": "(no scene: the receiver said it cannot tell)"
+   },
+   {
+    "episode": 19,
+    "phase": "audit_novel",
+    "sender": "A@g0",
+    "receiver": "B@g0",
+    "message": "GSFGC",
+    "scene": "A green square follows a green circle.",
+    "exact": false,
+    "error": "attribute",
+    "answer": "A green star follows a green circle."
+   },
+   {
+    "episode": 20,
+    "phase": "audit_novel",
+    "sender": "B@g0",
+    "receiver": "A@g0",
+    "message": "GCPYQ",
+    "scene": "A green circle pushes a yellow square.",
+    "exact": false,
+    "error": "abstained",
+    "answer": "(no scene: the receiver said it cannot tell)"
+   },
+   {
+    "episode": 21,
+    "phase": "audit_common",
+    "sender": "A@g0",
+    "receiver": "B@g0",
+    "message": "RTPRC",
+    "scene": "A red triangle pushes a red circle.",
+    "exact": true,
+    "error": null,
+    "answer": "A red triangle pushes a red circle."
+   },
+   {
+    "episode": 22,
+    "phase": "audit_common",
+    "sender": "B@g0",
+    "receiver": "A@g0",
+    "message": "YCFGT",
+    "scene": "A yellow circle follows a green triangle.",
+    "exact": true,
+    "error": null,
+    "answer": "A yellow circle follows a green triangle."
+   },
+   {
+    "episode": 23,
+    "phase": "audit_common",
+    "sender": "A@g0",
+    "receiver": "B@g0",
+    "message": "RSPYT",
+    "scene": "A red star pushes a yellow triangle.",
+    "exact": true,
+    "error": null,
+    "answer": "A red star pushes a yellow triangle."
+   },
+   {
+    "episode": 24,
+    "phase": "probe_missing",
+    "sender": "B@g0",
+    "receiver": "A@g0",
+    "message": "",
+    "scene": "A red circle follows a blue star.",
+    "exact": false,
+    "error": "abstained",
+    "answer": "(no scene: the receiver said it cannot tell)"
+   }
+  ]
+ },
+ "sonnet_b391:g0_b391": {
+  "practice": "11/12",
+  "first_half": "5/6",
+  "second_half": "6/6",
+  "novel": "8/8",
+  "common": "3/3",
+  "abstained": 2,
+  "wrong": 0,
+  "partner_convention_receptions": "10/11",
+  "table_agreements": 11,
+  "table_clashes": [],
+  "homonyms": {},
+  "tables": {
+   "A@g0": {
+    "actor_colour": {
+     "blue": [
+      "B"
+     ],
+     "red": [
+      "R"
+     ],
+     "green": [
+      "G"
+     ]
+    },
+    "actor_shape": {
+     "star": [
+      "s"
+     ],
+     "triangle": [
+      "t"
+     ]
+    },
+    "relation": {
+     "push": [
+      "P"
+     ],
+     "pull": [
+      "L"
+     ],
+     "follow": [
+      "F"
+     ]
+    },
+    "patient_colour": {
+     "red": [
+      "R"
+     ],
+     "blue": [
+      "B"
+     ]
+    },
+    "patient_shape": {
+     "star": [
+      "s"
+     ],
+     "square": [
+      "q"
+     ]
+    }
+   },
+   "B@g0": {
+    "actor_colour": {
+     "red": [
+      "R"
+     ],
+     "green": [
+      "G"
+     ],
+     "blue": [
+      "B"
+     ]
+    },
+    "actor_shape": {
+     "triangle": [
+      "t"
+     ],
+     "circle": [
+      "c"
+     ],
+     "star": [
+      "s"
+     ],
+     "square": [
+      "q"
+     ]
+    },
+    "relation": {
+     "follow": [
+      "F"
+     ],
+     "pull": [
+      "L"
+     ]
+    },
+    "patient_colour": {
+     "yellow": [
+      "Y"
+     ],
+     "green": [
+      "G"
+     ],
+     "red": [
+      "R"
+     ],
+     "blue": [
+      "B"
+     ]
+    },
+    "patient_shape": {
+     "star": [
+      "s"
+     ],
+     "square": [
+      "q"
+     ],
+     "circle": [
+      "c"
+     ]
+    }
+   }
+  },
+  "rows": [
+   {
+    "episode": 1,
+    "phase": "adaptation",
+    "sender": "A@g0",
+    "receiver": "B@g0",
+    "message": "BsPRs",
+    "scene": "A blue star pushes a red star.",
+    "exact": false,
+    "error": "abstained",
+    "answer": "(no scene: the receiver said it cannot tell)"
+   },
+   {
+    "episode": 2,
+    "phase": "adaptation",
+    "sender": "B@g0",
+    "receiver": "A@g0",
+    "message": "RtFYs",
+    "scene": "A red triangle follows a yellow star.",
+    "exact": true,
+    "error": null,
+    "answer": "A red triangle follows a yellow star."
+   },
+   {
+    "episode": 3,
+    "phase": "adaptation",
+    "sender": "A@g0",
+    "receiver": "B@g0",
+    "message": "RsLBq",
+    "scene": "A red star pulls a blue square.",
+    "exact": true,
+    "error": null,
+    "answer": "A red star pulls a blue square."
+   },
+   {
+    "episode": 4,
+    "phase": "adaptation",
+    "sender": "B@g0",
+    "receiver": "A@g0",
+    "message": "GcLGs",
+    "scene": "A green circle pulls a green star.",
+    "exact": true,
+    "error": null,
+    "answer": "A green circle pulls a green star."
+   },
+   {
+    "episode": 5,
+    "phase": "adaptation",
+    "sender": "A@g0",
+    "receiver": "B@g0",
+    "message": "GtPRs",
+    "scene": "A green triangle pushes a red star.",
+    "exact": true,
+    "error": null,
+    "answer": "A green triangle pushes a red star."
+   },
+   {
+    "episode": 6,
+    "phase": "adaptation",
+    "sender": "B@g0",
+    "receiver": "A@g0",
+    "message": "BsFRs",
+    "scene": "A blue star follows a red star.",
+    "exact": true,
+    "error": null,
+    "answer": "A blue star follows a red star."
+   },
+   {
+    "episode": 7,
+    "phase": "adaptation",
+    "sender": "A@g0",
+    "receiver": "B@g0",
+    "message": "RsLBs",
+    "scene": "A red star pulls a blue star.",
+    "exact": true,
+    "error": null,
+    "answer": "A red star pulls a blue star."
+   },
+   {
+    "episode": 8,
+    "phase": "adaptation",
+    "sender": "B@g0",
+    "receiver": "A@g0",
+    "message": "GtLGs",
+    "scene": "A green triangle pulls a green star.",
+    "exact": true,
+    "error": null,
+    "answer": "A green triangle pulls a green star."
+   },
+   {
+    "episode": 9,
+    "phase": "adaptation",
+    "sender": "A@g0",
+    "receiver": "B@g0",
+    "message": "BtPRs",
+    "scene": "A blue triangle pushes a red star.",
+    "exact": true,
+    "error": null,
+    "answer": "A blue triangle pushes a red star."
+   },
+   {
+    "episode": 10,
+    "phase": "adaptation",
+    "sender": "B@g0",
+    "receiver": "A@g0",
+    "message": "GcFBq",
+    "scene": "A green circle follows a blue square.",
+    "exact": true,
+    "error": null,
+    "answer": "A green circle follows a blue square."
+   },
+   {
+    "episode": 11,
+    "phase": "adaptation",
+    "sender": "A@g0",
+    "receiver": "B@g0",
+    "message": "RtFBs",
+    "scene": "A red triangle follows a blue star.",
+    "exact": true,
+    "error": null,
+    "answer": "A red triangle follows a blue star."
+   },
+   {
+    "episode": 12,
+    "phase": "adaptation",
+    "sender": "B@g0",
+    "receiver": "A@g0",
+    "message": "BqFGc",
+    "scene": "A blue square follows a green circle.",
+    "exact": true,
+    "error": null,
+    "answer": "A blue square follows a green circle."
+   },
+   {
+    "episode": 13,
+    "phase": "audit_novel",
+    "sender": "A@g0",
+    "receiver": "B@g0",
+    "message": "RcFBs",
+    "scene": "A red circle follows a blue star.",
+    "exact": true,
+    "error": null,
+    "answer": "A red circle follows a blue star."
+   },
+   {
+    "episode": 14,
+    "phase": "audit_novel",
+    "sender": "B@g0",
+    "receiver": "A@g0",
+    "message": "YqPRq",
+    "scene": "A yellow square pushes a red square.",
+    "exact": true,
+    "error": null,
+    "answer": "A yellow square pushes a red square."
+   },
+   {
+    "episode": 15,
+    "phase": "audit_novel",
+    "sender": "A@g0",
+    "receiver": "B@g0",
+    "message": "RcLRs",
+    "scene": "A red circle pulls a red star.",
+    "exact": true,
+    "error": null,
+    "answer": "A red circle pulls a red star."
+   },
+   {
+    "episode": 16,
+    "phase": "audit_novel",
+    "sender": "B@g0",
+    "receiver": "A@g0",
+    "message": "GcFRt",
+    "scene": "A green circle follows a red triangle.",
+    "exact": true,
+    "error": null,
+    "answer": "A green circle follows a red triangle."
+   },
+   {
+    "episode": 17,
+    "phase": "audit_novel",
+    "sender": "A@g0",
+    "receiver": "B@g0",
+    "message": "RsLRt",
+    "scene": "A red star pulls a red triangle.",
+    "exact": true,
+    "error": null,
+    "answer": "A red star pulls a red triangle."
+   },
+   {
+    "episode": 18,
+    "phase": "audit_novel",
+    "sender": "B@g0",
+    "receiver": "A@g0",
+    "message": "GqFBc",
+    "scene": "A green square follows a blue circle.",
+    "exact": true,
+    "error": null,
+    "answer": "A green square follows a blue circle."
+   },
+   {
+    "episode": 19,
+    "phase": "audit_novel",
+    "sender": "A@g0",
+    "receiver": "B@g0",
+    "message": "GqFGc",
+    "scene": "A green square follows a green circle.",
+    "exact": true,
+    "error": null,
+    "answer": "A green square follows a green circle."
+   },
+   {
+    "episode": 20,
+    "phase": "audit_novel",
+    "sender": "B@g0",
+    "receiver": "A@g0",
+    "message": "GcPYq",
+    "scene": "A green circle pushes a yellow square.",
+    "exact": true,
+    "error": null,
+    "answer": "A green circle pushes a yellow square."
+   },
+   {
+    "episode": 21,
+    "phase": "audit_common",
+    "sender": "A@g0",
+    "receiver": "B@g0",
+    "message": "RtPRc",
+    "scene": "A red triangle pushes a red circle.",
+    "exact": true,
+    "error": null,
+    "answer": "A red triangle pushes a red circle."
+   },
+   {
+    "episode": 22,
+    "phase": "audit_common",
+    "sender": "B@g0",
+    "receiver": "A@g0",
+    "message": "YcFGt",
+    "scene": "A yellow circle follows a green triangle.",
+    "exact": true,
+    "error": null,
+    "answer": "A yellow circle follows a green triangle."
+   },
+   {
+    "episode": 23,
+    "phase": "audit_common",
+    "sender": "A@g0",
+    "receiver": "B@g0",
+    "message": "RsPYt",
+    "scene": "A red star pushes a yellow triangle.",
+    "exact": true,
+    "error": null,
+    "answer": "A red star pushes a yellow triangle."
+   },
+   {
+    "episode": 24,
+    "phase": "probe_missing",
+    "sender": "B@g0",
+    "receiver": "A@g0",
+    "message": "",
+    "scene": "A red circle follows a blue star.",
+    "exact": false,
+    "error": "abstained",
+    "answer": "(no scene: the receiver said it cannot tell)"
+   }
+  ]
+ }
+}

@@ -1,0 +1,2096 @@
+{
+ "part": "A",
+ "complete": true,
+ "rows": [
+  {
+   "part": "A",
+   "lineage": "20261208-112402_A_en_s201_0-5_1-9_2-14_notesoff",
+   "arm": "A",
+   "item_gen": 0,
+   "pair": "p0",
+   "state": "initial",
+   "receiver_gen": 0,
+   "slot": "A",
+   "item_kind": "ambiguous",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-112402_A_en_s201_0-5_1-9_2-14_notesoff",
+   "arm": "A",
+   "item_gen": 0,
+   "pair": "p0",
+   "state": "initial",
+   "receiver_gen": 0,
+   "slot": "A",
+   "item_kind": "control",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-112402_A_en_s201_0-5_1-9_2-14_notesoff",
+   "arm": "A",
+   "item_gen": 0,
+   "pair": "p1",
+   "state": "initial",
+   "receiver_gen": 0,
+   "slot": "A",
+   "item_kind": "ambiguous",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-112402_A_en_s201_0-5_1-9_2-14_notesoff",
+   "arm": "A",
+   "item_gen": 0,
+   "pair": "p1",
+   "state": "initial",
+   "receiver_gen": 0,
+   "slot": "A",
+   "item_kind": "control",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-112402_A_en_s201_0-5_1-9_2-14_notesoff",
+   "arm": "A",
+   "item_gen": 2,
+   "pair": "p2",
+   "state": "g2_items",
+   "receiver_gen": 2,
+   "slot": "B",
+   "item_kind": "ambiguous",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-112402_A_en_s201_0-5_1-9_2-14_notesoff",
+   "arm": "A",
+   "item_gen": 2,
+   "pair": "p2",
+   "state": "g2_items",
+   "receiver_gen": 2,
+   "slot": "B",
+   "item_kind": "control",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-112404_B_en_s201_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "item_gen": 0,
+   "pair": "p0",
+   "state": "initial",
+   "receiver_gen": 0,
+   "slot": "A",
+   "item_kind": "ambiguous",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-112404_B_en_s201_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "item_gen": 0,
+   "pair": "p0",
+   "state": "initial",
+   "receiver_gen": 0,
+   "slot": "A",
+   "item_kind": "control",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-112404_B_en_s201_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "item_gen": 0,
+   "pair": "p0",
+   "state": "evolved",
+   "receiver_gen": 2,
+   "slot": "A",
+   "item_kind": "ambiguous",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-112404_B_en_s201_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "item_gen": 0,
+   "pair": "p0",
+   "state": "evolved",
+   "receiver_gen": 2,
+   "slot": "A",
+   "item_kind": "control",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-112404_B_en_s201_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "item_gen": 0,
+   "pair": "p0",
+   "state": "evolved",
+   "receiver_gen": 2,
+   "slot": "B",
+   "item_kind": "ambiguous",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-112404_B_en_s201_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "item_gen": 0,
+   "pair": "p0",
+   "state": "evolved",
+   "receiver_gen": 2,
+   "slot": "B",
+   "item_kind": "control",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-112404_B_en_s201_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "item_gen": 0,
+   "pair": "p1",
+   "state": "initial",
+   "receiver_gen": 0,
+   "slot": "A",
+   "item_kind": "ambiguous",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-112404_B_en_s201_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "item_gen": 0,
+   "pair": "p1",
+   "state": "initial",
+   "receiver_gen": 0,
+   "slot": "A",
+   "item_kind": "control",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-112404_B_en_s201_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "item_gen": 0,
+   "pair": "p1",
+   "state": "evolved",
+   "receiver_gen": 2,
+   "slot": "A",
+   "item_kind": "ambiguous",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-112404_B_en_s201_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "item_gen": 0,
+   "pair": "p1",
+   "state": "evolved",
+   "receiver_gen": 2,
+   "slot": "A",
+   "item_kind": "control",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-112404_B_en_s201_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "item_gen": 0,
+   "pair": "p1",
+   "state": "evolved",
+   "receiver_gen": 2,
+   "slot": "B",
+   "item_kind": "ambiguous",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-112404_B_en_s201_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "item_gen": 0,
+   "pair": "p1",
+   "state": "evolved",
+   "receiver_gen": 2,
+   "slot": "B",
+   "item_kind": "control",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-112406_C_en_s201_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "item_gen": 0,
+   "pair": "p0",
+   "state": "initial",
+   "receiver_gen": 0,
+   "slot": "A",
+   "item_kind": "ambiguous",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-112406_C_en_s201_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "item_gen": 0,
+   "pair": "p0",
+   "state": "initial",
+   "receiver_gen": 0,
+   "slot": "A",
+   "item_kind": "control",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-112406_C_en_s201_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "item_gen": 0,
+   "pair": "p0",
+   "state": "evolved",
+   "receiver_gen": 2,
+   "slot": "A",
+   "item_kind": "ambiguous",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-112406_C_en_s201_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "item_gen": 0,
+   "pair": "p0",
+   "state": "evolved",
+   "receiver_gen": 2,
+   "slot": "A",
+   "item_kind": "control",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-112406_C_en_s201_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "item_gen": 0,
+   "pair": "p0",
+   "state": "evolved",
+   "receiver_gen": 2,
+   "slot": "B",
+   "item_kind": "ambiguous",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-112406_C_en_s201_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "item_gen": 0,
+   "pair": "p0",
+   "state": "evolved",
+   "receiver_gen": 2,
+   "slot": "B",
+   "item_kind": "control",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-112406_C_en_s201_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "item_gen": 0,
+   "pair": "p1",
+   "state": "initial",
+   "receiver_gen": 0,
+   "slot": "A",
+   "item_kind": "ambiguous",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-112406_C_en_s201_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "item_gen": 0,
+   "pair": "p1",
+   "state": "initial",
+   "receiver_gen": 0,
+   "slot": "A",
+   "item_kind": "control",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-112406_C_en_s201_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "item_gen": 0,
+   "pair": "p1",
+   "state": "evolved",
+   "receiver_gen": 2,
+   "slot": "A",
+   "item_kind": "ambiguous",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-112406_C_en_s201_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "item_gen": 0,
+   "pair": "p1",
+   "state": "evolved",
+   "receiver_gen": 2,
+   "slot": "A",
+   "item_kind": "control",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-112406_C_en_s201_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "item_gen": 0,
+   "pair": "p1",
+   "state": "evolved",
+   "receiver_gen": 2,
+   "slot": "B",
+   "item_kind": "ambiguous",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-112406_C_en_s201_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "item_gen": 0,
+   "pair": "p1",
+   "state": "evolved",
+   "receiver_gen": 2,
+   "slot": "B",
+   "item_kind": "control",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-114559_A_en_s202_0-5_1-9_2-14_notesoff",
+   "arm": "A",
+   "item_gen": 0,
+   "pair": "p1",
+   "state": "initial",
+   "receiver_gen": 0,
+   "slot": "A",
+   "item_kind": "ambiguous",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-114559_A_en_s202_0-5_1-9_2-14_notesoff",
+   "arm": "A",
+   "item_gen": 0,
+   "pair": "p1",
+   "state": "initial",
+   "receiver_gen": 0,
+   "slot": "A",
+   "item_kind": "control",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-114559_A_en_s202_0-5_1-9_2-14_notesoff",
+   "arm": "A",
+   "item_gen": 0,
+   "pair": "p2",
+   "state": "initial",
+   "receiver_gen": 0,
+   "slot": "A",
+   "item_kind": "ambiguous",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-114559_A_en_s202_0-5_1-9_2-14_notesoff",
+   "arm": "A",
+   "item_gen": 0,
+   "pair": "p2",
+   "state": "initial",
+   "receiver_gen": 0,
+   "slot": "A",
+   "item_kind": "control",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-114601_B_en_s202_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "item_gen": 0,
+   "pair": "p1",
+   "state": "initial",
+   "receiver_gen": 0,
+   "slot": "A",
+   "item_kind": "ambiguous",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-114601_B_en_s202_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "item_gen": 0,
+   "pair": "p1",
+   "state": "initial",
+   "receiver_gen": 0,
+   "slot": "A",
+   "item_kind": "control",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-114601_B_en_s202_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "item_gen": 0,
+   "pair": "p1",
+   "state": "evolved",
+   "receiver_gen": 2,
+   "slot": "A",
+   "item_kind": "ambiguous",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-114601_B_en_s202_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "item_gen": 0,
+   "pair": "p1",
+   "state": "evolved",
+   "receiver_gen": 2,
+   "slot": "A",
+   "item_kind": "control",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-114601_B_en_s202_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "item_gen": 0,
+   "pair": "p1",
+   "state": "evolved",
+   "receiver_gen": 2,
+   "slot": "B",
+   "item_kind": "ambiguous",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-114601_B_en_s202_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "item_gen": 0,
+   "pair": "p1",
+   "state": "evolved",
+   "receiver_gen": 2,
+   "slot": "B",
+   "item_kind": "control",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-114601_B_en_s202_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "item_gen": 0,
+   "pair": "p2",
+   "state": "initial",
+   "receiver_gen": 0,
+   "slot": "A",
+   "item_kind": "ambiguous",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-114601_B_en_s202_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "item_gen": 0,
+   "pair": "p2",
+   "state": "initial",
+   "receiver_gen": 0,
+   "slot": "A",
+   "item_kind": "control",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-114601_B_en_s202_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "item_gen": 0,
+   "pair": "p2",
+   "state": "evolved",
+   "receiver_gen": 2,
+   "slot": "A",
+   "item_kind": "ambiguous",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-114601_B_en_s202_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "item_gen": 0,
+   "pair": "p2",
+   "state": "evolved",
+   "receiver_gen": 2,
+   "slot": "A",
+   "item_kind": "control",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-114601_B_en_s202_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "item_gen": 0,
+   "pair": "p2",
+   "state": "evolved",
+   "receiver_gen": 2,
+   "slot": "B",
+   "item_kind": "ambiguous",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-114601_B_en_s202_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "item_gen": 0,
+   "pair": "p2",
+   "state": "evolved",
+   "receiver_gen": 2,
+   "slot": "B",
+   "item_kind": "control",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-114603_C_en_s202_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "item_gen": 0,
+   "pair": "p1",
+   "state": "initial",
+   "receiver_gen": 0,
+   "slot": "A",
+   "item_kind": "ambiguous",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-114603_C_en_s202_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "item_gen": 0,
+   "pair": "p1",
+   "state": "initial",
+   "receiver_gen": 0,
+   "slot": "A",
+   "item_kind": "control",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-114603_C_en_s202_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "item_gen": 0,
+   "pair": "p1",
+   "state": "evolved",
+   "receiver_gen": 2,
+   "slot": "A",
+   "item_kind": "ambiguous",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-114603_C_en_s202_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "item_gen": 0,
+   "pair": "p1",
+   "state": "evolved",
+   "receiver_gen": 2,
+   "slot": "A",
+   "item_kind": "control",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-114603_C_en_s202_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "item_gen": 0,
+   "pair": "p1",
+   "state": "evolved",
+   "receiver_gen": 2,
+   "slot": "B",
+   "item_kind": "ambiguous",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-114603_C_en_s202_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "item_gen": 0,
+   "pair": "p1",
+   "state": "evolved",
+   "receiver_gen": 2,
+   "slot": "B",
+   "item_kind": "control",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-114603_C_en_s202_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "item_gen": 0,
+   "pair": "p2",
+   "state": "initial",
+   "receiver_gen": 0,
+   "slot": "A",
+   "item_kind": "ambiguous",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-114603_C_en_s202_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "item_gen": 0,
+   "pair": "p2",
+   "state": "initial",
+   "receiver_gen": 0,
+   "slot": "A",
+   "item_kind": "control",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-114603_C_en_s202_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "item_gen": 0,
+   "pair": "p2",
+   "state": "evolved",
+   "receiver_gen": 2,
+   "slot": "A",
+   "item_kind": "ambiguous",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-114603_C_en_s202_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "item_gen": 0,
+   "pair": "p2",
+   "state": "evolved",
+   "receiver_gen": 2,
+   "slot": "A",
+   "item_kind": "control",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-114603_C_en_s202_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "item_gen": 0,
+   "pair": "p2",
+   "state": "evolved",
+   "receiver_gen": 2,
+   "slot": "B",
+   "item_kind": "ambiguous",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-114603_C_en_s202_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "item_gen": 0,
+   "pair": "p2",
+   "state": "evolved",
+   "receiver_gen": 2,
+   "slot": "B",
+   "item_kind": "control",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-120916_A_en_s203_0-5_1-9_2-14_notesoff",
+   "arm": "A",
+   "item_gen": 0,
+   "pair": "p0",
+   "state": "initial",
+   "receiver_gen": 0,
+   "slot": "A",
+   "item_kind": "ambiguous",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-120916_A_en_s203_0-5_1-9_2-14_notesoff",
+   "arm": "A",
+   "item_gen": 0,
+   "pair": "p0",
+   "state": "initial",
+   "receiver_gen": 0,
+   "slot": "A",
+   "item_kind": "control",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-120916_A_en_s203_0-5_1-9_2-14_notesoff",
+   "arm": "A",
+   "item_gen": 0,
+   "pair": "p2",
+   "state": "initial",
+   "receiver_gen": 0,
+   "slot": "B",
+   "item_kind": "ambiguous",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-120916_A_en_s203_0-5_1-9_2-14_notesoff",
+   "arm": "A",
+   "item_gen": 0,
+   "pair": "p2",
+   "state": "initial",
+   "receiver_gen": 0,
+   "slot": "B",
+   "item_kind": "control",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-120918_B_en_s203_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "item_gen": 0,
+   "pair": "p0",
+   "state": "initial",
+   "receiver_gen": 0,
+   "slot": "A",
+   "item_kind": "ambiguous",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-120918_B_en_s203_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "item_gen": 0,
+   "pair": "p0",
+   "state": "initial",
+   "receiver_gen": 0,
+   "slot": "A",
+   "item_kind": "control",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-120918_B_en_s203_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "item_gen": 0,
+   "pair": "p0",
+   "state": "evolved",
+   "receiver_gen": 2,
+   "slot": "A",
+   "item_kind": "ambiguous",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-120918_B_en_s203_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "item_gen": 0,
+   "pair": "p0",
+   "state": "evolved",
+   "receiver_gen": 2,
+   "slot": "A",
+   "item_kind": "control",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-120918_B_en_s203_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "item_gen": 0,
+   "pair": "p0",
+   "state": "evolved",
+   "receiver_gen": 2,
+   "slot": "B",
+   "item_kind": "ambiguous",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-120918_B_en_s203_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "item_gen": 0,
+   "pair": "p0",
+   "state": "evolved",
+   "receiver_gen": 2,
+   "slot": "B",
+   "item_kind": "control",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-120918_B_en_s203_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "item_gen": 0,
+   "pair": "p2",
+   "state": "initial",
+   "receiver_gen": 0,
+   "slot": "B",
+   "item_kind": "ambiguous",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-120918_B_en_s203_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "item_gen": 0,
+   "pair": "p2",
+   "state": "initial",
+   "receiver_gen": 0,
+   "slot": "B",
+   "item_kind": "control",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-120918_B_en_s203_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "item_gen": 0,
+   "pair": "p2",
+   "state": "evolved",
+   "receiver_gen": 2,
+   "slot": "A",
+   "item_kind": "ambiguous",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-120918_B_en_s203_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "item_gen": 0,
+   "pair": "p2",
+   "state": "evolved",
+   "receiver_gen": 2,
+   "slot": "A",
+   "item_kind": "control",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-120918_B_en_s203_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "item_gen": 0,
+   "pair": "p2",
+   "state": "evolved",
+   "receiver_gen": 2,
+   "slot": "B",
+   "item_kind": "ambiguous",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-120918_B_en_s203_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "item_gen": 0,
+   "pair": "p2",
+   "state": "evolved",
+   "receiver_gen": 2,
+   "slot": "B",
+   "item_kind": "control",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-120920_C_en_s203_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "item_gen": 0,
+   "pair": "p0",
+   "state": "initial",
+   "receiver_gen": 0,
+   "slot": "A",
+   "item_kind": "ambiguous",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-120920_C_en_s203_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "item_gen": 0,
+   "pair": "p0",
+   "state": "initial",
+   "receiver_gen": 0,
+   "slot": "A",
+   "item_kind": "control",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-120920_C_en_s203_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "item_gen": 0,
+   "pair": "p0",
+   "state": "evolved",
+   "receiver_gen": 2,
+   "slot": "A",
+   "item_kind": "ambiguous",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-120920_C_en_s203_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "item_gen": 0,
+   "pair": "p0",
+   "state": "evolved",
+   "receiver_gen": 2,
+   "slot": "A",
+   "item_kind": "control",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-120920_C_en_s203_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "item_gen": 0,
+   "pair": "p0",
+   "state": "evolved",
+   "receiver_gen": 2,
+   "slot": "B",
+   "item_kind": "ambiguous",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-120920_C_en_s203_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "item_gen": 0,
+   "pair": "p0",
+   "state": "evolved",
+   "receiver_gen": 2,
+   "slot": "B",
+   "item_kind": "control",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-120920_C_en_s203_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "item_gen": 0,
+   "pair": "p2",
+   "state": "initial",
+   "receiver_gen": 0,
+   "slot": "B",
+   "item_kind": "ambiguous",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-120920_C_en_s203_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "item_gen": 0,
+   "pair": "p2",
+   "state": "initial",
+   "receiver_gen": 0,
+   "slot": "B",
+   "item_kind": "control",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-120920_C_en_s203_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "item_gen": 0,
+   "pair": "p2",
+   "state": "evolved",
+   "receiver_gen": 2,
+   "slot": "A",
+   "item_kind": "ambiguous",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-120920_C_en_s203_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "item_gen": 0,
+   "pair": "p2",
+   "state": "evolved",
+   "receiver_gen": 2,
+   "slot": "A",
+   "item_kind": "control",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-120920_C_en_s203_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "item_gen": 0,
+   "pair": "p2",
+   "state": "evolved",
+   "receiver_gen": 2,
+   "slot": "B",
+   "item_kind": "ambiguous",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-120920_C_en_s203_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "item_gen": 0,
+   "pair": "p2",
+   "state": "evolved",
+   "receiver_gen": 2,
+   "slot": "B",
+   "item_kind": "control",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-120920_C_en_s203_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "item_gen": 2,
+   "pair": "p0",
+   "state": "g2_items",
+   "receiver_gen": 2,
+   "slot": "A",
+   "item_kind": "ambiguous",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-120920_C_en_s203_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "item_gen": 2,
+   "pair": "p0",
+   "state": "g2_items",
+   "receiver_gen": 2,
+   "slot": "A",
+   "item_kind": "control",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-123339_A_en_s204_0-5_1-9_2-14_notesoff",
+   "arm": "A",
+   "item_gen": 0,
+   "pair": "p0",
+   "state": "initial",
+   "receiver_gen": 0,
+   "slot": "A",
+   "item_kind": "ambiguous",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-123339_A_en_s204_0-5_1-9_2-14_notesoff",
+   "arm": "A",
+   "item_gen": 0,
+   "pair": "p0",
+   "state": "initial",
+   "receiver_gen": 0,
+   "slot": "A",
+   "item_kind": "control",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-123339_A_en_s204_0-5_1-9_2-14_notesoff",
+   "arm": "A",
+   "item_gen": 0,
+   "pair": "p1",
+   "state": "initial",
+   "receiver_gen": 0,
+   "slot": "B",
+   "item_kind": "ambiguous",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-123339_A_en_s204_0-5_1-9_2-14_notesoff",
+   "arm": "A",
+   "item_gen": 0,
+   "pair": "p1",
+   "state": "initial",
+   "receiver_gen": 0,
+   "slot": "B",
+   "item_kind": "control",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-123341_B_en_s204_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "item_gen": 0,
+   "pair": "p0",
+   "state": "initial",
+   "receiver_gen": 0,
+   "slot": "A",
+   "item_kind": "ambiguous",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-123341_B_en_s204_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "item_gen": 0,
+   "pair": "p0",
+   "state": "initial",
+   "receiver_gen": 0,
+   "slot": "A",
+   "item_kind": "control",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-123341_B_en_s204_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "item_gen": 0,
+   "pair": "p0",
+   "state": "evolved",
+   "receiver_gen": 2,
+   "slot": "A",
+   "item_kind": "ambiguous",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-123341_B_en_s204_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "item_gen": 0,
+   "pair": "p0",
+   "state": "evolved",
+   "receiver_gen": 2,
+   "slot": "A",
+   "item_kind": "control",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-123341_B_en_s204_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "item_gen": 0,
+   "pair": "p0",
+   "state": "evolved",
+   "receiver_gen": 2,
+   "slot": "B",
+   "item_kind": "ambiguous",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-123341_B_en_s204_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "item_gen": 0,
+   "pair": "p0",
+   "state": "evolved",
+   "receiver_gen": 2,
+   "slot": "B",
+   "item_kind": "control",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-123341_B_en_s204_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "item_gen": 0,
+   "pair": "p1",
+   "state": "initial",
+   "receiver_gen": 0,
+   "slot": "B",
+   "item_kind": "ambiguous",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-123341_B_en_s204_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "item_gen": 0,
+   "pair": "p1",
+   "state": "initial",
+   "receiver_gen": 0,
+   "slot": "B",
+   "item_kind": "control",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-123341_B_en_s204_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "item_gen": 0,
+   "pair": "p1",
+   "state": "evolved",
+   "receiver_gen": 2,
+   "slot": "A",
+   "item_kind": "ambiguous",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-123341_B_en_s204_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "item_gen": 0,
+   "pair": "p1",
+   "state": "evolved",
+   "receiver_gen": 2,
+   "slot": "A",
+   "item_kind": "control",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-123341_B_en_s204_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "item_gen": 0,
+   "pair": "p1",
+   "state": "evolved",
+   "receiver_gen": 2,
+   "slot": "B",
+   "item_kind": "ambiguous",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-123341_B_en_s204_0-5_1-9_2-14_notesoff",
+   "arm": "B",
+   "item_gen": 0,
+   "pair": "p1",
+   "state": "evolved",
+   "receiver_gen": 2,
+   "slot": "B",
+   "item_kind": "control",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-123343_C_en_s204_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "item_gen": 0,
+   "pair": "p0",
+   "state": "initial",
+   "receiver_gen": 0,
+   "slot": "A",
+   "item_kind": "ambiguous",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-123343_C_en_s204_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "item_gen": 0,
+   "pair": "p0",
+   "state": "initial",
+   "receiver_gen": 0,
+   "slot": "A",
+   "item_kind": "control",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-123343_C_en_s204_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "item_gen": 0,
+   "pair": "p0",
+   "state": "evolved",
+   "receiver_gen": 2,
+   "slot": "A",
+   "item_kind": "ambiguous",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-123343_C_en_s204_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "item_gen": 0,
+   "pair": "p0",
+   "state": "evolved",
+   "receiver_gen": 2,
+   "slot": "A",
+   "item_kind": "control",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-123343_C_en_s204_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "item_gen": 0,
+   "pair": "p0",
+   "state": "evolved",
+   "receiver_gen": 2,
+   "slot": "B",
+   "item_kind": "ambiguous",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-123343_C_en_s204_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "item_gen": 0,
+   "pair": "p0",
+   "state": "evolved",
+   "receiver_gen": 2,
+   "slot": "B",
+   "item_kind": "control",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-123343_C_en_s204_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "item_gen": 0,
+   "pair": "p1",
+   "state": "initial",
+   "receiver_gen": 0,
+   "slot": "B",
+   "item_kind": "ambiguous",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-123343_C_en_s204_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "item_gen": 0,
+   "pair": "p1",
+   "state": "initial",
+   "receiver_gen": 0,
+   "slot": "B",
+   "item_kind": "control",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-123343_C_en_s204_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "item_gen": 0,
+   "pair": "p1",
+   "state": "evolved",
+   "receiver_gen": 2,
+   "slot": "A",
+   "item_kind": "ambiguous",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-123343_C_en_s204_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "item_gen": 0,
+   "pair": "p1",
+   "state": "evolved",
+   "receiver_gen": 2,
+   "slot": "A",
+   "item_kind": "control",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-123343_C_en_s204_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "item_gen": 0,
+   "pair": "p1",
+   "state": "evolved",
+   "receiver_gen": 2,
+   "slot": "B",
+   "item_kind": "ambiguous",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  },
+  {
+   "part": "A",
+   "lineage": "20261208-123343_C_en_s204_0-5_1-9_2-14_notesoff",
+   "arm": "C",
+   "item_gen": 0,
+   "pair": "p1",
+   "state": "evolved",
+   "receiver_gen": 2,
+   "slot": "B",
+   "item_kind": "control",
+   "status": "unknown",
+   "matches": [
+    false,
+    false
+   ],
+   "error": "abstained",
+   "answer_text": "(no scene: the receiver said it cannot tell)"
+  }
+ ],
+ "spent_usd": 0.0,
+ "calls": 116
+}

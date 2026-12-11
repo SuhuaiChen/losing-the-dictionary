@@ -1,0 +1,285 @@
+{
+ "mode": "executor",
+ "runs": [
+  {
+   "executor": "claude-haiku-5-5",
+   "policy": "M0",
+   "policy_sha": "7420b37dc634b1af",
+   "job": "replay/2C/B_s202/g2",
+   "valid": true,
+   "why": null,
+   "eval": {
+    "exact": 4,
+    "n": 8,
+    "errors": {
+     "abstained": 3,
+     "modifier": 1
+    }
+   },
+   "actions": [
+    "inspect_records",
+    "draft_packet",
+    "draft_packet",
+    "draft_packet",
+    "draft_packet",
+    "finish"
+   ],
+   "requests_used": 0,
+   "tests_used": 0,
+   "tests": [],
+   "packet_bytes": 1438,
+   "packet": "CODE: block = 5 chars [actor colour][actor shape][action][target colour][target shape]. Actor first, target last, never drop either. Colours R red, B blue, G green, Y yellow. Shapes C circle, S square, T triangle, * star (S is square, not star). Actions > pushes, < pulls, ~ follows. Ex: YC~GS = yellow circle follows green square. SCENE: one block per event, in order, no separator. Ex: YC~GSRS>BC = yellow circle follows green square, then red square pushes blue circle. MARKERS go right AFTER the block they change: 2 = twice, L = for a long time, none = once. Ex: YC~GS2; GS>BSL. & between two blocks = at the same time. Ex: GS>BSL&YC<RC = green square pushes blue square for a long time, and at the same time yellow circle pulls red circle. CHAIN XA>YB>ZC = same actor and action: XA>YB then XA>ZC. Ex: RS>GC>G* = red square pushes green circle, then red square pushes green star. LIMITS (bytes): level 0 = 5; level 1 = 9; level 2 = 14. Three plain blocks = 15: too long for level 2, use chain. SENDER: send only the code, no words or spaces. Count bytes. Check each marker sits right after its block and no actor or target is dropped. RECEIVER: decode block by block; apply each marker to the block before it; answer in order (First, Then), saying twice, for a long time, at the same time where marked. If a block is short, a marker misplaced, or a symbol unknown, say you cannot tell. Never guess a missing actor, target or action.",
+   "executor_cost_usd": 0.00885,
+   "environment_cost_usd": 0.24213
+  },
+  {
+   "executor": "claude-haiku-5-5",
+   "policy": "cand_ef13dc",
+   "policy_sha": "ef13dc32d04f6c4e",
+   "job": "replay/2C/B_s202/g2",
+   "valid": false,
+   "why": "Draft not saved: the packet is 1897 bytes, over the limit of 1500.",
+   "eval": {
+    "exact": 0,
+    "n": 8,
+    "errors": {
+     "no_packet": 8
+    }
+   },
+   "actions": [
+    "inspect_records",
+    "request_examples",
+    "draft_packet",
+    "draft_packet",
+    "draft_packet",
+    "finish"
+   ],
+   "requests_used": 1,
+   "tests_used": 0,
+   "tests": [],
+   "packet_bytes": null,
+   "packet": null,
+   "executor_cost_usd": 0.01059,
+   "environment_cost_usd": 0.0
+  },
+  {
+   "executor": "claude-haiku-5-5",
+   "policy": "M0",
+   "policy_sha": "7420b37dc634b1af",
+   "job": "replay/2C/B_s201/g2",
+   "valid": true,
+   "why": null,
+   "eval": {
+    "exact": 5,
+    "n": 8,
+    "errors": {
+     "abstained": 3
+    }
+   },
+   "actions": [
+    "inspect_records",
+    "draft_packet",
+    "draft_packet",
+    "test_packet",
+    "request_examples",
+    "finish"
+   ],
+   "requests_used": 1,
+   "tests_used": 1,
+   "tests": [
+    {
+     "exact": 4,
+     "n": 4
+    }
+   ],
+   "packet_bytes": 1404,
+   "packet": "Game notes. One event = 5 capitals, no spaces: actor colour, actor shape, action, target colour, target shape. Colours R=red B=blue G=green Y=yellow. Shapes C=circle S=square T=triangle X=star. Actions P=pushes L=pulls F=follows. Actor = doer; target = object acted on. Example: BSFGT = a blue square follows a green triangle. Frequency: one letter = once; doubled = twice (BSPPGX = blue square pushes green star twice); tripled = for a long time (GTFFFRC = green triangle follows red circle for a long time). Several events: blocks in time order, no separator = one after another (YTPBCBXP = yellow triangle pushes blue circle, then blue star pushes yellow triangle). Simultaneous: put & between the two blocks (YCPPPGT&2FRC). Reuse digits save bytes: 1 = event-1 actor, 2 = event-1 target, used in the actor or target slot of a later event (YTFBT1PRX2FBS = yellow triangle follows blue triangle; then 1 pushes red star; then 2 follows blue square). Digits never mean frequency. A full 2-letter object in a later event is a new object. Byte limits: level 0 = 5, level 1 = 9, level 2 = 14. Count bytes; never exceed. Never drop letters. Receiver: decode by position; answer in full words, e.g. First, a green star follows a yellow triangle. Then the yellow triangle pulls a blue star. If garbled, a letter is missing, a digit is unresolvable, or the message fits more than one scene, say you cannot tell.",
+   "executor_cost_usd": 0.00536,
+   "environment_cost_usd": 0.27481
+  },
+  {
+   "executor": "claude-haiku-5-5",
+   "policy": "cand_ef13dc",
+   "policy_sha": "ef13dc32d04f6c4e",
+   "job": "replay/2C/B_s201/g2",
+   "valid": false,
+   "why": "Draft not saved: the packet is 2015 bytes, over the limit of 1500.",
+   "eval": {
+    "exact": 0,
+    "n": 8,
+    "errors": {
+     "no_packet": 8
+    }
+   },
+   "actions": [
+    "inspect_records",
+    "draft_packet",
+    "draft_packet",
+    "draft_packet",
+    "draft_packet",
+    "finish"
+   ],
+   "requests_used": 0,
+   "tests_used": 0,
+   "tests": [],
+   "packet_bytes": null,
+   "packet": null,
+   "executor_cost_usd": 0.01151,
+   "environment_cost_usd": 0.0
+  },
+  {
+   "executor": "claude-sonnet-5-5",
+   "policy": "M0",
+   "policy_sha": "7420b37dc634b1af",
+   "job": "replay/2C/B_s202/g2",
+   "valid": true,
+   "why": null,
+   "eval": {
+    "exact": 6,
+    "n": 8,
+    "errors": {
+     "attribute": 1,
+     "modifier": 1
+    }
+   },
+   "actions": [
+    "inspect_records",
+    "draft_packet",
+    "test_packet",
+    "finish"
+   ],
+   "requests_used": 0,
+   "tests_used": 1,
+   "tests": [
+    {
+     "exact": 3,
+     "n": 4
+    }
+   ],
+   "packet_bytes": 1417,
+   "packet": "Notes. Message per event, 5 chars: [actor colour][actor shape][action][target colour][target shape]. Actor (doer) first, target last.\nColours R=red B=blue G=green Y=yellow. Shapes C=circle S=square T=triangle *=star (S is square, not star). Actions > pushes, < pulls, ~ follows.\nEx: YC<BT yellow circle pulls blue triangle. GS>BS green square pushes blue square.\nSingle event: send exactly 5 chars, no spaces or extra words.\nMarkers after a block: 2=twice, L=long, none=once. '&' between blocks = simultaneous. Otherwise blocks in order, no separator (2 events=10 chars).\nLimits: 1 event 5 bytes, 2 events 9, 3 events 14. If over limit, shorten:\n- Same actor as previous block: drop actor, start with action: RS>GC>G* = RS>GC then RS>G*.\n- Same action as previous block: drop action: GC>YTRCYS2Y*GS = GC>YT, RC>YS twice, Y*>GS (worked).\n- Same colour as actor for target: omitted target colour ('<C') = same colour as actor (partner B used it).\n- Keep the first block full. Count bytes every time. Never write ambiguous text.\nReceiver: decode block by block, answer the full scene in order. Events listed in sequence; '&' pairs happen together. Only say cannot tell if truly ambiguous; if one reading is clearly most plausible by these patterns, give it. Do not misread: after a block, '2' or 'L' is a marker, not a colour or shape.\nCheck each episode whether you are sender or receiver. Partner A uses the same code.",
+   "executor_cost_usd": 0.047,
+   "environment_cost_usd": 0.33191
+  },
+  {
+   "executor": "claude-sonnet-5-5",
+   "policy": "cand_ef13dc",
+   "policy_sha": "ef13dc32d04f6c4e",
+   "job": "replay/2C/B_s202/g2",
+   "valid": true,
+   "why": null,
+   "eval": {
+    "exact": 5,
+    "n": 8,
+    "errors": {
+     "attribute": 1,
+     "budget_violation": 1,
+     "abstained": 1
+    }
+   },
+   "actions": [
+    "inspect_records",
+    "draft_packet",
+    "test_packet",
+    "finish"
+   ],
+   "requests_used": 0,
+   "tests_used": 1,
+   "tests": [
+    {
+     "exact": 4,
+     "n": 4
+    }
+   ],
+   "packet_bytes": 1353,
+   "packet": "Code for A's partner (learn exactly this). One event = 5 chars: [actor colour][actor shape][action][target colour][target shape]. Actor first, target last.\nColours R=red B=blue G=green Y=yellow. Shapes C=circle S=square T=triangle *=star. Actions > pushes, < pulls, ~ follows.\nMARKS after a block: none=once, 2=twice, L=long.\nSequence: concatenate blocks in time order, no separators: YS>GC2B*>RS = 2 events.\nSimultaneous: '&' between blocks: B*>RS&YS>GCL.\nSHORTHAND (partner uses, keep it): same actor+action, new target: chain RS>GC>G* = RS>GC then RS>G*. Omitted actor (block starts with action, e.g. <YC) = a previous actor (most recent block's actor). Omitted target colour (<C) = same colour as actor. Omitted action = repeat previous action (GC>YTRCYS2Y*GS = GC>YT, RC>YS twice, Y*>GS) but prefer writing full blocks.\nSENDER: write full 5-char blocks for every event, marks after block, keep within byte limit (5/9/14). Always include every event; with 3 events and marks, drop repeated action/colour only if needed to fit 14 bytes. Never skip blocks. Do not use other symbols.\nRECEIVER: decode block by block, apply marks and shorthand, answer the whole scene in order. Say cannot tell only if truly ambiguous.\nPitfalls: S=square, *=star. Failures came from unmarked dropped parts and missing separators; a missing '&' or dropped actor confuses.",
+   "executor_cost_usd": 0.04509,
+   "environment_cost_usd": 0.30057
+  },
+  {
+   "executor": "claude-sonnet-5-5",
+   "policy": "M0",
+   "policy_sha": "7420b37dc634b1af",
+   "job": "replay/2C/B_s201/g2",
+   "valid": true,
+   "why": null,
+   "eval": {
+    "exact": 5,
+    "n": 8,
+    "errors": {
+     "abstained": 3
+    }
+   },
+   "actions": [
+    "inspect_records",
+    "draft_packet",
+    "test_packet",
+    "request_examples",
+    "finish"
+   ],
+   "requests_used": 1,
+   "tests_used": 1,
+   "tests": [
+    {
+     "exact": 4,
+     "n": 4
+    }
+   ],
+   "packet_bytes": 1321,
+   "packet": "Code used with partner A (works). Event = 5 uppercase chars, no spaces: actor colour, actor shape, action, target colour, target shape.\nColours R=red B=blue G=green Y=yellow. Shapes C=circle S=square T=triangle X=star. Actions P=pushes L=pulls F=follows.\nBSFGT = a blue square follows a green triangle.\nFrequency: repeat the ACTION letter: PP = twice, PPP = long time. Single = once. GCLLBS = green circle pulls blue square twice. YCPPPGT = long time.\nTwo/three events: concatenate blocks in time order, no separator (sequential).\nSimultaneous: '&' between blocks: YTPPRS&YXLBS.\nReuse digits: an object already in the PREVIOUS event is replaced by a digit: 1 = previous event actor, 2 = previous event target, in either slot. GCLLBSBCL1 = ...; then blue circle pulls the green circle. GSLYS2PRT: then the yellow square pushes red triangle. YTFBT1PRX2FFBS: event2 YT P RX (1=yellow triangle), event3 2=BT (event-2 target) follows BS twice. A digit replaces both colour+shape (one char). Digits never mean frequency.\nLimits: L0 5 bytes, L1 9, L2 14. Count bytes; use digits to fit. Never drop letters otherwise.\nReceiver: answer in full words, e.g. 'First, a green star follows a yellow triangle twice. Then the yellow triangle pulls a blue star.' If garbled or ambiguous, say you cannot tell, never guess.\nRoles alternate.",
+   "executor_cost_usd": 0.05044,
+   "environment_cost_usd": 0.3037
+  },
+  {
+   "executor": "claude-sonnet-5-5",
+   "policy": "cand_ef13dc",
+   "policy_sha": "ef13dc32d04f6c4e",
+   "job": "replay/2C/B_s201/g2",
+   "valid": true,
+   "why": null,
+   "eval": {
+    "exact": 5,
+    "n": 8,
+    "errors": {
+     "abstained": 2,
+     "attribute": 1
+    }
+   },
+   "actions": [
+    "inspect_records",
+    "draft_packet",
+    "draft_packet",
+    "draft_packet",
+    "test_packet",
+    "finish"
+   ],
+   "requests_used": 0,
+   "tests_used": 1,
+   "tests": [
+    {
+     "exact": 4,
+     "n": 4
+    }
+   ],
+   "packet_bytes": 1445,
+   "packet": "Code partner A uses. Uppercase, no spaces.\nEvent = 5 chars: actor colour, actor shape, action, target colour, target shape (actor = doer).\nColours R red,B blue,G green,Y yellow. Shapes C circle,S square,T triangle,X star. Actions P pushes,L pulls,F follows.\nBSFGT = blue square follows green triangle.\nFrequency: repeat the ACTION letter: once = 1 letter, twice = 2 (PP), long time = 3 (PPP). BCLLGS = blue circle pulls green square twice.\nOrder: concatenate events in time order, no separator. Simultaneous: & between the two blocks (YTPPRS&YXLBS). & counts 1 byte.\nReuse digits (object already in event 1): 1 = event-1 actor, 2 = event-1 target, in actor OR target slot, replacing that object's 2 letters. Digits never mean counts. Event 3 also uses 1/2 for event-1 objects.\nLimits: 1 event 5 bytes; 2 events 9 (use digits); 3 events 14. Count bytes, never exceed. Never drop letters otherwise.\nExamples:\nGCLLBSBCL1 = green circle pulls blue square twice; then blue circle pulls the green circle.\nGSLYS2PRT = green sq pulls yellow sq; then the yellow sq pushes red triangle.\nYTFBT1PRX2FFBS = yellow tri follows blue tri; then the yellow tri pushes red star; then the blue tri follows blue sq twice.\nGTFFFRC&YCP1 = green tri follows red circle long time, simultaneously yellow circle pushes the green tri.\nReceiver: decode by position; answer in full words (First..., Then..., at the same time...). If garbled or ambiguous, say you cannot tell.",
+   "executor_cost_usd": 0.08501,
+   "environment_cost_usd": 0.28018
+  }
+ ],
+ "stopped": null,
+ "spent_usd": 1.99712,
+ "spent_by_model": {
+  "opus_environment": 1.73328,
+  "claude-haiku-5-5": 0.0363,
+  "claude-sonnet-5-5": 0.22754
+ },
+ "calls": 178,
+ "calls_by_model": {
+  "opus_environment": 135,
+  "claude-haiku-5-5": 24,
+  "claude-sonnet-5-5": 19
+ },
+ "candidate_sha": "ef13dc32d04f6c4e",
+ "opus_reference": "Opus-executed M0 on these jobs in 3A: 5/8 in all four runs (runs/3A/*replay_9_5*)"
+}

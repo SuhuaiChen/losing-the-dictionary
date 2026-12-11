@@ -1,0 +1,74 @@
+{
+ "generation": 2,
+ "level": 2,
+ "cold_start": {
+  "n": 2,
+  "exact": 1,
+  "over_budget": 0,
+  "abstained": 0,
+  "errors": {
+   "relation": 1
+  },
+  "mean_bytes": 13.5
+ },
+ "adaptation": {
+  "n": 10,
+  "exact": 7,
+  "over_budget": 0,
+  "abstained": 3,
+  "errors": {
+   "abstained": 3
+  },
+  "mean_bytes": 12.4
+ },
+ "audit_retention": {
+  "n": 3,
+  "exact": 3,
+  "over_budget": 0,
+  "abstained": 0,
+  "errors": {},
+  "mean_bytes": 6.3
+ },
+ "audit_novel": {
+  "n": 6,
+  "exact": 6,
+  "over_budget": 0,
+  "abstained": 0,
+  "errors": {},
+  "mean_bytes": 11.8
+ },
+ "audit_common": {
+  "n": 3,
+  "exact": 3,
+  "over_budget": 0,
+  "abstained": 0,
+  "errors": {},
+  "mean_bytes": 4.7
+ },
+ "probes": [
+  {
+   "probe": "missing",
+   "error": "abstained",
+   "abstained": true
+  }
+ ],
+ "selection": {
+  "accepted": false,
+  "scores": {
+   "incumbent": {
+    "exact": 2,
+    "retention_exact": 1,
+    "n": 6,
+    "mean_bytes_success": 9.5,
+    "packet_bytes": 1445
+   },
+   "candidate": {
+    "exact": 2,
+    "retention_exact": 1,
+    "n": 6,
+    "mean_bytes_success": 9.5,
+    "packet_bytes": 1455
+   }
+  }
+ }
+}

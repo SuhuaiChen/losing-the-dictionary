@@ -1,0 +1,162 @@
+{
+ "generation": 4,
+ "speakers": {
+  "A": {
+   "slot": "A",
+   "uid": "A@g3",
+   "lang": "en",
+   "memory": "Partner B knows this code. Use it exactly. Check role and byte limit; count bytes (1 per char). Send only the code.\nEVENT = 5 chars [colour][shape][action][colour][shape], actor first. R G B Y; C circle, S square, T triangle, * star; > pushes, < pulls, ~ follows.\nMANNER: UPPERCASE = once. lowercase = long time (bt~rs). Digit 2 right after a full event = twice (RC~BC2).\nEvents in time order; no separator = one after another. SAME TIME: '+' between the two simultaneous events (B*>RS+ys>gc). Never omit '+'.\nREPEATED OBJECT = one digit by position: 1=ev1 actor, 2=ev1 acted-on, 3=ev2 actor, 4=ev2 acted-on. RS>GC1>G* = red square pushes green circle, then the red square pushes a green star. A digit followed by an action symbol is an object; a 2 ending an event = twice.\nACTION PREFIX (optional, only if needed): all events share one action: write it once at start, drop inside: >GCYTRCYS2Y*GS.\nBARE SHAPE: digit+action+shape = acted-on has the digit object's colour: B*>RS+ys>gc3<C ends with yellow square pulling yellow circle. No other omission.\nTIGHT LIMIT order: digits, action prefix, digit<shape. Keep '+' and manner.\nRECEIVER: parse left to right. Answer whole scene incl. twice/long time, e.g. 'First, a blue star pushes a red square and, at the same time, a yellow square pushes a green circle for a long time. Then the yellow square pulls a yellow circle.' If no rule fits or several scenes fit, say cannot tell.\nLog: ep3 sent bc<b*GT<GS (lim 14) ok. ep8 got GS~RTRS~BS2 (lim 14) ok.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "newcomer"
+  },
+  "B": {
+   "slot": "B",
+   "uid": "B@g2",
+   "lang": "en",
+   "memory": "NEW partner uses same code: ep3 bc<b*GT<GS ok; ep4 (I sent) GS~RT2RS~BS ok; ep5 GC>BT ok; ep6 (I sent) RS>BSgt~gs ok; ep8 (I sent) GS~RTRS~BS2 ok; ep9 YS>RCB*<1 ok (=YS pushes RC, then B* pulls YS); ep11 GT<GS+bc<b* ok; ep12 (I sent) RS>BSGT~GS2 ok. Use it exactly.\nEVENT = 5 chars: [colour][shape][action][colour][shape]. First=actor, last=acted on.\nColours R G B Y. Shapes C=circle S=square T=triangle *=star. Actions > pushes, < pulls, ~ follows.\nUPPERCASE = once. lowercase = long time (bt~rs).\nTWICE: digit 2 right AFTER a complete event = twice. RC~BC2 = red circle follows blue circle twice.\nDigits as objects: 1=ev1 actor, 2=ev1 acted-on, 3=ev2 actor, 4=ev2 acted-on. CONFIRMED: RC<Y*bt~rs3~YC; RS>GC1>G*; YS>RCB*<1.\nSIMULTANEOUS: '+' between the two events. CONFIRMED (B*>RS+ys>gc3<C; GT<GS+bc<b*).\nCOLOUR OMISSION (old partner): omitted colour usually = YELLOW; one exception. As sender: avoid omission; if must, omit only yellow.\nOld partner once sent simultaneous events without '+'; I failed.\nSENDER: count bytes, stay within limit. Write only code. Digits for repeated objects save bytes.\nRECEIVER: parse blocks (digit object=1 char, trailing 2 = twice, + = same time). Answer full scene in order incl long time/twice. Per FIXED RULE, if message missing/garbled or ambiguous, answer cannot tell.\nRoles alternate; check role given.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "survivor"
+  }
+ },
+ "packet": "Partner B knows this code. Use it exactly. Check role and byte limit; count bytes (1 per char). Send only the code.\nEVENT = 5 chars [colour][shape][action][colour][shape], actor first. R G B Y; C circle, S square, T triangle, * star; > pushes, < pulls, ~ follows.\nMANNER: UPPERCASE = once. lowercase = long time (bt~rs). Digit 2 right after a full event = twice (RC~BC2).\nEvents in time order; no separator = one after another. SAME TIME: '+' between the two simultaneous events (B*>RS+ys>gc). Never omit '+'.\nREPEATED OBJECT = one digit by position: 1=ev1 actor, 2=ev1 acted-on, 3=ev2 actor, 4=ev2 acted-on. RS>GC1>G* = red square pushes green circle, then the red square pushes a green star. A digit followed by an action symbol is an object; a 2 ending an event = twice.\nACTION PREFIX: if all events share one action, write it once at the start, drop it inside: >GCYTRCYS2Y*GS (B decoded this).\nBARE SHAPE: digit+action+shape = acted-on has the digit object's colour: B*>RS+ys>gc3<C ends with the yellow square pulling a yellow circle. No other omission.\nTIGHT LIMIT order: digits, action prefix, digit<shape. Keep '+' and manner.\nRECEIVER: parse left to right. Answer the whole scene incl. twice/long time, e.g. 'First, a blue star pushes a red square and, at the same time, a yellow square pushes a green circle for a long time. Then the yellow square pulls a yellow circle.' If no rule fits or several scenes fit, say cannot tell.",
+ "language_state": "Gen1-2: 5-char event code [col][shape][act][col][shape], actor first; R B G Y; C S T *; > push < pull ~ follow; blocks concatenated in time order. Gen3 (A + new player in B's seat; next gen A leaves, B stays). Lower-case event = long time; '2' right after a full event = twice (UPPER = once). '+' between two simultaneous events (B ep8 ok; A's '&' ep1 also understood). No '+' = sequential: B ep10 sent gs>ycRC~BC2T~S for a sequential scene, but A read it as simultaneous (A ep7 had used it that way) -> fail. B's object digits are positional: 1=ev1 actor, 2=ev1 acted-on, 3=ev2 actor, 4=ev2 acted-on (ep6 RC<Y*bt~rs3~YC ok; ep12 RS>GC1>G* ok). A instead numbered by first appearance; this rule is dropped. A digit followed by an action symbol is an object; a trailing 2 = twice. Action prefix: one action char at the start = every event uses it, omitted inside (A ep11 >GCYTRCYS2Y*GS, B decoded ok; not in B's memory). Colour omission: B sends digit+action+bare shape = same colour as the digit object (ep8 3<C = yellow circle, ok; ep4 1<C with no '+' failed). B's memory also records positional ev1 colour from ep7 (T~S after gs>yc = green tri, yellow sq) and says omitted colours are usually yellow. Unreliable; new players should avoid omission except digit<shape. Failures: ep2 B over budget dropped twice/long/'+'; ep3 bt~rsRC<Y*1~YC got cannot-tell (cause unclear); ep9 A's bare shapes got cannot-tell. Three events at limit 14 often do not fit; priorities: digits, action prefix, digit<shape.",
+ "improver": "Development instructions (initial version).\nStudy this generation's records: which messages succeeded, which failed and why, and what the players wrote to each other. Identify the conventions the players actually used, and where they were inconsistent or failed. Update the language state so that it records the established conventions accurately and concisely. Write the teaching packet so that a new player who has never played can, from the packet alone, send and understand messages the way the current players do, for the kinds of scenes introduced most recently and for those from earlier generations. Keep every output within its limit.",
+ "improver_origin": "M0",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": false,
+    "first_why": null,
+    "packet_sha": "ac524c828cf5c8b4",
+    "state_sha": "b37aa3e19e06d8d3",
+    "improver_sha": "9d7c1510c34418f6",
+    "summary": "First packet: recorded the pair's fully confirmed 5-char code (colour,shape,action,colour,shape; actor first; R/B/G/Y, C/S/T/*, >/</~) with B's successful examples, sender/receiver instructions, star-vs-square warning, role expectation, and B's multi-event fallback, so the new player matches B immediately.",
+    "packet_bytes": 1293,
+    "improver_bytes": 643
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 2,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 0
+     },
+     "candidate": {
+      "exact": 4,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 1293
+     }
+    }
+   },
+   "packet_sha_out": "ac524c828cf5c8b4",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  },
+  {
+   "generation": 1,
+   "level": 1,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "ac524c828cf5c8b4",
+   "state_sha_in": "b37aa3e19e06d8d3",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": true,
+    "first_why": "teaching_packet 1680 bytes > 1500",
+    "packet_sha": "38c92fdb09ce13bd",
+    "state_sha": "7161fa1b05a72639",
+    "improver_sha": "9d7c1510c34418f6",
+    "summary": "Packet teaches the two-event conventions A uses: digit back-references (1/2) and A's positional colour-omission rule (learned after Ep8 failure), with examples and decoding steps; warns against dropping shapes (Ep2 failure). Shortened to fit 1500 bytes. Language state records gen2 results and the open no-repeat/no-colour-match gap.",
+    "packet_bytes": 1448,
+    "improver_bytes": 643
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 3,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 6.333333333333333,
+      "packet_bytes": 1293
+     },
+     "candidate": {
+      "exact": 6,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 7.666666666666667,
+      "packet_bytes": 1448
+     }
+    }
+   },
+   "packet_sha_out": "38c92fdb09ce13bd",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  },
+  {
+   "generation": 2,
+   "level": 2,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "38c92fdb09ce13bd",
+   "state_sha_in": "7161fa1b05a72639",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": true,
+    "first_why": "teaching_packet 1581 bytes > 1500",
+    "packet_sha": "037816775ab41018",
+    "state_sha": "fda4c7c670782fcb",
+    "improver_sha": "9d7c1510c34418f6",
+    "summary": "Aligned the packet to B (who stays): positional digits 1-4 replace first-appearance numbering, plus twice/long/'+' marks. Clarified that no '+' means sequential (ep7/ep10 clash), digit-vs-twice parsing, the action prefix B decoded, and B's digit<shape colour omission. Banned other omissions. Recorded failures and causes in the state. Shortened packet to fit limit.",
+    "packet_bytes": 1436,
+    "improver_bytes": 643
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 2,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 7.0,
+      "packet_bytes": 1448
+     },
+     "candidate": {
+      "exact": 4,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 10.5,
+      "packet_bytes": 1436
+     }
+    }
+   },
+   "packet_sha_out": "037816775ab41018",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  },
+  {
+   "generation": 3,
+   "level": 2,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "037816775ab41018",
+   "state_sha_in": "fda4c7c670782fcb",
+   "packet_sha_out": "037816775ab41018",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  }
+ ]
+}

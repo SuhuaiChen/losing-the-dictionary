@@ -1,0 +1,28 @@
+{
+ "mock": false,
+ "this_pass_spent_usd": 20.7637,
+ "this_pass_done": 2358,
+ "total_spent_usd": 20.7637,
+ "total_replies": 2358,
+ "skipped_for_cap": 0,
+ "exceptions": 0,
+ "by_condition": {
+  "A_rule_kept": {
+   "wrong": 43,
+   "correct": 521,
+   "cannot_tell": 222
+  },
+  "B_rule_removed": {
+   "correct": 640,
+   "wrong": 88,
+   "cannot_tell": 57,
+   "invalid": 1
+  },
+  "C_calibrated": {
+   "cannot_tell": 154,
+   "correct": 568,
+   "wrong": 63,
+   "invalid": 1
+  }
+ }
+}

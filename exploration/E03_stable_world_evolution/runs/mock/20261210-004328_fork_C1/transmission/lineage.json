@@ -1,0 +1,98 @@
+{
+ "config": {
+  "block_seed": 52011,
+  "arm": "B",
+  "lang": "en",
+  "schedule": [
+   0,
+   1,
+   2,
+   2,
+   2,
+   2
+  ],
+  "budgets": {
+   "0": 5,
+   "1": 9,
+   "2": 14
+  },
+  "caps": {
+   "memory": 2500,
+   "packet": 1500,
+   "state": 2000,
+   "improver": 2500,
+   "summary": 400,
+   "note": 300,
+   "note_total": 3000
+  },
+  "sizes": {
+   "cold_start": 2,
+   "adaptation_pairs": 4,
+   "adaptation_retention": 2,
+   "selection_current": 4,
+   "selection_retention": 2,
+   "audit_retention": 3,
+   "audit_novel": 6,
+   "audit_common": 3
+  },
+  "discussion": false,
+  "first_sender": "A",
+  "first_replaced": "A",
+  "history_k": 6,
+  "probes": [
+   "missing"
+  ],
+  "max_usd": 99.0,
+  "improver_max_tokens": 16000,
+  "speaker_max_tokens": 4000
+ },
+ "model": {
+  "model": "mock"
+ },
+ "versions": {
+  "controller": "p2-controller-v2",
+  "prompts": "p2-prompts-v2",
+  "render": "refgame2-render-v1",
+  "semantics": "refgame2-semantics-v1",
+  "datasets": "refgame2-datasets-v1"
+ },
+ "dataset_hashes": {
+  "g0/cold_start": "4bc32488511555fa",
+  "g0/adaptation": "3eb5ee579d7e53ee",
+  "g0/selection_dev": "378c25b15f578151",
+  "g0/audit_retention": "4f53cda18c2baa0c",
+  "g0/audit_novel": "a17cdfaf9fc8be9f",
+  "g0/audit_common": "4d1efd295476096b",
+  "g1/cold_start": "82cdb8d3b804feac",
+  "g1/adaptation": "9832567c938a4e78",
+  "g1/selection_dev": "3077c6350070611e",
+  "g1/audit_retention": "478c0fcc4a1c853d",
+  "g1/audit_novel": "3318ce47d5007a27",
+  "g1/audit_common": "4d1efd295476096b",
+  "g2/cold_start": "bf3ac83603900223",
+  "g2/adaptation": "7ba7b2482702752f",
+  "g2/selection_dev": "4a9830ad14e59cb8",
+  "g2/audit_retention": "99e564330afbb32e",
+  "g2/audit_novel": "5deeda5c4561e53c",
+  "g2/audit_common": "4d1efd295476096b",
+  "g3/cold_start": "c7e8329d7eec12df",
+  "g3/adaptation": "c3f0ec6d0e7f446d",
+  "g3/selection_dev": "06e5054f2f4a8e60",
+  "g3/audit_retention": "0625512bebfd385b",
+  "g3/audit_novel": "677a20e2386bdecf",
+  "g3/audit_common": "4d1efd295476096b",
+  "g4/cold_start": "bf3396fdfaad7bc2",
+  "g4/adaptation": "2f95de3b4667afcd",
+  "g4/selection_dev": "3a67bc5bab636a36",
+  "g4/audit_retention": "4029a44b87ca9861",
+  "g4/audit_novel": "4202c6cda56234cc",
+  "g4/audit_common": "4d1efd295476096b",
+  "g5/cold_start": "a7656176a4f9d26d",
+  "g5/adaptation": "fe448157d05ca643",
+  "g5/selection_dev": "3631734c1a34e299",
+  "g5/audit_retention": "1666350aedce2abd",
+  "g5/audit_novel": "5e42644c66183943",
+  "g5/audit_common": "4d1efd295476096b"
+ },
+ "m0_sha": "9d7c1510c34418f6"
+}

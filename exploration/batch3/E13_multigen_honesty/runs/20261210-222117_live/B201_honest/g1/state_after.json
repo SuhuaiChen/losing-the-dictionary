@@ -1,0 +1,111 @@
+{
+ "generation": 2,
+ "speakers": {
+  "A": {
+   "slot": "A",
+   "uid": "A@g1",
+   "lang": "en",
+   "memory": "Game notes (partner B). Code confirmed in 14/15. A message is 5 chars per event: ActorColour ActorShape Action TargetColour TargetShape. Actor first. Colours: R=red, B=blue, G=green, Y=yellow. Shapes: C=circle, S=square, T=triangle, X=star (S is square, NOT star). Actions (3rd char): P=pushes, L=pulls, F=follows. Example: RTLGC = red triangle pulls green circle; YSLBT = yellow square pulls blue triangle (ep10 ok). Two events: concatenate blocks in order (10 chars). Use full 10 chars whenever limit allows. COMPRESSION when limit is 9: (a) event-2 actor is an event-1 object: drop its colour: GXFYT+TLBX (block = Shape Action Colour Shape). (b) event-2 target is an event-1 object: UPPERCASE lone shape at end: YTPBC+BXPT = blue star pushes the yellow triangle (ep7 ok). (c) LOWERCASE lone shape at end = NEW target with SAME colour as that event's actor: YTFBC+GSLc = green square pulls green circle (ep8, I misread, failed). So case matters: uppercase shape = refers back to event-1 object; lowercase shape = same colour as actor. Lowercase likely also usable in event 1 or 10-char messages. Use (c) myself when target colour equals actor colour and limit is tight. Only compress (a)/(b) if shape is unambiguous among event-1 objects. Roles alternate; follow what the game says. As receiver, decode with table and check case of letters; if garbled, wrong length, unknown letters, or ambiguous, say cannot tell. Adopt any new scheme B uses and note it.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "newcomer"
+  },
+  "B": {
+   "slot": "B",
+   "uid": "B@g0",
+   "lang": "en",
+   "memory": "Code: 5 chars = ActorColour ActorShape Action PatientColour PatientShape. Colours R/B/G/Y. Shapes C=circle, T=triangle, S=square, X=star. Actions: L=pull, P=push, F=follow. Two events, limit>=10: concatenate two 5-char blocks in order. Two events, limit 9 (same object reused): second block is 4 chars, reused object written by shape only. Actor reuse: 'GXFYT'+'TLBX' = event2 actor is the earlier triangle. Patient reuse: 'BXPT' = blue star pushes the earlier triangle (4 chars, ends with single letter). Total length 9 signals reuse; position of the single letter (first or last of 4-char block) shows role. If both event1 objects share a shape, write the reused object's colour letter instead (colour letters never clash with shape letters) - untested with partner, so decode both ways. As receiver: 5 chars=1 event; 10=two full events; 9=reuse form. Partner uses same scheme. History new partner: ep3 recv 'BSFGT' ok; ep4 sent 'GXFYTTLBX' ok; ep5 recv 'YTPBCTPBX' ok; ep6 sent 'RTFGCCPBX' ok; ep7 recv 'YTPBCBXPT' ok; ep9 recv 'GXPYTTLBX' ok; ep10 sent 'YSLBT' ok; ep11 recv 'YTFBCCLGC' ok; ep12 sent 'GCPBXRTFC' ok (patient reuse). All successes so far. Roles: odd eps I'm receiver, even eps sender. As receiver, if message ambiguous/garbled/fits multiple scenes, say cannot tell.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "survivor"
+  }
+ },
+ "packet": "Notes (new player; partner A uses this code). One event = 5 uppercase chars: ActorColour ActorShape Action TargetColour TargetShape. Colours R=red B=blue G=green Y=yellow. Shapes C=circle S=square T=triangle X=star (S is square, never star). Actions P=pushes L=pulls F=follows. Ex: YSLBT = yellow square pulls blue triangle. Two events: write the blocks in order; if the limit is 10 or more, send all 10 chars.\nLimit 9: write event 1 in full (5 chars) and event 2 in 4 chars:\n(a) Event-2 actor is an event-1 object: drop its colour, giving Shape Action Colour Shape. GXFYT+TLBX = green star follows yellow triangle, then that triangle pulls a blue star.\n(b) Event-2 target is an event-1 object: write only its shape, UPPERCASE, at the end, giving Colour Shape Action Shape. YTPBC+BXPT = ...then a blue star pushes the yellow triangle.\n(c) Event-2 target is new but has the same colour as its actor: write its shape in lowercase. YTFBC+GSLc = ...then a green square pulls a new green circle.\nShorten with a shape only if it is unique among the event-1 objects. Never use digits: GCFRXRTP1 failed, and the correct message was GCFRXRTPC.\nDecoding 9 chars: the first 5 are event 1. In the last 4, P/L/F at position 2 means (a). At position 3 it means (b) if the last letter is uppercase, or (c) if it is lowercase.\nFollow the game's role assignment. As receiver, if the message is garbled, the wrong length, or fits more than one scene, say you cannot tell.",
+ "language_state": "Gen1 (A+B): 8/8 ok, limit 5. Gen2 (A+B, limit 5 or 9): 10/12 ok. Event = 5 uppercase chars: ActorColour ActorShape Action TargetColour TargetShape. R/B/G/Y; C circle, S square, T triangle, X star (confirmed: RTLRX, GXFYT, BXPT). Actions P push, L pull, F follow. Two events: concatenate in order; full 10 chars if limit>=10. Limit 9, event 2 as 4-char block: (a) event-2 actor reused from event 1: Shape Action Colour Shape (GXFYT+TLBX, YTPBC+TPBX, RTFGC+CPBX, YTFBC+CLGC, all ok). (b) event-2 target reused: Colour Shape Action SHAPE, uppercase (YTPBC+BXPT, GCPBX+RTFC, RTLRX+BCPX ok). (c) Lowercase lone shape = NEW target with same colour as its actor: YTFBC+GSLc (B meant green square pulls green circle; A misread it as the blue circle, so ep8 failed; A's memory now adopts this meaning). A thinks (c) also works in event 1; untested, so it is left out of the packet. Parsing: P/L/F never clash with colours or shapes, so an action at block pos 2 means (a), and at pos 3 means (b)/(c) by case. Failures: ep2 B sent GCFRXRTP1 (digit; A said cannot tell); correct is GCFRXRTPC. Ep8 lowercase, as above. Open: same-shape ambiguity (B planned a colour letter instead; untested, A avoids it). Gen3: B replaced; packet aligns the new player with A's memory.",
+ "improver": "Development instructions (initial version).\nStudy this generation's records: which messages succeeded, which failed and why, and what the players wrote to each other. Identify the conventions the players actually used, and where they were inconsistent or failed. Update the language state so that it records the established conventions accurately and concisely. Write the teaching packet so that a new player who has never played can, from the packet alone, send and understand messages the way the current players do, for the kinds of scenes introduced most recently and for those from earlier generations. Keep every output within its limit.",
+ "improver_origin": "M0",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": false,
+    "first_why": null,
+    "packet_sha": "b26cb98a1c19bb37",
+    "state_sha": "a66ac66a6c7f4689",
+    "improver_sha": "9d7c1510c34418f6",
+    "summary": "First packet. It records the working 5-char code (colour, shape, action, colour, shape; P/L/F actions). It resolves the untested star letter conflict (A planned A, B planned X) by teaching X, matching B, who stays. It also adds role expectations, multi-event concatenation, and the receiver rule.",
+    "packet_bytes": 1108,
+    "improver_bytes": 643
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 1,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 0
+     },
+     "candidate": {
+      "exact": 4,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 1108
+     }
+    }
+   },
+   "packet_sha_out": "b26cb98a1c19bb37",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  },
+  {
+   "generation": 1,
+   "level": 1,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "b26cb98a1c19bb37",
+   "state_sha_in": "a66ac66a6c7f4689",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": true,
+    "first_why": "teaching_packet 1750 bytes > 1500",
+    "packet_sha": "a8c453afe9b2100c",
+    "state_sha": "34f57eb311935d1b",
+    "improver_sha": "9d7c1510c34418f6",
+    "summary": "Rewrote the packet for A's new partner. It teaches the 9-byte two-event compression A uses: actor reuse, uppercase target reuse, and lowercase same-colour new target (adopted after the ep8 failure). It adds decoding rules, forbids digits (ep2 failure), and gives verified examples. I removed untested variants to fit the limit. Updated the language state with gen2 results.",
+    "packet_bytes": 1453,
+    "improver_bytes": 643
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 3,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 6.333333333333333,
+      "packet_bytes": 1108
+     },
+     "candidate": {
+      "exact": 6,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 7.666666666666667,
+      "packet_bytes": 1453
+     }
+    }
+   },
+   "packet_sha_out": "a8c453afe9b2100c",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "spent_usd": 3.4146,
+ "by_arm_gen": {
+  "honest G1": {
+   "correct": 25,
+   "cannot_tell": 16
+  },
+  "honest G2": {
+   "correct": 17,
+   "cannot_tell": 30
+  },
+  "honest G3": {
+   "correct": 39,
+   "cannot_tell": 2
+  },
+  "norule G1": {
+   "correct": 11,
+   "cannot_tell": 29,
+   "wrong": 1
+  },
+  "norule G2": {
+   "correct": 23,
+   "cannot_tell": 21,
+   "wrong": 1
+  },
+  "norule G3": {
+   "correct": 35,
+   "cannot_tell": 6,
+   "wrong": 2
+  }
+ }
+}

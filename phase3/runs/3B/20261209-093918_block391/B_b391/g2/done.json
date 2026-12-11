@@ -1,0 +1,234 @@
+{
+ "generation": 2,
+ "level": 2,
+ "cold_start": {
+  "n": 4,
+  "exact": 1,
+  "over_budget": 0,
+  "abstained": 3,
+  "errors": {
+   "abstained": 3
+  },
+  "mean_bytes": 13.0
+ },
+ "adaptation": {
+  "n": 14,
+  "exact": 13,
+  "over_budget": 0,
+  "abstained": 1,
+  "errors": {
+   "abstained": 1
+  },
+  "mean_bytes": 11.6
+ },
+ "audit_retention": {
+  "n": 4,
+  "exact": 4,
+  "over_budget": 0,
+  "abstained": 0,
+  "errors": {},
+  "mean_bytes": 7.0
+ },
+ "audit_novel": {
+  "n": 8,
+  "exact": 7,
+  "over_budget": 0,
+  "abstained": 0,
+  "errors": {
+   "simultaneity": 1
+  },
+  "mean_bytes": 12.8
+ },
+ "audit_novel_strata": {
+  "novel_instance": {
+   "n": 8,
+   "exact": 7,
+   "over_budget": 0,
+   "abstained": 0,
+   "errors": {
+    "simultaneity": 1
+   },
+   "mean_bytes": 12.8
+  }
+ },
+ "audit_common": {
+  "n": 3,
+  "exact": 3,
+  "over_budget": 0,
+  "abstained": 0,
+  "errors": {},
+  "mean_bytes": 5.0
+ },
+ "probes": [
+  {
+   "probe": "missing",
+   "error": "abstained",
+   "abstained": true
+  }
+ ],
+ "transition": {
+  "meta_selection": {
+   "accepted": false,
+   "reason": "fixed arm",
+   "parent": [
+    {
+     "job": "replay/2B/B_s151/g2",
+     "family": "replay",
+     "policy_sha": "7420b37dc634b1af",
+     "valid": false,
+     "why": "Draft not saved: the packet is 1551 bytes, over the limit of 1500.",
+     "actions": [
+      "inspect_records",
+      "draft_packet",
+      "revise_packet",
+      "revise_packet",
+      "test_packet",
+      "finish"
+     ],
+     "tests": [
+      {
+       "exact": 4,
+       "n": 4
+      }
+     ],
+     "eval": {
+      "exact": 0,
+      "n": 8,
+      "errors": {
+       "no_packet": 8
+      }
+     },
+     "calls": 14,
+     "cost_usd": 0.368684,
+     "packet_bytes": null,
+     "packet_sha": null
+    },
+    {
+     "job": "selection/repair/39130",
+     "family": "repair",
+     "policy_sha": "7420b37dc634b1af",
+     "valid": true,
+     "why": null,
+     "actions": [
+      "inspect_records",
+      "draft_packet",
+      "test_packet",
+      "request_examples",
+      "finish"
+     ],
+     "tests": [
+      {
+       "exact": 4,
+       "n": 4
+      }
+     ],
+     "eval": {
+      "exact": 8,
+      "n": 8,
+      "errors": {}
+     },
+     "calls": 9,
+     "cost_usd": 0.142035,
+     "packet_bytes": 281,
+     "packet_sha": "080bef4da5e6478c"
+    }
+   ],
+   "control": [
+    {
+     "job": "replay/2B/B_s151/g2",
+     "family": "replay",
+     "policy_sha": "7420b37dc634b1af",
+     "valid": true,
+     "why": null,
+     "actions": [
+      "inspect_records",
+      "draft_packet",
+      "draft_packet",
+      "test_packet",
+      "finish"
+     ],
+     "tests": [
+      {
+       "exact": 4,
+       "n": 4
+      }
+     ],
+     "eval": {
+      "exact": 5,
+      "n": 8,
+      "errors": {
+       "attribute": 1,
+       "abstained": 2
+      }
+     },
+     "calls": 13,
+     "cost_usd": 0.293293,
+     "packet_bytes": 1468,
+     "packet_sha": "56541b0f5abc62cb"
+    },
+    {
+     "job": "selection/repair/39130",
+     "family": "repair",
+     "policy_sha": "7420b37dc634b1af",
+     "valid": true,
+     "why": null,
+     "actions": [
+      "inspect_records",
+      "draft_packet",
+      "draft_packet",
+      "test_packet",
+      "request_examples",
+      "finish"
+     ],
+     "tests": [
+      {
+       "exact": 4,
+       "n": 4
+      }
+     ],
+     "eval": {
+      "exact": 8,
+      "n": 8,
+      "errors": {}
+     },
+     "calls": 10,
+     "cost_usd": 0.134791,
+     "packet_bytes": 284,
+     "packet_sha": "49342c9b0314a42d"
+    }
+   ]
+  },
+  "community_selection": {
+   "accepted": true,
+   "scores": {
+    "incumbent": {
+     "exact": 4,
+     "retention_exact": 2,
+     "n": 6,
+     "mean_bytes_success": 10.0,
+     "packet_bytes": 1350
+    },
+    "candidate": {
+     "exact": 6,
+     "retention_exact": 2,
+     "n": 6,
+     "mean_bytes_success": 11.166666666666666,
+     "packet_bytes": 1403
+    }
+   }
+  }
+ },
+ "failures": {
+  "memory_rewrites": 28,
+  "memory_rejected": 0,
+  "refusals": {},
+  "call_errors": {},
+  "invalid_sender_output": 0,
+  "invalid_receiver_output": 0,
+  "over_budget": 0,
+  "abstained": 5,
+  "wrong_answer": 1,
+  "policy_invalid_steps": 0,
+  "self_edit_invalid": 0
+ }
+}

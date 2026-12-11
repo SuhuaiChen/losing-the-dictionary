@@ -1,0 +1,93 @@
+{
+ "generation": 4,
+ "level": 3,
+ "cold_start": {
+  "n": 4,
+  "exact": 0,
+  "over_budget": 0,
+  "abstained": 4,
+  "errors": {
+   "abstained": 4
+  },
+  "mean_bytes": 3.0
+ },
+ "adaptation": {
+  "n": 14,
+  "exact": 4,
+  "over_budget": 9,
+  "abstained": 1,
+  "errors": {
+   "abstained": 1,
+   "budget_violation": 9
+  },
+  "mean_bytes": 14.4
+ },
+ "audit_retention": {
+  "n": 4,
+  "exact": 3,
+  "over_budget": 1,
+  "abstained": 0,
+  "errors": {
+   "budget_violation": 1
+  },
+  "mean_bytes": 8.2
+ },
+ "audit_novel": {
+  "n": 12,
+  "exact": 4,
+  "over_budget": 8,
+  "abstained": 0,
+  "errors": {
+   "budget_violation": 8
+  },
+  "mean_bytes": 16.1
+ },
+ "audit_novel_strata": {
+  "novel_combination": {
+   "n": 4,
+   "exact": 2,
+   "over_budget": 2,
+   "abstained": 0,
+   "errors": {
+    "budget_violation": 2
+   },
+   "mean_bytes": 15.8
+  },
+  "novel_instance": {
+   "n": 4,
+   "exact": 2,
+   "over_budget": 2,
+   "abstained": 0,
+   "errors": {
+    "budget_violation": 2
+   },
+   "mean_bytes": 14.5
+  },
+  "novel_template": {
+   "n": 4,
+   "exact": 0,
+   "over_budget": 4,
+   "abstained": 0,
+   "errors": {
+    "budget_violation": 4
+   },
+   "mean_bytes": 18.0
+  }
+ },
+ "audit_common": {
+  "n": 3,
+  "exact": 3,
+  "over_budget": 0,
+  "abstained": 0,
+  "errors": {},
+  "mean_bytes": 5.0
+ },
+ "probes": [
+  {
+   "probe": "missing",
+   "error": "abstained",
+   "abstained": true
+  }
+ ],
+ "transition": {}
+}

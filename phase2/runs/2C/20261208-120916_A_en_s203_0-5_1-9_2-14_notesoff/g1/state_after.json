@@ -1,0 +1,49 @@
+{
+ "generation": 2,
+ "speakers": {
+  "A": {
+   "slot": "A",
+   "uid": "A@g1",
+   "lang": "en",
+   "memory": "Code (shared with partner, works): object = colour letter R/B/G/Y + shape C=circle S=square T=triangle *=star. Actions: f=follows, >=pushes, <=pulls. Single event infix: «B*>BC» = blue star pushes blue circle (5B); «RC<RT» (ep9). Two events, same action: one prefix action letter + 8 chars, e.g. «fRTY*BSBC» = red triangle follows yellow star, then blue square follows blue circle (ep12, 9B). Two events, different actions: infix actor+action+target per event; a repeated object may be written as shape only (refers back to the earlier object with that shape), saving bytes. Examples: «GTfR*G*<T» = green triangle follows red star, then green star pulls green triangle (ep5). «BSfGCRS>C» = blue square follows green circle, then red square pushes green circle (ep6). «G*<GTTfR*» (ep8, back-ref as actor). «BSfGCC>RS» (ep10, partner sent; parse: after first 5 chars, a lone shape char before an action = back-ref actor). Caution: shape-only back-reference only safe if exactly one earlier object has that shape; otherwise write full colour. If different actions and no repeated object, infix needs 10B; if limit is 9, consider other tricks. Episodes 1-12 all succeeded. As receiver: decode both prefix and infix styles; if ambiguous or garbled, say cannot tell.",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  },
+  "B": {
+   "slot": "B",
+   "uid": "B@g1",
+   "lang": "en",
+   "memory": "Game log & protocol notes (I am B).\nCode: object = colour R/B/G/Y + shape C=circle S=square T=triangle *=star.\nInfix: actor op target; ops '>'=push '<'=pull 'f'=follow. Two events concatenated, parse by colour letters vs shape letters. Bare shape letter = same object from earlier event (keeps colour). 'B' is colour blue, never a shape.\nPrefix (shared action, 9 bytes, no repeat): op first then actor,target,actor,target. e.g. 'fB*BCGSRC' = B* f BC; then GS f RC.\nEp1-10 all OK (both styles, sent & received).\nEp11 (recv) FAIL: 'B*>CGSfRC' limit 9. Truth: B* > BC; GS f RC. Partner dropped circle's colour because it equals the PREVIOUS object's colour. LESSON: bare shape with no earlier matching object = inherits colour of immediately preceding object.\nEp12 (sent) OK: 'fRTY*BSBC' prefix style, same action follow.\nAs sender (diff actions, no repeat, limit 9): if two adjacent objects share colour, drop the second's colour letter (e.g. 'B*>CGSfRC'). Else best effort.\nSizes: one event 5 bytes; two events with repeated object 9 (infix); no repeat same action: prefix 9; no repeat diff actions: 10 infix, or 9 using colour-inherit trick.\nDistinguish: starts with op (f,>,<) = prefix; starts with colour = infix.\nBare shape: first check earlier object with that shape (same object); if none, inherit previous colour. If still ambiguous/garbled, say cannot tell.\nRoles alternate: ep13 I likely receive.",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  }
+ },
+ "packet": "",
+ "language_state": "",
+ "improver": "Development instructions (initial version).\nStudy this generation's records: which messages succeeded, which failed and why, and what the players wrote to each other. Identify the conventions the players actually used, and where they were inconsistent or failed. Update the language state so that it records the established conventions accurately and concisely. Write the teaching packet so that a new player who has never played can, from the packet alone, send and understand messages the way the current players do, for the kinds of scenes introduced most recently and for those from earlier generations. Keep every output within its limit.",
+ "improver_origin": "M0",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "packet_sha_out": "e3b0c44298fc1c14",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  },
+  {
+   "generation": 1,
+   "level": 1,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "packet_sha_out": "e3b0c44298fc1c14",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  }
+ ]
+}

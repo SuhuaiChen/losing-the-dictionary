@@ -1,0 +1,75 @@
+{
+ "generation": 3,
+ "speakers": {
+  "B": {
+   "slot": "B",
+   "uid": "B@g2",
+   "lang": "en",
+   "memory": "Code (confirmed eps 3-12): events concatenated, no separators. Event = ActorColour+Shape, Action, TargetColour+Shape, then optional manner suffix. Colours: R B G Y. Shapes: *=star, s=square, c=circle, t=triangle. Actions: P=pushes, L=pulls, F=follows. Manner: no suffix=once, 2=twice, ~=long time (suffix after target). Order as written = sequential. SIMULTANEOUS: '=' between two simultaneous events (e.g. 'YtL*2=tFGs~sPc' = Yt pulls Y* twice AND same time Yt follows Gs long; then Gs pushes Gc). Order within pair doesn't matter. Same colour+shape = same object.\nCOLOUR OMISSION: omitted ACTOR colour = already-mentioned object of that shape. Omitted TARGET colour = SAME COLOUR AS THE ACTOR of that event (NOT a previously mentioned object). Confirmed ep5, ep7; ep6 failed when I omitted target colour for a previously-mentioned object of different colour. When sending: omit target colour ONLY if equals actor colour; omit actor colour only if that shape already mentioned with unique colour. Never omit target colour just because object was mentioned before.\nIf over limit, look for savings (actor colour omission, ordering so actors pre-mentioned); else send best attempt.\nExamples: ep3 'B*PR*GsLG*GsLYs' (3 once events). ep4 'GsPY*~BsPY*2'. ep8 'BsPY*2GsPY*~'. ep9 'RsFYt~GsFYt'. ep10 'B*LY*' (5-byte limit). ep12 'RsFYtGsFYt~' success. Limits tight (5-14 bytes); count bytes. As receiver: if ambiguous/garbled, say cannot tell.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "newcomer"
+  },
+  "A": {
+   "slot": "A",
+   "uid": "A@g1",
+   "lang": "en",
+   "memory": "NEW PARTNER + extended scenes (up to 3 events, simultaneity, once/twice/long). Format: Colour(R/B/G/Y)+shape lowercase (c circle, s square, t triangle, * star), action UPPERCASE P push, L pull, F follow; events concatenated in order. Suffix ~ = long, 2 = twice, right after event; no suffix = once. '=' between two events = same time (WORKED ep7).\nEp3 sent OK: B*PR*GsL*GsLYs.\nEp5 sent FAIL: YtFGs~tL*2GsPc (partner read bare t as GREEN = preceding object colour).\nEp6 recv FAIL: BtFYsBcFs; partner meant bare s = earlier Ys.\nEp7 sent OK (limit 14): YtL*2=tFGs~sPc.\nEp9 sent OK: RsFYt~GsFYt.\nEp10 recv OK: B*LY* (limit 5).\nEp11 sent OK (limit 14): B*PR*GsL*~sLYs. Bare * after Gs = green star (new shape, colour of preceding actor); bare s = earlier Gs.\nEp12 recv OK: RsFYtGsFYt~.\nWORKING RULE for bare shape (shared, confirmed many times): (1) if same shape mentioned earlier -> that object (most recent); (2) else colour of immediately preceding object (ideally also = actor colour). As sender: use full colours if within limit; drop colours only where needed and rule gives right answer.\nAs receiver: apply same rule; if truly ambiguous say cannot tell.\nDitto mark \" unreliable, avoid.\nLimits tight (5 for 1 event, 9 for 2, ~14 for 3). Protocol stable; partner consistent across eps 7-12.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "survivor"
+  }
+ },
+ "packet": "",
+ "language_state": "",
+ "improver": "Development instructions (initial version).\nStudy this generation's records: which messages succeeded, which failed and why, and what the players wrote to each other. Identify the conventions the players actually used, and where they were inconsistent or failed. Update the language state so that it records the established conventions accurately and concisely. Write the teaching packet so that a new player who has never played can, from the packet alone, send and understand messages the way the current players do, for the kinds of scenes introduced most recently and for those from earlier generations. Keep every output within its limit.",
+ "improver_origin": "M0",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "candidate": {
+    "valid": false,
+    "why": "teaching_packet 1501 bytes > 1500"
+   },
+   "selection": {
+    "accepted": false,
+    "reason": "invalid candidate: teaching_packet 1501 bytes > 1500"
+   },
+   "packet_sha_out": "e3b0c44298fc1c14",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  },
+  {
+   "generation": 1,
+   "level": 1,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "candidate": {
+    "valid": false,
+    "why": "teaching_packet 1590 bytes > 1500"
+   },
+   "selection": {
+    "accepted": false,
+    "reason": "invalid candidate: teaching_packet 1590 bytes > 1500"
+   },
+   "packet_sha_out": "e3b0c44298fc1c14",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  },
+  {
+   "generation": 2,
+   "level": 2,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "packet_sha_out": "e3b0c44298fc1c14",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  }
+ ]
+}

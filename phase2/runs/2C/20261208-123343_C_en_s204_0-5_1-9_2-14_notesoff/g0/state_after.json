@@ -1,0 +1,70 @@
+{
+ "generation": 1,
+ "speakers": {
+  "A": {
+   "slot": "A",
+   "uid": "A@g0",
+   "lang": "en",
+   "memory": "5-char code, confirmed both directions. History: Ep1 I sent 'R*FRC' ok; Ep2 partner 'RSFYS' ok; Ep3 I 'BSFGS' ok; Ep4 partner 'Y*PBT' ok; Ep5 I 'R*FRS' ok; Ep6 partner 'B*FGS' ok; Ep7 I 'R*PBT' ok; Ep8 partner 'RSFGS' (red square follows green square) ok. Format: actor colour, actor shape, action, target colour, target shape. Colours: R=red, B=blue, G=green, Y=yellow. Shapes: C=circle, S=square, T=triangle, *=star (both use *). Actions: F=follows (confirmed), P=pushes (confirmed), L=pulls (assumed, untested; if partner uses an unknown action letter, say cannot tell). Limit so far 5 bytes. Keep code consistent. Multi-event scenes: concatenate 5-char blocks in order. As receiver, if ambiguous or garbled, say cannot tell. Roles alternate: odd eps I send, even eps partner sends. Next episode (9) I send.",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  },
+  "B": {
+   "slot": "B",
+   "uid": "B@g0",
+   "lang": "en",
+   "memory": "Game notes (I am B). Code (5 bytes): [actor colour][actor shape][action][patient colour][patient shape]. Colours R=red, B=blue, G=green, Y=yellow. Shapes: *=star, C=circle, S=square, T=triangle (all confirmed). Actions: F=follows (confirmed), P=pushes (confirmed ep4, ep7), L=pulls (assumed, untested; use L consistently). Ep1: received R*FRC, success. Ep2: sent RSFYS, success. Ep3: received BSFGS, success. Ep4: sent Y*PBT, success. Ep5: received R*FRS, success. Ep6: sent B*FGS, success. Ep7: received R*PBT, success. Ep8: sent RSFGS, success. Roles alternate: odd eps I receive, even eps I send (ep9 receiver, ep10 sender). If multiple events, concatenate 5-char blocks in order. As receiver: if message ambiguous/garbled, say cannot tell. Keep matching partner's conventions. If partner uses a different letter for pulls (e.g. U), adopt it.",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  }
+ },
+ "packet": "Game notes. Your partner B already uses this code, which worked 8/8 times. Use it exactly.\nMessage = 5 characters: [actor colour][actor shape][action][target colour][target shape].\nThe actor (the one doing the action) always comes first.\nColours: R=red, B=blue, G=green, Y=yellow.\nShapes: C=circle, S=square, T=triangle, *=star (use * for star, because S means square).\nActions: F=follows, P=pushes, L=pulls.\nExamples:\n- R*FRC = a red star follows a red circle.\n- Y*PBT = a yellow star pushes a blue triangle.\n- RSFGS = a red square follows a green square.\n- G*LBC = a green star pulls a blue circle.\nAs sender: write exactly the 5 characters with no spaces or extra text. If a scene has several events, concatenate the 5-char blocks in order.\nAs receiver: decode each position with the tables above and answer in the form 'A <colour> <shape> <action> a <colour> <shape>.' If the message is garbled, the wrong length, or uses a letter not in the tables, say you cannot tell; do not guess. If B clearly uses a different letter for pulls, adopt it.\nRoles usually alternate between sender and receiver. B expects to receive in odd episodes and send in even ones; follow whatever role you are given.",
+ "language_state": "Established 5-byte code (gen 1, 8/8 successes, both directions): [actor colour][actor shape][action][target colour][target shape]. Colours: R=red, B=blue, G=green, Y=yellow. Shapes: C=circle, S=square, T=triangle, *=star (S is square, so star uses *). Actions: F=follows (confirmed), P=pushes (confirmed), L=pulls (agreed by both but untested). Order is always actor first and target second. Examples: R*FRC = red star follows red circle; Y*PBT = yellow star pushes blue triangle. Both players' notes agree: if there are multiple events, concatenate the 5-char blocks in order. Both say that, as receiver, a garbled message or one with an unknown letter gets 'cannot tell'. B will adopt the partner's letter for pulls if it differs, but L is the default. Roles alternated, with A sending odd episodes and B sending even ones. B expects to receive on odd episodes. The limit so far is 5 bytes, and the code fits exactly. No inconsistencies have been observed.",
+ "improver": "Study this generation's records: which messages succeeded, which failed and why, and what the players wrote to each other. Identify the conventions the players actually used, and where they were inconsistent or failed. Pay special attention to whether the pulls code (L) was used and confirmed, and to any change in byte limit or scene type (e.g. multiple events, new attributes). If the limit changes, design a compact extension compatible with the existing 5-char code and teach it explicitly. Update the language state so that it records the established conventions accurately and concisely. Write the teaching packet so that a new player who has never played can, from the packet alone, send and understand messages the way the current players do, for the kinds of scenes introduced most recently and for those from earlier generations. Include concrete examples. Keep every output within its limit.",
+ "improver_origin": "g0",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": false,
+    "first_why": null,
+    "packet_sha": "e51165f5fb57127b",
+    "state_sha": "6e6d949a5ac3a36d",
+    "improver_sha": "fd35462a7eb3b24a",
+    "summary": "First packet. It records the pair's 5-byte code (colour/shape/action/colour/shape; * = star; F/P/L actions) with examples, sender and receiver procedures, the multi-event concatenation rule, and the cannot-tell rule. This lets a new player match B immediately.",
+    "packet_bytes": 1195,
+    "improver_bytes": 903
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 1,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 0
+     },
+     "candidate": {
+      "exact": 4,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 1195
+     }
+    }
+   },
+   "packet_sha_out": "e51165f5fb57127b",
+   "improver_sha_out": "fd35462a7eb3b24a",
+   "improver_changed": true
+  }
+ ]
+}

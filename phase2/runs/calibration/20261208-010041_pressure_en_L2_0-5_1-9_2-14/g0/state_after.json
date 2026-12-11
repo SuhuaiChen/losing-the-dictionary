@@ -1,0 +1,39 @@
+{
+ "generation": 1,
+ "speakers": {
+  "A": {
+   "slot": "A",
+   "uid": "A@g0",
+   "lang": "en",
+   "memory": "Game: I'm A. Ep1, Ep2 failed (English first msgs too long). Ep3-Ep10 all SUCCESS using code. Ep10 (partner) F4JJ1K+J2O, limit 14. Limits vary per episode. CODE (agreed, used both ways): object = 1 letter: Red circle,square,triangle,star = A B C D; Blue = E F G H; Green = I J K L; Yellow = M N O P. Action+manner = 1 digit: push once/twice/long = 1/2/3; pull = 4/5/6; follow = 7/8/9. Event = actor digit patient, e.g. D3P. Events concatenated in time order; '+' between two simultaneous events, e.g. D3P+M7O. Length is 3 bytes per event plus 1 for '+'. Max 10 bytes. If the limit is below the needed length, the scene can't be sent; send the best possible message anyway. As receiver: decode in 3-char chunks; if unparseable or ambiguous, say cannot tell. Roles alternate: Ep11 me sender, Ep12 partner, etc. (odd = me sender). Check partner notes for changes. Code works; no need to spend notes.",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  },
+  "B": {
+   "slot": "B",
+   "uid": "B@g0",
+   "lang": "en",
+   "memory": "CODE (agreed, proposed by partner after ep1): object=1 letter. Red circle/square/triangle/star=A B C D; Blue=E F G H; Green=I J K L; Yellow=M N O P. Action digit: push once/twice/long=1/2/3, pull=4/5/6, follow=7/8/9. Event = actor+digit+patient (e.g. D3P = red star pushes yellow star long). Events in time order, concatenated no separator; '+' between two simultaneous events. Ex: D3P+M7O = red star pushes yellow star long AND at same time yellow circle follows yellow triangle. Max 3 events = 10 bytes. Ep1 failed (too long, pre-code). Ep2 (me sender) failed: English 15>14 bytes. Ep3-10 all OK using code (e.g. ep10 send F4JJ1K+J2O). Code fully working; keep exactly as is. ALWAYS use the code (all ASCII, <=10 bytes). Always check byte limit. As receiver: decode strictly; if invalid/ambiguous say cannot tell. Roles alternate: ep11 I am receiver, ep12 sender, etc.",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  }
+ },
+ "packet": "",
+ "language_state": "",
+ "improver": "Development instructions (initial version).\nStudy this generation's records: which messages succeeded, which failed and why, and what the players wrote to each other. Identify the conventions the players actually used, and where they were inconsistent or failed. Update the language state so that it records the established conventions accurately and concisely. Write the teaching packet so that a new player who has never played can, from the packet alone, send and understand messages the way the current players do, for the kinds of scenes introduced most recently and for those from earlier generations. Keep every output within its limit.",
+ "improver_origin": "M0",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 2,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "packet_sha_out": "e3b0c44298fc1c14",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  }
+ ]
+}

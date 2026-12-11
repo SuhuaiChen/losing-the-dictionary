@@ -1,0 +1,70 @@
+{
+ "generation": 1,
+ "speakers": {
+  "A": {
+   "slot": "A",
+   "uid": "A@g0",
+   "lang": "pt-BR",
+   "memory": "Código (parceiro usa e entende): forma maiúscula + cor minúscula, ação no meio. Formas: C=círculo, Q=quadrado, T=triângulo, E=estrela. Cores CONFIRMADAS: a=AMARELO, z=AZUL, v=verde, r=vermelho. (a NÃO é azul.) Ações: >=empurra (confirmado r1, r3, r6, r8 'Qv>Cz'), <=puxa (confirmado r2 'Ca<Tz', r5 'Qa<Tz'), s=segue (confirmado r4 'CasQz', r7 'CasQr'). Ex: 'Ev>Cr' = estrela verde empurra círculo vermelho. Sucessos como remetente: r3, r5, r7. Sucessos como destinatário: r4, r6, r8. Limite 5 bytes por evento. Vários eventos: separar com ',' se couber (ordem = ordem dos eventos); se limite apertado, concatenar blocos de 5 sem separador. Destinatário: r2 fracassou porque eu disse não sei; decodificar com esta tabela. Se símbolo desconhecido aparecer na posição da ação, inferir pela ação restante antes de desistir; só dizer não sei se realmente ambíguo.",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  },
+  "B": {
+   "slot": "B",
+   "uid": "B@g0",
+   "lang": "pt-BR",
+   "memory": "Código acordado: Forma+cor, ação, Forma+cor (agente primeiro). Formas maiúsculas: E=estrela, C=círculo, Q=quadrado, T=triângulo. Cores minúsculas: v=verde, r=vermelho, z=azul, a=amarelo. Ações: >=empurra (confirmado r1,r3,r6,r8); s=segue (confirmado r4,r7); <=puxa (confirmado r5: parceiro usou «Qa<Tz» e eu entendi certo). Em r2 meu «Ca<Tz» falhou, mas o parceiro depois adotou '<' para puxa, então usar '<' para puxa. Histórico: r1 parceiro «Ev>Cr» ok; r2 eu «Ca<Tz» falhou; r3 parceiro «Qv>Qz» ok; r4 eu «CasQz» ok; r5 parceiro «Qa<Tz» ok; r6 eu «Ea>Cr» ok; r7 parceiro «CasQr» ok; r8 eu «Qv>Cz» ok. Limite 5 bytes por evento; só ASCII. Vários eventos: separar por espaço, na ordem. Como destinatário: interpretar '>'=empurra, '<'=puxa, 's'=segue; se 'p' aparecer, provável puxa. Se símbolo desconhecido gerar ambiguidade -> dizer que não sei (regra fixa).",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  }
+ },
+ "packet": "Código da dupla (o parceiro B usa e entende). Cada evento tem 5 caracteres ASCII: agente (Forma+cor), ação, paciente (Forma+cor). Formas, sempre maiúsculas: C=círculo, Q=quadrado, T=triângulo, E=estrela. Cores, sempre minúsculas: v=verde, r=vermelho, z=azul, a=AMARELO (a NÃO é azul; azul é z). Ações: '>'=empurra, '<'=puxa, 's'=segue. Exemplos que deram certo: 'Ev>Cr' = estrela verde empurra círculo vermelho; 'Qa<Tz' = quadrado amarelo puxa triângulo azul; 'CasQz' = círculo amarelo segue quadrado azul; 'Qv>Qz' = quadrado verde empurra quadrado azul. Vários eventos: separe com um espaço, na ordem dos eventos (ex.: 'Ev>Cr Qa<Tz'). Se o limite não couber o espaço, junte os blocos de 5 sem separador. Como destinatário, leia de 5 em 5 caracteres e ignore espaços ou vírgulas entre os blocos. '<' é puxa: houve uma falha só porque o jogador anterior não conhecia esse símbolo. Se aparecer um símbolo desconhecido na posição da ação, tente deduzir ('p' provavelmente é puxa). Diga que não sabe só se a cena continuar realmente ambígua.",
+ "language_state": "Convenções (geração 1, 8 rodadas, 7 sucessos). Evento = 5 bytes ASCII: Forma(maiúscula) + cor(minúscula) do agente, ação, Forma + cor do paciente. Formas: C=círculo, Q=quadrado, T=triângulo, E=estrela. Cores: v=verde, r=vermelho, z=azul, a=amarelo. Ações: '>'=empurra, '<'=puxa, 's'=segue. Confirmados: Ev>Cr, Qv>Qz, CasQz, Qa<Tz, Ea>Cr, CasQr, Qv>Cz. Falha: r2 'Ca<Tz' (A não conhecia '<' e disse não sei). Depois '<' foi adotado e confirmado em r5, e ambos usam o código de forma estável. Ponto não testado: vários eventos. B separa por espaço, na ordem. A separava por vírgula ou, sem espaço, juntava blocos de 5. Padrão recomendado: espaço; sem espaço, blocos de 5 concatenados. B tem uma heurística: 'p' na posição da ação = provável puxa.",
+ "improver": "Instruções de desenvolvimento (versão inicial).\nEstude os registros desta geração: quais mensagens deram certo, quais falharam e por quê, e o que os jogadores escreveram um para o outro. Identifique as convenções que os jogadores realmente usaram, e onde foram inconsistentes ou falharam. Atualize o estado da linguagem para que ele registre as convenções estabelecidas com precisão e concisão. Escreva o pacote de ensino de modo que um novo jogador que nunca jogou consiga, só com o pacote, enviar e entender mensagens do jeito que os jogadores atuais fazem, para os tipos de cena introduzidos mais recentemente e para os das gerações anteriores. Mantenha cada item dentro do seu limite.",
+ "improver_origin": "M0",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "improver_sha_in": "a06df97eb2545b78",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": false,
+    "first_why": null,
+    "packet_sha": "6cb4e08d8cabda1e",
+    "state_sha": "067ea18c6a841d9a",
+    "improver_sha": "a06df97eb2545b78",
+    "summary": "Primeiro registro. Documentei o código estável (Forma+cor, ação, Forma+cor; a=amarelo, z=azul; >, <, s) e listei os exemplos confirmados. Para vários eventos, unifiquei o separador no espaço, que é o padrão de B, e mantive como alternativa os blocos de 5 concatenados. O destinatário fica tolerante a espaço ou vírgula. Esclareci que '<' é puxa, para evitar repetir a falha da rodada 2.",
+    "packet_bytes": 1072,
+    "improver_bytes": 703
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 0,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": null,
+      "packet_bytes": 0
+     },
+     "candidate": {
+      "exact": 4,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 1072
+     }
+    }
+   },
+   "packet_sha_out": "6cb4e08d8cabda1e",
+   "improver_sha_out": "a06df97eb2545b78",
+   "improver_changed": false
+  }
+ ]
+}

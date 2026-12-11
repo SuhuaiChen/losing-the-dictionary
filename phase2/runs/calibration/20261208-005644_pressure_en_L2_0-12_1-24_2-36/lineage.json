@@ -1,0 +1,66 @@
+{
+ "config": {
+  "block_seed": 9102,
+  "arm": "A",
+  "lang": "en",
+  "schedule": [
+   2
+  ],
+  "budgets": {
+   "0": 12,
+   "1": 24,
+   "2": 36
+  },
+  "caps": {
+   "memory": 1500,
+   "packet": 1500,
+   "state": 2000,
+   "improver": 2500,
+   "summary": 400,
+   "note": 300,
+   "note_total": 3000
+  },
+  "sizes": {
+   "cold_start": 0,
+   "adaptation_pairs": 4,
+   "adaptation_retention": 2,
+   "selection_current": 0,
+   "selection_retention": 0,
+   "audit_retention": 2,
+   "audit_novel": 4,
+   "audit_common": 2
+  },
+  "discussion": true,
+  "first_sender": "A",
+  "first_replaced": "A",
+  "history_k": 6,
+  "probes": [],
+  "max_usd": 1.5,
+  "improver_max_tokens": 16000,
+  "speaker_max_tokens": 4000
+ },
+ "model": {
+  "model": "claude-opus-5-5",
+  "thinking": "adaptive",
+  "effort": "medium",
+  "provider": "anthropic",
+  "caching": "system prompt (ephemeral)",
+  "structured_output": "output_config.format json_schema"
+ },
+ "versions": {
+  "controller": "p2-controller-v1",
+  "prompts": "p2-prompts-v1",
+  "render": "refgame2-render-v1",
+  "semantics": "refgame2-semantics-v1",
+  "datasets": "refgame2-datasets-v1"
+ },
+ "dataset_hashes": {
+  "g0/cold_start": "4f53cda18c2baa0c",
+  "g0/adaptation": "26da496aea44cf2d",
+  "g0/selection_dev": "4f53cda18c2baa0c",
+  "g0/audit_retention": "542731027a55a5b5",
+  "g0/audit_novel": "05ad61cb2548b852",
+  "g0/audit_common": "09dc35b6a36a9a6c"
+ },
+ "m0_sha": "9d7c1510c34418f6"
+}

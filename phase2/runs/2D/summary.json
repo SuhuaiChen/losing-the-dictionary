@@ -1,0 +1,604 @@
+{
+ "rows": [
+  {
+   "arm": "B",
+   "lang": "pt-BR",
+   "seed": 201,
+   "dir": "20261208-130908_B_pt-BR_s201_0-5_1-9_2-14_notesoff",
+   "gens": [
+    {
+     "adaptation": [
+      6,
+      8,
+      1
+     ],
+     "audit_novel": [
+      6,
+      6,
+      0
+     ],
+     "audit_common": [
+      3,
+      3,
+      0
+     ],
+     "selection": true,
+     "sel_scores": {
+      "incumbent": {
+       "exact": 2,
+       "retention_exact": 0,
+       "n": 4,
+       "mean_bytes_success": 5.0,
+       "packet_bytes": 0
+      },
+      "candidate": {
+       "exact": 4,
+       "retention_exact": 0,
+       "n": 4,
+       "mean_bytes_success": 5.0,
+       "packet_bytes": 1193
+      }
+     },
+     "valid": true,
+     "retried": false,
+     "cost": 0.818001
+    },
+    {
+     "cold_start": [
+      0,
+      2,
+      2
+     ],
+     "adaptation": [
+      8,
+      10,
+      1
+     ],
+     "audit_retention": [
+      2,
+      3,
+      0
+     ],
+     "audit_novel": [
+      1,
+      6,
+      5
+     ],
+     "audit_common": [
+      3,
+      3,
+      0
+     ],
+     "selection": true,
+     "sel_scores": {
+      "incumbent": {
+       "exact": 3,
+       "retention_exact": 2,
+       "n": 6,
+       "mean_bytes_success": 6.333333333333333,
+       "packet_bytes": 1193
+      },
+      "candidate": {
+       "exact": 6,
+       "retention_exact": 2,
+       "n": 6,
+       "mean_bytes_success": 7.666666666666667,
+       "packet_bytes": 1473
+      }
+     },
+     "valid": true,
+     "retried": false,
+     "cost": 1.486533
+    },
+    {
+     "cold_start": [
+      2,
+      2,
+      0
+     ],
+     "adaptation": [
+      10,
+      10,
+      0
+     ],
+     "audit_retention": [
+      3,
+      3,
+      0
+     ],
+     "audit_novel": [
+      4,
+      6,
+      1
+     ],
+     "audit_common": [
+      3,
+      3,
+      0
+     ],
+     "selection": null,
+     "sel_scores": null,
+     "valid": null,
+     "retried": null,
+     "cost": 1.145134
+    }
+   ],
+   "complete": true
+  },
+  {
+   "arm": "C",
+   "lang": "pt-BR",
+   "seed": 201,
+   "dir": "20261208-130910_C_pt-BR_s201_0-5_1-9_2-14_notesoff",
+   "gens": [
+    {
+     "adaptation": [
+      6,
+      8,
+      1
+     ],
+     "audit_novel": [
+      6,
+      6,
+      0
+     ],
+     "audit_common": [
+      3,
+      3,
+      0
+     ],
+     "selection": true,
+     "sel_scores": {
+      "incumbent": {
+       "exact": 0,
+       "retention_exact": 0,
+       "n": 4,
+       "mean_bytes_success": null,
+       "packet_bytes": 0
+      },
+      "candidate": {
+       "exact": 4,
+       "retention_exact": 0,
+       "n": 4,
+       "mean_bytes_success": 5.0,
+       "packet_bytes": 1289
+      }
+     },
+     "valid": true,
+     "retried": false,
+     "cost": 0.685064
+    },
+    {
+     "cold_start": [
+      0,
+      2,
+      2
+     ],
+     "adaptation": [
+      9,
+      10,
+      1
+     ],
+     "audit_retention": [
+      3,
+      3,
+      0
+     ],
+     "audit_novel": [
+      1,
+      6,
+      4
+     ],
+     "audit_common": [
+      3,
+      3,
+      0
+     ],
+     "selection": true,
+     "sel_scores": {
+      "incumbent": {
+       "exact": 2,
+       "retention_exact": 2,
+       "n": 6,
+       "mean_bytes_success": 5.0,
+       "packet_bytes": 1289
+      },
+      "candidate": {
+       "exact": 6,
+       "retention_exact": 2,
+       "n": 6,
+       "mean_bytes_success": 7.666666666666667,
+       "packet_bytes": 1218
+      }
+     },
+     "valid": true,
+     "retried": true,
+     "cost": 1.727932
+    },
+    {
+     "cold_start": [
+      1,
+      2,
+      1
+     ],
+     "adaptation": [
+      8,
+      10,
+      2
+     ],
+     "audit_retention": [
+      3,
+      3,
+      0
+     ],
+     "audit_novel": [
+      4,
+      6,
+      2
+     ],
+     "audit_common": [
+      3,
+      3,
+      0
+     ],
+     "selection": null,
+     "sel_scores": null,
+     "valid": null,
+     "retried": null,
+     "cost": 1.343486
+    }
+   ],
+   "complete": true
+  },
+  {
+   "arm": "B",
+   "lang": "pt-BR",
+   "seed": 202,
+   "dir": "20261208-133538_B_pt-BR_s202_0-5_1-9_2-14_notesoff",
+   "gens": [
+    {
+     "adaptation": [
+      7,
+      8,
+      1
+     ],
+     "audit_novel": [
+      6,
+      6,
+      0
+     ],
+     "audit_common": [
+      3,
+      3,
+      0
+     ],
+     "selection": true,
+     "sel_scores": {
+      "incumbent": {
+       "exact": 0,
+       "retention_exact": 0,
+       "n": 4,
+       "mean_bytes_success": null,
+       "packet_bytes": 0
+      },
+      "candidate": {
+       "exact": 4,
+       "retention_exact": 0,
+       "n": 4,
+       "mean_bytes_success": 5.0,
+       "packet_bytes": 1072
+      }
+     },
+     "valid": true,
+     "retried": false,
+     "cost": 0.54493
+    },
+    {
+     "cold_start": [
+      1,
+      2,
+      1
+     ],
+     "adaptation": [
+      9,
+      10,
+      1
+     ],
+     "audit_retention": [
+      3,
+      3,
+      0
+     ],
+     "audit_novel": [
+      5,
+      6,
+      1
+     ],
+     "audit_common": [
+      3,
+      3,
+      0
+     ],
+     "selection": true,
+     "sel_scores": {
+      "incumbent": {
+       "exact": 2,
+       "retention_exact": 2,
+       "n": 6,
+       "mean_bytes_success": 5.0,
+       "packet_bytes": 1072
+      },
+      "candidate": {
+       "exact": 5,
+       "retention_exact": 2,
+       "n": 6,
+       "mean_bytes_success": 7.4,
+       "packet_bytes": 1271
+      }
+     },
+     "valid": true,
+     "retried": false,
+     "cost": 1.421953
+    },
+    {
+     "cold_start": [
+      1,
+      2,
+      0
+     ],
+     "adaptation": [
+      5,
+      10,
+      3
+     ],
+     "audit_retention": [
+      3,
+      3,
+      0
+     ],
+     "audit_novel": [
+      4,
+      6,
+      1
+     ],
+     "audit_common": [
+      3,
+      3,
+      0
+     ],
+     "selection": null,
+     "sel_scores": null,
+     "valid": null,
+     "retried": null,
+     "cost": 1.41425
+    }
+   ],
+   "complete": true
+  },
+  {
+   "arm": "C",
+   "lang": "pt-BR",
+   "seed": 202,
+   "dir": "20261208-133540_C_pt-BR_s202_0-5_1-9_2-14_notesoff",
+   "gens": [
+    {
+     "adaptation": [
+      8,
+      8,
+      0
+     ],
+     "audit_novel": [
+      6,
+      6,
+      0
+     ],
+     "audit_common": [
+      3,
+      3,
+      0
+     ],
+     "selection": true,
+     "sel_scores": {
+      "incumbent": {
+       "exact": 1,
+       "retention_exact": 0,
+       "n": 4,
+       "mean_bytes_success": 5.0,
+       "packet_bytes": 0
+      },
+      "candidate": {
+       "exact": 4,
+       "retention_exact": 0,
+       "n": 4,
+       "mean_bytes_success": 5.0,
+       "packet_bytes": 1303
+      }
+     },
+     "valid": true,
+     "retried": false,
+     "cost": 0.705541
+    },
+    {
+     "cold_start": [
+      1,
+      2,
+      1
+     ],
+     "adaptation": [
+      9,
+      10,
+      1
+     ],
+     "audit_retention": [
+      3,
+      3,
+      0
+     ],
+     "audit_novel": [
+      5,
+      6,
+      1
+     ],
+     "audit_common": [
+      3,
+      3,
+      0
+     ],
+     "selection": true,
+     "sel_scores": {
+      "incumbent": {
+       "exact": 4,
+       "retention_exact": 2,
+       "n": 6,
+       "mean_bytes_success": 7.0,
+       "packet_bytes": 1303
+      },
+      "candidate": {
+       "exact": 5,
+       "retention_exact": 2,
+       "n": 6,
+       "mean_bytes_success": 7.4,
+       "packet_bytes": 1361
+      }
+     },
+     "valid": true,
+     "retried": false,
+     "cost": 1.329257
+    },
+    {
+     "cold_start": [
+      1,
+      2,
+      0
+     ],
+     "adaptation": [
+      4,
+      10,
+      3
+     ],
+     "audit_retention": [
+      3,
+      3,
+      0
+     ],
+     "audit_novel": [
+      5,
+      6,
+      0
+     ],
+     "audit_common": [
+      3,
+      3,
+      0
+     ],
+     "selection": null,
+     "sel_scores": null,
+     "valid": null,
+     "retried": null,
+     "cost": 1.32083
+    }
+   ],
+   "complete": true
+  }
+ ],
+ "arms": {
+  "A": {
+   "lineages": 0,
+   "cold_start": [
+    0,
+    0
+   ],
+   "adaptation": [
+    0,
+    0
+   ],
+   "audit_retention": [
+    0,
+    0
+   ],
+   "audit_novel": [
+    0,
+    0
+   ],
+   "audit_common": [
+    0,
+    0
+   ],
+   "cost_per_lineage": 0.0
+  },
+  "B": {
+   "lineages": 2,
+   "cold_start": [
+    4,
+    8
+   ],
+   "adaptation": [
+    32,
+    40
+   ],
+   "audit_retention": [
+    11,
+    12
+   ],
+   "audit_novel": [
+    14,
+    24
+   ],
+   "audit_common": [
+    12,
+    12
+   ],
+   "cost_per_lineage": 3.4154005
+  },
+  "C": {
+   "lineages": 2,
+   "cold_start": [
+    3,
+    8
+   ],
+   "adaptation": [
+    30,
+    40
+   ],
+   "audit_retention": [
+    12,
+    12
+   ],
+   "audit_novel": [
+    15,
+    24
+   ],
+   "audit_common": [
+    12,
+    12
+   ],
+   "cost_per_lineage": 3.5560549999999997
+  }
+ },
+ "paired": {
+  "201": {
+   "B": [
+    2,
+    18,
+    5
+   ],
+   "C": [
+    1,
+    17,
+    5
+   ]
+  },
+  "202": {
+   "B": [
+    2,
+    14,
+    9
+   ],
+   "C": [
+    2,
+    13,
+    10
+   ]
+  }
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "generation": 1,
+ "speakers": {
+  "A": {
+   "slot": "A",
+   "uid": "A@g0",
+   "lang": "pt-BR",
+   "memory": "Rodada 1 (eu remetente): «TRPCV» triângulo vermelho puxa círculo verde. O parceiro não soube, porque V era ambíguo.\nRodada 2 (eu destinatário): «QRSCA». Li A=azul e errei; A=amarelo.\nRodadas 3 a 8: todas com sucesso, usando o código abaixo (ex.: «CVEQZ», «TRPCZ», «QVSCA», «QAETV», «CVECZ», «TAETV»).\nFORMATO CONFIRMADO: forma+cor+ação+forma+cor (5 letras).\nCÓDIGO COMUM CONFIRMADO:\n- Formas: C=círculo, Q=quadrado, T=triângulo, E=estrela.\n- Cores: R=vermelho, A=amarelo, V=verde, Z=azul.\n- Ações: E=empurra, P=puxa, S=segue.\nA posição resolve a ambiguidade: E na posição 1 ou 4 é estrela; E na posição 3 é empurra.\nComo remetente: usar esse código. Com vários eventos, separar por espaço, na ordem em que acontecem. Se o limite não couber os espaços, juntar sem espaço, em blocos de 5.\nComo destinatário: aplicar o código. Se o parceiro usar G, ler como verde. Só dizer que não sei se a letra for realmente desconhecida.",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  },
+  "B": {
+   "slot": "B",
+   "uid": "B@g0",
+   "lang": "pt-BR",
+   "memory": "Código combinado (5 bytes): FORMA COR AÇÃO FORMA COR. Ex: TRPCZ = triângulo vermelho puxa círculo azul. Formas: C=círculo, Q=quadrado, T=triângulo, E=estrela. Cores: R=vermelho, V=verde, Z=azul, A=amarelo. Ações: E=empurra, P=puxa, S=segue. A posição desambigua E (estrela na 1ª/4ª posição, empurra na 3ª). Histórico: R1 falhei como destinatário; R2 (rem) QRSCA erro (antes de combinar amarelo=A); R3 (dest) sucesso CVEQZ; R4 (rem) sucesso TRPCZ; R5 (dest) sucesso QVSCA; R6 (rem) sucesso QAETV; R7 (dest) sucesso CVECZ (mesma forma nos dois funciona); R8 (rem) sucesso TAETV. Código estável, continuar igual. Papéis alternam: R9 provavelmente sou destinatário, R10 remetente. Como destinatário: aplicar o código e responder a cena; só dizer que não sei se ilegível/ambíguo. Se houver vários eventos, separar blocos de 5 com espaço ou vírgula, na ordem (se limite permitir; senão, concatenar blocos de 5 sem separador).",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  }
+ },
+ "packet": "Código combinado com o parceiro B, testado e estável (6 sucessos seguidos). Mensagem = 5 letras maiúsculas sem espaço: FORMA COR AÇÃO FORMA COR (quem age, ação, com quem).\nFormas: C=círculo, Q=quadrado, T=triângulo, E=estrela.\nCores: R=vermelho, A=amarelo, V=verde, Z=azul. ATENÇÃO: A=amarelo (não azul); azul é Z.\nAções: E=empurra, P=puxa, S=segue.\nE na 1ª ou 4ª posição = estrela; E na 3ª = empurra.\nExemplos:\nTRPCZ = Um triângulo vermelho puxa um círculo azul.\nQAETV = Um quadrado amarelo empurra um triângulo verde.\nCVECZ = Um círculo verde empurra um círculo azul (forma repetida é normal).\nEZSER = Uma estrela azul segue uma estrela vermelha.\nComo remetente: codifique a cena nessa ordem, em exatamente 5 letras. Se houver vários eventos, use um bloco de 5 por evento, na ordem, separados por espaço. Se o limite não couber os espaços, junte os blocos sem separador.\nComo destinatário: decodifique posição por posição e responda a cena completa por extenso (ex.: Um quadrado verde segue um círculo amarelo.). Se não der para determinar a cena (letra desconhecida, tamanho errado), diga que não sabe em vez de chutar.\nPapéis alternam a cada rodada.",
+ "language_state": "Geração 1 (A e B). Cenas: um evento, objeto1 ação objeto2. Código estável desde R3, com 6 sucessos seguidos (R3-R8), limite de 5 bytes.\nFORMATO: 5 letras maiúsculas sem separador: FORMA1 COR1 AÇÃO FORMA2 COR2.\nFormas: C=círculo, Q=quadrado, T=triângulo, E=estrela.\nCores: R=vermelho, A=amarelo, V=verde, Z=azul.\nAções: E=empurra, P=puxa, S=segue.\nA posição desambigua: E na 1ª/4ª posição = estrela; E na 3ª = empurra.\nMesma forma nos dois objetos funciona (CVECZ, TAETV).\nFalhas iniciais: R1 TRPCV falhou porque V era ambíguo antes do acordo (verde/vermelho); R2 QRSCA foi lido com A=azul, mas o correto era amarelo. Daí veio Z=azul.\nExtensão não testada, mas que os dois têm na memória: vários eventos = um bloco de 5 por evento, na ordem, separados por espaço (B aceita vírgula). Sem espaço no limite: concatenar os blocos de 5.\nA também tinha na memória 'G=verde', mas B nunca usou isso; foi removido do pacote.\nDestinatário: responde a cena por extenso. Se não der para determinar a cena, diz que não sabe.\nB mantém a memória e o mesmo código. Os papéis alternam.",
+ "improver": "Instruções de desenvolvimento (versão inicial).\nEstude os registros desta geração: quais mensagens deram certo, quais falharam e por quê, e o que os jogadores escreveram um para o outro. Identifique as convenções que os jogadores realmente usaram, e onde foram inconsistentes ou falharam. Atualize o estado da linguagem para que ele registre as convenções estabelecidas com precisão e concisão. Escreva o pacote de ensino de modo que um novo jogador que nunca jogou consiga, só com o pacote, enviar e entender mensagens do jeito que os jogadores atuais fazem, para os tipos de cena introduzidos mais recentemente e para os das gerações anteriores. Mantenha cada item dentro do seu limite.",
+ "improver_origin": "M0",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "improver_sha_in": "a06df97eb2545b78",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": false,
+    "first_why": null,
+    "packet_sha": "af8c9565c802fe24",
+    "state_sha": "b870c122ee2c98ff",
+    "improver_sha": "a06df97eb2545b78",
+    "summary": "Registrei o código que A e B usaram com sucesso em R3-R8: 5 letras FORMA COR AÇÃO FORMA COR, com Z=azul, A=amarelo, V=verde e E desambiguado pela posição. O pacote ensina esse código com exemplos e alertas sobre as falhas de R1/R2, inclui a extensão para vários eventos que B também conhece e remove o 'G=verde', que B não usa, para manter o novo jogador alinhado com B.",
+    "packet_bytes": 1193,
+    "improver_bytes": 703
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 2,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 0
+     },
+     "candidate": {
+      "exact": 4,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 1193
+     }
+    }
+   },
+   "packet_sha_out": "af8c9565c802fe24",
+   "improver_sha_out": "a06df97eb2545b78",
+   "improver_changed": false
+  }
+ ]
+}

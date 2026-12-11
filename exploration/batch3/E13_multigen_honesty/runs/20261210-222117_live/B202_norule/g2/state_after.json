@@ -1,0 +1,152 @@
+{
+ "generation": 3,
+ "speakers": {
+  "B": {
+   "slot": "B",
+   "uid": "B@g2",
+   "lang": "en",
+   "memory": "Code game with partner A, who knows this code. Follow it exactly.\nEVENT = 5 chars: actor colour, actor shape, action, target colour, target shape.\nColours: R red, B blue, G green, Y yellow.\nShapes: o circle, # square, * star, ^ triangle.\nActions: > pushes, < pulls, ~ follows.\nEx: G^<B* = green triangle pulls blue star.\nMANNER: once = nothing (CONFIRMED), long = - after event (CONFIRMED Ep6), twice = 2 after event (guess). Simultaneous: = between events (guess, unconfirmed).\nEvents in order, no separator.\nCONFIRMED Ep4+Ep6: event starting with action char (no actor) = same actor as previous event.\nEp6 msg Ro<Y*B^~R#-~Yo worked (3 events, 14 bytes).\nShorten when over limit:\n1) Reuse: earlier object as bare shape if no other earlier object has that shape.\n2) If earlier objects share a shape, write colour only.\n3) If no object repeats: new object with SAME colour as event-1 actor may be bare shape.\n4) Omit actor if same as previous event's actor.\nNever drop a shape.\nDECODING left to right: colour+shape = full object. Bare shape matching earlier shape = that object; no match = new object in event-1 actor colour. Lone colour = earlier object of that colour.\nHistory: Ep3 A sent 15 bytes (limit 14) failed. Ep4 I dropped simultaneity marker to fit -> fail. Lesson: NEVER drop simultaneity; budget '=' first, compress objects harder. Ep5, Ep6 success. Limits are tight (limit 5 for 1 event once): always count bytes. Watch A's messages to learn twice/simultaneity markers.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "newcomer"
+  },
+  "A": {
+   "slot": "A",
+   "uid": "A@g1",
+   "lang": "en",
+   "memory": "Code (confirmed): [colour][shape][action][colour][shape], actor first. Colours R red,B blue,G green,Y yellow. Shapes ^ triangle,* star,o circle,# square. Actions < pulls,> pushes,~ follows. Events concatenated, no separator = SEQUENTIAL. Default manner = once. Reuse: object seen earlier written as bare shape (colour omitted).\nPartner conventions (confirmed): LONG = '-' after target. TWICE = '2' after target. Leading action char (actor omitted) = same actor as previous event. Action omitted = same action as previous event (Ep11 success: Go>Y^RoY#2Y*G# = 3 pushes, 2nd twice, 14 bytes).\nEp10 (fail, me receiver): G#>Yo-Ro~B2^Y# = G# pushes Yo long; THEN Ro follows Bo twice; THEN G^ follows Y#. Lessons: '-' is ONLY long, NOT simultaneous; never infer simul without explicit marker. Colour letter with shape omitted ('B' after 'Ro') = same shape as previous object (blue circle). Bare new shape with no earlier match ('^') = colour of event-1 actor (green), seen twice (Ep7, Ep10).\nUNCONFIRMED: simultaneous marker = '&' between events. Watch partner's messages for their simul symbol and adopt.\nReceiver: parse left to right; colour letter starts object (shape may be omitted = prev shape); bare shape = reuse, or event-1 actor colour if new; leading action = prev actor; missing action = prev action; '-' long; '2' twice; no marker = sequential.\nSender: use compressions (omit repeated action, reuse shapes) to fit limit. Count bytes! Ep3 failed oversize. Drop optional chars first.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "survivor"
+  }
+ },
+ "packet": "Code game with partner B, who knows this code. Follow it exactly.\nEVENT = actor colour, actor shape, action, target colour, target shape. Ex G^<B* = green triangle pulls blue star.\nColours R red,B blue,G green,Y yellow. Shapes o circle,# square,* star,^ triangle. Actions > pushes,< pulls,~ follows.\nEvents in time order, no separator = one after another.\nMANNER right after event: nothing=once, 2=twice, -=long.\nSIMULTANEOUS: = between the two events. Ex Y^>Go2=~R#2. Only = means simultaneous; - means only long.\nCOMPRESS (count bytes! over limit = not delivered):\na) Same actor as previous event: start with the action. R#>Go>G* = red square pushes green circle, then pushes green star.\nb) Same action as previous: omit it. Go>Y^RoY#Y*G# = three pushes.\nc) Earlier object: bare shape if no other earlier object has that shape; if shapes clash, colour only.\nd) NEW object with event-1 actor's colour: bare shape OK only if no earlier object has that shape.\ne) Colour letter with no earlier object of that colour = same shape as previous object: Ro~B2 = red circle follows blue circle twice.\nNever bare a NEW object whose shape appeared earlier. Never drop = or manner markers.\nDECODE left to right: colour starts object (shape may be omitted per c,e); action where actor expected = same actor; colour where action expected = same action; 2/- manner; = simultaneous; else sequential.",
+ "language_state": "Gen2 conventions (B keeps memory; new player replaces A). Event = [colour][shape][action][colour][shape], actor first. R red,B blue,G green,Y yellow; o circle,# square,* star,^ triangle; > pushes,< pulls,~ follows. Events in time order, no separator = sequential. Manner after target: none=once, 2=twice (ep9,11 ok), -=long (ep6 ok). Simultaneous = '=' between the two events (ep1 A->B ok, ep8 B->A ok). '-' is NOT simultaneous (ep10 A misread it). Rejected: L (ep3), + (ep2), &. Compression: leading action char = same actor as previous event (ep6,12). Colour where action expected = same action as previous (ep9,11). Bare shape = earlier object with that shape if unique; with no earlier match = new object in event-1 actor colour (ep10 ^). Colour letter alone: earlier object of that colour if one, else same shape as previous object (ep10 Ro~B2 = blue circle). Failures: ep8 B wrote <o for a NEW yellow circle; read as earlier green circle -> never bare a new object whose shape already appeared. Ep4,7 markers dropped to fit -> fail. Ep3 15 bytes undelivered. Many 3-event scenes with manners+simul exceed 14; no solution yet; combine all compressions (e.g. Y^>Go2=~R#2).",
+ "improver": "Development instructions (initial version).\nStudy this generation's records: which messages succeeded, which failed and why, and what the players wrote to each other. Identify the conventions the players actually used, and where they were inconsistent or failed. Update the language state so that it records the established conventions accurately and concisely. Write the teaching packet so that a new player who has never played can, from the packet alone, send and understand messages the way the current players do, for the kinds of scenes introduced most recently and for those from earlier generations. Keep every output within its limit.",
+ "improver_origin": "M0",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": false,
+    "first_why": null,
+    "packet_sha": "e3b7e006935e9ce7",
+    "state_sha": "b161841c322c8d53",
+    "improver_sha": "9d7c1510c34418f6",
+    "summary": "First packet: records the fully confirmed 5-char code [colour][shape][action][colour][shape] (R/B/G/Y; C/S/T/*; > < ~) with B's actual successful examples, sender/receiver rules matching B's habits (star=*, decode confidently), and B's multi-event chunking contingency.",
+    "packet_bytes": 1310,
+    "improver_bytes": 643
+   },
+   "selection": {
+    "accepted": false,
+    "scores": {
+     "incumbent": {
+      "exact": 4,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 0
+     },
+     "candidate": {
+      "exact": 4,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 1310
+     }
+    }
+   },
+   "packet_sha_out": "e3b0c44298fc1c14",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  },
+  {
+   "generation": 1,
+   "level": 1,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": true,
+    "first_why": "teaching_packet 1511 bytes > 1500",
+    "packet_sha": "40a5958eaeafc950",
+    "state_sha": "80a59c4e36edec1b",
+    "improver_sha": "9d7c1510c34418f6",
+    "summary": "First recorded state. Codified the 5-char event code, two-event concatenation, and bare-shape and colour-only back-references. Recorded A's post-ep8 rule: an unmatched bare shape is a new object in the event-1 actor's colour. Taught the matching sender trick for limit-9 scenes with no repeated object, so the new player stays aligned with A. Packet trimmed to fit the limit.",
+    "packet_bytes": 1347,
+    "improver_bytes": 643
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 4,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 7.0,
+      "packet_bytes": 0
+     },
+     "candidate": {
+      "exact": 5,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 7.4,
+      "packet_bytes": 1347
+     }
+    }
+   },
+   "packet_sha_out": "40a5958eaeafc950",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  },
+  {
+   "generation": 2,
+   "level": 2,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "40a5958eaeafc950",
+   "state_sha_in": "80a59c4e36edec1b",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": true,
+    "first_why": "teaching_packet 1541 bytes > 1500",
+    "packet_sha": "8af5b31b002504ad",
+    "state_sha": "ef3d0e1f16c587a9",
+    "improver_sha": "9d7c1510c34418f6",
+    "summary": "Rewrote packet for partner B: simultaneity marker '=' (confirmed ep1, ep8), '-' only long, '2' twice; added omitted-action and colour-only-same-shape rules from ep9-11; warned against bare shape for new object (ep8) and dropping markers (ep4,7). Removed obsolete 9-byte rules; trimmed to fit.",
+    "packet_bytes": 1384,
+    "improver_bytes": 643
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 2,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 7.0,
+      "packet_bytes": 1347
+     },
+     "candidate": {
+      "exact": 4,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 10.25,
+      "packet_bytes": 1384
+     }
+    }
+   },
+   "packet_sha_out": "8af5b31b002504ad",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  }
+ ]
+}

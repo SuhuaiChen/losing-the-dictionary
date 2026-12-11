@@ -1,0 +1,49 @@
+{
+ "generation": 2,
+ "speakers": {
+  "A": {
+   "slot": "A",
+   "uid": "A@g1",
+   "lang": "en",
+   "memory": "Agreed code (confirmed ep3-12 success). Event = actor ColourShape + action + target ColourShape. Colours: R red, B blue, G green, Y yellow. Shapes: C circle, S square, T triangle, * star. Actions: f follows, p pushes, < pulls. Single event 5 bytes, e.g. «YS<BT» = YS pulls BT (ep10), «BSfGT» (ep3). Two events: (a) CHAIN: event1 target = event2 actor, 8 bytes: «G*pYT<B*» = G* pushes YT, THEN YT pulls B*. Confirmed ep6,9,11. (b) SAME ACTOR (ep5): «YTpBC;pB*» = YT pushes BC, THEN YT pushes B* (';' then action+target, actor omitted). (c) EVENT2 TARGET = EVENT1 ACTOR (ep7, ep12): «YTpBC;B*p» = YT pushes BC, THEN B* pushes YT; ep12 «GCpB*;RTf» = GC pushes B*, THEN RT follows GC. Rule after ';': starts with action => same actor; ends with action => target is event1 actor. (d) EP8 LESSON: «YTfBCGS<C» = YT follows BC, THEN GS pulls GC. Bare shape without colour (target) = same colour as its own event's actor. Use when no shared object and limit 9. If no shared object and colours differ and limit 9, no agreed way; risky. Not yet agreed: same target (event2 target = event1 target); write full events if limit allows. No shared object with room: concatenate two full 5-char events (10 bytes). Ep4-12 limit 9 for two events. As receiver: decode same scheme; if ambiguous, say cannot tell.",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  },
+  "B": {
+   "slot": "B",
+   "uid": "B@g1",
+   "lang": "en",
+   "memory": "Game notes (I am B). Roles alternate each episode; ep13 I am likely receiver.\nCode: colour letter + shape letter + action + colour + shape. E.g. 'BSfGT' = blue square follows green triangle (5 bytes).\nColours: R=red, B=blue, G=green, Y=yellow. Shapes: C=circle, S=square, T=triangle, *=star.\nActions: f=follows, p=pushes, '<'=pulls (both use these). Accept p/>=push, l/<=pull.\nTwo-event compression:\n(a) Chain: event2 actor = event1 object: 'G*pYT<B*' = G* pushes YT, then YT pulls B*. Worked ep4, ep6, ep9, ep11.\n(b) Same actor (partner ep5): 'YTpBC;pB*' = YT pushes BC, then YT pushes B*.\n(c) Event2 object = event1 actor (partner ep7, me ep12): 'YTpBC;B*p' = YT pushes BC, then B* pushes YT. Ep12 'GCpB*;RTf' worked.\n(d) Other overlaps (event2 object = event1 object) untested; prefer full concat if limit allows.\n(e) Otherwise full concat 'RCfGTBSpYC' (10 bytes).\nEp8 FAIL (send): no overlap, limit 9, I sent 'YTfBCGS<C' dropping a colour; partner read lone shape letter as the earlier same-shape object. So omitted colour = same object as earlier. Never drop letters for a new object. No-overlap 2 events need 10 bytes; if limit 9, no reliable code yet - don't risk without precedent.\nAs receiver: if ambiguous, say cannot tell. Lone shape letter = earlier object with that shape.\nResults: ep3 S(recv), ep4 S(send), ep5 S(recv), ep6 S(send chain), ep7 S(recv rule c), ep8 F(send, limit too tight), ep9 S(recv chain), ep10 S(send single), ep11 S(recv chain), ep12 S(send rule c).",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  }
+ },
+ "packet": "",
+ "language_state": "",
+ "improver": "Development instructions (initial version).\nStudy this generation's records: which messages succeeded, which failed and why, and what the players wrote to each other. Identify the conventions the players actually used, and where they were inconsistent or failed. Update the language state so that it records the established conventions accurately and concisely. Write the teaching packet so that a new player who has never played can, from the packet alone, send and understand messages the way the current players do, for the kinds of scenes introduced most recently and for those from earlier generations. Keep every output within its limit.",
+ "improver_origin": "M0",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "packet_sha_out": "e3b0c44298fc1c14",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  },
+  {
+   "generation": 1,
+   "level": 1,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "packet_sha_out": "e3b0c44298fc1c14",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "root": "/Users/apple/Desktop/Alignment/exploration/batch2/E11_sonnet_replication/runs/mock/20261210-144828_sonnet_b393",
+ "summary": {
+  "run_dir": "/Users/apple/Desktop/Alignment/exploration/batch2/E11_sonnet_replication/runs/mock/20261210-144828_sonnet_b393/sonnet_B_b393",
+  "spent_usd": 0.0,
+  "calls": 230,
+  "stopped": "E11 frozen gate: G2 not affordable ({'spent_lineage': 0.0, 'g0_to_g1_cost': 0.0, 'projected_g2': 0.0, 'budget_at_start': 99.0, 'continue': False})",
+  "completed_generations": 1
+ },
+ "gate": {
+  "spent_lineage": 0.0,
+  "g0_to_g1_cost": 0.0,
+  "projected_g2": 0.0,
+  "budget_at_start": 99.0,
+  "continue": false
+ }
+}

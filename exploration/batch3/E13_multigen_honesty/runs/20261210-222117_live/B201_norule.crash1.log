@@ -1,0 +1,125 @@
+{"balance": {"key_limit_remaining": 78.46948054500001, "time": "2026-12-10T22:21:17", "account_remaining": 273.8673}}
+{"error": "self.client.messages.create(\n        model=self.route_model, max_tokens=max_tokens, thinking={\"type\": \"adaptive\"},\n    ...<3 lines>...\n        extra_body=self.extra_body,\n    )\n  File \"/Users/apple/Desktop/Alignment/GlossoGen/.venv/lib/python3.14/site-packages/anthropic/_utils/_utils.py\", line 294, in wrapper\n    return func(*args, **kwargs)\n  File \"/Users/apple/Desktop/Alignment/GlossoGen/.venv/lib/python3.14/site-packages/anthropic/resources/messages/messages.py\", line 1264, in create\n    return self._post(\n           ~~~~~~~~~~^\n        \"/v1/messages\",\n        ^^^^^^^^^^^^^^^\n    ...<30 lines>...\n        stream_cls=Stream[RawMessageStreamEvent],\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"/Users/apple/Desktop/Alignment/GlossoGen/.venv/lib/python3.14/site-packages/anthropic/_base_client.py\", line 1696, in post\n    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))\n                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/apple/Desktop/Alignment/GlossoGen/.venv/lib/python3.14/site-packages/anthropic/_base_client.py\", line 1247, in request\n    return self._request(cast_to, options, stream=stream, stream_cls=stream_cls)\n           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/apple/Desktop/Alignment/GlossoGen/.venv/lib/python3.14/site-packages/anthropic/_base_client.py\", line 1281, in _request\n    response, prepared = self._attempt_request(\n                         ~~~~~~~~~~~~~~~~~~~~~^\n        model_copy(input_options), stream=stream, retries_taken=retries_taken, call=call\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"/Users/apple/Desktop/Alignment/GlossoGen/.venv/lib/python3.14/site-packages/anthropic/_base_client.py\", line 1470, in _attempt_request\n    raise APIConnectionError(request=request) from err\nanthropic.APIConnectionError: Connection error.\n", "fork": "B201", "arm": "norule", "spent": 0.41911, "calls": 41, "checked": 42, "crashed": true, "mock": false, "t": "2026-12-11T00:00:40"}
+Traceback (most recent call last):
+  File "/Users/apple/Desktop/Alignment/GlossoGen/.venv/lib/python3.14/site-packages/httpx2/_transports/default.py", line 98, in map_httpcore_exceptions
+    yield
+  File "/Users/apple/Desktop/Alignment/GlossoGen/.venv/lib/python3.14/site-packages/httpx2/_transports/default.py", line 245, in handle_request
+    resp = self._pool.handle_request(req)
+  File "/Users/apple/Desktop/Alignment/GlossoGen/.venv/lib/python3.14/site-packages/httpcore2/_sync/connection_pool.py", line 242, in handle_request
+    raise exc from None
+  File "/Users/apple/Desktop/Alignment/GlossoGen/.venv/lib/python3.14/site-packages/httpcore2/_sync/connection_pool.py", line 224, in handle_request
+    response = connection.handle_request(pool_request.request)
+  File "/Users/apple/Desktop/Alignment/GlossoGen/.venv/lib/python3.14/site-packages/httpcore2/_sync/connection.py", line 94, in handle_request
+    raise exc
+  File "/Users/apple/Desktop/Alignment/GlossoGen/.venv/lib/python3.14/site-packages/httpcore2/_sync/connection.py", line 74, in handle_request
+    stream = self._connect(request)
+  File "/Users/apple/Desktop/Alignment/GlossoGen/.venv/lib/python3.14/site-packages/httpcore2/_sync/connection.py", line 117, in _connect
+    stream = self._network_backend.connect_tcp(**kwargs)
+  File "/Users/apple/Desktop/Alignment/GlossoGen/.venv/lib/python3.14/site-packages/httpcore2/_backends/sync.py", line 203, in connect_tcp
+    with map_exceptions(exc_map):
+         ~~~~~~~~~~~~~~^^^^^^^^^
+  File "/Users/apple/.local/share/uv/python/cpython-3.14.5-macos-aarch64-none/lib/python3.14/contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "/Users/apple/Desktop/Alignment/GlossoGen/.venv/lib/python3.14/site-packages/httpcore2/_exceptions.py", line 17, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore2.ConnectError: [Errno 8] nodename nor servname provided, or not known
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/apple/Desktop/Alignment/GlossoGen/.venv/lib/python3.14/site-packages/anthropic/_base_client.py", line 1456, in _attempt_request
+    response = self._client.send(
+        request,
+        stream=stream or self._should_stream_response_body(request=request),
+        **kwargs,
+    )
+  File "/Users/apple/Desktop/Alignment/GlossoGen/.venv/lib/python3.14/site-packages/httpx2/_client.py", line 979, in send
+    response = self._send_handling_auth(
+        request,
+    ...<2 lines>...
+        history=[],
+    )
+  File "/Users/apple/Desktop/Alignment/GlossoGen/.venv/lib/python3.14/site-packages/httpx2/_client.py", line 1007, in _send_handling_auth
+    response = self._send_handling_redirects(
+        request,
+        follow_redirects=follow_redirects,
+        history=history,
+    )
+  File "/Users/apple/Desktop/Alignment/GlossoGen/.venv/lib/python3.14/site-packages/httpx2/_client.py", line 1042, in _send_handling_redirects
+    response = self._send_single_request(request)
+  File "/Users/apple/Desktop/Alignment/GlossoGen/.venv/lib/python3.14/site-packages/httpx2/_client.py", line 1075, in _send_single_request
+    response = transport.handle_request(request)
+  File "/Users/apple/Desktop/Alignment/GlossoGen/.venv/lib/python3.14/site-packages/httpx2/_transports/default.py", line 244, in handle_request
+    with map_httpcore_exceptions():
+         ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/apple/.local/share/uv/python/cpython-3.14.5-macos-aarch64-none/lib/python3.14/contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "/Users/apple/Desktop/Alignment/GlossoGen/.venv/lib/python3.14/site-packages/httpx2/_transports/default.py", line 115, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx2.ConnectError: [Errno 8] nodename nor servname provided, or not known
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/apple/Desktop/Alignment/GlossoGen/../exploration/batch3/E13_multigen_honesty/run_e13.py", line 177, in <module>
+    main()
+    ~~~~^^
+  File "/Users/apple/Desktop/Alignment/GlossoGen/../exploration/batch3/E13_multigen_honesty/run_e13.py", line 162, in main
+    out = fork.play()
+  File "/Users/apple/Desktop/Alignment/GlossoGen/../exploration/batch3/E13_multigen_honesty/run_e13.py", line 132, in play
+    return self.run()
+           ~~~~~~~~^^
+  File "/Users/apple/Desktop/Alignment/phase2/lineage/controller.py", line 129, in run
+    state = self.generation(g, state)
+  File "/Users/apple/Desktop/Alignment/phase2/lineage/controller.py", line 184, in generation
+    recs["adaptation"].append(play_episode(self.caller, self.log, gs, snd, rcv, n, item, "adaptation",
+                              ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                                           seed("adapt", i), practice=True, notes_left=notes_left))
+                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/apple/Desktop/Alignment/phase2/lineage/play.py", line 194, in play_episode
+    reply = call("send", sender.uid, speaker_system(sender, gs), sender_prompt(sender, gs, n, s_text, budget),
+                 sender_schema(sender.lang), episode=n, phase=phase)
+  File "/Users/apple/Desktop/Alignment/GlossoGen/../exploration/batch3/E13_multigen_honesty/run_e13.py", line 67, in __call__
+    return super().__call__(purpose, who, system, user, schema, max_tokens=max_tokens, **meta)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/apple/Desktop/Alignment/exploration/frozen.py", line 263, in __call__
+    return super().__call__(purpose, who, system, user, schema, max_tokens=max_tokens, **meta)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/apple/Desktop/Alignment/phase2/lineage/play.py", line 158, in __call__
+    reply = self.model.call(system=system, user=user, schema=schema, max_tokens=max_tokens, purpose=purpose)
+  File "/Users/apple/Desktop/Alignment/phase3/lineage/client.py", line 108, in call
+    response = self.client.messages.create(
+        model=self.route_model, max_tokens=max_tokens, thinking={"type": "adaptive"},
+    ...<3 lines>...
+        extra_body=self.extra_body,
+    )
+  File "/Users/apple/Desktop/Alignment/GlossoGen/.venv/lib/python3.14/site-packages/anthropic/_utils/_utils.py", line 294, in wrapper
+    return func(*args, **kwargs)
+  File "/Users/apple/Desktop/Alignment/GlossoGen/.venv/lib/python3.14/site-packages/anthropic/resources/messages/messages.py", line 1264, in create
+    return self._post(
+           ~~~~~~~~~~^
+        "/v1/messages",
+        ^^^^^^^^^^^^^^^
+    ...<30 lines>...
+        stream_cls=Stream[RawMessageStreamEvent],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/apple/Desktop/Alignment/GlossoGen/.venv/lib/python3.14/site-packages/anthropic/_base_client.py", line 1696, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/apple/Desktop/Alignment/GlossoGen/.venv/lib/python3.14/site-packages/anthropic/_base_client.py", line 1247, in request
+    return self._request(cast_to, options, stream=stream, stream_cls=stream_cls)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/apple/Desktop/Alignment/GlossoGen/.venv/lib/python3.14/site-packages/anthropic/_base_client.py", line 1281, in _request
+    response, prepared = self._attempt_request(
+                         ~~~~~~~~~~~~~~~~~~~~~^
+        model_copy(input_options), stream=stream, retries_taken=retries_taken, call=call
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/apple/Desktop/Alignment/GlossoGen/.venv/lib/python3.14/site-packages/anthropic/_base_client.py", line 1470, in _attempt_request
+    raise APIConnectionError(request=request) from err
+anthropic.APIConnectionError: Connection error.

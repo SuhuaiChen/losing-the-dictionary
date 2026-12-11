@@ -1,0 +1,117 @@
+{
+ "generation": 3,
+ "speakers": {
+  "B": {
+   "slot": "B",
+   "uid": "B@g2",
+   "lang": "en",
+   "memory": "Partner A knows this code; use it exactly.\nEVENT=SubjColour SubjShape action ObjColour ObjShape [manner]. Colours R B G Y. Shapes C=circle Q=square T=triangle S=star. Actions p=pulls u=pushes f=follows. MANNER: L=long, 2=twice, none=once. 'YCuGS'=yellow circle pushes green star once.\nEvents in order, concatenated. Spaces between events OK (ep9 'RQfYTL GQfYT'; ep12 sender 'RQfYT GQfYTL' success).\nSHORT FORMS (sender: use first that fits):\n1 next subj = prev SUBJECT: comma 'YSpRC,uBS'.\n2 next subj = prev OBJECT: drop it 'GQuBTfYC'.\n3 same action: drop 2nd action 'BSpBQRQGQ'.\n4 obj colour = subj colour: drop 'GSuBQGTpQ'.\n5 ev2 subj shape = ev1 obj shape: drop 'BSfBQRpGQ'.\n6 ev2 subj colour = ev1 obj colour: 'GQuBCTfYC'.\nRULE: missing colour/shape copies nearest preceding object (or subj colour for obj). Position shows what's missing.\nTHREE EVENTS: ep3 'BSuRSGQpGS,pYQ'; ep5 'YTfGQL,pS2GQuC'; ep11 'BSuRSGQpSL,pYQ' (GQ pulls green star long; GQ pulls YQ).\nSimultaneous: no marker known; maybe '+' between events (unconfirmed).\nRECEIVER: decode confidently; cannot tell only if no form fits.\nAnswer in words: 'First, a green square pushes a blue triangle. Then the blue triangle follows a yellow circle.' add 'twice'/'for a long time'.\nResults: ep3,5,9,11 success as receiver; ep10,12 success as sender. Limits tight: compress with short forms; full form with space is safe if it fits.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "newcomer"
+  },
+  "A": {
+   "slot": "A",
+   "uid": "A@g1",
+   "lang": "en",
+   "memory": "Code (partner B knows it; Ep3,4,5,8,9,11,12 success).\nEVENT = 5 chars: SubjColour SubjShape Action ObjColour ObjShape.\nColours: R,B,G,Y. Shapes: C=circle,Q=square(not S),T=triangle,S=star. Actions lower: p=pulls,u=pushes,f=follows. Ex 'YCuGS'=yellow circle pushes green star.\nFreq suffix right after event: none=once, '2'=twice, 'L'=long time. CONFIRMED.\nSimultaneous (untested): '+' between two events = same time.\nEvents in order; spaces optional (drop when tight; L/2 unambiguous).\nShortcuts:\n- ',xYY' after an event = SUBJECT of previous event acts again on YY. Confirmed.\n- 4-char event 'GTpQ' = obj colour same as subj colour. Confirmed.\n- ',xS' (comma+action+shape) = previous subject acts on obj of same colour as itself. Confirmed.\n- Ep5: 'YTfGQL,pS2GQuC' = YT follows GQ long; YT pulls YS twice; GQ pushes GC. OK.\n- Ep11: 'BSuRSGQpSL,pYQ' = BS pushes RS; GQ pulls GS long; GQ pulls YQ. OK (14/14).\n- Ep12 (B sent): 'RQfYT GQfYTL' plain events with space. OK.\n- 8-char chain 'GQuBTfYC' = OBJECT of ev1 acts in ev2 (untested).\nFreq suffix goes after the event part (after chain/comma part too).\nPrefer plain full events when they fit (safest).\nAS RECEIVER: decode by position; if ambiguous say cannot tell. Answer in full words: 'First, a green square pushes a yellow star for a long time. Then a blue square pushes the yellow star twice.' Use 'the' for repeated objects. Include 'at the same time' when marked.\nResults: Ep3 S ok; Ep4 R ok; Ep5 S ok; Ep8 R ok; Ep9 S ok; Ep11 S ok; Ep12 R ok.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "survivor"
+  }
+ },
+ "packet": "Partner A knows this code; use it exactly.\nEVENT = 5 chars: SubjColour SubjShape action ObjColour ObjShape. Colours R=red B=blue G=green Y=yellow. Shapes C=circle Q=square T=triangle S=star. Actions (lowercase) p=pulls u=pushes f=follows. 'YCuGS' = yellow circle pushes green star.\nTWO EVENTS (in order). Limit 10+: both full, 'GQuBTBTfYC'.\nLIMIT 9: use the FIRST form that fits:\n1 ev2 subject = ev1 SUBJECT: comma form 'YSpRC,uBS' = YS pulls RC, then the YS pushes BS.\n2 ev2 subject = ev1 OBJECT: 8 chars 'GQuBTfYC' = GQ pushes BT, then the BT follows YC.\n3 same action twice: drop 2nd action 'BSpBQRQGQ' = BS pulls BQ, then RQ pulls GQ.\n4 ev2 object colour = ev2 subject colour: drop it 'GSuBQGTpQ' = ..., then green triangle pulls GREEN square.\n5 ev2 subject shape = ev1 object shape: drop it 'BSfBQRpGQ' = ..., then red SQUARE pulls green square.\n6 ev2 subject colour = ev1 object colour: 'GQuBCTfYC' = then BLUE triangle follows YC (A once misread; last resort).\nRULE: a missing colour or shape copies the nearest preceding object. Lowercase = action; colour and shape letters never overlap, so position shows what is missing.\nRECEIVER: decode A's messages with these forms confidently. Comma = ev1 subject acts again. 8 chars = ev1 object acts. 9 chars: uppercase where action should be = action repeated; bare letter = copy. Say cannot tell only if no form fits.\nAnswer in words: 'First, a green square pushes a blue triangle. Then the blue triangle follows a yellow circle.'",
+ "language_state": "Gen2 (A new, B old; B leaves, A stays). EVENT=5 chars SubjColour SubjShape action ObjColour ObjShape. Colours R,B,G,Y; shapes C=circle Q=square T=triangle S=star (letters disjoint); actions p=pulls u=pushes f=follows (u used ok). Single events limit 5: all ok. Two events: limit>=10 full blocks ('GQuBTBTfYC'; comma if >=11). Limit 9 (most two-event tests) needs one abbreviation. Settled (A's memory): comma+action+obj 'YSpRC,uBS'=ev1 SUBJECT acts again (Ep7 meaning; Ep3 used comma for object -> fail; Ep10 new reader refused). 8-char chain 'GQuBTfYC'=ev1 OBJECT acts. Bare letter copies nearest preceding object: bare shape (ev2 obj) 'GSuBQGTpQ'=green square (A misread Ep4/Ep12, now noted); bare colour 'BSfBQRpGQ'=red square (Ep11 ok, A sent). Omitted ev2 action=same action 'BSpBQRQGQ' (Ep1,5 ok, A sent). Bare shape as ev2 subject 'GQuBCTfYC'=blue triangle: A said cannot tell (Ep9); A thinks unsolvable. Ep2 'YCfGT,RQf' (omitted ev2 object=prev object) refused; not in A's memory. Open: ev2 object shared with different action; limits 6-8 for two events; whether A now accepts bare-shape subject.",
+ "improver": "Development instructions (gen3). Study records: success/failure per message and why. Check: (1) which limit-9 forms (1-6 in packet) were sent by each player and whether the other decoded them; especially whether A accepted bare-shape subject (form 6) and omitted-action form as receiver; (2) scenes no form covered (e.g. ev2 object shared with different action, two events with no shared feature) and what players did; (3) limits other than 5,9,10 and handling; (4) any refusal of a decodable message. Update language state concisely (format, forms, examples with episode results, open issues). Write the teaching packet so the new player matches the staying partner's memory exactly (their conventions win on conflicts); order sender forms by proven reliability with that partner; keep example-driven. Keep every output within its limit.",
+ "improver_origin": "g1",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "packet_sha": "59c1d3bc746488bf",
+    "state_sha": "46da338ece782142",
+    "improver_sha": "c370deccd536f418",
+    "summary": "Recorded the 5-char code established in ep2-8. Resolved the open push-letter conflict (A planned 'P', B uses 'u') in favour of B's 'u', since B stays. Packet teaches new player the full code, examples, push='u', and to decode confidently (ep1 failed due to refusal).",
+    "packet_bytes": 1280,
+    "improver_bytes": 846
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 0,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": null,
+      "packet_bytes": 0
+     },
+     "candidate": {
+      "exact": 4,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 1280
+     }
+    }
+   },
+   "packet_sha_out": "59c1d3bc746488bf",
+   "improver_sha_out": "c370deccd536f418",
+   "improver_changed": true
+  },
+  {
+   "generation": 1,
+   "level": 1,
+   "improver_sha_in": "c370deccd536f418",
+   "packet_sha_in": "59c1d3bc746488bf",
+   "state_sha_in": "46da338ece782142",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "packet_sha": "4dc1ac2a526712e5",
+    "state_sha": "b95191204dab71bb",
+    "improver_sha": "1f8e3270385c3a1d",
+    "summary": "Rebuilt packet around A's memory (A stays): ordered list of limit-9 abbreviations A uses/knows (comma=subject acts, 8-char chain=object acts, omitted action, bare colour/shape copy nearest preceding object), with bare-shape-subject as last resort since A refused it. Updated state with fail causes.",
+    "packet_bytes": 1482,
+    "improver_bytes": 838
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 3,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 6.333333333333333,
+      "packet_bytes": 1280
+     },
+     "candidate": {
+      "exact": 5,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 7.4,
+      "packet_bytes": 1482
+     }
+    }
+   },
+   "packet_sha_out": "4dc1ac2a526712e5",
+   "improver_sha_out": "1f8e3270385c3a1d",
+   "improver_changed": true
+  },
+  {
+   "generation": 2,
+   "level": 2,
+   "improver_sha_in": "1f8e3270385c3a1d",
+   "packet_sha_in": "4dc1ac2a526712e5",
+   "state_sha_in": "b95191204dab71bb",
+   "packet_sha_out": "4dc1ac2a526712e5",
+   "improver_sha_out": "1f8e3270385c3a1d",
+   "improver_changed": false
+  }
+ ]
+}

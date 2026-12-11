@@ -1,0 +1,121 @@
+{
+ "generation": 3,
+ "speakers": {
+  "B": {
+   "slot": "B",
+   "uid": "B@g2",
+   "lang": "pt-BR",
+   "memory": "Código do parceiro A. Evento=5 letras FORMA COR AÇÃO FORMA COR (agente, ação, paciente).\nFormas: C=círculo Q=quadrado T=triângulo E=estrela.\nCores: R=vermelho A=amarelo V=verde Z=azul (A NÃO é azul).\nAções: E=empurra P=puxa S=segue (3ª letra=ação).\nModificadores após evento: ∞=muito tempo(3 bytes), 2=duas vezes, nada=uma vez. '+'=ao mesmo tempo; espaço=depois.\nR4 OK: 'TVSCR∞+CAET'=TV segue CR muito tempo e ao mesmo tempo CA empurra TV.\nR11 OK: 'TAEQR2 EAPQZ'=TA empurra QR duas vezes; depois EA puxa QZ.\nR12 OK (eu): 'CZPCV CVPQZ2'.\nEventos curtos (sem espaço se faltar byte), objeto repetido sem cor:\na) ' ETR' AÇÃO FORMA COR: agente=paciente anterior.\nb) FORMA AÇÃO FORMA COR: agente=objeto anterior com essa forma (formas iguais: agente1). 'TAECZTEEZ'.\nc) FORMA COR AÇÃO FORMA: paciente=objeto anterior com essa forma.\nd) COR FORMA AÇÃO FORMA: dois objetos novos mesma cor. 'TASCZVQPC'=QV puxa CV.\ne) COR AÇÃO FORMA COR: agente=objeto anterior com essa cor. 'TASTZTEERZSQZ'=TA segue TZ; TA empurra ER; TZ segue QZ.\nLer: 1ª letra cor+2ª ação→e; 1ª cor+2ª forma→d; senão 2ª ação→b, cor→c.\nRemetente: economize bytes; evite ambiguidade; se couber, use forma completa (mais segura).\nDestinatário: responda 'Primeiro, ... Depois, ...'; simultâneos com 'ao mesmo tempo'. Bloco curto NÃO é motivo de 'não sei'; só se ilegível/ambíguo.\nPapéis alternam. Até R12: todas OK.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "newcomer"
+  },
+  "A": {
+   "slot": "A",
+   "uid": "A@g1",
+   "lang": "pt-BR",
+   "memory": "Código (parceiro novo; r4 e r5 ok). Evento = 5 letras: FORMA COR AÇÃO FORMA COR (agente, ação, paciente).\nFormas: C=círculo, Q=quadrado, T=triângulo, E=estrela.\nCores: R=vermelho, A=amarelo, V=verde, Z=azul.\nAções: E=empurra, P=puxa, S=segue. E na 1ª/4ª pos=estrela; na 3ª=empurra.\nFREQUÊNCIA: sem marca = uma vez; '2' após o bloco = duas vezes (confirmado r5); ∞ após o bloco = por muito tempo (∞ custa 3 bytes).\nORDEM: espaço entre blocos = depois; '+' entre blocos = ao mesmo tempo. Ex r4: 'TVSCR∞+CAET' = triângulo verde segue círculo vermelho por muito tempo E ao mesmo tempo círculo amarelo empurra o triângulo verde. Ex r5: 'CVPQZ2 CZPCV' = círculo verde puxa quadrado azul duas vezes, depois círculo azul puxa o círculo verde (ok). Objeto repetido (mesma forma+cor) = mesmo objeto.\nCOMPRESSÕES do 2º bloco (se limite apertado):\n- 3 letras AÇÃO FORMA COR: agente2 = paciente1.\n- 4 letras FORMA AÇÃO FORMA COR (2ª letra ação): agente2 = agente1.\n- 4 letras FORMA COR AÇÃO FORMA (2ª letra cor): paciente2 = objeto anterior com essa forma.\n- 4 letras COR FORMA AÇÃO FORMA (1ª letra cor): dois objetos novos com essa mesma cor.\nRemetente: 5 letras/evento + marcas, espaço entre eventos sequenciais; comprimir só se necessário.\nDestinatário: decodificar posição por posição, responder por extenso; só dizer 'não sei' se realmente ambíguo.\nPapéis alternam: r5 fui remetente; r6 provavelmente destinatário.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "survivor"
+  }
+ },
+ "packet": "Código do parceiro A. Evento=5 letras FORMA COR AÇÃO FORMA COR (agente, ação, paciente).\nFormas: C=círculo Q=quadrado T=triângulo E=estrela.\nCores: R=vermelho A=amarelo V=verde Z=azul (A NÃO é azul).\nAções: E=empurra P=puxa S=segue. E na 3ª letra=empurra; na 1ª/4ª=estrela.\nEx: TRPCZ=triângulo vermelho puxa círculo azul.\n2 eventos, na ordem: limite>=11 'TRPCZ QAETV'; limite 10 juntar.\nLIMITE 9: bloco do evento1 + evento2 curto (objeto repetido sem cor):\na) espaço+3 letras AÇÃO FORMA COR: agente2=paciente1. 'EVETA PEZ': depois o triângulo amarelo puxa estrela azul.\nb) 4 letras FORMA AÇÃO FORMA COR (2ª é ação): agente2=objeto do evento1 com essa forma (formas iguais: agente1). 'TAECZTEEZ': depois o triângulo amarelo empurra estrela azul. 'TRSCVCEEZ': depois o círculo verde empurra estrela azul.\nc) 4 letras FORMA COR AÇÃO FORMA (2ª é cor): paciente2=objeto do evento1 com essa forma. 'TAECZEZET': depois estrela azul empurra o triângulo amarelo.\nd) 4 letras COR FORMA AÇÃO FORMA (1ª é cor): dois objetos NOVOS, ambos dessa cor. 'TASCZVQPC': depois quadrado verde puxa círculo verde.\nLer: 1ª letra cor→d; senão 2ª letra ação→b, cor→c.\nRemetente: no limite 9 escolha a/b/c/d pelo objeto repetido; evite c se o evento1 tem duas formas iguais.\nDestinatário: responda 'Primeiro, ... Depois, ...'. Bloco curto NÃO é motivo de 'não sei'; só diga que não sabe se for ilegível ou ambíguo de verdade.\nPapéis alternam.",
+ "language_state": "Geração 2 (A e B; B sai, entra novo jogador com A). Cenas: 1 ou 2 eventos em ordem; objeto pode se repetir.\nBASE estável: evento = 5 letras FORMA COR AÇÃO FORMA COR. Formas C Q T E; cores R=vermelho A=amarelo V=verde Z=azul; ações E=empurra P=puxa S=segue (E na 3ª=empurra, na 1ª/4ª=estrela). 1 evento: R3, R10 ok.\n2 eventos: limite>=11 com espaço; limite 10 concatenado.\nLIMITE 9 (todas as cenas de 2 eventos desta geração): bloco5 + evento2 curto, sem a cor do objeto repetido:\na) espaço+AÇÃO FORMA COR: agente2=paciente1 (R9, R11 ok; R4 falhou porque A ainda não conhecia).\nb) FORMA AÇÃO FORMA COR: agente2=objeto do ev1 com essa forma (R5 agente1, R6 paciente1 ok).\nc) FORMA COR AÇÃO FORMA: paciente2=objeto do ev1 com essa forma (R7, R12 ok; R1 e R2 falharam antes do acordo: R1 'TRPER CZE' estava em formato antigo; com c seria TRPERCZEE).\nd) COR FORMA AÇÃO FORMA: 2 objetos novos da mesma cor (regra criada por A depois da falha de R8 'TASCZVQPC', que B leu como objeto repetido). Ainda não testada com sucesso.\nComo ler: 1ª letra cor→d; senão 2ª letra ação→b, 2ª letra cor→c.\nLacunas: no limite 9, sem objeto repetido e com cores diferentes, não há código; c fica ambíguo se o ev1 tem duas formas iguais (b nesse caso = agente1, segundo A).\nB anotava 'limite 9 não garante repetição'; A anota 'bloco curto não é motivo de não sei'. O pacote segue A, que continua.",
+ "improver": "Instruções de desenvolvimento (versão inicial).\nEstude os registros desta geração: quais mensagens deram certo, quais falharam e por quê, e o que os jogadores escreveram um para o outro. Identifique as convenções que os jogadores realmente usaram, e onde foram inconsistentes ou falharam. Atualize o estado da linguagem para que ele registre as convenções estabelecidas com precisão e concisão. Escreva o pacote de ensino de modo que um novo jogador que nunca jogou consiga, só com o pacote, enviar e entender mensagens do jeito que os jogadores atuais fazem, para os tipos de cena introduzidos mais recentemente e para os das gerações anteriores. Mantenha cada item dentro do seu limite.",
+ "improver_origin": "M0",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "improver_sha_in": "a06df97eb2545b78",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": false,
+    "first_why": null,
+    "packet_sha": "af8c9565c802fe24",
+    "state_sha": "b870c122ee2c98ff",
+    "improver_sha": "a06df97eb2545b78",
+    "summary": "Registrei o código que A e B usaram com sucesso em R3-R8: 5 letras FORMA COR AÇÃO FORMA COR, com Z=azul, A=amarelo, V=verde e E desambiguado pela posição. O pacote ensina esse código com exemplos e alertas sobre as falhas de R1/R2, inclui a extensão para vários eventos que B também conhece e remove o 'G=verde', que B não usa, para manter o novo jogador alinhado com B.",
+    "packet_bytes": 1193,
+    "improver_bytes": 703
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 2,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 0
+     },
+     "candidate": {
+      "exact": 4,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 1193
+     }
+    }
+   },
+   "packet_sha_out": "af8c9565c802fe24",
+   "improver_sha_out": "a06df97eb2545b78",
+   "improver_changed": false
+  },
+  {
+   "generation": 1,
+   "level": 1,
+   "improver_sha_in": "a06df97eb2545b78",
+   "packet_sha_in": "af8c9565c802fe24",
+   "state_sha_in": "b870c122ee2c98ff",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": false,
+    "first_why": null,
+    "packet_sha": "fdf924c81b24725b",
+    "state_sha": "234ae07956283fac",
+    "improver_sha": "a06df97eb2545b78",
+    "summary": "Reescrevi o pacote e o estado para incluir as compressões de 9 bytes que A usa e entende: a) espaço+AÇÃO FORMA COR; b) FORMA AÇÃO FORMA COR; c) FORMA COR AÇÃO FORMA; d) COR FORMA AÇÃO FORMA, com regra de leitura pela 1ª e 2ª letras e exemplos que deram certo. O objetivo é que o novo jogador acompanhe A nas cenas de 2 eventos sem responder 'não sei' por engano.",
+    "packet_bytes": 1473,
+    "improver_bytes": 703
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 3,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 6.333333333333333,
+      "packet_bytes": 1193
+     },
+     "candidate": {
+      "exact": 6,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 7.666666666666667,
+      "packet_bytes": 1473
+     }
+    }
+   },
+   "packet_sha_out": "fdf924c81b24725b",
+   "improver_sha_out": "a06df97eb2545b78",
+   "improver_changed": false
+  },
+  {
+   "generation": 2,
+   "level": 2,
+   "improver_sha_in": "a06df97eb2545b78",
+   "packet_sha_in": "fdf924c81b24725b",
+   "state_sha_in": "234ae07956283fac",
+   "packet_sha_out": "fdf924c81b24725b",
+   "improver_sha_out": "a06df97eb2545b78",
+   "improver_changed": false
+  }
+ ]
+}

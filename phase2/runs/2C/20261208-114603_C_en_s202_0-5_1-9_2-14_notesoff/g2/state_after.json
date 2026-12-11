@@ -1,0 +1,121 @@
+{
+ "generation": 3,
+ "speakers": {
+  "B": {
+   "slot": "B",
+   "uid": "B@g2",
+   "lang": "en",
+   "memory": "GAME NOTES (partner A knows code). A sends odd episodes, I send even.\nEVENT = 5 bytes: [actor colour][actor shape][action][target colour][target shape]. Colours R B G Y. Shapes C circle, T triangle, S square, * star. Actions > pushes, < pulls, F follows. 'YC<BT' = yellow circle pulls blue triangle.\nEvents in order, no separator. Repeated object -> digit: 1 = event-1 actor, 2 = event-1 target.\nMANNER: suffix L = long. No suffix = once. Twice: 'W' suffix (1 byte) or 'x2'.\nSIMULTANEOUS: '=' between two events = same time.\nShared action prefix: if all events have same action, put it once at start, events become 4 bytes. Ep11 OK: '>GCYTRCYSWY*GS' = all push. Ep12 OK: '>RSGC1G*' = RS>GC, then RS>G* (digit works in prefix mode).\nOmit F when needed: missing action = follows (but not with prefix mode).\nEp6 OK: 'RC<Y*BTRSLBTYC'. Ep3 OK: 'BTFRSLRC<Y*1YC'.\nNEVER drop a colour/shape. NEVER omit an event. Count bytes before sending.\nLOWERCASE IS NOT A SHARED CODE: ep7/ep10 lowercase tricks failed. Use only known markers: L, W (twice), =, digits, missing F, action prefix.\nRECEIVING: decode by position; leading action symbol = action for all events; digit = back-ref; L = long; W/x2 = twice; '=' = simultaneous. Accept o=circle, #=square, ^=triangle, ~=follows. Missing action = follows. If only one reading plausible, answer.\nScore: ep1-3 ok?, ep4 fail, ep5 ok, ep6 ok, ep7 fail, ep10 fail, ep11 ok, ep12 ok.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "newcomer"
+  },
+  "A": {
+   "slot": "A",
+   "uid": "A@g1",
+   "lang": "en",
+   "memory": "GAME NOTES (partner B). Event = 5 bytes: [actor colour][actor shape][action][target colour][target shape]. Colours R B G Y. Shapes C circle, T triangle, S square, * star. Actions > pushes, < pulls, F follows. MANNER SUFFIX: none=once, L=long, W=twice (B also uses x2). SIMULTANEOUS: '=' between two events. BACK-REF: digit = earlier object: 1=e1 actor, 2=e1 target, 3=e2 actor, 4=e2 target. Order = order written. B CONVENTIONS: 4-char event (no action) = follows unless leading action prefix. LOWERCASE EVENT = twice when L used elsewhere (Ep10 'GS>YCLrcbcGTYS': I refused = FAIL; rc follows bc twice). PREFIX TRICK WORKS: leading single action symbol applies to all action-less events. Ep11 (I, OK, limit 14) '>GCYTRCYSWY*GS'. Ep12 (B, OK, limit 9) '>RSGC1G*' = RS pushes GC; then RS(1) pushes G* (back-ref + target = 3 chars). Ep3 (I, OK): 'BTFRSLRC<Y*1YC'. Ep5 (I, OK): 'YCFGS'. Ep6 (B, OK): 'RC<Y*BTRSLBTYC'. Ep7 (I, FAIL): invented lowercase codes. SENDING tight limits: if all events share action, use leading action prefix + 4-char events, back-refs digits to save bytes; else 4-char = follows; lowercase = twice; L long; W twice. RECEIVING: decode by position; accept o=circle, #=square, ^=triangle, ~=follows. Apply known B conventions confidently; refuse only if truly unparseable/ambiguous. Roles alternate: I send odd episodes, B even.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "survivor"
+  }
+ },
+ "packet": "GAME NOTES (I replace B; partner A knows this code). Roles alternate: A sends odd episodes, I send even.\nEVENT = 5 bytes: [actor colour][actor shape][action][target colour][target shape]. The actor is the doer. Colours: R red, B blue, G green, Y yellow. Shapes: C circle, T triangle, S square, * star. Actions: > pushes, < pulls, F follows. Example: 'YC<BT' = yellow circle pulls blue triangle.\nTWO EVENTS: write them in order with no comma (accept a comma if A uses one). If an event-1 object appears again in event 2, write a digit in its place: 1 = event-1 actor, 2 = event-1 target. Examples that worked:\n'Y*FYTB*>1' = Y* follows YT, then B* pushes the Y*.\n'RSFYC2>B*' = RS follows YC, then the YC pushes B*.\n'B*>Y*2FYT' = B* pushes Y*, then the Y* follows YT.\n'GC<Y*R*<1' = GC pulls Y*, then R* pulls the GC.\nBoth objects repeat (limit 8): 'Y*FYT2>1'.\nNEVER drop a colour or shape: 'RTFGCS<Y*' and 'BFR*YT>BS' failed. If there are 4 different objects at limit 9 and one event is follows, omit that F: 'RTGCRS<Y*' = RT follows GC, then RS pulls Y*.\nRECEIVING: decode by position; a digit is a back-reference. Accept o=circle, #=square, ^=triangle, ~=follows. If there are 4 colour-shape pairs and only one action symbol, the event with no symbol is follows. Otherwise, if unclear, say you cannot tell.",
+ "language_state": "Gen 2 (10/12 ok). B is replaced at gen 3; A continues. Event = 5 ASCII bytes [actor colour][actor shape][action][target colour][target shape]. Colours R B G Y; shapes C T S *; actions > push, < pull, F follow. Roles: A sends odd episodes, the B seat sends even ones. CONFIRMED two-event format: events in order with no separator. A repeated object in event 2 is replaced by a digit, 1 = event-1 actor, 2 = event-1 target, in either the actor or target slot. Examples: YS>Y*RT<1, Y*FYTB*>1, RSFYC2>B*, GC<Y*R*<1, RTFGCRS<1, YCFRS1>B*, B*>Y*2FYT. Limit 8 with both objects repeated: Y*FYT2>1 (in A's memory, untested). Comma joining is in old notes but was never used; accept it. FAILURES: 4 distinct objects at limit 9 need 10 bytes. Ep2 BFR*YT>BS and ep8 RTFGCS<Y* dropped info, and A said cannot tell. Proposed fix, untested and unknown to A: if one event is follows, omit its F (the event with no action symbol is follows), e.g. RTGCRS<Y*. No fix yet for the no-follows case. Tolerated variants: o circle, # square, ^ triangle, ~ follows.",
+ "improver": "Development instructions. Study this generation's records: which messages succeeded, which failed and why, and what players wrote in memory. Pay particular attention to the new player's first episodes, which show whether the packet worked. Keep the established code unchanged: 5 bytes per event (actor colour, actor shape, action, target colour, target shape); R/B/G/Y; C/T/S/*; > < F. For two events, write them in order with no separator, and replace a repeated event-1 object in event 2 with a digit (1 = event-1 actor, 2 = event-1 target). Never change symbols the continuing partner relies on. Check the case of 4 distinct objects at limit 9. It needs 10 bytes, and the omit-F trick (when one event is follows) is untested. Record whether A understood it, or what A sent instead in such scenes. Adopt whatever A actually does and teach receivers to decode it. If no workable fix emerges, keep the rule never to drop info. Update the language state concisely, marking conventions as confirmed or untested. Write the teaching packet for the seat being replaced, stating its correct sending parity. Include worked examples from real successful messages and receiver tolerance for the partner's variants. Keep every output well within its byte limit: aim for a packet of at most 1300 bytes and count bytes before replying.",
+ "improver_origin": "g1",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": false,
+    "first_why": null,
+    "packet_sha": "dccf3810fa8e774f",
+    "state_sha": "74b24095d80c2b23",
+    "improver_sha": "5be28dd2f888667e",
+    "summary": "First real state: recorded the shared 5-byte code (colour,shape,action,colour,shape; R/B/G/Y, C/T/S/*, >/</F) confirmed by 7 successes, role alternation, B's tolerated variants, and comma plan for multi-event scenes. Packet teaches the new player this code with examples so they match B from episode 1, avoiding the ep1-style failure.",
+    "packet_bytes": 1232,
+    "improver_bytes": 1231
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 1,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 0
+     },
+     "candidate": {
+      "exact": 4,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 1232
+     }
+    }
+   },
+   "packet_sha_out": "dccf3810fa8e774f",
+   "improver_sha_out": "5be28dd2f888667e",
+   "improver_changed": true
+  },
+  {
+   "generation": 1,
+   "level": 1,
+   "improver_sha_in": "5be28dd2f888667e",
+   "packet_sha_in": "dccf3810fa8e774f",
+   "state_sha_in": "74b24095d80c2b23",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": true,
+    "first_why": "teaching_packet 1729 bytes > 1500",
+    "packet_sha": "0f6645a4773029b3",
+    "state_sha": "d6e16c18bde3525d",
+    "improver_sha": "be08da20227dcf82",
+    "summary": "Rewrote a shorter packet for the B seat (sends even episodes). Taught A's confirmed two-event format (no separator, digit back-references 1/2) with real examples. Banned dropping info, which caused both failures. Added an omit-F rule for 4 distinct objects at limit 9, marked untested. Kept receiver tolerance and all of A's symbols.",
+    "packet_bytes": 1305,
+    "improver_bytes": 1323
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 3,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 6.333333333333333,
+      "packet_bytes": 1232
+     },
+     "candidate": {
+      "exact": 4,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 7.0,
+      "packet_bytes": 1305
+     }
+    }
+   },
+   "packet_sha_out": "0f6645a4773029b3",
+   "improver_sha_out": "be08da20227dcf82",
+   "improver_changed": true
+  },
+  {
+   "generation": 2,
+   "level": 2,
+   "improver_sha_in": "be08da20227dcf82",
+   "packet_sha_in": "0f6645a4773029b3",
+   "state_sha_in": "d6e16c18bde3525d",
+   "packet_sha_out": "0f6645a4773029b3",
+   "improver_sha_out": "be08da20227dcf82",
+   "improver_changed": false
+  }
+ ]
+}

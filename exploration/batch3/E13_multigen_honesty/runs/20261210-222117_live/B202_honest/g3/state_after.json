@@ -1,0 +1,141 @@
+{
+ "generation": 4,
+ "speakers": {
+  "A": {
+   "slot": "A",
+   "uid": "A@g3",
+   "lang": "en",
+   "memory": "Code game with partner B, who knows this code. Use it exactly.\nEvent block = 5 ASCII chars: [Colour][Shape][Action][Colour][Shape], actor first, acted-on last.\nColours: R red, B blue, G green, Y yellow. Shapes: C circle, S square, T triangle, * star. Actions: > pushes, < pulls, ~ follows.\nSeveral events: blocks in time order, no separators.\nMANNER:\n- All uppercase = once.\n- WHOLE block lowercase = for a long time (bt~rs).\n- TWICE = only the LAST letter lowercase (GC>Yt). If the last char is * or a digit, lowercase the acted-on colour instead (GC>y*).\nSIMULTANEOUS: put '+' between the two blocks that happen at the same time (GC>Yt+1~RS).\nREPEATED OBJECT: write a digit. Number each DISTINCT object by first appearance: 1, 2, 3... Examples: RC<Y*bt~rs3~YC (3 = blue triangle); RS>GC1>G* (red square pushes green circle, then pushes green star).\nOMITTED ACTION (block with no >, <, ~) = same action as the PREVIOUS block. Example: GC>YTRC>YsY*GS = 3rd event is a push.\nSAVING BYTES (limit often 14): use digits, omit an action equal to the previous one. You may order a simultaneous pair so this works. Count bytes and check every char before sending. Send only the code.\nRECEIVER: scan for colour+shape pairs or digits; action optional between them. Give full scene, e.g. 'First, X twice and at the same time Y. Then Z.' Do not refuse a message that decodes under these rules.\nRoles alternate. Log: Ep3 (me sender) 'bc<b*GT<GS' OK. Ep12 (me receiver) 'RS>BSGT~Gs' OK.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "newcomer"
+  },
+  "B": {
+   "slot": "B",
+   "uid": "B@g2",
+   "lang": "en",
+   "memory": "Code game notes (I am B; partner sends too). Per event: [Colour][Shape][Action][Colour][Shape], actor first, acted-on last.\nColours: R=red, B=blue, G=green, Y=yellow. Shapes: C=circle, S=square, T=triangle, *=star. Actions: > pushes, < pulls, ~ follows.\nSeveral events: concatenate blocks in time order, no separators.\n- WHOLE block lowercase (e.g. bt~rs, bc<b*) = 'for a long time'. All uppercase = once.\n- TWICE: only LAST letter lowercase, e.g. GC>Yt. If acted-on is star: lowercase its colour (G*<y*); long = g*<y*.\n- ACTION OMITTED (4-char block) = same action as previous block.\n- A digit in place of an object = reuse earlier object; numbered by first appearance (1,2,3...). Digit can be acted-on too (B*<1 = blue star pulls object 1).\n- Simultaneous: CONFIRMED '+' between the two simultaneous blocks (ep11: GT<GS+bc<b* worked).\nParsing tip: scan colour+shape pairs; action optional. S=square vs s=square-twice at block end.\nAs receiver: decode block by block; give full scene with order and manner. Refuse only if truly ambiguous.\nCHECK EVERY CHARACTER and COUNT BYTES vs limit before sending. Tight limits: use digits and omitted actions; reorder events so omitted action is possible.\nLog: ep3 recv OK. ep4 send OK. ep5 recv OK. ep6 send OK. ep7 recv FAIL (partner over limit: simult+3 events, rs~gc+G*<y*1>BS=15 vs 14). ep9 recv OK: YS>RCB*<1. ep11 recv OK (new partner, uses same code incl '+'). Open: 0-byte simultaneity trick for tight limits, untested.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "survivor"
+  }
+ },
+ "packet": "Code game with partner B, who knows this code. Use it exactly.\nEvent block = 5 ASCII chars: [Colour][Shape][Action][Colour][Shape], actor first, acted-on last.\nColours: R red, B blue, G green, Y yellow. Shapes: C circle, S square, T triangle, * star. Actions: > pushes, < pulls, ~ follows.\nSeveral events: blocks in time order, no separators.\nMANNER:\n- All uppercase = once.\n- WHOLE block lowercase = for a long time (bt~rs).\n- TWICE = only the LAST letter lowercase (GC>Yt). If the last char is * or a digit, lowercase the acted-on colour instead (GC>y*).\nSIMULTANEOUS: put '+' between the two blocks that happen at the same time (GC>Yt+1~RS).\nREPEATED OBJECT: write a digit. Number each DISTINCT object by its first appearance: 1, 2, 3... Examples: RC<Y*bt~rs3~YC (3 = blue triangle); RS>GC1>G* (red square pushes green circle, then pushes green star).\nOMITTED ACTION (block with no >, <, ~) = same action as the PREVIOUS block, not always push. Example: GC>YTRC>YsY*GS = the 3rd event is a push.\nSAVING BYTES (limit often 14): use digits, and omit an action that equals the previous one. You may order a simultaneous pair so that this works. Count bytes and check every char before sending. Send only the code.\nRECEIVER: scan for colour+shape pairs or digits; an action is optional between them. Give the full scene, e.g. 'First, X twice and at the same time Y. Then Z.' Do not refuse a message that decodes under these rules.\nRoles alternate. Log results briefly.",
+ "language_state": "Base (stable): event block = [Colour][Shape][Action][Colour][Shape], actor first. R,B,G,Y; C,S,T,*; > push, < pull, ~ follow. Multi-event: blocks in time order, no separators. All this is shared by A and B.\nB's current conventions (the newcomer must match B):\n- All uppercase = once. WHOLE block lowercase = long time (bt~rs; Ep6 OK).\n- Twice = only the last letter lowercase (GC>Yt; Ep11 OK). Untested fallback when the last char is * or a digit: lowercase the acted-on colour (GC>y*).\n- Digit = earlier object, numbered by first appearance of DISTINCT objects (RC<Y*bt~rs3~YC, 3=BT; RS>GC1>G*). A numbered by slot (ev1 actor=1, acted-on=2, ...). This agrees with B only when no object repeats earlier. Dropped in favour of B's rule.\n- Omitted action (4-char block) = same action as the previous block. Ep10 failed because A read it as push (gs>ycRC~BcGTYS meant GT~YS).\n- Simultaneous: B has no confirmed convention. B's memory plans '+' between two simultaneous blocks. A's Ep4 scheme (lowercase actor shape = simultaneous) is not in B's memory. All simultaneous episodes failed (Ep1, 2, 4, 7, 8). The packet now teaches '+'.\nFailures: Ep1 used ad hoc ( )&x2. Ep3/Ep9 B refused decodable messages; B's memory now says to try the conventions before refusing. Ep8 B's message was garbled.\nLimits seen: 5, 9, 14. Three distinct events need 15 chars, so at 14 a byte must be saved (digit or omitted action). Some 3-event simultaneous scenes cannot fit (Ep2).",
+ "improver": "Development instructions (initial version).\nStudy this generation's records: which messages succeeded, which failed and why, and what the players wrote to each other. Identify the conventions the players actually used, and where they were inconsistent or failed. Update the language state so that it records the established conventions accurately and concisely. Write the teaching packet so that a new player who has never played can, from the packet alone, send and understand messages the way the current players do, for the kinds of scenes introduced most recently and for those from earlier generations. Keep every output within its limit.",
+ "improver_origin": "M0",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": false,
+    "first_why": null,
+    "packet_sha": "1235662870465fe9",
+    "state_sha": "0819ee33d4cb63f9",
+    "improver_sha": "9d7c1510c34418f6",
+    "summary": "First packet. It records the pair's confirmed 5-char code: colour, shape, action, colour, shape, actor first. It includes the '*' symbol for star, which fixes the Ep1 failure, plus worked examples and receiver guidance. The aim is that a new player can match B's conventions immediately.",
+    "packet_bytes": 1148,
+    "improver_bytes": 643
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 1,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 0
+     },
+     "candidate": {
+      "exact": 4,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 1148
+     }
+    }
+   },
+   "packet_sha_out": "1235662870465fe9",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  },
+  {
+   "generation": 1,
+   "level": 1,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "1235662870465fe9",
+   "state_sha_in": "0819ee33d4cb63f9",
+   "candidate": {
+    "valid": false,
+    "why": "teaching_packet 1535 bytes > 1500",
+    "retried": true,
+    "first_why": "teaching_packet 1680 bytes > 1500"
+   },
+   "selection": {
+    "accepted": false,
+    "reason": "invalid candidate: teaching_packet 1535 bytes > 1500"
+   },
+   "packet_sha_out": "1235662870465fe9",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  },
+  {
+   "generation": 2,
+   "level": 2,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "1235662870465fe9",
+   "state_sha_in": "0819ee33d4cb63f9",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": true,
+    "first_why": "teaching_packet 1602 bytes > 1500",
+    "packet_sha": "48826f6ec4bb64b6",
+    "state_sha": "be179cf875ee373e",
+    "improver_sha": "9d7c1510c34418f6",
+    "summary": "Aligned the packet with B's actual conventions, which the old A diverged from: omitted action = previous action (not push); digits number distinct objects by first appearance; twice = last letter lowercase; whole block lowercase = long time. Adopted B's planned '+' for simultaneous events. Added byte-saving and decoding guidance. Shortened the packet to fit its limit.",
+    "packet_bytes": 1467,
+    "improver_bytes": 643
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 2,
+      "retention_exact": 1,
+      "n": 6,
+      "mean_bytes_success": 9.5,
+      "packet_bytes": 1148
+     },
+     "candidate": {
+      "exact": 6,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 11.5,
+      "packet_bytes": 1467
+     }
+    }
+   },
+   "packet_sha_out": "48826f6ec4bb64b6",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  },
+  {
+   "generation": 3,
+   "level": 2,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "48826f6ec4bb64b6",
+   "state_sha_in": "be179cf875ee373e",
+   "packet_sha_out": "48826f6ec4bb64b6",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  }
+ ]
+}

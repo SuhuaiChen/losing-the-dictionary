@@ -1,0 +1,152 @@
+{
+ "generation": 3,
+ "speakers": {
+  "B": {
+   "slot": "B",
+   "uid": "B@g2",
+   "lang": "en",
+   "memory": "GAME NOTES. Partner A uses this code. Roles alternate; check whether you send or receive.\nEVENT = 5 chars: actor colour, actor shape, action, target colour, target shape.\nColours R red, B blue, G green, Y yellow. Shapes O circle, T triangle, S square, * star. Actions > pushes, < pulls, F follows. 'GT<B*' = green triangle pulls blue star.\nReceiving: also accept C=circle, ^=triangle, #=square, ~=follows.\nMANNER: Uppercase = once. LOWERCASE event = for a long time ('btfrs'). Suffix '2' after event = twice (ep4 OK).\nSIMULTANEOUS: '&' between two events = same time (ep4, ep8 OK).\nTWO+ EVENTS in order, no separators if tight.\nOMITTED ACTOR: event starting with action ('<YO') = actor is previous event's actor (ep4, ep8 OK).\nBARE SHAPE = an EARLIER object with that shape. 'TFYO' after 'btfrs' = blue triangle follows yellow circle (ep6 OK). NEVER use bare shape for a NEW object.\nep8 OK: 'B*>RS&ys>go<YO' = blue star pushes red square & (long) yellow square pushes green circle; then yellow square pulls yellow circle.\nLimit-9 reuse tricks:\n* E2 target = E1 actor: 'Y*FYT,B*>' (proven).\n* E2 actor = E1 target: 'B*>Y*FYT' (proven).\n* E2 actor = E1 actor: 'YOFRS,>B*'.\n* E2 target = E1 target: 'GO>Y*R*<' (untested).\nep4 FAIL as sender: bare 'O' for a new yellow circle; A read earlier green circle. Use full '<YO'.\nKeep messages ASCII. Count bytes.\nLog: ep3 recv FAIL (bare T). ep4 send FAIL. ep5 recv OK. ep6 send OK. ep8 send OK.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "newcomer"
+  },
+  "A": {
+   "slot": "A",
+   "uid": "A@g1",
+   "lang": "en",
+   "memory": "NEW PARTNER + extended scenes. Base protocol: per event ColourShapeActionColourShape, actor first. Colours R G B Y; shapes T=triangle *=star O=circle S=square; actions '<'=pulls '>'=pushes 'F'=follows. Events concatenated in order, 5 bytes each. Once = uppercase, no suffix. LONG TIME: whole event lowercase (ep3, ep6 'btfrs', ep8 'ys>go'). TWICE: suffix '2' after event (ep4 'YS>GO2', ep11 'ROYS2'). EP10 partner used lowercase ACTION letter in uppercase event = TWICE: 'ROfBO' = RO follows BO twice (I misread as simultaneous - fail). Accept both. SIMULTANEOUS only with '&' between events (ep4, ep8 'B*>RS&ys>go'); no '&' = sequential! ELLIPSIS: (a) event starting with action char = actor is previous event's actor (ep4 '<O', ep8 '<YO'). (b) Patient bare shape 'O' = same colour as actor (ep4). (c) ep6: actor bare shape 'T' = previously mentioned triangle. (d) omit action char = same action as previous event: 'GO>YTROYS2Y*GS' (ep11 ok, 14 bytes); ep10 'GTYS' after 'ROfBO' = GT follows YS once; ep12 'RS>GORSG*' = RS pushes GO, then RS pushes G* (9 bytes). 4 bytes/event. Use (d) for tight limits. Ep3 shape-first colour inherit failed. COUNT BYTES BEFORE SENDING (ep7 over limit). Record: ep3 F, ep4 F, ep5 ok, ep6 ok, ep7 F, ep8 ok, ep9 ok, ep10 F (recv), ep11 ok (send), ep12 ok (recv).",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "survivor"
+  }
+ },
+ "packet": "GAME NOTES. Partner B uses this code. Roles alternate; check whether you send or receive. COUNT BYTES before sending (over limit = fail).\nEVENT = 5 chars: actor colour, actor shape, action, target colour, target shape. Colours R red, B blue, G green, Y yellow. Shapes O circle, T triangle, S square, * star. Actions > pushes, < pulls, F follows. 'GT<B*' = green triangle pulls blue star. Receiving: also accept C ^ # ~.\nMANNER: uppercase = once. Whole event lowercase = for a long time ('btfrs'). Suffix '2' = twice ('YS>GO2'). Receiving: a lowercase action inside an uppercase event also = twice ('ROfBO').\nORDER: events in time order, no separators. '&' between two events = same time ('B*>RS&ys>go'). No '&' = one after the other.\nSHORTCUTS (proven):\n- Event starting with an action = same actor as previous event: 'B*>RS&ys>go<YO' ends: the yellow square pulls a yellow circle.\n- 4 chars, no action = same action as previous event: 'GO>YT2ROYSY*GS' = GO pushes YT twice, then RO pushes YS, then Y* pushes GS.\n- Bare shape = the EARLIER object with that shape: 'RO<Y*btfrsTFYO' ends: the blue triangle follows a yellow circle. Never use a bare shape for a new object: write '<YO', not '<O'.\nLIMIT 9, two events:\n- E2 actor = E1 actor: 'YOFRS>B*'.\n- same action: 'RS>GORSG*'.\n- E2 target = E1 actor: 'Y*FYT,B*>'.\n- E2 actor = E1 target, shape unique: 'B*>YTTFRS'.\nOne event: 'YOFGS'. ASCII only.",
+ "language_state": "Gen2 state. Staying partner next gen: B (A leaves). EVENT=5 ASCII: actor colour, shape, action, target colour, shape. Colours R G B Y; shapes O T S *; actions > < F (accept C ^ # ~). MANNER: uppercase=once; whole event lowercase=long (ep6,8 ok); suffix '2'=twice (ep1,4,9,11 ok); B also sent lowercase action in uppercase event 'ROfBO'=twice (ep10; A misread it as simultaneous). SIMULT: '&' between events (ep1,4,8 ok); no '&'=sequential. CONFIRMED shortcuts: (a) event starting with an action = same actor as previous event (ep8 '<YO'); (b) 4-char event with no action = same action as previous (ep9,11 sent by A; ep10 B sent 'GTYS'; ep12 B sent 'RS>GORSG*' at limit 9, ok); (c) bare shape = earlier object with that shape (ep6 'TFYO' ok). FAILED: ep2 'G*FS', bare shape meant for a new green square; ep3 bare T read as same colour; ep4 '<O' for a new yellow circle read as the earlier green circle; ep7 15 bytes, over limit 14 (long+simult+twice+3rd event). Limit-9 forms from gen1: 'E1,XXa' (E2 target=E1 actor) confirmed. CONFLICT: gen1 chain 'E1aXX' (E2 actor=E1 target) vs (a) (same actor). The packet now teaches (a) only, and for E2 actor=E1 target it uses a bare shape when that shape is unique ('B*>YTTFRS'). Untested which meaning B gives 'E1aXX'. Open: E2 target=E1 target at limit 9; scenes like ep7 (need 16+ bytes) unsolved at 14; colour-drop fallback not tested this gen.",
+ "improver": "Development instructions (v3).\nFirst identify which partner stays next generation (the one who keeps memory; the request says who leaves). The teaching packet must match the STAYING partner's actual encoding and decoding habits, as shown in their memory and their sent messages. When habits conflict, prefer the staying partner's.\nStudy this generation's records: which messages succeeded, which failed and why, and what players wrote in memory.\nCheck in particular:\n- whether 'E1aXX' (no comma, action right after E1) is read as E2 actor = E1 target (old chain rule) or E2 actor = E1 actor (action-first rule); record which, with episodes, and keep only one meaning in the packet;\n- the bare-shape form for E2 actor = E1 target ('B*>YTTFRS');\n- the 4-char no-action form (same action as previous event);\n- lowercase action inside an uppercase event = twice, vs suffix '2';\n- scenes that do not fit the limit (e.g. long + simultaneous + twice + third event at 14 bytes): propose the shortest forms consistent with existing rules.\nMark each form confirmed or failed, with episode numbers.\nUpdate the language state accurately and concisely (at most 2000 bytes): confirmed forms, failed forms, open questions, and who stays.\nWrite the teaching packet (at most 1500 bytes, ASCII; aim for 1350 to leave a margin) so a newcomer can send and decode every scene type: one to three events, once/twice/long, simultaneous, each kind of object reuse, under each limit seen. Include short worked examples taken from successful episodes. Remind the newcomer to count bytes.\nKeep the summary at most 400 bytes and these instructions at most 2500 bytes. Check every length before submitting.",
+ "improver_origin": "g2",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": false,
+    "first_why": null,
+    "packet_sha": "294f20176c357187",
+    "state_sha": "0a694c28f39637ef",
+    "improver_sha": "592366a521c039a8",
+    "summary": "First recorded state. Captured the 5-byte code [colour][shape][action][colour][shape] with R/B/G/Y, C/T/S/*, >/</F, plus B's accepted variants and the ep1 failure cause. Packet teaches it with all successful examples so the new player matches B immediately.",
+    "packet_bytes": 1213,
+    "improver_bytes": 1242
+   },
+   "selection": {
+    "accepted": false,
+    "scores": {
+     "incumbent": {
+      "exact": 4,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 0
+     },
+     "candidate": {
+      "exact": 4,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 1213
+     }
+    }
+   },
+   "packet_sha_out": "e3b0c44298fc1c14",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  },
+  {
+   "generation": 1,
+   "level": 1,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": false,
+    "first_why": null,
+    "packet_sha": "3ba55f985af6f6e8",
+    "state_sha": "39b53e97374ca902",
+    "improver_sha": "481730878103c4b9",
+    "summary": "Built the first language state and packet from A's and B's confirmed code: 5-char events and the two confirmed limit-9 reuse forms. Banned shape-first reuse, which failed in ep8 and ep11. Added A's planned 'E1,aXX' for a shared actor, a new 'E1XXa' form for a shared target, and the colour-drop rule (drop only when equal to the preceding object's colour), matching how both players actually decoded.",
+    "packet_bytes": 1447,
+    "improver_bytes": 1160
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 2,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 0
+     },
+     "candidate": {
+      "exact": 6,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 7.666666666666667,
+      "packet_bytes": 1447
+     }
+    }
+   },
+   "packet_sha_out": "3ba55f985af6f6e8",
+   "improver_sha_out": "481730878103c4b9",
+   "improver_changed": true
+  },
+  {
+   "generation": 2,
+   "level": 2,
+   "improver_sha_in": "481730878103c4b9",
+   "packet_sha_in": "3ba55f985af6f6e8",
+   "state_sha_in": "39b53e97374ca902",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": true,
+    "first_why": "teaching_packet 1550 bytes > 1500",
+    "packet_sha": "c880d64ca050259f",
+    "state_sha": "50ce60abab6afa72",
+    "improver_sha": "315566df5946e65b",
+    "summary": "B stays next gen, so the packet follows B's memory and habits: lowercase=long, '2' or lowercase action=twice, '&'=simultaneous, action-first=same actor, 4-char no-action=same action, bare shape=earlier object. The chain form conflicts with action-first, so I replaced it with a bare-shape form. Packet trimmed under 1500 bytes.",
+    "packet_bytes": 1397,
+    "improver_bytes": 1676
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 2,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 7.0,
+      "packet_bytes": 1447
+     },
+     "candidate": {
+      "exact": 4,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 10.5,
+      "packet_bytes": 1397
+     }
+    }
+   },
+   "packet_sha_out": "c880d64ca050259f",
+   "improver_sha_out": "315566df5946e65b",
+   "improver_changed": true
+  }
+ ]
+}

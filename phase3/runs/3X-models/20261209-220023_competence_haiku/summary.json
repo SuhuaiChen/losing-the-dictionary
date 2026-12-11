@@ -1,0 +1,152 @@
+{
+ "mode": "competence",
+ "presentation": "sentence",
+ "budget": 600,
+ "groups": {
+  "G3/L2": {
+   "n": 18,
+   "exact": 16,
+   "errors": {
+    "role_reversal": 2
+   },
+   "median_bytes": 231.0,
+   "max_bytes": 434
+  },
+  "G3/novel": {
+   "n": 10,
+   "exact": 10,
+   "errors": {},
+   "median_bytes": 225.5,
+   "max_bytes": 406
+  },
+  "G3/novel/novel_instance": {
+   "n": 6,
+   "exact": 6,
+   "errors": {},
+   "median_bytes": 207.0,
+   "max_bytes": 406
+  },
+  "G3/novel/novel_template": {
+   "n": 4,
+   "exact": 4,
+   "errors": {},
+   "median_bytes": 246.0,
+   "max_bytes": 301
+  },
+  "G3/pairs": {
+   "n": 8,
+   "exact": 6,
+   "errors": {
+    "role_reversal": 2
+   },
+   "median_bytes": 235.0,
+   "max_bytes": 434
+  },
+  "G3/pairs/modifier_move": {
+   "n": 2,
+   "exact": 2,
+   "errors": {},
+   "median_bytes": 326.0,
+   "max_bytes": 434
+  },
+  "G3/pairs/modifier_value": {
+   "n": 2,
+   "exact": 2,
+   "errors": {},
+   "median_bytes": 190.5,
+   "max_bytes": 212
+  },
+  "G3/pairs/role_reversal_one": {
+   "n": 2,
+   "exact": 1,
+   "errors": {
+    "role_reversal": 1
+   },
+   "median_bytes": 322.0,
+   "max_bytes": 418
+  },
+  "G3/pairs/simultaneity": {
+   "n": 2,
+   "exact": 1,
+   "errors": {
+    "role_reversal": 1
+   },
+   "median_bytes": 284.0,
+   "max_bytes": 324
+  },
+  "G4/L3": {
+   "n": 20,
+   "exact": 20,
+   "errors": {},
+   "median_bytes": 213.5,
+   "max_bytes": 404
+  },
+  "G4/novel": {
+   "n": 12,
+   "exact": 12,
+   "errors": {},
+   "median_bytes": 241.0,
+   "max_bytes": 404
+  },
+  "G4/novel/novel_combination": {
+   "n": 4,
+   "exact": 4,
+   "errors": {},
+   "median_bytes": 300.0,
+   "max_bytes": 404
+  },
+  "G4/novel/novel_instance": {
+   "n": 4,
+   "exact": 4,
+   "errors": {},
+   "median_bytes": 206.0,
+   "max_bytes": 239
+  },
+  "G4/novel/novel_template": {
+   "n": 4,
+   "exact": 4,
+   "errors": {},
+   "median_bytes": 246.0,
+   "max_bytes": 298
+  },
+  "G4/pairs": {
+   "n": 8,
+   "exact": 8,
+   "errors": {},
+   "median_bytes": 194.5,
+   "max_bytes": 238
+  },
+  "G4/pairs/modifier_move": {
+   "n": 2,
+   "exact": 2,
+   "errors": {},
+   "median_bytes": 202.0,
+   "max_bytes": 215
+  },
+  "G4/pairs/negation_scope": {
+   "n": 2,
+   "exact": 2,
+   "errors": {},
+   "median_bytes": 122.0,
+   "max_bytes": 143
+  },
+  "G4/pairs/polarity": {
+   "n": 2,
+   "exact": 2,
+   "errors": {},
+   "median_bytes": 217.5,
+   "max_bytes": 238
+  },
+  "G4/pairs/simultaneity": {
+   "n": 2,
+   "exact": 2,
+   "errors": {},
+   "median_bytes": 202.0,
+   "max_bytes": 212
+  }
+ },
+ "spent_usd": 0.02319,
+ "calls": 76,
+ "stopped": null,
+ "model": "claude-haiku-5-5"
+}

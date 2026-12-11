@@ -1,0 +1,152 @@
+{
+ "generation": 3,
+ "speakers": {
+  "B": {
+   "slot": "B",
+   "uid": "B@g2",
+   "lang": "en",
+   "memory": "NOTES. Partner A knows this code. Roles alternate.\nEVENT = 5 chars: actor colour, actor shape, action, target colour, target shape.\nColours R B G Y. Shapes C circle, S square, T triangle, * star. Actions > pushes, < pulls, F follows.\nNo mark = once. Suffix 2 = twice. LOWERCASE colours (gS>yC) = long time. = between events = same time. No separator = then.\nEp11 SUCCESS (limit 14): GC>YTRCYS2Y*GS = GC pushes YT, RC pushes YS twice, Y* pushes GS. Missing action char = same action as previous event (> carried). 3 full events fit in 14 this way.\nEp8 SUCCESS (limit 14): B*>RS=yS>gC<YC = B* pushes RS, same time YS pushes GC long, THEN YS pulls YC. Event starting with action (no actor) = actor is previous event's actor.\nEp7 partner sent gS>yC=RCFBC2 (limit 14) for 3 events; third dropped. Partner messages may be incomplete; when SENDING compress to fit all events.\nTWO EVENTS: limit>=11 YC<BT,GS>R*; limit 10 YC<BTGS>R*.\nLIMIT 9: event 1 full; event 2 has one 1-char object.\nShort object: shape matching earlier object = that object (GC<Y*R*<C). Colour = earlier object of that colour (B*>Y*YFYT). Shape with no match = NEW object in event-1 actor's colour (RTFGCS<Y*).\nSending tips: omit actor if same as previous actor; omit action if same as previous; else shorten objects with short-object rule rather than dropping events. Ep4 B*>RS=YS>GC2YC failed (short 3rd event ambiguous) - avoid.\nReceiving: also accept o=circle #=square ^=triangle ~=follows. Say cannot tell only if no rule fits.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "newcomer"
+  },
+  "A": {
+   "slot": "A",
+   "uid": "A@g1",
+   "lang": "en",
+   "memory": "GAME NOTES (new partner; scenes: 1-3 events, each once/twice/long, two may be simultaneous). Roles: odd ep = I send, even = I receive. Next ep12 = I receive.\nBASE CODE per event 5 chars: actor colour, actor shape, action, target colour, target shape. Colours R B G Y. Shapes C circle, S square, T triangle, * star. Actions > pushes, < pulls, F follows. Uppercase colours = once. Concatenation = sequential. '=' between events = simultaneous. Suffix '2' = twice.\nLONG: lowercase colour letters (both actor and target lowercase, e.g. yS>gC = YS pushes GC long).\nACTOR REUSE: event starting with action (e.g. '<YC') = previous actor acts on target. Lone shape + action + target (e.g. 'TFYC') = same actor as earlier object with that shape.\nMISSING ACTION = repeat previous action (partner understands; EP11 I sent GC>YTRCYS2Y*GS = GC>YT; RC>YS twice; Y*>GS, success at 14/14 bytes).\nPARTNER SHORTCUT (EP10, I said cannot tell = FAIL): gS>yCRCFBC2TYS meant gS pushes yC long; RC follows BC twice; GT follows YS once. Lone shape 'T' w/o colour got green (maybe first actor's colour). Accept such reading if only one plausible parse.\nHISTORY: EP3 FAIL, EP4 FAIL, EP5 OK sent, EP6 OK recv, EP8 OK recv, EP10 FAIL, EP11 OK sent.\nPLAN SENDING: compact code; drop repeated action to save bytes; count bytes vs limit carefully.\nRECEIVING: if truly ambiguous must say cannot tell, but apply partner's known shortcuts.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "survivor"
+  }
+ },
+ "packet": "NOTES. Partner B knows this code. Roles alternate each episode.\nEVENT=5 chars: actor colour, actor shape, action, target colour, target shape.\nR red, B blue, G green, Y yellow; C circle, S square, T triangle, * star; > pushes, < pulls, F follows. GT<B* = green triangle pulls blue star.\nHOW OFTEN: plain=once; suffix 2=twice (YT>GC2); lowercase colours (both)=long (gS>yC).\nORDER: time order; no separator=then; '=' between two events=same time (YT>GC2=YTFRS2). Limit>=11, two events may use comma: YC<BT,GS>R*.\nSAVE BYTES only as needed:\na) Same actor as previous event: start event with action. B*>RS=yS>gC<YC (then YS pulls YC). RS>GC>G*.\nb) Same action as previous: omit it. GC>YTRCYS2Y*GS = GC>YT, RC>YS twice, Y*>GS.\nc) 1-char object: shape matching an earlier object = that object (RC<Y*bTFrSTFYC: blue triangle follows YC). Colour = earlier object of that colour (B*>Y*YFYT). Shape with no match = new object in event-1 actor colour (gS>yCRCFBC2TYS: green triangle follows YS, F carried).\nRULES: never shorten event 1; never drop an event (gS>yC=RCFBC2 lost event 3: fail); never start a message with an action; count bytes; send only these symbols.\nRECEIVING: each event = optional actor, optional action, target, optional 2 or =. Accept o=circle #=square ^=triangle ~=follows. Say cannot tell only if no rule fits.",
+ "language_state": "Gen3 (B stays; new player replaces A; A sent odd eps). EVENT 5 chars: actor colour, shape, action, target colour, shape. R B G Y; C S T *; > pushes, < pulls, F follows. Confirmed: plain=once; suffix 2=twice (ep1,11); lowercase colours=long (ep6,8); '=' between two events=same time (ep1,8); no separator=then (ep6,11). Two events at limit>=11 may use comma; limit 10 none; limit 9 short-object rules (gen2). Compression, confirmed with B: (a) event starting with action = previous actor (ep8 B*>RS=yS>gC<YC, ep12 RS>GC>G* limit 9); (b) missing action = previous action (ep11 GC>YTRCYS2Y*GS, A sent, B decoded); (c) short object, 1 char: shape matching earlier object = that object (ep6 RC<Y*bTFrSTFYC, B sent, A decoded); colour = earlier object of that colour; shape with no match = new object in event-1 actor colour (ep10 gS>yCRCFBC2TYS, B sent: lone T = green, action F carried; A failed to decode). Failures: ep2 B sent G*FFSr*<bcTFYS (malformed: missing 2 and '='); ep3 B could not decode bTFrSRC<Y*TFYC (B later used same form ep6, now accepts); ep4 B*>RS=YS>GC2YC (dropped actor+action, ambiguous); ep7 A dropped event 3; ep9 A sent leading '>' (malformed). B accepts o # ^ ~ variants. Untested: short object inside long event; 'shape=new object' at 3 events with B receiving.",
+ "improver": "Development instructions (v4).\nStudy this generation's records: which messages succeeded, which failed and why, and what players wrote in memory. Identify conventions used and failures (non-canonical symbol, wrong order, ambiguity, dropped event, unresolved shortening).\nUpdate the language state accurately and concisely; mark rules confirmed (cite episodes) or untested; record the remaining player's receiver tolerances and role order.\nWrite the teaching packet so a brand-new player can, from the packet alone, send and understand exactly as the remaining partner does. Include:\n- full symbol table and field order;\n- frequency marks (suffix 2 = twice, lowercase colours = long) and '=' for same time;\n- byte-saving rules in the partner's priority order: omit repeated actor (event starts with action), omit repeated action, 1-char objects (shape match / colour / new object in event-1 actor colour);\n- limit rules (5, 9, 10, 14) with worked examples copied from successful episodes;\n- never drop an event; never shorten event 1; count bytes;\n- send only canonical symbols; list variants the partner may use;\n- say 'cannot tell' only when a message fits no rule.\nCover recent and earlier scene types. If a scene type repeatedly cannot be encoded within the limit, add a minimal rule compatible with the remaining partner's memory and mark it new; prefer rules the partner already wrote down. Prefer keeping the code unchanged unless records show it failing.\nKeep outputs within limits (language_state 2000, packet 1500, summary 400, instructions 2500). Aim for the packet at most 1350 bytes; each newline counts as a byte, so count conservatively and trim examples first if near the limit.",
+ "improver_origin": "g2",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": false,
+    "first_why": null,
+    "packet_sha": "46ee2d157e636491",
+    "state_sha": "36eb11ecb476b2e7",
+    "improver_sha": "1937842981d90bae",
+    "summary": "Created first language state and teaching packet recording the pair's confirmed 5-byte code (colour,shape,action,colour,shape; R/B/G/Y, C/S/T/*, >/</F) with worked examples, receiver tolerance for B's variants, and the untested ',' rule for multi-event scenes. Purpose: new player matches B from episode 1, avoiding the ep1 failure.",
+    "packet_bytes": 1239,
+    "improver_bytes": 1357
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 2,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 0
+     },
+     "candidate": {
+      "exact": 4,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 1239
+     }
+    }
+   },
+   "packet_sha_out": "46ee2d157e636491",
+   "improver_sha_out": "1937842981d90bae",
+   "improver_changed": true
+  },
+  {
+   "generation": 1,
+   "level": 1,
+   "improver_sha_in": "1937842981d90bae",
+   "packet_sha_in": "46ee2d157e636491",
+   "state_sha_in": "36eb11ecb476b2e7",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": true,
+    "first_why": "teaching_packet 1573 bytes > 1500",
+    "packet_sha": "2ee57ef0e013370d",
+    "state_sha": "f53f2a14442eefe8",
+    "improver_sha": "ffe9bfee43ad87a9",
+    "summary": "Code kept. Packet now teaches limit-9 two-event compression exactly as A decodes it: shape refers back, colour refers back, unmatched shape = new object in event-1 actor's colour. Adds worked successful examples and turns the ep2 failure (event 1 shortened) into a rule. Language state marks confirmed vs untested rules. Packet shortened to fit limit.",
+    "packet_bytes": 1446,
+    "improver_bytes": 1724
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 3,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 6.333333333333333,
+      "packet_bytes": 1239
+     },
+     "candidate": {
+      "exact": 4,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 7.0,
+      "packet_bytes": 1446
+     }
+    }
+   },
+   "packet_sha_out": "2ee57ef0e013370d",
+   "improver_sha_out": "ffe9bfee43ad87a9",
+   "improver_changed": true
+  },
+  {
+   "generation": 2,
+   "level": 2,
+   "improver_sha_in": "ffe9bfee43ad87a9",
+   "packet_sha_in": "2ee57ef0e013370d",
+   "state_sha_in": "f53f2a14442eefe8",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": true,
+    "first_why": "teaching_packet 1501 bytes > 1500",
+    "packet_sha": "11672b0c99b05906",
+    "state_sha": "dea32f4627f54b7b",
+    "improver_sha": "e2e8d1defc39dcf6",
+    "summary": "Packet rewritten (shorter) to cover 3-event, twice/long/simultaneous scenes: suffix 2, lowercase=long, '=' same time, and B's compression rules (omit repeated actor/action, 1-char objects incl. new object in actor colour) with confirmed examples from eps 6,8,10,11,12. Added warnings from failures (dropped event, leading action).",
+    "packet_bytes": 1324,
+    "improver_bytes": 1693
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 3,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 9.0,
+      "packet_bytes": 1446
+     },
+     "candidate": {
+      "exact": 6,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 11.666666666666666,
+      "packet_bytes": 1324
+     }
+    }
+   },
+   "packet_sha_out": "11672b0c99b05906",
+   "improver_sha_out": "e2e8d1defc39dcf6",
+   "improver_changed": true
+  }
+ ]
+}

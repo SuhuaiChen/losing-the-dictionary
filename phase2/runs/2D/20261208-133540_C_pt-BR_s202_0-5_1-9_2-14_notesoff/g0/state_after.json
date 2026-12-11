@@ -1,0 +1,70 @@
+{
+ "generation": 1,
+ "speakers": {
+  "A": {
+   "slot": "A",
+   "uid": "A@g0",
+   "lang": "pt-BR",
+   "memory": "Código confirmado (sucesso R1-R8): 5 chars = FormaAgente CorAgente Ação FormaPaciente CorPaciente. Formas maiúsc: C=círculo Q=quadrado T=triângulo E=estrela. Cores maiúsc: R=vermelho A=azul V=verde M=amarelo. Ações minúsc: e=empurra p=puxa s=segue. Ex: EVeCR = estrela verde empurra círculo vermelho; CMpTA = círculo amarelo puxa triângulo azul; QVeQA; CMsQA; QMpTA; EMeCR (R6); CMsQR (R7); QVeCA = quadrado verde empurra círculo azul (R8 ok). Vários eventos: concatenar blocos de 5 na ordem (sem separador se limite apertado; blocos de 5 são decodificáveis). Limite até agora: 5 bytes por cena de 1 evento. Como destinatário, decodificar igual; se ambíguo/ilegível, dizer que não sei. Papéis: ímpar (R1,R3,R5,R7,R9) eu remetente; par (R2,R4,R6,R8) destinatário. R9 provavelmente remetente.",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  },
+  "B": {
+   "slot": "B",
+   "uid": "B@g0",
+   "lang": "pt-BR",
+   "memory": "Código combinado (rodadas 1 a 8, todas sucesso): formato [Forma][Cor][ação][Forma][Cor], 5 bytes. Formas: C=círculo, Q=quadrado, T=triângulo, E=estrela. Cores: R=vermelho, A=azul, V=verde, M=amarelo (todas confirmadas). Ações minúsculas: e=empurra, p=puxa, s=segue (todas confirmadas). Ex.: «EVeCR» = estrela verde empurra círculo vermelho; «CMpTA» = círculo amarelo puxa triângulo azul; «CMsQA» = círculo amarelo segue quadrado azul; «EMeCR» (r6, eu remetente); «CMsQR» (r7, eu destinatário); «QVeCA» = quadrado verde empurra círculo azul (r8, eu remetente). Papéis alternam: r9 provavelmente sou destinatário. Vários eventos: separar com ponto, se o limite permitir (ex.: «CMpTA.EVeCR»). Se o limite for menor que o necessário, tentar compactar; como destinatário, se a mensagem for ambígua ou ilegível, dizer que não consigo saber.",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  }
+ },
+ "packet": "Código da dupla, usado com B: 8 de 8 acertos. Mensagem de 5 caracteres ASCII, 1 byte cada: [FormaAgente][CorAgente][ação][FormaPaciente][CorPaciente]. Formas em maiúscula: C=círculo, Q=quadrado, T=triângulo, E=estrela. Cores em maiúscula: R=vermelho, A=azul, V=verde, M=amarelo. Ações em minúscula: e=empurra, p=puxa, s=segue. A posição define o papel: o 1º e o 2º caracteres são o agente, o 3º é a ação, o 4º e o 5º são o paciente. O E maiúsculo é estrela; o e minúsculo é empurra. Exemplos já usados: EVeCR = estrela verde empurra círculo vermelho; CMpTA = círculo amarelo puxa triângulo azul; QVeQA = quadrado verde empurra quadrado azul; CMsQA = círculo amarelo segue quadrado azul; EMeCR = estrela amarela empurra círculo vermelho; QVeCA = quadrado verde empurra círculo azul. Cenas com vários eventos: um bloco de 5 por evento, na ordem da cena, separados por ponto se o limite permitir (CMpTA.EVeCR). Se o limite não permitir, junte os blocos sem separador, porque cada bloco tem 5 caracteres. Como remetente, use sempre esse código, sem texto extra. Como destinatário, decodifique pela posição. Se a mensagem não segue o formato ou é ambígua, diga que não dá para determinar a cena. Não chute. Os papéis costumam alternar, mas confira a cada rodada.",
+ "language_state": "Geração 1 (A+B), 8/8 sucessos, todas as cenas com 1 evento e limite de 5 bytes. Código posicional de 5 caracteres ASCII: FormaAgente CorAgente Ação FormaPaciente CorPaciente. Formas (maiúsc.): C=círculo Q=quadrado T=triângulo E=estrela. Cores (maiúsc.): R=vermelho A=azul V=verde M=amarelo. Ações (minúsc.): e=empurra p=puxa s=segue. Todos os símbolos foram confirmados em uso. Exemplos: EVeCR, CMpTA, QVeQA, CMsQA, QMpTA, EMeCR, CMsQR, QVeCA. Divergência ainda não testada sobre cenas com vários eventos: B separa blocos com ponto (CMpTA.EVeCR) se o limite permitir; A concatenava sem separador. Proposta: usar ponto quando couber; blocos de 5 sem separador também são decodificáveis. Os papéis alternaram (A nas rodadas ímpares, B nas pares), mas isso não é garantido.",
+ "improver": "Estude os registros desta geração: quais mensagens deram certo, quais falharam e por quê, e o que os jogadores escreveram um para o outro. Identifique as convenções que os jogadores realmente usaram, e onde foram inconsistentes ou falharam. Atualize o estado da linguagem para que ele registre as convenções estabelecidas com precisão e concisão. Escreva o pacote de ensino de modo que um novo jogador que nunca jogou consiga, só com o pacote, enviar e entender mensagens do jeito que os jogadores atuais fazem, para os tipos de cena introduzidos mais recentemente e para os das gerações anteriores. Mantenha o pacote compatível com a memória do jogador que permanece, porque ele não muda de convenção. Se surgirem cenas novas (vários eventos, limites menores, novos atributos), registre como foram codificadas e se funcionaram. Mantenha cada item dentro do seu limite em bytes UTF-8: acentos ocupam 2 bytes.",
+ "improver_origin": "g0",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "improver_sha_in": "a06df97eb2545b78",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": false,
+    "first_why": null,
+    "packet_sha": "7a41a65e07718d37",
+    "state_sha": "b44865f1af703eed",
+    "improver_sha": "712fc74cc9a579d2",
+    "summary": "Registrei o código posicional de 5 bytes que deu 8/8 sucessos e ensinei esse código ao novo jogador com exemplos reais. Resolvi a divergência sobre vários eventos adotando a regra de B, que fica na dupla: ponto se couber, concatenado se não couber. Avisei sobre E maiúsculo/e minúsculo e sobre não chutar.",
+    "packet_bytes": 1303,
+    "improver_bytes": 926
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 1,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 0
+     },
+     "candidate": {
+      "exact": 4,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 1303
+     }
+    }
+   },
+   "packet_sha_out": "7a41a65e07718d37",
+   "improver_sha_out": "712fc74cc9a579d2",
+   "improver_changed": true
+  }
+ ]
+}

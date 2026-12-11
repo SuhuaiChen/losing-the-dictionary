@@ -1,0 +1,59 @@
+{
+ "generation": 3,
+ "speakers": {
+  "A": {
+   "slot": "A",
+   "uid": "A@g2",
+   "lang": "en",
+   "memory": "Game notes (A). SHARED CODE (partner ep4,8,12; me ep9,11 success): event = actor colour+shape, verb, target colour+shape, optional suffix. Colours R B G Y (uppercase). Shapes S=square, *=star, C=circle, T=triangle. Verbs: p=push, l=pull, f=follow. Suffix: ~ = long time, 2 = twice, none = once. '>' = then, between events. Same time: '+' (not yet seen). Ex ep8: 'BSpY*2>GSpY*~' (13B). Ex ep9: 'RSfYT~>GSfYT' (12B). Ex ep12 (partner): 'RSfYT>GSfYT~' success. COMPRESSED (ep11 success, 14B limit, 3 events): 'B*pR*GSlG*~lYS' = no '>' separators (parse by pattern); event starting with a verb reuses previous event's actor. Suffix sits before next event. HISTORY: Ep3 me FAILED (inconsistent P/p). Ep5 me FAILED (bad improvised compression). Ep10 partner sent 'B*PY*' meaning blue star PULLS yellow star; I misread. => Partner may use UPPERCASE P = PULL. As receiver: P = pull, p = push, l = pull, f = follow. As sender: lowercase p push, l pull; never uppercase P. LESSONS: with room, use full code with '>'. Under tight limits drop '>' and reuse actor via verb-start (proven ep11). Untested: target-reuse; avoid unless agreed. As receiver: decode by code; if truly ambiguous, say cannot tell (fixed rule). Track new partner conventions here. Record: ep8-12 all success.",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  },
+  "B": {
+   "slot": "B",
+   "uid": "B@g2",
+   "lang": "en",
+   "memory": "Shared code: object = colour letter R,B,G,Y + shape letter (C circle, S square, T triangle, * star). Event = subject + action + object. Actions: p=pushes, l=pulls, f=follows. EP10 FAIL: I sent 'B*PY*' meaning pulls; receiver read P as pushes. NEVER use 'P' for pulls; ALWAYS use lowercase 'l'. As receiver, 'P' ambiguous (likely pushes for partner) - treat 'l' as pulls. Duration suffix after event: none=once, 2=twice, ~=long. Order: events concatenated = sequence ('>' optional separator). Simultaneity: '&' between two events = same time. Ellipsis: (a) event starting with action letter = same subject as previous event (usually); (b) known object may be referred to by shape letter only if unique; (c) only an object listed = same subject+action as previous. Ep7 'YTfGS~&lY*2pGC': third event subject was GS, I guessed YT: WRONG. Bare action after a simultaneous pair is ambiguous; say cannot tell if unclear. As sender: always name subject explicitly when it changes (shape letter suffices). Successes: ep3 'B*pR*>GSPG*>YS'; ep4 'GSpY*~>BSpY*2'; ep6 'BTfYSBCfS' (BT follows YS; BC follows YS); ep8 'BSpY*2>GSpY*~'; ep9 'RSfYT~>GSfYT'; ep11 'B*pR*GSlG*~lYS' (B* pushes R*; GS pulls G* long; GS pulls YS); ep12 'RSfYT>GSfYT~'. Under tight limits drop '>' and use shape-only refs (only if shape unique). Record new markers.",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  }
+ },
+ "packet": "",
+ "language_state": "",
+ "improver": "Development instructions (initial version).\nStudy this generation's records: which messages succeeded, which failed and why, and what the players wrote to each other. Identify the conventions the players actually used, and where they were inconsistent or failed. Update the language state so that it records the established conventions accurately and concisely. Write the teaching packet so that a new player who has never played can, from the packet alone, send and understand messages the way the current players do, for the kinds of scenes introduced most recently and for those from earlier generations. Keep every output within its limit.",
+ "improver_origin": "M0",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "packet_sha_out": "e3b0c44298fc1c14",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  },
+  {
+   "generation": 1,
+   "level": 1,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "packet_sha_out": "e3b0c44298fc1c14",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  },
+  {
+   "generation": 2,
+   "level": 2,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "packet_sha_out": "e3b0c44298fc1c14",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  }
+ ]
+}

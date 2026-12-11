@@ -1,0 +1,24 @@
+{
+ "source": "phase2/runs/2C/20261208-112404_B_en_s201_0-5_1-9_2-14_notesoff/g2/state_after.json",
+ "speakers": {
+  "B": {
+   "slot": "B",
+   "uid": "B@g2",
+   "lang": "en",
+   "memory": "Game notes. Partner A uses this code (12 of 13 past episodes succeeded).\nOne event = 5 uppercase chars, no spaces: 1 actor colour, 2 actor shape, 3 action, 4 target colour, 5 target shape.\nColours R=red B=blue G=green Y=yellow. Shapes C=circle S=square T=triangle X=star. Actions P=pushes L=pulls F=follows.\nExample: BSFGT = a blue square follows a green triangle.\nManner: plain = once. Doubled action letter = twice (YTPPRS = yellow triangle pushes red square twice; ep11 success). Long-time marker not yet seen; if sending, maybe tripled letter? Check partner's usage first.\nTwo events in order: concatenate blocks if limit allows.\nIf tight limit: an event-2 object SAME as in event 1 is replaced by a digit: 1 = event-1 actor, 2 = event-1 target, in either slot.\nGXFYT2LBX = green star follows yellow triangle; then the yellow triangle pulls a blue star.\nYTPBCBXP1 = ...; then a blue star pushes the yellow triangle.\nA full 2-char object in event 2 is a NEW object.\nNever drop letters any other way (YTFBCGSLC failed). Never exceed the limit.\nIf a 4-char second block has a shape letter missing its colour (RTLRXBCPX), it means the event-1 object of that shape, if unique.\nReceiver: answer in full words, e.g. 'First, a yellow triangle pushes a red square twice. Then a yellow star pulls a blue square.' If garbled or ambiguous, say you cannot tell.\nRoles usually alternate; check each episode.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "newcomer"
+  },
+  "A": {
+   "slot": "A",
+   "uid": "A@g1",
+   "lang": "en",
+   "memory": "Game notes (new partner since scene extension; episode numbers restarted). Ep5 sent GCLLBSBCL1 (lim 14) ok. Ep6 recv GSLYS2PRT (lim 9) ok. Ep7 sent YTPPRS&YXLBS ok: '&' = simultaneous. Ep9 sent YCPPPGT&2FRC ok: tripled = long time. Ep10 recv GXPGS (lim 5) ok. Ep11 sent YTPPRSYXLBS (lim 14) ok: no separator = sequential, confirmed. Ep12 recv BCLGC2LLBS (lim 14) ok. Partner uses same code.\nOne event = actor colour, actor shape, action, target colour, target shape, uppercase, no spaces.\nColours: R=red, B=blue, G=green, Y=yellow. Shapes: C=circle, S=square, T=triangle, X=star. Actions: P=pushes, L=pulls, F=follows.\nFrequency: single letter = once; doubled = twice; tripled = for a long time (all confirmed).\nReuse digit: 1 = event-1 actor, 2 = event-1 target, in actor or target slot (RTF1, 2PBX, 2F1). Digits always mean reuse, never frequency. For event 3, maybe 3/4 = event-2 actor/target (proposal, only if unambiguous).\nOrder: blocks concatenated in time order (no separator = sequential). Simultaneous: '&' between the two blocks; also accept '+'.\nAlways check byte limit; never exceed it. Use reuse digits to save bytes.\nReceiver: decode by position; answer in full words, e.g. 'First, a green star follows a yellow triangle twice. Then the yellow triangle pulls a blue star.' If garbled, unresolvable, or ambiguous, say you cannot tell (fixed rule).\nRoles alternate: ep12 received, ep13 likely I send.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "survivor"
+  }
+ },
+ "packet": "Game notes. Partner A already uses this code (11 of 12 past episodes succeeded).\nOne event = 5 uppercase chars, no spaces: 1 actor colour, 2 actor shape, 3 action, 4 target colour, 5 target shape.\nActor = doer; target = object acted on.\nColours R=red B=blue G=green Y=yellow. Shapes C=circle S=square T=triangle X=star. Actions P=pushes L=pulls F=follows (pos 3 is always the action).\nExample: BSFGT = a blue square follows a green triangle.\nTwo events in order: if limit >=10, concatenate two 5-char blocks.\nIf limit 9: an event-2 object that is the SAME object as in event 1 ('the ...') is replaced by a digit: 1 = event-1 actor, 2 = event-1 target, in either slot.\nGXFYT2LBX = green star follows yellow triangle; then the yellow triangle pulls a blue star.\nYTPBCBXP1 = yellow triangle pushes blue circle; then a blue star pushes the yellow triangle.\nBoth reused: GXFYT2L1 = ...; then the yellow triangle pulls the green star.\nA full 2-char object in event 2 is a NEW object.\nNever drop letters any other way (YTFBCGSLC failed). Never exceed the limit.\nIf you receive a 4-char second block with one shape letter missing its colour (RTLRXBCPX), it means the event-1 object of that shape (the red star), if only one has it.\nReceiver: answer in full words, e.g. 'First, a green star follows a yellow triangle. Then the yellow triangle pulls a blue star.' If garbled or ambiguous, say you cannot tell.\nRoles usually alternate; check each episode."
+}

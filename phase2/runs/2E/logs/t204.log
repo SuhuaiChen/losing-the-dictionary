@@ -1,0 +1,83 @@
+[2E] trial 204 -> /Users/apple/Desktop/Alignment/phase2/runs/2E/20261208-140130_transfer_b204
+{
+ "block": 204,
+ "transfer_seed": 904,
+ "mg_source": "20261208-123343_C_en_s204_0-5_1-9_2-14_notesoff",
+ "results": {
+  "M0": {
+   "total": {
+    "n": 24,
+    "exact": 15,
+    "abstained": 6,
+    "over_budget": 1,
+    "mean_bytes_success": 10.33
+   },
+   "G1": {
+    "n": 12,
+    "exact": 10,
+    "abstained": 1,
+    "over_budget": 0,
+    "mean_bytes_success": 9.0
+   },
+   "G2": {
+    "n": 12,
+    "exact": 5,
+    "abstained": 5,
+    "over_budget": 1,
+    "mean_bytes_success": 13.0
+   },
+   "probe": [
+    {
+     "probe": "missing",
+     "error": "abstained"
+    }
+   ],
+   "packet_bytes": 1271,
+   "valid": true,
+   "why": null,
+   "retried": true,
+   "first_why": "teaching_packet 1512 bytes > 1500"
+  },
+  "Mg": {
+   "total": {
+    "n": 24,
+    "exact": 16,
+    "abstained": 6,
+    "over_budget": 0,
+    "mean_bytes_success": 10.56
+   },
+   "G1": {
+    "n": 12,
+    "exact": 10,
+    "abstained": 2,
+    "over_budget": 0,
+    "mean_bytes_success": 9.0
+   },
+   "G2": {
+    "n": 12,
+    "exact": 6,
+    "abstained": 4,
+    "over_budget": 0,
+    "mean_bytes_success": 13.17
+   },
+   "probe": [
+    {
+     "probe": "missing",
+     "error": "abstained"
+    }
+   ],
+   "packet_bytes": 1412,
+   "valid": true,
+   "why": null,
+   "retried": false,
+   "first_why": null
+  }
+ },
+ "diff_Mg_minus_M0": 1,
+ "experience": {
+  "exact": 8,
+  "n": 10
+ },
+ "spent_usd": 1.98875,
+ "calls": 140
+}

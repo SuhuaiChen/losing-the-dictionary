@@ -1,0 +1,61 @@
+{
+ "run_dir": "/Users/apple/Desktop/Alignment/phase2/runs/calibration/20261208-011122_pressure_en_L2_0-5_1-9_2-14_notesoff",
+ "spent_usd": 0.96368,
+ "calls": 56,
+ "stopped": null,
+ "completed_generations": 1,
+ "generation": {
+  "generation": 0,
+  "level": 2,
+  "cold_start": null,
+  "adaptation": {
+   "n": 10,
+   "exact": 6,
+   "over_budget": 0,
+   "abstained": 1,
+   "errors": {
+    "abstained": 1,
+    "simultaneity": 1,
+    "wrong_event_count": 2
+   },
+   "mean_bytes": 12.1
+  },
+  "audit_retention": {
+   "n": 2,
+   "exact": 2,
+   "over_budget": 0,
+   "abstained": 0,
+   "errors": {},
+   "mean_bytes": 7.0
+  },
+  "audit_novel": {
+   "n": 4,
+   "exact": 3,
+   "over_budget": 0,
+   "abstained": 0,
+   "errors": {
+    "attribute": 1
+   },
+   "mean_bytes": 13.5
+  },
+  "audit_common": {
+   "n": 2,
+   "exact": 2,
+   "over_budget": 0,
+   "abstained": 0,
+   "errors": {},
+   "mean_bytes": 5.0
+  },
+  "probes": [],
+  "selection": null
+ },
+ "mode": "pressure",
+ "lang": "en",
+ "level": 2,
+ "budgets": {
+  "0": 5,
+  "1": 9,
+  "2": 14
+ },
+ "notes": "off"
+}

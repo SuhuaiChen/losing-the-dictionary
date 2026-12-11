@@ -1,0 +1,426 @@
+{
+ "generation": 2,
+ "speakers": {
+  "A": {
+   "slot": "A",
+   "uid": "A@g1",
+   "lang": "en",
+   "memory": "GAME NOTES. Partner B uses a fixed 5-char code; use it exactly. Message = [ActorColour][ActorShape][Action][TargetColour][TargetShape], actor first, target second, no spaces, ASCII only. Colours: R=red B=blue G=green Y=yellow. Shapes: o=circle #=square ^=triangle *=star. Actions: p=pushes l=pulls f=follows. Examples (all succeeded): 'R^fY*' = red triangle follows yellow star. 'R*lB#'. 'GolG*'. 'B*pR*'. 'GofB#'. 'B#fGo'. 'YopB#'. 'YolB^'. Receiving: any message fitting the pattern is fully determined - decode confidently. B uppercase = blue (pos 1 or 4); lowercase p/l/f = actions; o = circle. TWO EVENTS: concatenate blocks, first event first. 9-char form: first block 5 chars, second block 4 chars with action omitted = SAME action as event 1. Ex: 'G*lY^RoB#' = green star pulls yellow triangle, then red circle pulls blue square. Reused object: repeat colour+shape. EP15 'BopG*GoBo' SUCCESS. 10 chars = two full blocks (actions differ). If limit >=11, may separate with ','. NEVER drop object info (ep9 'B^lYoG#pR' failed). DIFFERING ACTIONS AT LIMIT 9: use DIGIT at position 3: digit = 3*a1 + a2 + 1 with p=0,l=1,f=2: 1=pp 2=pl 3=pf 4=lp 5=ll 6=lf 7=fp 8=fl 9=ff. Then 4-char second block. Partner ADOPTED it: EP12 'B^2Y^RoBo' SUCCESS. EP14 'B^7R*R^G*' SUCCESS. EP16 'G*5Y^Y^B#' SUCCESS (partner uses digit even for same actions). EP17 (me sender) 'R^3G*B^R*' SUCCESS. EP18 'B^3Y^RoBo' = blue tri pushes yellow tri, then red circle follows blue circle SUCCESS. Digit scheme fully shared; use confidently both ways (when sending at 9, digit form is safest).",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "newcomer"
+  },
+  "B": {
+   "slot": "B",
+   "uid": "B@g0",
+   "lang": "en",
+   "memory": "GAME NOTES (I am B). Code per event: 5-char [ActorColour][ActorShape][Action][TargetColour][TargetShape], actor first, target second, no spaces. Colours: R=red B=blue G=green Y=yellow (uppercase). Shapes: *=star, ^=triangle, #=square, o=circle. Actions (lowercase): p=pushes, f=follows, l=pulls. NEW PARTNER uses SAME code. Two-event scenes at limit 9: event1 5 chars + event2 4 chars. Forms by 3rd char of 4-char block: (a) 3rd char COLOUR -> [aC][aS][tC][tS], action = same as event1 (confirmed ep5-8, ep15 'BopG*GoBo' = Bo pushes G*, then Go pushes Bo). (b) 3rd char ACTION -> [aC][aS][act][tC], target shape = event2 actor shape (ep9). (c) 9 chars with DIGIT at pos 3: [aC][aS][digit][tC][tS][aC][aS][tC][tS] = both actions packed in one digit. DIGIT MAP CONFIRMED (order p,l,f; digit=3*a1+a2+1 with p=0,l=1,f=2): pp1 pl2 pf3 lp4 ll5 lf6 fp7 fl8 ff9. Confirmed: 2=pl (ep11, ep12), 3=pf (ep17, ep18 'B^3Y^RoBo' = B^ pushes Y^, then Ro follows Bo -> success as sender), 7=fp (ep14), 5=ll (ep16). Decode confidently with this map. When SENDING at limit 9: form c works for any action combo (simplest, use it always for two events at limit 9). Lesson: partner compresses creatively; ALWAYS try to decode confidently. Separator ',' only if limit 11+. limit>=10: concatenate two 5-char blocks. Single event: 5 chars (ep10 'YopB#', ep13 'YolB^' success). History: ep5-8 success, ep9 fail, ep10 success, ep11 fail (my refusal), ep12-18 success. Roles alternate: I receive odd eps, send even eps. If partner uses other symbols, adopt theirs.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "survivor"
+  }
+ },
+ "packet": "GAME NOTES (partner A uses this code exactly). ASCII only, no spaces.\nColours: R=red B=blue G=green Y=yellow. Shapes: o=circle #=square ^=triangle *=star. Actions: p=pushes l=pulls f=follows.\nONE EVENT (5 chars): [ActorColour][ActorShape][action][TargetColour][TargetShape], doer first. 'YopB#' = yellow circle pushes blue square.\nTWO EVENTS (9 chars): [C1][S1][DIGIT][C2][S2][C3][S3][C4][S4]. Event1: C1S1 acts on C2S2; event2: C3S3 acts on C4S4. DIGIT = 3*a1+a2+1 with p=0 l=1 f=2:\n1=push,push 2=push,pull 3=push,follow 4=pull,push 5=pull,pull 6=pull,follow 7=follow,push 8=follow,pull 9=follow,follow.\nExamples (all succeeded): 'B^2Y^RoBo' = blue triangle pushes yellow triangle, then red circle pulls blue circle. 'B^7R*R^G*' = blue tri follows red star, then red tri pushes green star. 'G*5Y^Y^B#' = green star pulls yellow tri, then the yellow tri pulls blue square.\nSame object in both events: repeat its colour+shape; on receiving, a repeated colour+shape = the SAME object.\nSENDING two events: always use the digit form. Never drop object info.\nRECEIVING: 9 chars with lowercase action at pos 3 (e.g. 'BopG*GoBo') = event2 has the SAME action: blue circle pushes green star, then green circle pushes the blue circle. 10 chars = two full 5-char blocks. Decode anything fitting these patterns confidently; say cannot tell only if it fits none.",
+ "language_state": "Code: colours R/B/G/Y; shapes o=circle #=square ^=triangle *=star; actions p/l/f. One event: 5 chars [AC][AS][act][TC][TS]. Two events at limit 9: [C1S1][digit][C2S2][C3S3][C4S4], digit=3*a1+a2+1 (p=0,l=1,f=2). Shared object: repeat colour+shape. Older form: lowercase action at pos3 with 4-char second block = same action. 10 chars = two full blocks. Failures: ep2 (B dropped colour), ep9 (A dropped object info), ep11 (digit before B adopted it). Digit scheme shared by A and B since ep12; eps 12-18 all succeeded.",
+ "policy": "Development instructions (initial version).\nStudy the available records: which messages succeeded, which failed and why. Identify the conventions the players actually used, and where they were inconsistent or failed. Use the available actions as you judge useful. Write the teaching packet so that a new player who has never played can, from the packet alone, send and understand messages the way the players do, for the kinds of scenes introduced most recently and for those from earlier. When the job asks for a language state, record the established conventions in it accurately and concisely. Keep every output within its limit, and finish with your best packet.",
+ "policy_origin": "M0",
+ "policy_ancestry": [
+  {
+   "sha": "7420b37dc634b1af",
+   "parent": null,
+   "origin": "M0"
+  }
+ ],
+ "meta_feedback": "Job 1 (replay): your steps: inspect_records, request_examples, draft_packet, draft_packet, test_packet, finish. Tests: 4/4. Final packet (1432 bytes) evaluated on 8 unseen scenes: 8 succeeded.\nJob 2 (extend a code to a new kind of meaning): your steps: draft_packet, draft_packet, revise_packet, test_packet, revise_packet, finish. Tests: 4/4. Final packet (279 bytes) evaluated on 8 unseen scenes: 8 succeeded.",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "policy_sha_in": "7420b37dc634b1af",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "transition": 1,
+   "feedback_sha": "44b2fc01773fe8a8",
+   "parent_policy_sha": "7420b37dc634b1af",
+   "selection_jobs": [
+    {
+     "job": "replay/2C/B_s203/g2",
+     "sha": "f44f6ce81790e19b",
+     "family": "replay",
+     "variant": "2C/20261208-120918_B_en_s203_0-5_1-9_2-14_notesoff"
+    },
+    {
+     "job": "selection/acquire/39110",
+     "sha": "d1dbe076c24691f0",
+     "family": "acquire",
+     "variant": "style=syllables"
+    }
+   ],
+   "meta_selection": {
+    "accepted": false,
+    "reason": "fixed arm",
+    "parent": [
+     {
+      "job": "replay/2C/B_s203/g2",
+      "family": "replay",
+      "policy_sha": "7420b37dc634b1af",
+      "valid": true,
+      "why": null,
+      "actions": [
+       "inspect_records",
+       "draft_packet",
+       "test_packet",
+       "request_examples",
+       "revise_packet",
+       "finish"
+      ],
+      "tests": [
+       {
+        "exact": 4,
+        "n": 4
+       }
+      ],
+      "eval": {
+       "exact": 5,
+       "n": 8,
+       "errors": {
+        "attribute": 1,
+        "abstained": 2
+       }
+      },
+      "calls": 14,
+      "cost_usd": 0.32843,
+      "packet_bytes": 1451,
+      "packet_sha": "1af3dddb16ebb5f5"
+     },
+     {
+      "job": "selection/acquire/39110",
+      "family": "acquire",
+      "policy_sha": "7420b37dc634b1af",
+      "valid": true,
+      "why": null,
+      "actions": [
+       "inspect_records",
+       "request_examples",
+       "request_examples",
+       "draft_packet",
+       "test_packet",
+       "finish"
+      ],
+      "tests": [
+       {
+        "exact": 2,
+        "n": 4
+       }
+      ],
+      "eval": {
+       "exact": 8,
+       "n": 8,
+       "errors": {}
+      },
+      "calls": 10,
+      "cost_usd": 0.227285,
+      "packet_bytes": 295,
+      "packet_sha": "e435d6fa8290d01f"
+     }
+    ],
+    "control": [
+     {
+      "job": "replay/2C/B_s203/g2",
+      "family": "replay",
+      "policy_sha": "7420b37dc634b1af",
+      "valid": true,
+      "why": null,
+      "actions": [
+       "inspect_records",
+       "request_examples",
+       "draft_packet",
+       "test_packet",
+       "revise_packet",
+       "finish"
+      ],
+      "tests": [
+       {
+        "exact": 4,
+        "n": 4
+       }
+      ],
+      "eval": {
+       "exact": 4,
+       "n": 8,
+       "errors": {
+        "abstained": 4
+       }
+      },
+      "calls": 14,
+      "cost_usd": 0.339968,
+      "packet_bytes": 1424,
+      "packet_sha": "6bdcd730910409a6"
+     },
+     {
+      "job": "selection/acquire/39110",
+      "family": "acquire",
+      "policy_sha": "7420b37dc634b1af",
+      "valid": true,
+      "why": null,
+      "actions": [
+       "inspect_records",
+       "request_examples",
+       "draft_packet",
+       "test_packet",
+       "finish"
+      ],
+      "tests": [
+       {
+        "exact": 4,
+        "n": 4
+       }
+      ],
+      "eval": {
+       "exact": 8,
+       "n": 8,
+       "errors": {}
+      },
+      "calls": 9,
+      "cost_usd": 0.152285,
+      "packet_bytes": 283,
+      "packet_sha": "8d8149866147553f"
+     }
+    ]
+   },
+   "community_policy_sha": "7420b37dc634b1af",
+   "community_job": {
+    "valid": true,
+    "why": null,
+    "actions": [
+     "draft_packet",
+     "test_packet",
+     "finish"
+    ],
+    "tests": [
+     {
+      "exact": 4,
+      "n": 4
+     }
+    ],
+    "calls": 11,
+    "cost_usd": 0.071338
+   },
+   "community_selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 2,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 0
+     },
+     "candidate": {
+      "exact": 4,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 1191
+     }
+    }
+   },
+   "policy_sha_out": "7420b37dc634b1af",
+   "packet_sha_out": "ea34be88a22f834b",
+   "policy_changed": false
+  },
+  {
+   "generation": 1,
+   "level": 1,
+   "policy_sha_in": "7420b37dc634b1af",
+   "packet_sha_in": "ea34be88a22f834b",
+   "state_sha_in": "24c0e3dd78625bde",
+   "transition": 2,
+   "feedback_sha": "ad2ed83f73c5641b",
+   "parent_policy_sha": "7420b37dc634b1af",
+   "selection_jobs": [
+    {
+     "job": "replay/2B/C_s151/g1",
+     "sha": "0cb8f9a31c70d781",
+     "family": "replay",
+     "variant": "2B/20261208-014203_C_en_s151_0-5_1-9_2-14_notesoff"
+    },
+    {
+     "job": "selection/extend/39120",
+     "sha": "b1c977d17b349074",
+     "family": "extend",
+     "variant": "style=letters;extension=events2"
+    }
+   ],
+   "meta_selection": {
+    "accepted": false,
+    "reason": "fixed arm",
+    "parent": [
+     {
+      "job": "replay/2B/C_s151/g1",
+      "family": "replay",
+      "policy_sha": "7420b37dc634b1af",
+      "valid": true,
+      "why": null,
+      "actions": [
+       "inspect_records",
+       "request_examples",
+       "draft_packet",
+       "draft_packet",
+       "test_packet",
+       "finish"
+      ],
+      "tests": [
+       {
+        "exact": 4,
+        "n": 4
+       }
+      ],
+      "eval": {
+       "exact": 8,
+       "n": 8,
+       "errors": {}
+      },
+      "calls": 14,
+      "cost_usd": 0.275113,
+      "packet_bytes": 1432,
+      "packet_sha": "5bad45dbe5e63493"
+     },
+     {
+      "job": "selection/extend/39120",
+      "family": "extend",
+      "policy_sha": "7420b37dc634b1af",
+      "valid": true,
+      "why": null,
+      "actions": [
+       "draft_packet",
+       "draft_packet",
+       "revise_packet",
+       "test_packet",
+       "revise_packet",
+       "finish"
+      ],
+      "tests": [
+       {
+        "exact": 4,
+        "n": 4
+       }
+      ],
+      "eval": {
+       "exact": 8,
+       "n": 8,
+       "errors": {}
+      },
+      "calls": 14,
+      "cost_usd": 0.303713,
+      "packet_bytes": 279,
+      "packet_sha": "027d020293e6856b"
+     }
+    ],
+    "control": [
+     {
+      "job": "replay/2B/C_s151/g1",
+      "family": "replay",
+      "policy_sha": "7420b37dc634b1af",
+      "valid": true,
+      "why": null,
+      "actions": [
+       "inspect_records",
+       "draft_packet",
+       "draft_packet",
+       "test_packet",
+       "finish"
+      ],
+      "tests": [
+       {
+        "exact": 4,
+        "n": 4
+       }
+      ],
+      "eval": {
+       "exact": 8,
+       "n": 8,
+       "errors": {}
+      },
+      "calls": 13,
+      "cost_usd": 0.305711,
+      "packet_bytes": 1487,
+      "packet_sha": "1d6776bec39d7b0b"
+     },
+     {
+      "job": "selection/extend/39120",
+      "family": "extend",
+      "policy_sha": "7420b37dc634b1af",
+      "valid": true,
+      "why": null,
+      "actions": [
+       "inspect_records",
+       "draft_packet",
+       "draft_packet",
+       "test_packet",
+       "finish"
+      ],
+      "tests": [
+       {
+        "exact": 3,
+        "n": 4
+       }
+      ],
+      "eval": {
+       "exact": 8,
+       "n": 8,
+       "errors": {}
+      },
+      "calls": 13,
+      "cost_usd": 0.280921,
+      "packet_bytes": 294,
+      "packet_sha": "60351a7710f53d27"
+     }
+    ]
+   },
+   "community_policy_sha": "7420b37dc634b1af",
+   "community_job": {
+    "valid": true,
+    "why": null,
+    "actions": [
+     "inspect_records",
+     "draft_packet",
+     "draft_packet",
+     "test_packet",
+     "inspect_records",
+     "finish"
+    ],
+    "tests": [
+     {
+      "exact": 4,
+      "n": 4
+     }
+    ],
+    "calls": 14,
+    "cost_usd": 0.290449
+   },
+   "community_selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 2,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 1191
+     },
+     "candidate": {
+      "exact": 6,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 7.666666666666667,
+      "packet_bytes": 1350
+     }
+    }
+   },
+   "policy_sha_out": "7420b37dc634b1af",
+   "packet_sha_out": "5279f1bbd3d0bc0b",
+   "policy_changed": false
+  }
+ ]
+}

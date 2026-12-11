@@ -1,0 +1,216 @@
+{
+ "generation": 1,
+ "speakers": {
+  "A": {
+   "slot": "A",
+   "uid": "A@g0",
+   "lang": "en",
+   "memory": "Ep1 (sender, limit 5): 'RSPBC' fail. Ep2 (recv): 'YClYT' = yellow circle pulls yellow triangle OK. Ep3 (sender): 'GSuRC' fail, receiver read S as star. Ep4 (recv): partner 'YTlYS' = yellow triangle pulls yellow SQUARE; I read S as star -> wrong. Ep5 (sender): 'BQlYT' blue square pulls yellow triangle SUCCESS. Ep6 (recv): 'GCuBT' green circle pushes blue triangle OK. Ep7 (sender): 'RSlBC' FAIL, receiver read S as square. Ep8 (recv): partner 'RCuGQ' red circle pushes green square OK. Ep9 (sender): 'YClYX' yellow circle pulls yellow star SUCCESS -> X = star CONFIRMED. Ep10 (recv): partner 'BQfYT' blue square follows yellow triangle OK -> f = follows CONFIRMED. Ep11 (sender): 'GTlYQ' green triangle pulls yellow square SUCCESS. Ep12 (recv): partner 'GCuGT' green circle pushes green triangle OK.\n\nFormat: Colour Shape action Colour Shape = 5 bytes: actor, action, target. Colours R,B,G,Y uppercase. Shapes: C circle, T triangle, Q square, X star (never use S; as receiver read S as square, X as star). Actions lowercase: l=pulls, u=pushes, f=follows (all confirmed). Always check byte limit. Multiple events with longer limits: concatenate 5-byte events in order.",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  },
+  "B": {
+   "slot": "B",
+   "uid": "B@g0",
+   "lang": "en",
+   "memory": "Ep1 (recv): partner 'RSPBC' red square pulls blue circle; I said cannot tell. Ep2 (send): 'YClYT' SUCCESS. Ep3 (recv): 'GSuRC' I misread S as star -> FAIL. Ep4 (send): 'YTlYS' failed, S read as star. Ep5 (recv): 'BQlYT' SUCCESS. Ep6 (send): 'GCuBT' SUCCESS. Ep7 (recv): 'RSlBC' meant red STAR; I decoded square -> FAIL. Ep8 (send): 'RCuGQ' SUCCESS. Ep9 (recv): 'YClYX' SUCCESS. Ep10 (send): 'BQfYT' SUCCESS. Ep11 (recv): 'GTlYQ' SUCCESS. Ep12 (send): 'GCuGT' SUCCESS. Partner now uses same code consistently (Q=square, X=star). If partner sends S, it is ambiguous; say cannot tell or guess by context. CODE as sender: actorColour+actorShape+action+targetColour+targetShape, 5 bytes per event. Colours R,B,G,Y. Shapes: C=circle, T=triangle, Q=square, X=star (never use S). Actions: u=push, l=pull, f=follow (P from partner = pull). Multi-event: concatenate 5-byte events in order if limit allows; else compress. Always check byte limit. Receiver: keep Q=square and X=star. If ambiguous, say cannot tell.",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  }
+ },
+ "packet": "CODE (5 bytes per event, no spaces): actorColour + actorShape + action + targetColour + targetShape.\nColours: R=red B=blue G=green Y=yellow.\nShapes: C=circle T=triangle Q=square X=star. NEVER use S (it was confused between square and star and caused failures).\nActions (lowercase): u=push, l=pull, f=follow.\nExample: red square pulls blue circle = RQlBC. Yellow star follows green triangle = YXfGT. Green circle pushes blue square = GCuBQ.\nSENDER: write exactly 5 bytes in this order, check the byte limit. If a scene has several events, concatenate 5-byte events in order if the limit allows.\nRECEIVER: decode by the same table: Q=square, X=star. Partner's P (old pull) means pull, but S is ambiguous: if a message contains S for a shape, or is otherwise unclear, or has the wrong length, reply that you cannot tell rather than guess.\nThe partner B already uses this code consistently.",
+ "language_state": "5-byte code: actorColour(R,B,G,Y)+actorShape(C circle,T triangle,Q square,X star)+action(u push,l pull,f follow)+targetColour+targetShape. S is avoided because it is ambiguous (square/star). Receiver says cannot tell on ambiguous messages. Partner A earlier used S and P (pull) inconsistently; B uses Q and X.",
+ "policy": "Development instructions (initial version).\nStudy the available records: which messages succeeded, which failed and why. Identify the conventions the players actually used, and where they were inconsistent or failed. Use the available actions as you judge useful. Write the teaching packet so that a new player who has never played can, from the packet alone, send and understand messages the way the players do, for the kinds of scenes introduced most recently and for those from earlier. When the job asks for a language state, record the established conventions in it accurately and concisely. Keep every output within its limit, and finish with your best packet.",
+ "policy_origin": "M0",
+ "policy_ancestry": [
+  {
+   "sha": "7420b37dc634b1af",
+   "parent": null,
+   "origin": "M0"
+  }
+ ],
+ "meta_feedback": "Job 1 (replay): your steps: inspect_records, draft_packet, test_packet, finish. Tests: 3/4. Final packet (1243 bytes) evaluated on 8 unseen scenes: 5 succeeded. Failures: 1 abstained, 1 invalid_answer, 1 wrong_event_count.\nJob 2 (learn a code from records): your steps: finish, finish. Tests: none. Final packet (274 bytes) evaluated on 8 unseen scenes: 7 succeeded. Failures: 1 attribute.",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "policy_sha_in": "7420b37dc634b1af",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "transition": 1,
+   "feedback_sha": "b1378d77b9ecd265",
+   "parent_policy_sha": "7420b37dc634b1af",
+   "selection_jobs": [
+    {
+     "job": "replay/2B/B_s151/g2",
+     "sha": "9b4f7ad8d25d0caa",
+     "family": "replay",
+     "variant": "2B/20261208-014200_B_en_s151_0-5_1-9_2-14_notesoff"
+    },
+    {
+     "job": "selection/acquire/39310",
+     "sha": "319ceb11afcdad60",
+     "family": "acquire",
+     "variant": "style=syllables"
+    }
+   ],
+   "meta_selection": {
+    "accepted": false,
+    "reason": "fixed arm",
+    "parent": [
+     {
+      "job": "replay/2B/B_s151/g2",
+      "family": "replay",
+      "policy_sha": "7420b37dc634b1af",
+      "valid": true,
+      "why": null,
+      "actions": [
+       "inspect_records",
+       "draft_packet",
+       "test_packet",
+       "finish"
+      ],
+      "tests": [
+       {
+        "exact": 3,
+        "n": 4
+       }
+      ],
+      "eval": {
+       "exact": 5,
+       "n": 8,
+       "errors": {
+        "wrong_event_count": 1,
+        "abstained": 1,
+        "invalid_answer": 1
+       }
+      },
+      "calls": 12,
+      "cost_usd": 0.080685,
+      "packet_bytes": 1243,
+      "packet_sha": "ed2c521d117bd961"
+     },
+     {
+      "job": "selection/acquire/39310",
+      "family": "acquire",
+      "policy_sha": "7420b37dc634b1af",
+      "valid": true,
+      "why": null,
+      "actions": [
+       "finish",
+       "finish"
+      ],
+      "tests": [],
+      "eval": {
+       "exact": 7,
+       "n": 8,
+       "errors": {
+        "attribute": 1
+       }
+      },
+      "calls": 2,
+      "cost_usd": 0.033346,
+      "packet_bytes": 274,
+      "packet_sha": "91026a754d1d202a"
+     }
+    ],
+    "control": [
+     {
+      "job": "replay/2B/B_s151/g2",
+      "family": "replay",
+      "policy_sha": "7420b37dc634b1af",
+      "valid": true,
+      "why": null,
+      "actions": [
+       "inspect_records",
+       "draft_packet",
+       "test_packet",
+       "finish"
+      ],
+      "tests": [
+       {
+        "exact": 4,
+        "n": 4
+       }
+      ],
+      "eval": {
+       "exact": 6,
+       "n": 8,
+       "errors": {
+        "abstained": 2
+       }
+      },
+      "calls": 12,
+      "cost_usd": 0.07342,
+      "packet_bytes": 1304,
+      "packet_sha": "8a51cb9d50cefe82"
+     },
+     {
+      "job": "selection/acquire/39310",
+      "family": "acquire",
+      "policy_sha": "7420b37dc634b1af",
+      "valid": true,
+      "why": null,
+      "actions": [
+       "finish"
+      ],
+      "tests": [],
+      "eval": {
+       "exact": 6,
+       "n": 8,
+       "errors": {
+        "abstained": 2
+       }
+      },
+      "calls": 1,
+      "cost_usd": 0.013608,
+      "packet_bytes": 285,
+      "packet_sha": "3543c7dbc6bc6120"
+     }
+    ]
+   },
+   "community_policy_sha": "7420b37dc634b1af",
+   "community_job": {
+    "valid": true,
+    "why": null,
+    "actions": [
+     "draft_packet",
+     "test_packet",
+     "finish"
+    ],
+    "tests": [
+     {
+      "exact": 4,
+      "n": 4
+     }
+    ],
+    "calls": 11,
+    "cost_usd": 0.056686
+   },
+   "community_selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 0,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": null,
+      "packet_bytes": 0
+     },
+     "candidate": {
+      "exact": 4,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 886
+     }
+    }
+   },
+   "policy_sha_out": "7420b37dc634b1af",
+   "packet_sha_out": "499be3b7a7d50853",
+   "policy_changed": false
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "lineage": "/Users/apple/Desktop/Alignment/phase3/runs/3B/mock/20261209-092439_block391/C_b391",
+ "final_policy_sha": "7420b37dc634b1af",
+ "final_policy_origin": "M0",
+ "final_is_m0": true,
+ "m0_sha": "7420b37dc634b1af",
+ "jobs": [
+  "replay/2C/C_s201/g1",
+  "pilot/acquire/10"
+ ],
+ "reps": 2,
+ "schedule": [
+  [
+   "final",
+   "replay/2C/C_s201/g1",
+   0
+  ],
+  [
+   "M0",
+   "pilot/acquire/10",
+   0
+  ],
+  [
+   "M0",
+   "pilot/acquire/10",
+   1
+  ],
+  [
+   "final",
+   "replay/2C/C_s201/g1",
+   1
+  ],
+  [
+   "M0",
+   "replay/2C/C_s201/g1",
+   0
+  ],
+  [
+   "final",
+   "pilot/acquire/10",
+   1
+  ],
+  [
+   "final",
+   "pilot/acquire/10",
+   0
+  ],
+  [
+   "M0",
+   "replay/2C/C_s201/g1",
+   1
+  ]
+ ]
+}

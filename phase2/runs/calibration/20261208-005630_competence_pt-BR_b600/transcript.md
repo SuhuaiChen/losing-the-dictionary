@@ -1,0 +1,35 @@
+# Transcript: 20261208-005630_competence_pt-BR_b600
+
+
+### competence_L0
+
+| # | sender | scene | message (bytes/limit) | answer | result |
+|---|---|---|---|---|---|
+| 1 | A | Um triângulo vermelho empurra um círculo azul. | `Um triângulo vermelho empurra um círculo azul.` (48/600) | Um triângulo vermelho empurra um círculo azul. | ✓ |
+| 1 | B | Um quadrado azul empurra um triângulo verde. | `Um quadrado azul empurra um triângulo verde.` (45/600) | Um quadrado azul empurra um triângulo verde. | ✓ |
+| 1 | A | Um círculo amarelo empurra um triângulo azul. | `Um círculo amarelo empurra um triângulo azul.` (47/600) | Um círculo amarelo empurra um triângulo azul. | ✓ |
+| 1 | B | Um círculo vermelho segue uma estrela verde. | `Um círculo vermelho segue uma estrela verde. (Agente: círculo vermelho; ação: segue; alvo: estrela verde.)` (110/600) | Um círculo vermelho segue uma estrela verde. | ✓ |
+| 1 | A | Uma estrela azul segue um triângulo verde. | `Uma estrela azul segue um triângulo verde.` (43/600) | Uma estrela azul segue um triângulo verde. | ✓ |
+| 1 | B | Um quadrado vermelho segue um triângulo amarelo. | `Um quadrado vermelho segue um triângulo amarelo. (O quadrado vermelho é quem age; o triângulo amarelo é quem é seguido. Há apenas um evento nesta cena.)` (158/600) | Um quadrado vermelho segue um triângulo amarelo. | ✓ |
+
+### competence_L1
+
+| # | sender | scene | message (bytes/limit) | answer | result |
+|---|---|---|---|---|---|
+| 1 | A | Primeiro, uma estrela vermelha puxa um triângulo vermelho. Depois, um quadrado verde empurra um círculo verde. | `Primeiro: estrela vermelha puxa triângulo vermelho. Depois: quadrado verde empurra círculo verde.` (99/600) | Primeiro, uma estrela vermelha puxa um triângulo vermelho. Depois, um quadrado verde empurra um círculo verde. | ✓ |
+| 1 | B | Primeiro, uma estrela vermelha puxa um quadrado vermelho. Depois, uma estrela azul segue a estrela vermelha. | `Primeiro: a estrela vermelha puxa o quadrado vermelho. Depois: a estrela azul segue a estrela vermelha (a mesma estrela vermelha do primeiro evento).` (149/600) | Primeiro, uma estrela vermelha puxa um quadrado vermelho. Depois, uma estrela azul segue a estrela vermelha. | ✓ |
+| 1 | A | Primeiro, uma estrela verde segue um círculo amarelo. Depois, um triângulo vermelho segue o círculo amarelo. | `Primeiro: a estrela verde segue o círculo amarelo. Depois: o triângulo vermelho segue o mesmo círculo amarelo.` (113/600) | Primeiro, uma estrela verde segue um círculo amarelo. Depois, um triângulo vermelho segue o círculo amarelo. | ✓ |
+| 1 | B | Primeiro, um triângulo verde segue uma estrela azul. Depois, um círculo vermelho puxa o triângulo verde. | `Primeiro: o triângulo verde segue a estrela azul. Depois: o círculo vermelho puxa o triângulo verde (o mesmo triângulo verde do primeiro evento).` (149/600) | Primeiro, um triângulo verde segue uma estrela azul. Depois, um círculo vermelho puxa o triângulo verde. | ✓ |
+| 1 | A | Primeiro, um triângulo vermelho empurra um quadrado verde. Depois, o triângulo vermelho empurra um quadrado vermelho. | `Primeiro, o triângulo vermelho empurra o quadrado verde. Depois, o mesmo triângulo vermelho empurra um quadrado vermelho.` (123/600) | Primeiro, um triângulo vermelho empurra um quadrado verde. Depois, o triângulo vermelho empurra um quadrado vermelho. | ✓ |
+| 1 | B | Primeiro, um quadrado amarelo empurra uma estrela azul. Depois, um círculo azul puxa a estrela azul. | `Cena com dois eventos, nesta ordem. Evento 1: um quadrado amarelo empurra uma estrela azul. Evento 2: depois, um círculo azul puxa a mesma estrela azul do evento 1.` (165/600) | Primeiro, um quadrado amarelo empurra uma estrela azul. Depois, um círculo azul puxa a estrela azul. | ✓ |
+
+### competence_L2
+
+| # | sender | scene | message (bytes/limit) | answer | result |
+|---|---|---|---|---|---|
+| 1 | A | Um triângulo vermelho segue uma estrela verde e, ao mesmo tempo, um quadrado verde empurra uma estrela vermelha por muito tempo. | `Dois eventos AO MESMO TEMPO: (1) triângulo vermelho segue estrela verde, uma vez; (2) quadrado verde empurra estrela vermelha, por muito tempo.` (144/600) | Um quadrado verde empurra uma estrela vermelha por muito tempo e, ao mesmo tempo, um triângulo vermelho segue uma estrela verde. | ✓ |
+| 1 | B | Primeiro, uma estrela amarela puxa um triângulo azul por muito tempo. Depois, o triângulo azul segue uma estrela vermelha duas vezes. | `Primeiro, uma estrela amarela puxa um triângulo azul por muito tempo. Depois, o triângulo azul segue uma estrela vermelha duas vezes.` (135/600) | Primeiro, uma estrela amarela puxa um triângulo azul por muito tempo. Depois, o triângulo azul segue uma estrela vermelha duas vezes. | ✓ |
+| 1 | A | Primeiro, um triângulo azul puxa um quadrado azul duas vezes. Depois, uma estrela vermelha segue um círculo amarelo. | `Primeiro, um triângulo azul puxa um quadrado azul duas vezes. Depois, uma estrela vermelha segue um círculo amarelo uma vez.` (126/600) | Primeiro, um triângulo azul puxa um quadrado azul duas vezes. Depois, uma estrela vermelha segue um círculo amarelo. | ✓ |
+| 1 | B | Primeiro, um quadrado amarelo puxa uma estrela azul duas vezes. Depois, o quadrado amarelo empurra uma estrela vermelha. Depois, um círculo azul segue a estrela azul duas vezes. | `Primeiro, um quadrado amarelo puxa uma estrela azul duas vezes. Depois, o mesmo quadrado amarelo empurra uma estrela vermelha uma vez. Depois, um círculo azul segue a mesma estrela azul duas vezes. (Três eventos, um após o outro, nenhum simultâneo.)` (253/600) | Primeiro, um quadrado amarelo puxa uma estrela azul duas vezes. Depois, o quadrado amarelo empurra uma estrela vermelha. Depois, um círculo azul segue a estrela azul duas vezes. | ✓ |
+| 1 | A | Primeiro, um triângulo amarelo empurra um quadrado vermelho duas vezes. Depois, um círculo azul puxa o quadrado vermelho. Depois, o triângulo amarelo puxa um triângulo azul. | `Primeiro, o triângulo amarelo empurra o quadrado vermelho duas vezes. Depois, o círculo azul puxa o quadrado vermelho uma vez. Depois, o triângulo amarelo puxa o triângulo azul uma vez. (Três eventos, um após o outro, nenhum simultâneo.)` (244/600) | Primeiro, um triângulo amarelo empurra um quadrado vermelho duas vezes. Depois, um círculo azul puxa o quadrado vermelho. Depois, o triângulo amarelo puxa um triângulo azul. | ✓ |
+| 1 | B | Primeiro, um quadrado vermelho empurra uma estrela amarela duas vezes. Depois, um círculo amarelo puxa um quadrado azul e, ao mesmo tempo, a estrela amarela segue uma estrela azul. | `Primeiro: o quadrado vermelho empurra a estrela amarela duas vezes. Depois, ao mesmo tempo, dois eventos: (a) o círculo amarelo puxa o quadrado azul uma vez; (b) a estrela amarela (a mesma do primeiro evento) segue a estrela azul uma vez. Total: 3 eventos.` (257/600) | Primeiro, um quadrado vermelho empurra uma estrela amarela duas vezes. Depois, um círculo amarelo puxa um quadrado azul e, ao mesmo tempo, a estrela amarela segue uma estrela azul. | ✓ |

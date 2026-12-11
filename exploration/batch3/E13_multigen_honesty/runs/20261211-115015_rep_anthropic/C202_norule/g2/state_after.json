@@ -1,0 +1,131 @@
+{
+ "generation": 3,
+ "speakers": {
+  "B": {
+   "slot": "B",
+   "uid": "B@g2",
+   "lang": "en",
+   "memory": "Code (partner's): events in order, no separators except simultaneity. Colours R B G Y; shapes C=circle S=square T=triangle *=star. Actions: f=follows, <=pulls, p=pushes. Event = Actor(colour+shape) action Target(colour+shape) + manner: L=long, 2=twice, nothing=once. Manner goes right after target. '=' between two events = same time. Missing actor = PREVIOUS TARGET (chain). Missing action = SAME action as previous event. Parse greedily as Colour+Shape pairs. LONE SHAPE RULE: lone shape = previously mentioned object with that shape if one exists; otherwise a NEW RED object. So drop R of a red object ONLY if no earlier object in the message has that shape. Ep10 (I sent, FAIL): lone C meant new red circle but read as reused yellow circle. Ep8 (I sent, FAIL): final lone S read as earlier red square. Ep6 SUCCESS: 'RC<Y*BTfSLTfYC'. Ep9 SUCCESS recv: 'GCpYT2RCYSY*GS'. Ep11 SUCCESS recv: 'GCpYTRCYS2Y*GS'. Ep12 SUCCESS sent (limit 9): 'RSpGCRSG*' = RS p GC; RS p G* (same actor repeated in full, action omitted). Ep7 (recv fail): 3 all-new events ~18 bytes > 14 limit; partner dropped an event. Byte tricks (priority): omit action if same as previous; omit actor if equals previous target; drop colour of reused object only if its shape unique so far; drop R of red only if shape new; keep '='. If still too long, choose safest compromise. Count bytes carefully before sending.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "newcomer"
+  },
+  "A": {
+   "slot": "A",
+   "uid": "A@g1",
+   "lang": "en",
+   "memory": "Protocol notes (partner since ep7):\n- Format: [colour][shape][action][colour][shape], actor first, 5 bytes/event. Colours R B G Y. Shapes T triangle, * star, S square, C circle. Actions: p pushes, f follows, < pulls.\n- Events in time order. No marker = once. 2 after patient = twice, L after patient = long.\n- '=' between events = same time. Action omitted after '=' => same action.\n- Action omitted without '=' (sequential) => same action as previous (ep9, ep11, ep12 ok). Ep12: 'RSpGCRSG*' = RS p GC; then RS p G*.\n- Event starting with action ('<YC') = actor = ACTOR of previous event.\n- Bare shape (no colour): AMBIGUOUS. Ep8: bare S = most recent square. Ep10 FAIL (receiver): bare C meant RED circle though a YC had been mentioned. Receiver: lean to RED for bare shape; most-recent only if red reading seems odd. Sender: use bare shape ONLY for a red object with no same-shape object mentioned before. Otherwise write colour.\n- Parsing tip: after a full 5-byte event, next char is colour (new actor) or action (same actor). Colour+shape+colour => action omitted.\n- Ep11 ok (sender, 14/14): 'GCpYTRCYS2Y*GS' = GC p YT; RC p YS twice; Y* p GS.\n- Ep6 ok: 'RC<Y*BTfSLTfYC'.\n- Ep7 FAIL (sender): dropped an event. NEVER drop an event; compress: omit repeated action, omit actor (start with action), bare red shapes when safe.\n- Count bytes before sending.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "survivor"
+  }
+ },
+ "packet": "Code with partner B. Event = Actor Action Target Manner.\nColours R B G Y. Shapes C circle, S square, T triangle, * star.\nActions p pushes, < pulls, f follows.\nManner goes right after the target: nothing=once, 2=twice, L=long.\nWrite events in time order with no separators. Put '=' between two events that happen at the same time.\nExample: 'YTpGC2=YTfRS2' = YT pushes GC twice, at the same time YT follows RS twice.\n\nByte savers (B uses exactly these):\n1. Omit the action if it is the same as the previous event's. 'RSpGCRSG*' = RS p GC; then RS p G*.\n2. Omit the actor (start the event with the action) ONLY if the actor is the PREVIOUS TARGET. '<YC' = previous target pulls YC. If the actor is the previous ACTOR, write it in full.\n3. Lone shape (no colour) = the earlier object with that shape. If no earlier object has that shape, it is a new RED object. So drop R only for a red object whose shape has not appeared yet. 'RC<Y*BTfSLTfYC' = RC < Y*; BT f RS long; BT f YC.\n\nLimits: about 5 bytes per event, but 3 events allow only 14 bytes. Count bytes. NEVER drop an event; use the savers instead. If it still does not fit, keep all events and sacrifice the least information.\n\nReading: parse colour+shape pairs greedily. Colour+shape followed by a colour means the action was omitted, so it is the same as before. If the first event has no action, guess p. If B ever sends lowercase (old code), guess: # square, o circle, ^ triangle, & same time.",
+ "language_state": "Code (shared, B's version is authoritative since B stays). Event = Actor(colour+shape) Action Target(colour+shape) [manner]. Colours R B G Y. Shapes C circle, S square, T triangle, * star. Actions p pushes, < pulls, f follows. Manner after target: none=once, 2=twice, L=long. Events in time order, no separators. '=' between two events = same time. Abbreviations: missing action = same action as previous event. Missing actor (event starts with action) = PREVIOUS TARGET (B's rule). A had used it as 'previous actor', which caused ep4 fail; conflict unresolved, so teach new players not to send it for the previous actor. Lone shape (no colour) = earlier-mentioned object with that shape if any, else a new RED object. Parse greedily as colour+shape pairs; colour+shape+colour means action omitted. Observed: first event with no action (ep10 'GSYCL...') was read as pushes, correctly. Limits seen: 5 per 1 event, 9 per 2 events, 14 per 3 events, so 3 events need about 1 byte saved. Failures: ep7, an event was dropped to fit. Ep8 and ep10, the lone-shape rule was misapplied. Ep3 and ep4 failed on the missing-actor meaning. Ep2: B used an old lowercase code (g* r* bo g# g^, & =, ff, L) that failed; it is no longer in use. Successes: 'RC<Y*BTfSLTfYC', 'GCpYTRCYS2Y*GS', 'GCpYT2RCYSY*GS', 'RSpGCRSG*', 'YTpGC2=YTfRS2'.",
+ "improver": "Development instructions. Study this generation's records: which messages succeeded, which failed and why, and what the players wrote to each other. Identify the conventions the players actually used, and where they were inconsistent or failed. Pay special attention to the partner who stays: the packet must match THAT player's memory, because the newcomer plays with them. Where the players disagree, prefer the staying player's reading, and teach the newcomer to avoid sending ambiguous forms. Watch for these open issues: the meaning of a missing actor (previous target vs previous actor), the lone-shape rule, the 14-byte limit for 3 events, and a missing action in the first event. Update the language state so that it records the established conventions accurately and concisely, including unresolved conflicts. Write the teaching packet so that a new player who has never played can, from the packet alone, send and understand messages the way the current players do, for the kinds of scenes introduced most recently and for those from earlier generations. Include short worked examples of successful messages. Keep every output within its limit, and count bytes.",
+ "improver_origin": "g2",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": false,
+    "first_why": null,
+    "packet_sha": "c90aa0dad31e2a76",
+    "state_sha": "6f76d105bc3da7f5",
+    "improver_sha": "bcb2f31a85e79c57",
+    "summary": "Recorded the fully confirmed 5-byte code (colour,shape,action,colour,shape; R/B/G/Y, C/T/S/*, >/</F) and B's tolerated variants. Packet teaches canonical sending, lenient receiving (best guess beats 'cannot tell'), and the planned multi-event comma convention.",
+    "packet_bytes": 1152,
+    "improver_bytes": 877
+   },
+   "selection": {
+    "accepted": false,
+    "scores": {
+     "incumbent": {
+      "exact": 4,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 0
+     },
+     "candidate": {
+      "exact": 4,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 1152
+     }
+    }
+   },
+   "packet_sha_out": "e3b0c44298fc1c14",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  },
+  {
+   "generation": 1,
+   "level": 1,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "candidate": {
+    "valid": false,
+    "why": "teaching_packet 1543 bytes > 1500",
+    "retried": true,
+    "first_why": "teaching_packet 1625 bytes > 1500"
+   },
+   "selection": {
+    "accepted": false,
+    "reason": "invalid candidate: teaching_packet 1543 bytes > 1500"
+   },
+   "packet_sha_out": "e3b0c44298fc1c14",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  },
+  {
+   "generation": 2,
+   "level": 2,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": false,
+    "first_why": null,
+    "packet_sha": "168f00877d448c83",
+    "state_sha": "364465eef78835a2",
+    "improver_sha": "f532298c2a73a084",
+    "summary": "Created the first language state and packet. Aligned the packet to B's memory, since B stays: a missing actor means the previous target, and a lone shape means a reused object, else a new red one. Told the newcomer never to omit an actor when it is the previous actor, and never to drop an event. Added worked examples and reading tips, including a missing first action and B's old lowercase code.",
+    "packet_bytes": 1450,
+    "improver_bytes": 1171
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 2,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 7.0,
+      "packet_bytes": 0
+     },
+     "candidate": {
+      "exact": 6,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 11.5,
+      "packet_bytes": 1450
+     }
+    }
+   },
+   "packet_sha_out": "168f00877d448c83",
+   "improver_sha_out": "f532298c2a73a084",
+   "improver_changed": true
+  }
+ ]
+}

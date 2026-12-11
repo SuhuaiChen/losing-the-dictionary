@@ -1,0 +1,59 @@
+{
+ "generation": 3,
+ "speakers": {
+  "A": {
+   "slot": "A",
+   "uid": "A@g2",
+   "lang": "en",
+   "memory": "Code (shared w/ partner): event = ColourShape Action ColourShape Manner. Colours: R red, B blue, G green, Y yellow. Shapes: T triangle, S square, C circle, * star. Actions: P pushes, L pulls, F follows. Manner: none=once, 2=twice, ~=long time. LOWERCASE action = twice (CONFIRMED ep8). Sequential: no separator needed (or ','). Simultaneous: '+' between events (CONFIRMED ep5: 'BTPGC+GCPYT2'). Missing subject (event starts with action letter) = same subject as previous. SHORT REFS (CONFIRMED ep8): already-mentioned object may be written by colour letter only if colour unique among mentioned objects. Ep8 msg 'GCFRT~BTPYCBlG' = GC follows RT long; BT pushes YC; BT pulls GC twice. Ep11 'RTLG*~YSLG*' ok. Ep12 'GCPYT2,BTPGC' ok (partner sends full form w/ comma). Ep7 FAIL: shape-only ref '*' -> avoid. Ep9 FAIL (limit 9): dropped action letter of event 2 -> partner couldn't tell. Never drop action letters. Proposed (untested): two objects with no action between = same action+manner as previous; as receiver accept that reading. If scene can't fit, still send best attempt. Prefer full form when it fits. Compression order when tight: drop separators, omit repeated subject, lowercase for twice, colour-only refs for repeated objects. Never shorten a NEW object. As receiver, apply conventions first; if truly ambiguous say cannot tell. Record: ep4-6,8,11,12 success; ep7,9 fail.",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  },
+  "B": {
+   "slot": "B",
+   "uid": "B@g2",
+   "lang": "en",
+   "memory": "Shared code (worked ep3,5,6,8,12; ep4,10 mine failed): event = ColorShape Action ColorShape [howmark]. Colors R red,B blue,G green,Y yellow. Shapes T triangle,S square,* star,C circle. Actions P pushes,L pulls,F follows. Howmark: none=once, 2=twice, ~=long time. ',' between events = then. '+' = simultaneous. Ex 'RTLG*,YSLG*~', 'BTPGC+GCPYT2', 'GCPYT2,BTPGC'(ep12 ok). Commas may be dropped when limit tight ('GCFRTBTPYC' = 2 sequential events). Keep '+' when simultaneous. EP8 SUCCESS: 'GCFRT~BTPYCBlG' - color alone refers back to an already-mentioned object if unique by color; lowercase action letter = twice (l = pulls twice). EP4 FAILURE: omitted subject read as previous event's object; avoid omitting subjects. EP9: partner sent 'Y*PGSYTGT' = Y* pushes GS, then YT pushes GT. Partner convention: action letter omitted = same action as previous event, once, sequential. EP10 FAILURE (mine): used '*' as separator (BAD) and dropped a shape letter. Never use '*' as separator; never drop shape. Before sending, re-parse message token by token: each object = exactly Color+Shape (or color-only back-ref). If over limit, save bytes via no separators, lowercase=twice, missing action=previous, color back-ref. Prefer full explicit form when it fits. As receiver: try these conventions before saying cannot tell. Never use spaces.",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  }
+ },
+ "packet": "",
+ "language_state": "",
+ "improver": "Development instructions (initial version).\nStudy this generation's records: which messages succeeded, which failed and why, and what the players wrote to each other. Identify the conventions the players actually used, and where they were inconsistent or failed. Update the language state so that it records the established conventions accurately and concisely. Write the teaching packet so that a new player who has never played can, from the packet alone, send and understand messages the way the current players do, for the kinds of scenes introduced most recently and for those from earlier generations. Keep every output within its limit.",
+ "improver_origin": "M0",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "packet_sha_out": "e3b0c44298fc1c14",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  },
+  {
+   "generation": 1,
+   "level": 1,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "packet_sha_out": "e3b0c44298fc1c14",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  },
+  {
+   "generation": 2,
+   "level": 2,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "packet_sha_out": "e3b0c44298fc1c14",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  }
+ ]
+}

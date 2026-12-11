@@ -1,0 +1,17 @@
+{
+ "selection_receptions": 393,
+ "rescored": 393,
+ "rescore_mismatches": 0,
+ "examples": [],
+ "targets": 51,
+ "target_sha_mismatches": 0,
+ "targets_by_model": {
+  "claude-sonnet-5-5": 6,
+  "claude-opus-5-5": 41,
+  "claude-haiku-5-5": 4
+ },
+ "targets_by_lang": {
+  "en": 36,
+  "pt-BR": 15
+ }
+}

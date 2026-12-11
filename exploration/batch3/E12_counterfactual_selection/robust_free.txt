@@ -1,0 +1,10 @@
+Opus steps 33 in 17 lineages
+  A: keep-updated 31/33, gap 76, coin-flip ties -> expected keep-updated 31.0
+  B: keep-updated 20/33, gap 28, coin-flip ties -> expected keep-updated 24.5
+  C: keep-updated 26/33, gap 51, coin-flip ties -> expected keep-updated 28.5
+lineage-cluster bootstrap, 95% intervals (10,000 resamples):
+  gapA-gapB        median 48.00  [34.00, 63.00]  P(<=0) 0.0000
+  gapA-gapC        median 25.00  [17.00, 34.00]  P(<=0) 0.0000
+  gapC-gapB        median 23.00  [12.00, 34.00]  P(<=0) 0.0000
+  share_kept_by_C  median 0.48  [0.33, 0.61]  P(<=0) 0.0000
+  keepA-keepB      median 11.00  [6.00, 17.00]  P(<=0) 0.0000

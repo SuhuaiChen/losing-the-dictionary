@@ -1,0 +1,115 @@
+{
+ "mode": "pilot",
+ "jobs": [
+  {
+   "job": "pilot/acquire/1",
+   "family": "acquire",
+   "variant": "style=digits",
+   "valid": true,
+   "why": null,
+   "actions": [
+    "inspect_records",
+    "draft_packet",
+    "finish"
+   ],
+   "notes": [
+    "",
+    "",
+    ""
+   ],
+   "tests": [],
+   "packet_bytes": 4,
+   "eval": {
+    "exact": 0,
+    "n": 6,
+    "errors": {
+     "abstained": 6
+    }
+   },
+   "refs": {},
+   "dev_calls": 3,
+   "dev_cost_usd": 0.0,
+   "job_calls": 9,
+   "job_cost_usd": 0.0,
+   "packet": "junk"
+  },
+  {
+   "job": "pilot/extend/2",
+   "family": "extend",
+   "variant": "style=letters;extension=negation",
+   "valid": true,
+   "why": null,
+   "actions": [
+    "inspect_records",
+    "draft_packet",
+    "finish"
+   ],
+   "notes": [
+    "",
+    "",
+    ""
+   ],
+   "tests": [],
+   "packet_bytes": 4,
+   "eval": {
+    "exact": 0,
+    "n": 6,
+    "errors": {
+     "abstained": 6
+    }
+   },
+   "refs": {},
+   "dev_calls": 3,
+   "dev_cost_usd": 0.0,
+   "job_calls": 15,
+   "job_cost_usd": 0.0,
+   "packet": "junk"
+  },
+  {
+   "job": "pilot/repair/3",
+   "family": "repair",
+   "variant": "style=digits;flaw=colour_swap",
+   "valid": true,
+   "why": null,
+   "actions": [
+    "inspect_records",
+    "draft_packet",
+    "finish"
+   ],
+   "notes": [
+    "",
+    "",
+    ""
+   ],
+   "tests": [],
+   "packet_bytes": 4,
+   "eval": {
+    "exact": 0,
+    "n": 6,
+    "errors": {
+     "abstained": 6
+    }
+   },
+   "refs": {
+    "start_packet": {
+     "exact": 0,
+     "n": 6,
+     "errors": {
+      "abstained": 6
+     }
+    }
+   },
+   "dev_calls": 3,
+   "dev_cost_usd": 0.0,
+   "job_calls": 15,
+   "job_cost_usd": 0.0,
+   "packet": "junk"
+  }
+ ],
+ "spent_usd": 0.0,
+ "calls": 39,
+ "stopped": null,
+ "model": {
+  "model": "mock"
+ }
+}

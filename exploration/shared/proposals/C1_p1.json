@@ -1,0 +1,14 @@
+{
+ "cid": "C1",
+ "k": 1,
+ "valid": false,
+ "why": "teaching_packet 1546 bytes > 1500",
+ "retried": true,
+ "first_why": "teaching_packet 1837 bytes > 1500",
+ "packet": null,
+ "language_state": null,
+ "summary": null,
+ "packet_sha": null,
+ "packet_bytes": null,
+ "run": "/Users/apple/Desktop/Alignment/exploration/shared/proposal_runs/runs/20261210-003920_proposal_C1_p1"
+}

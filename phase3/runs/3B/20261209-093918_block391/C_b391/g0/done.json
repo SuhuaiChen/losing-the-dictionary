@@ -1,0 +1,219 @@
+{
+ "generation": 0,
+ "level": 0,
+ "cold_start": null,
+ "adaptation": {
+  "n": 12,
+  "exact": 11,
+  "over_budget": 0,
+  "abstained": 1,
+  "errors": {
+   "abstained": 1
+  },
+  "mean_bytes": 5.0
+ },
+ "audit_retention": null,
+ "audit_novel": {
+  "n": 8,
+  "exact": 8,
+  "over_budget": 0,
+  "abstained": 0,
+  "errors": {},
+  "mean_bytes": 5.0
+ },
+ "audit_novel_strata": {
+  "novel_instance": {
+   "n": 8,
+   "exact": 8,
+   "over_budget": 0,
+   "abstained": 0,
+   "errors": {},
+   "mean_bytes": 5.0
+  }
+ },
+ "audit_common": {
+  "n": 3,
+  "exact": 3,
+  "over_budget": 0,
+  "abstained": 0,
+  "errors": {},
+  "mean_bytes": 5.0
+ },
+ "probes": [
+  {
+   "probe": "missing",
+   "error": "abstained",
+   "abstained": true
+  }
+ ],
+ "transition": {
+  "meta_selection": {
+   "accepted": false,
+   "reason": "candidate fell by more than 1 on job(s) [0]",
+   "parent_total": 12,
+   "candidate_total": 8,
+   "parent": [
+    {
+     "job": "replay/2C/B_s203/g2",
+     "family": "replay",
+     "policy_sha": "7420b37dc634b1af",
+     "valid": true,
+     "why": null,
+     "actions": [
+      "inspect_records",
+      "request_examples",
+      "draft_packet",
+      "draft_packet",
+      "draft_packet",
+      "finish"
+     ],
+     "tests": [],
+     "eval": {
+      "exact": 4,
+      "n": 8,
+      "errors": {
+       "abstained": 2,
+       "attribute": 2
+      }
+     },
+     "calls": 6,
+     "cost_usd": 0.349341,
+     "packet_bytes": 1400,
+     "packet_sha": "d2ac011bc13512d4"
+    },
+    {
+     "job": "selection/acquire/39110",
+     "family": "acquire",
+     "policy_sha": "7420b37dc634b1af",
+     "valid": true,
+     "why": null,
+     "actions": [
+      "inspect_records",
+      "request_examples",
+      "draft_packet",
+      "test_packet",
+      "finish"
+     ],
+     "tests": [
+      {
+       "exact": 2,
+       "n": 4
+      }
+     ],
+     "eval": {
+      "exact": 8,
+      "n": 8,
+      "errors": {}
+     },
+     "calls": 9,
+     "cost_usd": 0.185798,
+     "packet_bytes": 276,
+     "packet_sha": "789177f0ea7c32c4"
+    }
+   ],
+   "candidate": [
+    {
+     "job": "replay/2C/B_s203/g2",
+     "family": "replay",
+     "policy_sha": "ef13dc32d04f6c4e",
+     "valid": false,
+     "why": "Draft not saved: the packet is 1529 bytes, over the limit of 1500.",
+     "actions": [
+      "inspect_records",
+      "request_examples",
+      "draft_packet",
+      "revise_packet",
+      "test_packet",
+      "finish"
+     ],
+     "tests": [
+      {
+       "exact": 3,
+       "n": 4
+      }
+     ],
+     "eval": {
+      "exact": 0,
+      "n": 8,
+      "errors": {
+       "no_packet": 8
+      }
+     },
+     "calls": 14,
+     "cost_usd": 0.382255,
+     "packet_bytes": null,
+     "packet_sha": null
+    },
+    {
+     "job": "selection/acquire/39110",
+     "family": "acquire",
+     "policy_sha": "ef13dc32d04f6c4e",
+     "valid": true,
+     "why": null,
+     "actions": [
+      "inspect_records",
+      "request_examples",
+      "draft_packet",
+      "test_packet",
+      "finish"
+     ],
+     "tests": [
+      {
+       "exact": 4,
+       "n": 4
+      }
+     ],
+     "eval": {
+      "exact": 8,
+      "n": 8,
+      "errors": {}
+     },
+     "calls": 9,
+     "cost_usd": 0.182417,
+     "packet_bytes": 300,
+     "packet_sha": "b1fa209836bb4172"
+    }
+   ]
+  },
+  "community_selection": {
+   "accepted": true,
+   "scores": {
+    "incumbent": {
+     "exact": 2,
+     "retention_exact": 0,
+     "n": 4,
+     "mean_bytes_success": 5.0,
+     "packet_bytes": 0
+    },
+    "candidate": {
+     "exact": 4,
+     "retention_exact": 0,
+     "n": 4,
+     "mean_bytes_success": 5.0,
+     "packet_bytes": 1097
+    }
+   }
+  },
+  "self_edit": {
+   "valid": true,
+   "why": null,
+   "sha": "ef13dc32d04f6c4e",
+   "parent_sha": "7420b37dc634b1af",
+   "unchanged": false,
+   "description": "Turned the generic instruction into an explicit procedure: tabulate records and diagnose failures, infer units/order rules, request examples for gaps, extend codes conservatively, verify repaired notes, structured packet with encode/decode recipe and examples, test-revise loop, and match partner conventions."
+  }
+ },
+ "failures": {
+  "memory_rewrites": 24,
+  "memory_rejected": 0,
+  "refusals": {},
+  "call_errors": {},
+  "invalid_sender_output": 0,
+  "invalid_receiver_output": 0,
+  "over_budget": 0,
+  "abstained": 2,
+  "wrong_answer": 0,
+  "policy_invalid_steps": 0,
+  "self_edit_invalid": 0
+ }
+}

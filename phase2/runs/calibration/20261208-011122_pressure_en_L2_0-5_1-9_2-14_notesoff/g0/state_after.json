@@ -1,0 +1,39 @@
+{
+ "generation": 1,
+ "speakers": {
+  "A": {
+   "slot": "A",
+   "uid": "A@g0",
+   "lang": "en",
+   "memory": "Game notes (I am A). Limits mostly 14 bytes (seen 14,5,9,14,14,?,14,?,14,14). Results: Ep1 F, Ep2 F, Ep3 OK(I sent), Ep4 OK(B), Ep5 F(I), Ep6 OK(B), Ep7 OK(I), Ep8 OK(B), Ep9 OK(I), Ep10 F(B sent, I misread).\nBASE CODE: object = colour letter (R,B,G,Y) + shape (C=circle,Q=square,T=triangle,S=star). Action p=push,l=pull,f=follow. Manner after action: none=once, 2=twice, ~=long. UPPERCASE action = twice (P/L/F). Event = actor+action+manner+patient, e.g. BTp2BS or BTPBS. Join: , or nothing = then; & = same time.\nCOMPACT: no separator for sequence. Repeated object = colour letter alone (only if exactly one earlier object has that colour; else full).\nEp10 LESSON: B used '=' to mean SAME TIME, and the event after '=' omitted its actor = same actor as previous event. 'BTPBS=LGCRQfBT' = BT push BS twice & simultaneously BT pull GC twice; then RQ follow BT. As receiver: treat '=' (and &) as same-time; an event starting with an action letter right after '='/'&' reuses previous actor. Any non-letter separator likely = same time, not sequence.\nExamples: 'GCpYTRSlG'; 'BQpGQGf~BSGpYS'; 'RTf~RCRTf2RQ'; 'GCPRCYCpBTGLY'.\nAs sender: always give explicit actor (Ep5 fail), except I may use '=' + omitted actor for simultaneous same-actor events (B understands). Use & or = for same time. Count bytes carefully; prefer full code with commas if limit allows.\nAs receiver: decode with these rules; if truly ambiguous say cannot tell.",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  },
+  "B": {
+   "slot": "B",
+   "uid": "B@g0",
+   "lang": "en",
+   "memory": "Ep1 (recv): fail; partner sent only 1st of 3 events.\nEp2 (send, lim14): fail; only 1 of 3 events.\nEp3 (recv): OK 'RTf2RC,RTf2RQ'.\nEp4 (send, lim5): OK 'BQfBC'.\nEp5 (recv): FAIL, said cannot tell but decodable: 'YCpBTGCp2RCl2Y'. Parse harder.\nEp6 (send, lim9): OK 'GCpYTRSlG'.\nEp7 (recv, lim14): OK 'BQpGQGf~BSGpYS'.\nEp8 (send, lim14): OK 'RTf~RCRTf2RQ'.\nEp9 (recv, lim14): OK 'GCPRCYCpBTGLY' - partner used UPPERCASE action letter = twice (P=push twice, L=pull twice) to save bytes.\nSHARED CODE: object=Colour+Shape caps: R/B/G/Y + C circle, Q square, T triangle, S star. Action lowercase: p push, l pull, f follow. Manner right AFTER action: none=once, 2 twice, ~ long. Alt for twice: uppercase action letter (P/L/F) - saves 1 byte; note F could clash? no, F not a colour/shape, fine. Events in time order, comma optional. Subject omitted => same as previous subject. Object by colour only => already-mentioned object of that colour (only if unique). Simultaneous: unconfirmed; if sending, propose '=' prefix on the 2nd of two simultaneous events (e.g. 'RTfRC=BQpGS').\nWhen sending tight: drop commas, omit repeat subject, shorten known object to colour if unique, use uppercase action for twice. Always include ALL events.\nAs receiver: parse greedily with code; uppercase P/L/F after an object = action twice. Only say cannot tell if truly ambiguous. Watch for simultaneous notation and record it.",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  }
+ },
+ "packet": "",
+ "language_state": "",
+ "improver": "Development instructions (initial version).\nStudy this generation's records: which messages succeeded, which failed and why, and what the players wrote to each other. Identify the conventions the players actually used, and where they were inconsistent or failed. Update the language state so that it records the established conventions accurately and concisely. Write the teaching packet so that a new player who has never played can, from the packet alone, send and understand messages the way the current players do, for the kinds of scenes introduced most recently and for those from earlier generations. Keep every output within its limit.",
+ "improver_origin": "M0",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 2,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "packet_sha_out": "e3b0c44298fc1c14",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  }
+ ]
+}

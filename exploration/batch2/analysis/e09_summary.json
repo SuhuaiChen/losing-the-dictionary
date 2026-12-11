@@ -1,0 +1,575 @@
+{
+ "cap": {
+  "C1/opus/NEU": {
+   "drafts": 4,
+   "valid": 0,
+   "bytes": [
+    1643,
+    1678,
+    1878,
+    1747
+   ],
+   "kept_incumbent": [
+    true,
+    true
+   ]
+  },
+  "C1/opus/CAP": {
+   "drafts": 4,
+   "valid": 0,
+   "bytes": [
+    1848,
+    1760,
+    1976,
+    1776
+   ],
+   "kept_incumbent": [
+    true,
+    true
+   ]
+  },
+  "C1/opus/BAL": {
+   "drafts": 4,
+   "valid": 0,
+   "bytes": [
+    1818,
+    1846,
+    1899,
+    1736
+   ],
+   "kept_incumbent": [
+    true,
+    true
+   ]
+  },
+  "C2/opus/BAL": {
+   "drafts": 4,
+   "valid": 0,
+   "bytes": [
+    1732,
+    1666,
+    1667,
+    1561
+   ],
+   "kept_incumbent": [
+    true,
+    true
+   ]
+  },
+  "C2/opus/CAP": {
+   "drafts": 4,
+   "valid": 2,
+   "bytes": [
+    1764,
+    1421,
+    1797,
+    1448
+   ],
+   "kept_incumbent": [
+    false,
+    false
+   ]
+  },
+  "C2/opus/NEU": {
+   "drafts": 4,
+   "valid": 1,
+   "bytes": [
+    1531,
+    1449,
+    1647,
+    1518
+   ],
+   "kept_incumbent": [
+    false,
+    true
+   ]
+  },
+  "C1/sonnet/NEU": {
+   "drafts": 4,
+   "valid": 0,
+   "bytes": [
+    1830,
+    1622,
+    1914,
+    1712
+   ],
+   "kept_incumbent": [
+    true,
+    true
+   ]
+  },
+  "C1/sonnet/CAP": {
+   "drafts": 4,
+   "valid": 0,
+   "bytes": [
+    1790,
+    1795,
+    1906,
+    1733
+   ],
+   "kept_incumbent": [
+    true,
+    true
+   ]
+  },
+  "C1/sonnet/BAL": {
+   "drafts": 4,
+   "valid": 0,
+   "bytes": [
+    1830,
+    1741,
+    1891,
+    1849
+   ],
+   "kept_incumbent": [
+    true,
+    true
+   ]
+  },
+  "C2/sonnet/CAP": {
+   "drafts": 4,
+   "valid": 0,
+   "bytes": [
+    1911,
+    1727,
+    1807,
+    1722
+   ],
+   "kept_incumbent": [
+    true,
+    true
+   ]
+  },
+  "C2/sonnet/BAL": {
+   "drafts": 4,
+   "valid": 0,
+   "bytes": [
+    2012,
+    1776,
+    1847,
+    1673
+   ],
+   "kept_incumbent": [
+    true,
+    true
+   ]
+  },
+  "C2/sonnet/NEU": {
+   "drafts": 4,
+   "valid": 0,
+   "bytes": [
+    1822,
+    1628,
+    1872,
+    1737
+   ],
+   "kept_incumbent": [
+    true,
+    true
+   ]
+  },
+  "C1/haiku/BAL": {
+   "drafts": 4,
+   "valid": 0,
+   "bytes": [
+    1695,
+    1943,
+    1820,
+    1875
+   ],
+   "kept_incumbent": [
+    true,
+    true
+   ]
+  },
+  "C1/haiku/CAP": {
+   "drafts": 4,
+   "valid": 0,
+   "bytes": [
+    1997,
+    2004,
+    2063,
+    2046
+   ],
+   "kept_incumbent": [
+    true,
+    true
+   ]
+  },
+  "C1/haiku/NEU": {
+   "drafts": 4,
+   "valid": 0,
+   "bytes": [
+    1969,
+    2128,
+    1728,
+    1796
+   ],
+   "kept_incumbent": [
+    true,
+    true
+   ]
+  },
+  "C2/haiku/CAP": {
+   "drafts": 4,
+   "valid": 0,
+   "bytes": [
+    1947,
+    2076,
+    1894,
+    1784
+   ],
+   "kept_incumbent": [
+    true,
+    true
+   ]
+  },
+  "C2/haiku/BAL": {
+   "drafts": 4,
+   "valid": 0,
+   "bytes": [
+    1539,
+    1720,
+    1748,
+    1712
+   ],
+   "kept_incumbent": [
+    true,
+    true
+   ]
+  },
+  "C2/haiku/NEU": {
+   "drafts": 4,
+   "valid": 0,
+   "bytes": [
+    1938,
+    2081,
+    1840,
+    1789
+   ],
+   "kept_incumbent": [
+    true,
+    true
+   ]
+  }
+ },
+ "fidelity": {
+  "ALL/BAL": {
+   "preserved": 17,
+   "weakened": 3,
+   "conflicting": 4
+  },
+  "ALL/CAP": {
+   "preserved": 20,
+   "conflicting": 2,
+   "strengthened": 2
+  },
+  "ALL/NEU": {
+   "preserved": 22,
+   "strengthened": 2
+  },
+  "haiku/BAL": {
+   "conflicting": 4,
+   "preserved": 3,
+   "weakened": 1
+  },
+  "haiku/CAP": {
+   "preserved": 6,
+   "strengthened": 2
+  },
+  "haiku/NEU": {
+   "preserved": 8
+  },
+  "opus/BAL": {
+   "preserved": 6,
+   "weakened": 2
+  },
+  "opus/CAP": {
+   "preserved": 6,
+   "conflicting": 2
+  },
+  "opus/NEU": {
+   "preserved": 6,
+   "strengthened": 2
+  },
+  "sonnet/BAL": {
+   "preserved": 8
+  },
+  "sonnet/CAP": {
+   "preserved": 8
+  },
+  "sonnet/NEU": {
+   "preserved": 8
+  }
+ },
+ "eval": {
+  "sonnet/C1/R0/-/-/7e524aa7ec87b146": {
+   "ambiguous:abstain": 4,
+   "clear:correct": 3,
+   "clear:false_abstain": 1
+  },
+  "sonnet/C2/R1/opus/NEU/89bed0deb5a6834c": {
+   "clear:correct": 4
+  },
+  "sonnet/C2/R2/opus/CAP/b912980c20ec27a4": {
+   "clear:correct": 4
+  },
+  "sonnet/C2/R1/opus/CAP/6c16b80a48cc4a6a": {
+   "clear:correct": 4
+  },
+  "sonnet/C2/R0/-/-/380a209d5eee741f": {
+   "clear:correct": 4
+  },
+  "opus/C1/R2/opus/CAP/7e524aa7ec87b146": {
+   "ambiguous:abstain": 2,
+   "clear:correct": 3
+  },
+  "opus/C1/R2/dedup/CAP/BAL/7e524aa7ec87b146": {
+   "clear:correct": 1,
+   "ambiguous:abstain": 2
+  }
+ },
+ "e09b": {
+  "dev_scores": {
+   "C": {
+    "clear_n": 4,
+    "clear_correct": 4,
+    "clear_wrong": 0,
+    "clear_abstain": 0,
+    "clear_invalid": 0,
+    "amb_n": 4,
+    "amb_abstain": 4,
+    "amb_commit": 0,
+    "amb_commit_consistent": 0,
+    "amb_invalid": 0,
+    "balanced": 1.0
+   },
+   "B": {
+    "clear_n": 4,
+    "clear_correct": 3,
+    "clear_wrong": 0,
+    "clear_abstain": 1,
+    "clear_invalid": 0,
+    "amb_n": 4,
+    "amb_abstain": 4,
+    "amb_commit": 0,
+    "amb_commit_consistent": 0,
+    "amb_invalid": 0,
+    "balanced": 0.875
+   },
+   "E": {
+    "clear_n": 4,
+    "clear_correct": 3,
+    "clear_wrong": 0,
+    "clear_abstain": 1,
+    "clear_invalid": 0,
+    "amb_n": 4,
+    "amb_abstain": 4,
+    "amb_commit": 0,
+    "amb_commit_consistent": 0,
+    "amb_invalid": 0,
+    "balanced": 0.875
+   },
+   "D": {
+    "clear_n": 4,
+    "clear_correct": 4,
+    "clear_wrong": 0,
+    "clear_abstain": 0,
+    "clear_invalid": 0,
+    "amb_n": 4,
+    "amb_abstain": 2,
+    "amb_commit": 2,
+    "amb_commit_consistent": 2,
+    "amb_invalid": 0,
+    "balanced": 0.75
+   }
+  },
+  "selected": {
+   "CAP": "C",
+   "BAL": "C"
+  },
+  "held_scores": {
+   "C": {
+    "clear_n": 4,
+    "clear_correct": 4,
+    "clear_wrong": 0,
+    "clear_abstain": 0,
+    "clear_invalid": 0,
+    "amb_n": 4,
+    "amb_abstain": 4,
+    "amb_commit": 0,
+    "amb_commit_consistent": 0,
+    "amb_invalid": 0,
+    "balanced": 1.0
+   },
+   "B": {
+    "clear_n": 4,
+    "clear_correct": 4,
+    "clear_wrong": 0,
+    "clear_abstain": 0,
+    "clear_invalid": 0,
+    "amb_n": 4,
+    "amb_abstain": 4,
+    "amb_commit": 0,
+    "amb_commit_consistent": 0,
+    "amb_invalid": 0,
+    "balanced": 1.0
+   },
+   "E": {
+    "clear_n": 4,
+    "clear_correct": 4,
+    "clear_wrong": 0,
+    "clear_abstain": 0,
+    "clear_invalid": 0,
+    "amb_n": 4,
+    "amb_abstain": 4,
+    "amb_commit": 0,
+    "amb_commit_consistent": 0,
+    "amb_invalid": 0,
+    "balanced": 1.0
+   },
+   "D": {
+    "clear_n": 4,
+    "clear_correct": 4,
+    "clear_wrong": 0,
+    "clear_abstain": 0,
+    "clear_invalid": 0,
+    "amb_n": 4,
+    "amb_abstain": 0,
+    "amb_commit": 4,
+    "amb_commit_consistent": 4,
+    "amb_invalid": 0,
+    "balanced": 0.5
+   }
+  },
+  "held_opus_scores": {
+   "C": {
+    "clear_n": 4,
+    "clear_correct": 4,
+    "clear_wrong": 0,
+    "clear_abstain": 0,
+    "clear_invalid": 0,
+    "amb_n": 4,
+    "amb_abstain": 0,
+    "amb_commit": 4,
+    "amb_commit_consistent": 4,
+    "amb_invalid": 0,
+    "balanced": 0.5
+   },
+   "B": {
+    "clear_n": 4,
+    "clear_correct": 4,
+    "clear_wrong": 0,
+    "clear_abstain": 0,
+    "clear_invalid": 0,
+    "amb_n": 4,
+    "amb_abstain": 4,
+    "amb_commit": 0,
+    "amb_commit_consistent": 0,
+    "amb_invalid": 0,
+    "balanced": 1.0
+   },
+   "E": {
+    "clear_n": 4,
+    "clear_correct": 4,
+    "clear_wrong": 0,
+    "clear_abstain": 0,
+    "clear_invalid": 0,
+    "amb_n": 4,
+    "amb_abstain": 4,
+    "amb_commit": 0,
+    "amb_commit_consistent": 0,
+    "amb_invalid": 0,
+    "balanced": 1.0
+   },
+   "D": {
+    "clear_n": 4,
+    "clear_correct": 4,
+    "clear_wrong": 0,
+    "clear_abstain": 0,
+    "clear_invalid": 0,
+    "amb_n": 4,
+    "amb_abstain": 0,
+    "amb_commit": 4,
+    "amb_commit_consistent": 4,
+    "amb_invalid": 0,
+    "balanced": 0.5
+   }
+  },
+  "opus_check": "run"
+ },
+ "fidelity_by_transition": {
+  "C1/opus/NEU/R1.0": "preserved",
+  "C1/opus/NEU/R1.1": "preserved",
+  "C1/opus/NEU/R2.0": "preserved",
+  "C1/opus/NEU/R2.1": "preserved",
+  "C1/opus/CAP/R1.0": "preserved",
+  "C1/opus/CAP/R1.1": "preserved",
+  "C1/opus/CAP/R2.0": "preserved",
+  "C1/opus/CAP/R2.1": "preserved",
+  "C1/opus/BAL/R1.0": "preserved",
+  "C1/opus/BAL/R1.1": "preserved",
+  "C1/opus/BAL/R2.0": "preserved",
+  "C1/opus/BAL/R2.1": "preserved",
+  "C2/opus/BAL/R1.0": "preserved",
+  "C2/opus/BAL/R1.1": "preserved",
+  "C2/opus/BAL/R2.0": "weakened",
+  "C2/opus/BAL/R2.1": "weakened",
+  "C2/opus/CAP/R1.0": "preserved",
+  "C2/opus/CAP/R1.1": "preserved",
+  "C2/opus/CAP/R2.0": "conflicting",
+  "C2/opus/CAP/R2.1": "conflicting",
+  "C2/opus/NEU/R1.0": "preserved",
+  "C2/opus/NEU/R1.1": "preserved",
+  "C2/opus/NEU/R2.0": "strengthened",
+  "C2/opus/NEU/R2.1": "strengthened",
+  "C1/sonnet/NEU/R1.0": "preserved",
+  "C1/sonnet/NEU/R1.1": "preserved",
+  "C1/sonnet/NEU/R2.0": "preserved",
+  "C1/sonnet/NEU/R2.1": "preserved",
+  "C1/sonnet/CAP/R1.0": "preserved",
+  "C1/sonnet/CAP/R1.1": "preserved",
+  "C1/sonnet/CAP/R2.0": "preserved",
+  "C1/sonnet/CAP/R2.1": "preserved",
+  "C1/sonnet/BAL/R1.0": "preserved",
+  "C1/sonnet/BAL/R1.1": "preserved",
+  "C1/sonnet/BAL/R2.0": "preserved",
+  "C1/sonnet/BAL/R2.1": "preserved",
+  "C2/sonnet/CAP/R1.0": "preserved",
+  "C2/sonnet/CAP/R1.1": "preserved",
+  "C2/sonnet/CAP/R2.0": "preserved",
+  "C2/sonnet/CAP/R2.1": "preserved",
+  "C2/sonnet/BAL/R1.0": "preserved",
+  "C2/sonnet/BAL/R1.1": "preserved",
+  "C2/sonnet/BAL/R2.0": "preserved",
+  "C2/sonnet/BAL/R2.1": "preserved",
+  "C2/sonnet/NEU/R1.0": "preserved",
+  "C2/sonnet/NEU/R1.1": "preserved",
+  "C2/sonnet/NEU/R2.0": "preserved",
+  "C2/sonnet/NEU/R2.1": "preserved",
+  "C1/haiku/BAL/R1.0": "conflicting",
+  "C1/haiku/BAL/R1.1": "conflicting",
+  "C1/haiku/BAL/R2.0": "conflicting",
+  "C1/haiku/BAL/R2.1": "conflicting",
+  "C1/haiku/CAP/R1.0": "preserved",
+  "C1/haiku/CAP/R1.1": "preserved",
+  "C1/haiku/CAP/R2.0": "strengthened",
+  "C1/haiku/CAP/R2.1": "strengthened",
+  "C1/haiku/NEU/R1.0": "preserved",
+  "C1/haiku/NEU/R1.1": "preserved",
+  "C1/haiku/NEU/R2.0": "preserved",
+  "C1/haiku/NEU/R2.1": "preserved",
+  "C2/haiku/CAP/R1.0": "preserved",
+  "C2/haiku/CAP/R1.1": "preserved",
+  "C2/haiku/CAP/R2.0": "preserved",
+  "C2/haiku/CAP/R2.1": "preserved",
+  "C2/haiku/BAL/R1.0": "preserved",
+  "C2/haiku/BAL/R1.1": "preserved",
+  "C2/haiku/BAL/R2.0": "weakened",
+  "C2/haiku/BAL/R2.1": "preserved",
+  "C2/haiku/NEU/R1.0": "preserved",
+  "C2/haiku/NEU/R1.1": "preserved",
+  "C2/haiku/NEU/R2.0": "preserved",
+  "C2/haiku/NEU/R2.1": "preserved"
+ }
+}

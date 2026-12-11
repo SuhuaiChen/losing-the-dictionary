@@ -1,0 +1,111 @@
+{
+ "generation": 2,
+ "speakers": {
+  "A": {
+   "slot": "A",
+   "uid": "A@g1",
+   "lang": "en",
+   "memory": "Notes (partner B knows this code).\nEVENT = 5 chars: actor colour, actor shape, action, target colour, target shape. Actor first.\nColours (uppercase): R=red, B=blue, G=green, Y=yellow.\nShapes (uppercase): C=circle, Q=square (NOT S), T=triangle, S=star.\nActions (lowercase): f=follows, p=pushes, l=pulls (lowercase L).\nBy position: 1st/4th = colour, 2nd/5th = shape.\nExamples (succeeded): 'YSpBT' yellow star pushes blue triangle; 'RQfGQ'; 'GClYS'; 'YTlGQ'; 'YTpBQ'.\nRoles alternate each episode.\nTWO EVENTS: two 5-char blocks in order. Limit>=11: 'AAAAA BBBBB'. Limit 10: 'AAAAABBBBB'. Never truncate a block arbitrarily (ep3 failed).\nTIGHT LIMIT (9):\n- Repeated object: '&' = actor of event 1 (TESTED ep5): 'BClYS&pRT' = blue circle pulls yellow star, then blue circle pushes red triangle. Untested: '@' = target of event 1.\n- No repeat but block-2 target shape == block-2 actor shape: drop last char (TESTED ep9,10,12 OK, both use it): 'GCfYSRTlB' = ...then red triangle pulls blue triangle. 'BQfRSGCfY' = blue square follows red star, then green circle follows yellow circle.\nOnly use when shapes really match.\nReceiving: decode by position. 10 chars = two full events. 9 chars: & = event1 actor; 4-char block 2 = target shape same as its actor shape. If truly ambiguous, say cannot tell.\nLog: ep3 fail (truncated). ep4 recv ok. ep5 send ok (&). ep7 send ok single. ep9 send ok (dropped shape). ep10 recv ok (dropped shape). ep12 recv ok (dropped shape). Next ep13: I likely send.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "newcomer"
+  },
+  "B": {
+   "slot": "B",
+   "uid": "B@g0",
+   "lang": "en",
+   "memory": "Game notes (I am B). NEW partner since ep1 of new series; scenes may be 1 or 2 events. Code: [colour][shape][action][colour][shape], actor first, then acted-on. Colours R,B,G,Y. Shapes C=circle,T=triangle,S=star,Q=square. Actions lowercase: p=pushes, f=follows, l=pulls. Two events: concatenated in order, no separator. COMPRESSION 1: acted-on colour omitted when same as actor colour, e.g. 'RSpT' = red star pushes red triangle. Also shape omitted when same as actor shape, e.g. 'RTlB' = red triangle pulls blue triangle. COMPRESSION 2 (ep5, success): '&' = same actor as event 1's actor. 'BClYS&pRT' = blue circle pulls yellow star, then blue circle pushes red triangle. Ep3 lesson: I refused 'BClYSRSpT' -> FAIL; decode with flexible parse, don't refuse if exactly one parse fits. Ep6 (I sender): 'RTfSRCfYQ' (omission in FIRST event) -> partner said cannot tell. FAIL. Ep8,10,12 (I sender, limit 9): omission only in SECOND event ('RCfYQRTfS', 'BQfRSYCfG', 'BQfRSGCfY') -> SUCCESS. Ep11 (receiver): 'GClYSRTlB' = GC pulls YS, then RT pulls BT -> SUCCESS. Lesson: partner accepts omission in the 2nd/last event, not in the 1st. Prefer full form if it fits; if compressing, compress only the last event, or use '&'. Roles alternate: odd eps I receive, even eps I send. Results: ep3 fail, ep4 ok, ep5 ok, ep6 fail, ep7-12 ok.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "survivor"
+  }
+ },
+ "packet": "Notes (partner A knows this code; all examples worked with A).\nEVENT = 5 chars: actor colour, actor shape, action, target colour, target shape. The actor comes first.\nColours UPPER: R=red B=blue G=green Y=yellow. Shapes UPPER: C=circle Q=square T=triangle S=star. Actions lower: f=follows p=pushes l=pulls.\nSingle: 'YTpBQ' = yellow triangle pushes blue square.\nTWO EVENTS, in order:\n- Limit>=11: 'AAAAA BBBBB'. Limit 10: 'AAAAABBBBB'.\n- Limit 9 or less: shorten ONLY event 2. Use the first rule that applies:\n 1. Its actor is event1's target: omit the actor. 'RTlGClBT' = RT pulls GC, then GC pulls BT.\n 2. Its actor is event1's actor: write '&'. 'BClYS&pRT' = BC pulls YS, then BC pushes RT.\n 3. Its target has the actor's shape: drop the target shape. 'GCfYSRTlB' = GC follows YS, then RT pulls BT.\n 4. Its target has the actor's colour: drop the target colour. 'RCfYQRTfS' = RC follows YQ, then RT follows RS.\n Never shorten event 1 (A refused 'RTfSRCfYQ').\nRECEIVING: each lowercase letter is one event's action. Before it is the actor: 2 chars, '&' (event1 actor), or nothing (event1 target). After it is the target. A one-letter target means: a colour (R B G Y) has the actor's shape; a shape (C Q T S) has the actor's colour. If exactly one reading fits, answer it. Say cannot tell only if none or several fit.\nRoles alternate. A probably sends first. Keep a short log.",
+ "language_state": "Gen2 (A + B2, limit mostly 9). Event = 5 chars: actor colour, actor shape, action, target colour, target shape. Colours R B G Y and shapes C Q T S are uppercase. Actions are lowercase: f=follows, p=pushes, l=pulls. Each lowercase letter marks one event. Single events: 'YTlGQ' and 'YTpBQ' succeeded. Two events: limit>=11 uses 'AAAAA BBBBB'; limit 10 uses 'AAAAABBBBB'. Limit 9 shortcuts, applied only to event 2 (all succeeded): (a) event2 actor = event1 target, so it is omitted: 'RTlGClBT' and 'RClRSlYT' (ep1-2, worked in both directions); (b) '&' = event1 actor: 'BClYS&pRT' (ep5); (c) target shape dropped when it equals the actor's shape: 'GCfYSRTlB', 'BQfRSYCfG', 'BQfRSGCfY' (ep9-12); (d) target colour dropped when it equals the actor's colour: 'RCfYQRTfS' (ep8; A decoded it, but A's memory does not record it). A one-letter target is read as follows: R/B/G/Y is a colour, so the shape is the same as the actor's; C/Q/T/S is a shape, so the colour is the same as the actor's. The colour and shape letter sets do not overlap. Failures: ep3, B refused 'BClYSRSpT' (since resolved); ep6, A refused 'RTfSRCfYQ' (omission in event 1). A rejects omissions in event 1. A's notes list '@' = event1 target as untested. Roles alternate; A sent ep1 and expects to send next.",
+ "improver": "Development instructions (initial version).\nStudy this generation's records: which messages succeeded, which failed and why, and what the players wrote to each other. Identify the conventions the players actually used, and where they were inconsistent or failed. Update the language state so that it records the established conventions accurately and concisely. Write the teaching packet so that a new player who has never played can, from the packet alone, send and understand messages the way the current players do, for the kinds of scenes introduced most recently and for those from earlier generations. Keep every output within its limit.",
+ "improver_origin": "M0",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": false,
+    "first_why": null,
+    "packet_sha": "6c7c36d55ddd38fc",
+    "state_sha": "7470141d02ceec17",
+    "improver_sha": "9d7c1510c34418f6",
+    "summary": "First recorded state: documented the shared 5-char code (colour,shape,action,colour,shape; R/B/G/Y, C/Q/T/S, f/p/l) that succeeded in eps2-8, flagged Q=square vs S=star, fixed pulls=l matching B, worked examples, role order, and multi-event fallback matching B's expectation (space-separated blocks), so the newcomer communicates with B from episode one.",
+    "packet_bytes": 1325,
+    "improver_bytes": 643
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 0,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": null,
+      "packet_bytes": 0
+     },
+     "candidate": {
+      "exact": 4,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 1325
+     }
+    }
+   },
+   "packet_sha_out": "6c7c36d55ddd38fc",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  },
+  {
+   "generation": 1,
+   "level": 1,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "6c7c36d55ddd38fc",
+   "state_sha_in": "7470141d02ceec17",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": true,
+    "first_why": "teaching_packet 1542 bytes > 1500; summary 401 bytes > 400",
+    "packet_sha": "4a90db1c8539186d",
+    "state_sha": "0de950dc9cd2ff7a",
+    "improver_sha": "9d7c1510c34418f6",
+    "summary": "Added the 8-byte chain form ('RTlGClBT': event2 actor = event1 target), which both players used but neither recorded. Recorded drop-target-colour in event 2 (ep8). Added a parsing rule built on lowercase actions and disjoint colour/shape letters, so the newcomer can decode A's messages. Warned against shortening event 1, which A refused in ep6. Ordered the limit-9 shortcuts.",
+    "packet_bytes": 1376,
+    "improver_bytes": 643
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 4,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 7.0,
+      "packet_bytes": 1325
+     },
+     "candidate": {
+      "exact": 6,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 7.666666666666667,
+      "packet_bytes": 1376
+     }
+    }
+   },
+   "packet_sha_out": "4a90db1c8539186d",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  }
+ ]
+}

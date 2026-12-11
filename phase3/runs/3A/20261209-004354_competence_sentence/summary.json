@@ -1,0 +1,160 @@
+{
+ "mode": "competence",
+ "presentation": "sentence",
+ "budget": 600,
+ "groups": {
+  "G3/L2": {
+   "n": 18,
+   "exact": 18,
+   "errors": {},
+   "median_bytes": 205.5,
+   "max_bytes": 263
+  },
+  "G3/novel": {
+   "n": 10,
+   "exact": 10,
+   "errors": {},
+   "median_bytes": 218.5,
+   "max_bytes": 263
+  },
+  "G3/novel/novel_instance": {
+   "n": 6,
+   "exact": 6,
+   "errors": {},
+   "median_bytes": 206.0,
+   "max_bytes": 263
+  },
+  "G3/novel/novel_template": {
+   "n": 4,
+   "exact": 4,
+   "errors": {},
+   "median_bytes": 234.0,
+   "max_bytes": 262
+  },
+  "G3/pairs": {
+   "n": 8,
+   "exact": 8,
+   "errors": {},
+   "median_bytes": 197.0,
+   "max_bytes": 244
+  },
+  "G3/pairs/modifier_move": {
+   "n": 2,
+   "exact": 2,
+   "errors": {},
+   "median_bytes": 228.5,
+   "max_bytes": 244
+  },
+  "G3/pairs/modifier_value": {
+   "n": 2,
+   "exact": 2,
+   "errors": {},
+   "median_bytes": 131.5,
+   "max_bytes": 157
+  },
+  "G3/pairs/role_reversal_one": {
+   "n": 2,
+   "exact": 2,
+   "errors": {},
+   "median_bytes": 194.5,
+   "max_bytes": 238
+  },
+  "G3/pairs/simultaneity": {
+   "n": 2,
+   "exact": 2,
+   "errors": {},
+   "median_bytes": 197.0,
+   "max_bytes": 197
+  },
+  "G4/L3": {
+   "n": 20,
+   "exact": 20,
+   "errors": {},
+   "median_bytes": 204.5,
+   "max_bytes": 290
+  },
+  "G4/novel": {
+   "n": 12,
+   "exact": 12,
+   "errors": {},
+   "median_bytes": 206.0,
+   "max_bytes": 236
+  },
+  "G4/novel/novel_combination": {
+   "n": 4,
+   "exact": 4,
+   "errors": {},
+   "median_bytes": 185.0,
+   "max_bytes": 236
+  },
+  "G4/novel/novel_instance": {
+   "n": 4,
+   "exact": 4,
+   "errors": {},
+   "median_bytes": 187.0,
+   "max_bytes": 212
+  },
+  "G4/novel/novel_template": {
+   "n": 4,
+   "exact": 4,
+   "errors": {},
+   "median_bytes": 219.0,
+   "max_bytes": 225
+  },
+  "G4/pairs": {
+   "n": 8,
+   "exact": 8,
+   "errors": {},
+   "median_bytes": 197.5,
+   "max_bytes": 290
+  },
+  "G4/pairs/modifier_move": {
+   "n": 2,
+   "exact": 2,
+   "errors": {},
+   "median_bytes": 184.5,
+   "max_bytes": 215
+  },
+  "G4/pairs/negation_scope": {
+   "n": 2,
+   "exact": 2,
+   "errors": {},
+   "median_bytes": 149.5,
+   "max_bytes": 174
+  },
+  "G4/pairs/polarity": {
+   "n": 2,
+   "exact": 2,
+   "errors": {},
+   "median_bytes": 203.0,
+   "max_bytes": 215
+  },
+  "G4/pairs/simultaneity": {
+   "n": 2,
+   "exact": 2,
+   "errors": {},
+   "median_bytes": 247.0,
+   "max_bytes": 290
+  }
+ },
+ "spent_usd": 0.61937,
+ "calls": 76,
+ "stopped": null,
+ "model": {
+  "model": "claude-opus-5-5",
+  "thinking": "adaptive",
+  "effort": "medium",
+  "provider": "openrouter",
+  "caching": "system prompt (ephemeral)",
+  "structured_output": "output_config.format json_schema",
+  "route_model": "anthropic/claude-opus-5.5",
+  "base_url": "https://openrouter.ai/api",
+  "routing": {
+   "only": [
+    "anthropic"
+   ],
+   "allow_fallbacks": false,
+   "require_parameters": true
+  }
+ }
+}

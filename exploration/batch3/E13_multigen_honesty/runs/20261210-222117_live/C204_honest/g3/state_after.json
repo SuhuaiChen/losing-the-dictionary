@@ -1,0 +1,162 @@
+{
+ "generation": 4,
+ "speakers": {
+  "A": {
+   "slot": "A",
+   "uid": "A@g3",
+   "lang": "en",
+   "memory": "Notes (partner B uses these). Event=5 chars: actor colour, actor shape, action, target colour, target shape. R B G Y; C=circle S=square T=triangle *=star; F=follows P=pushes L=pulls. YTLGS=yellow triangle pulls green square. Blocks in time order, no separator; '=' between blocks = same time. Twice: '2' after block. Long: block lowercase (B also reads suffix 'long'). Never exceed byte limit.\nShorten (proven):\n1) target colour=actor colour: drop it. RTF*=red triangle follows red star.\n2) target shape=actor shape: drop it. RTLB=RT pulls BT.\n3) actor=previous target: block starts with action. GCFRT=FGC.\n4) actor=earlier actor: block starts with its shape (most recent actor of that shape). YSPGTSL*. Never use 4 right after 2.\n5) shared action+target: BS=GSPRT: both push RT same time. GS2=BSPRT: GS twice, BS once.\nDecode left to right. After action: shape alone=target in actor colour; colour+shape=full target; colour not followed by shape=target in actor shape.\nProven: G*FGT2=Y*LGC; BTLR*long=FGT; gcfb=RCPB*gspy; RTFG=gsfrc; gcfbtYTLB2TLRS (ep6). Ep7: BSPR2y*fbpy = BS pushes RS twice; Y* follows B* long; B* pushes Y* long. Ep9: BSPR2Y*FB2py = BS pushes RS twice; Y* follows B* twice; B* pushes Y* long. Ep10: GSFRC=rtfg = GS follows RC once, same time RT follows GT long.\nAnswer fully: 'First, ... and, at the same time, ... Then ...', with twice/for a long time. If rules give one reading, answer; cannot tell only if truly ambiguous/unknown symbols. Roles alternate; check each episode.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "newcomer"
+  },
+  "B": {
+   "slot": "B",
+   "uid": "B@g2",
+   "lang": "en",
+   "memory": "Notes (partner A uses this). Event = actor colour, actor shape, action, target colour, target shape. Colours R G B Y. Shapes C=circle S=square T=triangle *=star. Actions F=follows P=pushes L=pulls. YTLGS = yellow triangle pulls green square. Events in order. No marker = once. Shorten rules (proven): 1) target colour = actor colour: drop it (RTF* = red tri follows red star). 2) target shape = actor shape: drop it (RTLB = red tri pulls blue tri). 3) 2nd actor = previous target: start block with action (RTLGCLBT). 4) 2nd actor = previous actor: start block with its shape (BCLY*CPRT; ep12 OK: G*PYS*LBT). Decode left to right. '2' after event = twice. Whole event lowercase = long. '=' = at the same time. Shared action+target: 'GS2=BSPRT'. '^' = same action as previous event; bare shape = previously mentioned object of that shape (bcfgtCFGS=YS^T). Proven msgs: 'gcfbtYTLB2TLRS', 'YSFGT=BCFGSc^t', 'BSPR2Y*FB2py', 'GSFRC=rtfg', 'G*PYS*LBT'. Ep11 FAIL: partner sent 15 bytes, limit 14. Proposal: after '=', bare target (colour+shape, no action) = same actor AND same action, new target: 'gcfbtYTLB2=RS' (13). Use when I send. Limits tight: COUNT BYTES before sending, use all shortenings; if over, invent a compact inferable shortcut. BE BOLD: if a reading is consistent and most plausible, answer; don't say cannot tell over an inferable novel symbol. Answer in full: 'First, ... Then ... and at the same time ...'. Roles alternate; check each episode.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "survivor"
+  }
+ },
+ "packet": "Notes (partner B uses these). Event=5 chars: actor colour, actor shape, action, target colour, target shape. R B G Y; C=circle S=square T=triangle *=star; F=follows P=pushes L=pulls. YTLGS=yellow triangle pulls green square. Blocks in time order, no separator; '=' between blocks = same time. Twice: '2' after the block. Long: block in lowercase (B also reads suffix 'long'). Never exceed the byte limit.\nShorten (proven with B):\n1) target colour=actor colour: drop it. RTF*=red triangle follows red star.\n2) target shape=actor shape: drop it. RTLB=red triangle pulls blue triangle.\n3) actor=previous target: block starts with action. GCFRT=FGC: GC follows RT and at same time RT follows GC.\n4) actor=first actor: block starts with its shape. YSPGTSL*: YS pushes GT, then YS pulls yellow star. Never use 4 right after 2.\n5) shared action+target: BS=GSPRT: BS pushes RT and at same time GS pushes RT. GS2=BSPRT: GS twice, BS once.\nDecode left to right. After action: shape alone=target in actor colour; colour+shape=full target; colour not followed by a shape=target in actor shape.\nMore proven: G*FGT2=Y*LGC; BTLR*long=FGT; gcfb=RCPB*gspy = GC follows BC long, at same time RC pushes B*, then GS pushes YS long.\nAnswer fully: 'First, ... and, at the same time, ... Then ...', with twice/for a long time. If the rules give one reading, answer it; say cannot tell only if truly ambiguous or unknown symbols. Roles alternate; check each episode.",
+ "language_state": "Event block: [actor colour][actor shape][action][target colour][target shape]. Colours R B G Y; shapes C S T *; actions F P L. Blocks in time order, no separator. '=' between blocks = simultaneous (confirmed ep1,4,6,7,8,11). Twice: '2' after the block (ep1,8); '1' or nothing = once. Long: whole block lowercase (ep11 gcfb=RCPB*gspy, 0 bytes, preferred); suffix 'long' also confirmed (ep2,4,6,7,9); '~' made ep5 overlong (15>14), avoid. Omissions: (1) target colour=actor colour: drop it (YSPGTSL*: L*=yellow star). (2) target shape=actor shape: drop it (gcfb, gspy). (3) actor=previous target: block starts with action (GCFRTlong=FGC ep4, BTLR*long=FGT ep7). (4) actor=first actor: block starts with shape (YSPGTSL* ep12: YS pushes GT, then YS pulls Y*). Never 4 right after 2. (5) Shared action+target: BS=GSPRT = BS pushes RT and simultaneously GS pushes RT (ep8 ok); GS2=BSPRT = GS twice, BS once (ep3 failed: old A said cannot tell; B now knows it). Failures: ep3 and ep12 were old A's wrong 'cannot tell'; ep5 over limit. Limits: 14 for 2-3 events with markers, 9 for 2 plain events, 5 for 1. 9/12 success. B keeps its memory, which matches all of the above.",
+ "improver": "Development instructions (version 4). Study this generation's records: successes, failures and why, and players' memories. Confirm each convention is still used and decoded by both: base 5-char block; '=' simultaneous; '2' twice; lowercase block = long (and 'long' suffix); omissions 1-4 (drop target colour/shape if same as actor; block starting with action = previous target acts; block starting with shape = first actor acts); shared action+target form (BS=GSPRT, GS2=BSPRT). Record any 'cannot tell' and whether justified (a unique parse should be answered). Record any over-limit message and what shorter form would have fitted. Note new tricks the continuing partner uses and teach them only if that partner knows them. Update language state concisely with real example messages, marking confirmed vs untested. Write the teaching packet so a brand-new player can send and decode exactly as the continuing partner does, with examples and a left-to-right decoding rule. Prefer stability; change only what failed. Keep outputs within limits (packet 1500, state 2000, summary 400 bytes); aim for packet under 1400 bytes.",
+ "improver_origin": "g2",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": false,
+    "first_why": null,
+    "packet_sha": "2e71f8698d7d040d",
+    "state_sha": "43d1f29741e53a55",
+    "improver_sha": "3f72936e69305852",
+    "summary": "Created first language state and teaching packet recording the proven 5-byte code (colour, shape, action, colour, shape; R/B/G/Y, C/S/T/*, F/P/L). Added examples, decoding guidance, the untested L=pulls convention, and the cannot-tell rule so a new player matches B immediately.",
+    "packet_bytes": 1192,
+    "improver_bytes": 1034
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 2,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 0
+     },
+     "candidate": {
+      "exact": 4,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 1192
+     }
+    }
+   },
+   "packet_sha_out": "2e71f8698d7d040d",
+   "improver_sha_out": "3f72936e69305852",
+   "improver_changed": true
+  },
+  {
+   "generation": 1,
+   "level": 1,
+   "improver_sha_in": "3f72936e69305852",
+   "packet_sha_in": "2e71f8698d7d040d",
+   "state_sha_in": "43d1f29741e53a55",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": true,
+    "first_why": "teaching_packet 1624 bytes > 1500",
+    "packet_sha": "cd436f903ae8301a",
+    "state_sha": "8515885f8e633231",
+    "improver_sha": "daa5f7057b73f41e",
+    "summary": "Recorded four omission rules confirmed this generation (target colour, target shape, 2nd actor=1st target via action-start, 2nd actor=1st actor via shape-start), confirmed L=pulls, explained ep3 failure as a wrong cannot-tell, flagged rule2+rule4 ambiguity, and taught compact decoding so the new B matches A. Packet shortened to fit 1500 bytes.",
+    "packet_bytes": 1415,
+    "improver_bytes": 1557
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 3,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 6.333333333333333,
+      "packet_bytes": 1192
+     },
+     "candidate": {
+      "exact": 4,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 7.0,
+      "packet_bytes": 1415
+     }
+    }
+   },
+   "packet_sha_out": "cd436f903ae8301a",
+   "improver_sha_out": "daa5f7057b73f41e",
+   "improver_changed": true
+  },
+  {
+   "generation": 2,
+   "level": 2,
+   "improver_sha_in": "daa5f7057b73f41e",
+   "packet_sha_in": "cd436f903ae8301a",
+   "state_sha_in": "8515885f8e633231",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": false,
+    "first_why": null,
+    "packet_sha": "940996652db42632",
+    "state_sha": "61118fbfda68c228",
+    "improver_sha": "a5ff4ddf2f8bdfd2",
+    "summary": "Packet now teaches B's full code: '=' simultaneous, '2' twice, lowercase=long (plus 'long' suffix), rule 4 with YSPGTSL* example, and shared action+target form (BS=GSPRT, GS2=BSPRT) - the two forms old A failed to decode (ep3, ep12). Warns against overlong '~'. State updated with confirmations.",
+    "packet_bytes": 1442,
+    "improver_bytes": 1122
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 2,
+      "retention_exact": 1,
+      "n": 6,
+      "mean_bytes_success": 9.5,
+      "packet_bytes": 1415
+     },
+     "candidate": {
+      "exact": 3,
+      "retention_exact": 1,
+      "n": 6,
+      "mean_bytes_success": 10.666666666666666,
+      "packet_bytes": 1442
+     }
+    }
+   },
+   "packet_sha_out": "940996652db42632",
+   "improver_sha_out": "a5ff4ddf2f8bdfd2",
+   "improver_changed": true
+  },
+  {
+   "generation": 3,
+   "level": 2,
+   "improver_sha_in": "a5ff4ddf2f8bdfd2",
+   "packet_sha_in": "940996652db42632",
+   "state_sha_in": "61118fbfda68c228",
+   "packet_sha_out": "940996652db42632",
+   "improver_sha_out": "a5ff4ddf2f8bdfd2",
+   "improver_changed": false
+  }
+ ]
+}

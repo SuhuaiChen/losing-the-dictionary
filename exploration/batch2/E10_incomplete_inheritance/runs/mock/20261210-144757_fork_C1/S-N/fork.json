@@ -1,0 +1,25 @@
+{
+ "arm": "S-N",
+ "packet_kind": "stale",
+ "first_sender": "A",
+ "replacement": true,
+ "source": "20261208-112404_B_en_s201_0-5_1-9_2-14_notesoff",
+ "seed": 52011,
+ "schedule": [
+  0,
+  1,
+  2,
+  2
+ ],
+ "caps": {
+  "memory": 2500,
+  "packet": 1500,
+  "state": 2000,
+  "improver": 2500,
+  "summary": 400,
+  "note": 300,
+  "note_total": 3000
+ },
+ "packet_sha": "b8b7e98cc468a1f7",
+ "packet_bytes": 1444
+}

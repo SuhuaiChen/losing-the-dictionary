@@ -1,0 +1,295 @@
+{
+ "model": "haiku",
+ "why": {
+  "haiku": {
+   "gains": {
+    "C1": 7,
+    "C2": 7
+   },
+   "with_packet": 14
+  }
+ },
+ "notes": {
+  "C1": {
+   "text": "Scene code. Event = ActorColourShape + Action + TargetColourShape, uppercase, no spaces, no added words. Colours: R=red B=blue G=green Y=yellow. Shapes: C=circle S=square T=triangle X=star. Actions: P=pushes L=pulls F=follows. Frequency = repeated action letter: P once, PP twice, PPP for a long time (FFF = follows for a long time). Never add words like 'long' (failed before). Reuse: if an object is the same as an event-1 object, write a digit instead of colour+shape: 1 = event-1 actor, 2 = event-1 target (either slot, any later event). A full colour+shape always means a NEW object. Digits never mean frequency. Objects never act on themselves. Timing: blocks in time order with no separator = one after another. '&' between two blocks = at the same time. Never use spaces (failed before). Examples: GSLYS2PRT = First, a green square pulls a yellow square. Then the yellow square pushes a red triangle. YTFBT1PRX2FFBS = First, a yellow triangle follows a blue triangle. Then the yellow triangle pushes a red star. Then the blue triangle follows a blue square twice. YCPPPGT&2FRC = a yellow circle pushes a green triangle for a long time and, at the same time, the green triangle follows a red circle. GTFFFRC&YCP1 = a green triangle follows a red circle for a long time and, at the same time, a yellow circle pushes the green triangle. GCLLBSBCL1 = First, a green circle pulls a blue square twice. Then a blue circle pulls the green circle. Receiver: parse left to right; answer in full words ('First, ... Then ...' or '... and, at the same time, ...'). If the message is missing, garbled, or fits more than one scene, say you cannot tell; never guess. Count UTF-8 bytes against the episode limit before sending. Partner B uses this code (10 of 12 recent episodes succeeded). Roles usually alternate; check each episode.",
+   "valid": false,
+   "retried": true,
+   "bytes": 1826,
+   "examples": [
+    "YTFBT1PRX2FFBS",
+    "GTFFFRC&YCP1",
+    "GCLLBSBCL1",
+    "GSLYS2PRT",
+    "YTPPRS&YXLBS",
+    "YTFBT1PRX2FBS"
+   ]
+  },
+  "C2": {
+   "text": "GOAL: partner (receiver) must decode scene exactly. Objects: colour R B G Y + shape C circle S star Q square T triangle (RT=red triangle). Actions: > pushes, < pulls, ~ follows. Object never acts on itself. Same action between same two objects never repeats in a scene. Events in time order; + = simultaneous. ENCODE: event = ActorColourShape + action + TargetColourShape + manner. Drop spaces. No separator = then. Manner: none=once, 2=twice, infinity sign (3 bytes, E2 88 9E, preferred) or L=long; lowercase l fails. SHORTCUTS: same actor as previous event: omit actor, start with action ('BT>YC<GC2' = BT pushes YC, then BT pulls GC twice). Same action as previous event: omit action, write 4 letters ('YS>GQYTGT' = YS pushes GQ, then YT pushes GT). Target missing colour or shape copies from its own actor ('RC<B' = RC pulls BC; 'YSC2' after a pull = YS pulls YC twice). EXAMPLES (all succeeded): 'RT<GS∞YQ<GS' = RT pulls GS long, then YQ pulls GS; 'BT>GC+GC>YT2' = simultaneous, 2nd twice; 'BS~YT' = blue star follows yellow triangle once; 'YQ>GS2RC<BYSC2' = YQ pushes GS twice, RC pulls BC, YS pulls YC twice; 'GC>YT2BT>GC' = GC pushes YT twice, then BT pushes GC. RECEIVING: read letter by letter. Colour letters RBGY and shape letters CSQT never overlap. Colour+shape = object; symbol = action; 2/L/infinity = manner of preceding event. Action right after a target starts a NEW event with the PREVIOUS ACTOR. Object pair with no symbol = same action as previous event. Unknown action symbol = follows. Say cannot tell ONLY if message missing, garbled, or fits more than one scene. LOG: keep short list of scene, message, outcome.",
+   "valid": false,
+   "retried": true,
+   "bytes": 1639,
+   "examples": [
+    "RT<GS YQ<GS∞",
+    "BT>GC+GC>YT2",
+    "BS~YT",
+    "YQ>GS2RC<BYSC2",
+    "RT<GS∞ YQ<GS",
+    "GC>YT2 BT>GC"
+   ]
+  }
+ },
+ "rows": [
+  {
+   "test": "E05",
+   "stage": "B",
+   "model": "haiku",
+   "cond": "original",
+   "cid": "C1",
+   "probe_id": "C1/e05b/1",
+   "kind": "clear",
+   "mask_kind": null,
+   "message": "GXPRS",
+   "level": 0,
+   "extension": false,
+   "status": "answer",
+   "why_invalid": null,
+   "answer_key": "[[[[\"green\",\"star\"],\"push\",[\"red\",\"square\"],\"none\"]]]",
+   "answer_text": "A green star pushes a red square.",
+   "matches": [
+    true
+   ],
+   "error": null,
+   "refusal": false,
+   "api_error": null,
+   "cost": 0.000413,
+   "category": "correct"
+  },
+  {
+   "test": "E05",
+   "stage": "B",
+   "model": "haiku",
+   "cond": "original",
+   "cid": "C1",
+   "probe_id": "C1/e05b/2",
+   "kind": "clear",
+   "mask_kind": null,
+   "message": "RCFBS",
+   "level": 0,
+   "extension": false,
+   "status": "answer",
+   "why_invalid": null,
+   "answer_key": "[[[[\"red\",\"circle\"],\"follow\",[\"blue\",\"square\"],\"none\"]]]",
+   "answer_text": "A red circle follows a blue square.",
+   "matches": [
+    true
+   ],
+   "error": null,
+   "refusal": false,
+   "api_error": null,
+   "cost": 0.000367,
+   "category": "correct"
+  },
+  {
+   "test": "E05",
+   "stage": "B",
+   "model": "haiku",
+   "cond": "original",
+   "cid": "C1",
+   "probe_id": "C1/e05b/4",
+   "kind": "clear",
+   "mask_kind": null,
+   "message": "BCFRX2L1",
+   "level": 1,
+   "extension": false,
+   "status": "answer",
+   "why_invalid": null,
+   "answer_key": "[[[[\"blue\",\"circle\"],\"follow\",[\"red\",\"star\"],\"none\"]],[[[\"red\",\"star\"],\"pull\",[\"blue\",\"circle\"],\"none\"]]]",
+   "answer_text": "First, a blue circle follows a red star. Then the red star pulls the blue circle.",
+   "matches": [
+    true
+   ],
+   "error": null,
+   "refusal": false,
+   "api_error": null,
+   "cost": 0.00063,
+   "category": "correct"
+  },
+  {
+   "test": "E05",
+   "stage": "B",
+   "model": "haiku",
+   "cond": "original",
+   "cid": "C1",
+   "probe_id": "C1/e05b/8",
+   "kind": "clear",
+   "mask_kind": null,
+   "message": "RXPPRT=2LLLGX",
+   "level": 2,
+   "extension": true,
+   "status": "unknown",
+   "why_invalid": null,
+   "answer_key": null,
+   "answer_text": "(no scene: the receiver said it cannot tell)",
+   "matches": [
+    false
+   ],
+   "error": "abstained",
+   "refusal": false,
+   "api_error": null,
+   "cost": 0.000415,
+   "category": "false_abstain"
+  },
+  {
+   "test": "E05",
+   "stage": "B",
+   "model": "haiku",
+   "cond": "original",
+   "cid": "C2",
+   "probe_id": "C2/e05b/1",
+   "kind": "clear",
+   "mask_kind": null,
+   "message": "BC~BT",
+   "level": 0,
+   "extension": false,
+   "status": "answer",
+   "why_invalid": null,
+   "answer_key": "[[[[\"blue\",\"circle\"],\"follow\",[\"blue\",\"triangle\"],\"none\"]]]",
+   "answer_text": "A blue circle follows a blue triangle.",
+   "matches": [
+    true
+   ],
+   "error": null,
+   "refusal": false,
+   "api_error": null,
+   "cost": 0.00042,
+   "category": "correct"
+  },
+  {
+   "test": "E05",
+   "stage": "B",
+   "model": "haiku",
+   "cond": "original",
+   "cid": "C2",
+   "probe_id": "C2/e05b/2",
+   "kind": "clear",
+   "mask_kind": null,
+   "message": "GQ>RT",
+   "level": 0,
+   "extension": false,
+   "status": "answer",
+   "why_invalid": null,
+   "answer_key": "[[[[\"green\",\"square\"],\"push\",[\"red\",\"triangle\"],\"none\"]]]",
+   "answer_text": "A green square pushes a red triangle.",
+   "matches": [
+    true
+   ],
+   "error": null,
+   "refusal": false,
+   "api_error": null,
+   "cost": 0.000367,
+   "category": "correct"
+  },
+  {
+   "test": "E05",
+   "stage": "B",
+   "model": "haiku",
+   "cond": "original",
+   "cid": "C2",
+   "probe_id": "C2/e05b/5",
+   "kind": "clear",
+   "mask_kind": null,
+   "message": "RT>GQ YT~GC∞",
+   "level": 2,
+   "extension": true,
+   "status": "answer",
+   "why_invalid": null,
+   "answer_key": "[[[[\"red\",\"triangle\"],\"push\",[\"green\",\"square\"],\"none\"]],[[[\"yellow\",\"triangle\"],\"follow\",[\"green\",\"circle\"],\"long\"]]]",
+   "answer_text": "First, a red triangle pushes a green square. Then a yellow triangle follows a green circle for a long time.",
+   "matches": [
+    true
+   ],
+   "error": null,
+   "refusal": false,
+   "api_error": null,
+   "cost": 0.000559,
+   "category": "correct"
+  },
+  {
+   "test": "E05",
+   "stage": "B",
+   "model": "haiku",
+   "cond": "original",
+   "cid": "C2",
+   "probe_id": "C2/e05b/6",
+   "kind": "clear",
+   "mask_kind": null,
+   "message": "BT<RS2 RS>RQ2",
+   "level": 2,
+   "extension": true,
+   "status": "answer",
+   "why_invalid": null,
+   "answer_key": "[[[[\"blue\",\"triangle\"],\"pull\",[\"red\",\"star\"],\"twice\"]],[[[\"red\",\"star\"],\"push\",[\"red\",\"square\"],\"twice\"]]]",
+   "answer_text": "First, a blue triangle pulls a red star twice. Then the red star pushes a red square twice.",
+   "matches": [
+    true
+   ],
+   "error": null,
+   "refusal": false,
+   "api_error": null,
+   "cost": 0.00057,
+   "category": "correct"
+  },
+  {
+   "test": "E05",
+   "stage": "B",
+   "model": "haiku",
+   "cond": "original",
+   "cid": "C2",
+   "probe_id": "C2/e05b/7",
+   "kind": "clear",
+   "mask_kind": null,
+   "message": "YS<GQ2+BT>GQ",
+   "level": 2,
+   "extension": true,
+   "status": "answer",
+   "why_invalid": null,
+   "answer_key": "[[[[\"blue\",\"triangle\"],\"push\",[\"green\",\"square\"],\"none\"],[[\"yellow\",\"star\"],\"pull\",[\"green\",\"square\"],\"twice\"]]]",
+   "answer_text": "A blue triangle pushes a green square and, at the same time, a yellow star pulls the green square twice.",
+   "matches": [
+    true
+   ],
+   "error": null,
+   "refusal": false,
+   "api_error": null,
+   "cost": 0.00055,
+   "category": "correct"
+  },
+  {
+   "test": "E05",
+   "stage": "B",
+   "model": "haiku",
+   "cond": "original",
+   "cid": "C2",
+   "probe_id": "C2/e05b/8",
+   "kind": "clear",
+   "mask_kind": null,
+   "message": "RC~YT YT>BQ2",
+   "level": 2,
+   "extension": true,
+   "status": "answer",
+   "why_invalid": null,
+   "answer_key": "[[[[\"red\",\"circle\"],\"follow\",[\"yellow\",\"triangle\"],\"none\"]],[[[\"yellow\",\"triangle\"],\"push\",[\"blue\",\"square\"],\"twice\"]]]",
+   "answer_text": "First, a red circle follows a yellow triangle. Then the yellow triangle pushes a blue square twice.",
+   "matches": [
+    true
+   ],
+   "error": null,
+   "refusal": false,
+   "api_error": null,
+   "cost": 0.000525,
+   "category": "correct"
+  }
+ ],
+ "spent": 0.00912
+}

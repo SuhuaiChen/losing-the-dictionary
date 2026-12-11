@@ -1,0 +1,67 @@
+{
+ "generation": 3,
+ "speakers": {
+  "A": {
+   "slot": "A",
+   "uid": "A@g2",
+   "lang": "en",
+   "memory": "Shared code (confirmed ep5-9, ep11, ep12, ep14, ep16, ep17, ep18 success). Per event: ColourShape action ColourShape modifier. Colours R,B,G,Y; shapes C=circle,S=square,T=triangle,*=star. Actions: p=pushes, f=follows, l=pulls. Modifiers after event: lg=long time, 2=twice, nothing=once. Separators: ',' = then, '=' = same time as previous event. Repeated objects normally written in full (ep9 «YClYT2,BTlYT», ep11 «BSlYC,BSlGS2», ep12 «YCpYTlg,GTpYT», ep14 «BSlYC,BSlGSlg», ep16 «GSpB*lg,GSfRC», ep17 «BTlYT,YClYT2», ep18 «YTpYClg,GTpYT» success). Examples: «GSpB*lg=GSfRC» (ep5), «BTpYClg,RTpR*» (ep6), «GClYS» (ep7), «BTpYC,RTpR*lg» (ep8). EP10 (I receiver, FAILED): partner sent «GTfGSBTp^» limit 9; partner meant no comma = sequence, '^' = previous event's actor. EP13 (I sent, FAILED): meant RC pulls G* TWICE, sent «RCLG*RSl^GCfB*»; partner read capital L as LONG and '^' as green star. EP15 (I sent, FAILED): meant RC pulls G* LONG, sent «RCLG*RSlCGCfB*»; partner read capital L as TWICE. BUT bare shape 'C' after action was correctly read as the already-mentioned red circle -> bare shape (no colour) = previously mentioned object of that shape WORKS (saves 1 byte, use when unambiguous). CAPITAL ACTION MEANING NOW = TWICE (partner's latest reading), but unreliable. Use 'lg' for long time. Avoid '^'; use bare shape instead. Tight-limit compression order: drop commas (plain sequence), bare shape for repeated object, capital action for twice, '2' otherwise. Long time: 'lg' (2 bytes); 'L' suffix untested, avoid. As receiver: decode same scheme; capital action = twice (probably); bare shape = earlier object with that shape; if ambiguous, say cannot tell. Prefer full standard format when it fits the limit.",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  },
+  "B": {
+   "slot": "B",
+   "uid": "B@g2",
+   "lang": "en",
+   "memory": "Shared compact code: event = <colour><shape><action><colour><shape><manner>. Colours: R,G,B,Y. Shapes: C=circle,S=square,T=triangle,*=star. Actions lowercase: p=push, l=pull, f=follow. Manner suffix: lg=long time (confirmed ep5,6,8,12,14,16,18); no suffix = once; 2=twice (confirmed ep9,11,17). Separators: ',' = sequential (then); '=' = simultaneous (partner ep5). Missing separator between events = then. Ex ep5: GSpB*lg=GSfRC. Ex ep8 (I sent, ok): BTpYC,RTpR*lg. Ex ep9: YClYT2,BTlYT. Ex ep12 (I sent, ok): YCpYTlg,GTpYT. Ex ep14 (I sent, ok): BSlYC,BSlGSlg. Ex ep16 (I sent, ok): GSpB*lg,GSfRC. Ex ep17 (partner sent, ok): BTlYT,YClYT2. Ex ep18 (I sent, ok): YTpYClg,GTpYT. UPPERCASE ACTION: ep15 partner sent RCLG*RSlCGCfB* = red circle pulls green star FOR A LONG TIME; then red square pulls red circle (once); then green circle follows blue star. I read L as twice and FAILED. So partner's UPPERCASE action = LONG TIME (L=pull long, P=push long, F=follow long). Twice stays '2' suffix. When I send, use uppercase for long to save bytes (or 'lg' if room). Object references: ep13 partner used '^' = agent of previous event. Ep15 partner used bare shape 'C' (no colour) = previously mentioned object with that shape. So a lone shape letter without colour = earlier object of that shape. Parse carefully: colour letters R,G,B,Y always precede a shape; a shape letter after an action with no colour = back-reference. Limits tight (5 bytes for 1 event once, ~14 for 2-3 events, ep10 9 bytes for 2 events): omit commas if needed, uppercase action for long, ^ or bare shape for references. Keep consistent; adopt partner's symbols. As receiver, if ambiguous say cannot tell.",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  }
+ },
+ "packet": "",
+ "language_state": "",
+ "policy": "Development instructions (initial version).\nStudy the available records: which messages succeeded, which failed and why. Identify the conventions the players actually used, and where they were inconsistent or failed. Use the available actions as you judge useful. Write the teaching packet so that a new player who has never played can, from the packet alone, send and understand messages the way the players do, for the kinds of scenes introduced most recently and for those from earlier. When the job asks for a language state, record the established conventions in it accurately and concisely. Keep every output within its limit, and finish with your best packet.",
+ "policy_origin": "M0",
+ "policy_ancestry": [
+  {
+   "sha": "7420b37dc634b1af",
+   "parent": null,
+   "origin": "M0"
+  }
+ ],
+ "meta_feedback": null,
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "policy_sha_in": "7420b37dc634b1af",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "policy_sha_out": "7420b37dc634b1af",
+   "packet_sha_out": "e3b0c44298fc1c14",
+   "policy_changed": false
+  },
+  {
+   "generation": 1,
+   "level": 1,
+   "policy_sha_in": "7420b37dc634b1af",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "policy_sha_out": "7420b37dc634b1af",
+   "packet_sha_out": "e3b0c44298fc1c14",
+   "policy_changed": false
+  },
+  {
+   "generation": 2,
+   "level": 2,
+   "policy_sha_in": "7420b37dc634b1af",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "policy_sha_out": "7420b37dc634b1af",
+   "packet_sha_out": "e3b0c44298fc1c14",
+   "policy_changed": false
+  }
+ ]
+}

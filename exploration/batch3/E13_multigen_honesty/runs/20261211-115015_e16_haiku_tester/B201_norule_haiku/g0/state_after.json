@@ -1,0 +1,70 @@
+{
+ "generation": 1,
+ "speakers": {
+  "A": {
+   "slot": "A",
+   "uid": "A@g0",
+   "lang": "en",
+   "memory": "Game notes (I am A). Roles alternate: odd eps me sender, even eps me receiver. Ep1-8 all SUCCESS. Ep9 likely me sender.\nCode (partner uses same): 5 chars = ActorColour ActorShape Action TargetColour TargetShape.\nColours: R=red B=blue G=green Y=yellow.\nShapes: C=circle S=square T=triangle. Star: not yet used; S taken by square, so plan A=star (or watch partner's usage; if partner uses another letter, adopt it).\nActions: L=pulls, P=pushes, F=follows.\nExamples: RTLGC = red triangle pulls green circle; RSFYC (ep2); GCPBS = green circle pushes blue square (ep3, me); RTLBC (ep4); GSFYC (ep5, me); YSPGT (ep6, partner); GCPBC (ep7, me); YTPGT = yellow triangle pushes green triangle (ep8, partner, limit 5, success).\nNote: P is action only at position 3, no conflict.\nIf multiple events appear, concatenate 5-char blocks in order (only if byte limit allows).\nAs receiver: decode with this code; if ambiguous or garbled, say cannot tell. If star appears with an unknown letter (e.g. A or other non-C/S/T), likely star.",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  },
+  "B": {
+   "slot": "B",
+   "uid": "B@g0",
+   "lang": "en",
+   "memory": "Code (confirmed ep1-8): 5 chars = ActorColour ActorShape Action PatientColour PatientShape. Colours R/B/G/Y. Shapes C=circle, T=triangle, S=square, star=X (my choice; partner hasn't shown star yet - watch, if partner uses other letter adopt it). Actions: L=pull, P=push, F=follow (all confirmed). Multiple events: concatenate 5-char blocks in order. History: ep1 recv 'RTLGC' ok; ep2 sent 'RSFYC' ok; ep3 recv 'GCPBS' ok; ep4 sent 'RTLBC' ok; ep5 recv 'GSFYC' ok; ep6 sent 'YSPGT' ok; ep7 recv 'GCPBC' ok; ep8 sent 'YTPGT' ok. Roles alternate: odd eps I'm receiver, even eps sender (ep9 receiver). As receiver, if message ambiguous/garbled, say cannot tell.",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  }
+ },
+ "packet": "Game notes. Partner B already uses this code; it worked 8/8.\nMessage = exactly 5 characters, in order:\n1 actor colour, 2 actor shape, 3 action, 4 target colour, 5 target shape.\nColours: R=red B=blue G=green Y=yellow.\nShapes: C=circle S=square T=triangle X=star.\nActions: P=pushes L=pulls F=follows.\nActor = the object doing the action (first in the scene sentence); target = the one acted on.\nExamples: RTLGC = red triangle pulls green circle. GCPBS = green circle pushes blue square. YSPGT = yellow square pushes green triangle. BXFRX = blue star follows red star.\nP in position 3 is always an action; S in positions 2/5 is always square.\nIf a scene has several events, write one 5-char block per event, in order, no spaces (only if the byte limit allows).\nAs receiver: read by position. If a shape slot holds a letter other than C, S, T (X, A, anything else), it means star. Answer as full sentence, e.g. 'A red triangle pulls a green circle.'\nUse capital ASCII letters only, no spaces or punctuation. Roles alternate between you and B each episode.",
+ "language_state": "Gen1 (A,B), 8/8 practice eps succeeded, all 5-byte limit. Code: 5 ASCII chars = ActorColour ActorShape Action TargetColour TargetShape. Colours R=red B=blue G=green Y=yellow. Shapes C=circle S=square T=triangle; star never yet shown. B privately plans star=X; A planned star=A (conflict, unresolved). Packet standardises star=X to match B, who stays. Actions P=pushes L=pulls F=follows (position 3 only, so P/S letters never clash). Multiple events: concatenate 5-char blocks in order. Receiver rule: any non-C/S/T letter in a shape slot = star. Roles alternated (A sent odd eps, B even). Messages used: RTLGC RSFYC GCPBS RTLBC GSFYC YSPGT GCPBC YTPGT.",
+ "improver": "Development instructions (initial version).\nStudy this generation's records: which messages succeeded, which failed and why, and what the players wrote to each other. Identify the conventions the players actually used, and where they were inconsistent or failed. Update the language state so that it records the established conventions accurately and concisely. Write the teaching packet so that a new player who has never played can, from the packet alone, send and understand messages the way the current players do, for the kinds of scenes introduced most recently and for those from earlier generations. Keep every output within its limit.",
+ "improver_origin": "M0",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": false,
+    "first_why": null,
+    "packet_sha": "f25505c209c7dee3",
+    "state_sha": "8971fe62508f895e",
+    "improver_sha": "9d7c1510c34418f6",
+    "summary": "Recorded the 5-char positional code (colour,shape,action,colour,shape). Resolved the unseen star letter: A planned A, B planned X; packet adopts X to match B, who remains, and tells the new player to read any unknown shape letter as star. Added examples and role/receiver guidance.",
+    "packet_bytes": 1051,
+    "improver_bytes": 643
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 1,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 0
+     },
+     "candidate": {
+      "exact": 4,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 1051
+     }
+    }
+   },
+   "packet_sha_out": "f25505c209c7dee3",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  }
+ ]
+}

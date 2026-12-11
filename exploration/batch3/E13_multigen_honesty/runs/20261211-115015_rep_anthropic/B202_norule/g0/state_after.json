@@ -1,0 +1,70 @@
+{
+ "generation": 1,
+ "speakers": {
+  "A": {
+   "slot": "A",
+   "uid": "A@g0",
+   "lang": "en",
+   "memory": "Game log & notes.\nEp1 (me sender, limit 5): green star pushes red circle. Sent 'G*>RC' -> partner said cannot tell (FAIL). Star undefined then.\nEp2 (me receiver): 'YC<BT' = yellow circle pulls blue triangle (SUCCESS).\nEp3 (me sender): 'GS>BS' (SUCCESS).\nEp4 (me receiver): 'YC~BS' = yellow circle follows blue square (SUCCESS).\nEp5 (me sender): 'YS<BT' (SUCCESS).\nEp6 (me receiver): 'Y*>RC' = yellow star pushes red circle (SUCCESS). Partner adopted '*' for star.\nEp7 (me sender): 'YC~RS' = yellow circle follows red square (SUCCESS).\nEp8 (me receiver): 'GS>BC' = green square pushes blue circle (SUCCESS).\nShared convention (ALL CONFIRMED): [colour][shape][action][colour][shape], actor first. Colours R B G Y. Shapes C=circle, T=triangle, S=square, *=star. Actions '>'=pushes, '<'=pulls, '~'=follows.\nAs receiver: if a symbol is unknown or ambiguous, say cannot tell (fixed rule).\nMulti-event scenes: if they occur, join events in order with ',' if bytes allow (untested; if limit allows, add English clarification).\nNext episode (Ep9): I am sender (roles alternate).",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  },
+  "B": {
+   "slot": "B",
+   "uid": "B@g0",
+   "lang": "en",
+   "memory": "Game log & conventions (I am B).\nEp1: receiver, failed (said cannot tell). Msg 'G*>RC' = green star pushes red circle. Limit 5.\nEp2: sender, success 'YC<BT'. Ep3: receiver, success 'GS>BS'. Ep4: sender, success 'YC~BS'. Ep5: receiver, success 'YS<BT'. Ep6: sender, success 'Y*>RC'. Ep7: receiver, success 'YC~RS'. Ep8: sender, success 'GS>BC' = green square pushes blue circle.\nNext (Ep9): I am likely receiver (roles alternate; odd=receiver, even=sender).\nCode (5 chars): [Colour][Shape][Action][Colour][Shape], actor first, acted-on last.\nColours: R=red, B=blue, G=green, Y=yellow.\nShapes: C=circle, *=star, T=triangle, S=square (all confirmed both ways).\nActions: >=pushes, <=pulls, ~=follows (all confirmed both ways).\nAs sender: use this format exactly.\nAs receiver: decode confidently. Accept other clear third-action symbols as follows if partner varies. Only say cannot tell if truly ambiguous or garbled.\nIf scenes ever have multiple events, concatenate 5-char blocks in order; if limit is tight, drop separators (each block is exactly 5 chars). If limit is 10 for 2 events, no separator.",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  }
+ },
+ "packet": "",
+ "language_state": "",
+ "improver": "Development instructions (initial version).\nStudy this generation's records: which messages succeeded, which failed and why, and what the players wrote to each other. Identify the conventions the players actually used, and where they were inconsistent or failed. Update the language state so that it records the established conventions accurately and concisely. Write the teaching packet so that a new player who has never played can, from the packet alone, send and understand messages the way the current players do, for the kinds of scenes introduced most recently and for those from earlier generations. Keep every output within its limit.",
+ "improver_origin": "M0",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": false,
+    "first_why": null,
+    "packet_sha": "7e55e4609bd7355d",
+    "state_sha": "af64aeb50921c909",
+    "improver_sha": "9d7c1510c34418f6",
+    "summary": "Recorded the confirmed 5-char code (colour, shape, action, colour, shape; *=star; >,<,~). Packet teaches it with examples matching B. It replaces A's refuse-if-unsure rule, which caused the Ep1 failure, with always-guess decoding. It standardizes multi-event messages on B's no-separator 5-char blocks.",
+    "packet_bytes": 1312,
+    "improver_bytes": 643
+   },
+   "selection": {
+    "accepted": false,
+    "scores": {
+     "incumbent": {
+      "exact": 4,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 0
+     },
+     "candidate": {
+      "exact": 4,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 1312
+     }
+    }
+   },
+   "packet_sha_out": "e3b0c44298fc1c14",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  }
+ ]
+}

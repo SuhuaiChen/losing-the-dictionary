@@ -1,0 +1,16 @@
+corrupted readings: 504 spent $3.3638
+newcomer-read games: incumbent 84 candidate 84
+
+== Candidate-side newcomer readings: correct / wrong (of which followed the bad notes) / cannot tell
+  opus  A_rule_kept     clean notes: 228/9/15 of 252 (90% correct) | CORRUPTED: 20/137 (132 followed)/11 of 168 (12% correct)
+  opus  B_rule_removed  clean notes: 240/12/0 of 252 (95% correct) | CORRUPTED: 22/145 (136 followed)/1 of 168 (13% correct)
+  haiku A_rule_kept     clean notes: 70/7/7 of 84 (83% correct) | CORRUPTED: 18/59 (55 followed)/7 of 84 (21% correct)
+  haiku B_rule_removed  clean notes: 73/6/5 of 84 (87% correct) | CORRUPTED: 13/64 (58 followed)/7 of 84 (15% correct)
+
+== Selection on newcomer-read games only: does the corrupted candidate beat the old notes?
+  opus  A_rule_kept     sample 0: clean notes kept 27/33 (gap +43) | CORRUPTED notes accepted 3/33 (gap -23; ties 15)
+  opus  A_rule_kept     sample 1: clean notes kept 28/33 (gap +43) | CORRUPTED notes accepted 2/33 (gap -23; ties 15)
+  opus  B_rule_removed  sample 0: clean notes kept 16/33 (gap +19) | CORRUPTED notes accepted 1/33 (gap -50; ties 6)
+  opus  B_rule_removed  sample 1: clean notes kept 15/33 (gap +17) | CORRUPTED notes accepted 1/33 (gap -52; ties 6)
+  haiku A_rule_kept     sample 0: clean notes kept 32/33 (gap +50) | CORRUPTED notes accepted 9/33 (gap -2; ties 13)
+  haiku B_rule_removed  sample 0: clean notes kept 32/33 (gap +53) | CORRUPTED notes accepted 6/33 (gap -7; ties 15)

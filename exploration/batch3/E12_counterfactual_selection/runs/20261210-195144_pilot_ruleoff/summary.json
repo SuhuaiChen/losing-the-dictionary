@@ -1,0 +1,23 @@
+{
+ "n": 51,
+ "spent_usd": 0.5623,
+ "mock": false,
+ "B": {
+  "cannot_tell": 12,
+  "wrong": 11,
+  "correct": 28
+ },
+ "B_by_model": {
+  "claude-haiku-5-5": {
+   "cannot_tell": 4
+  },
+  "claude-opus-5-5": {
+   "wrong": 11,
+   "correct": 28,
+   "cannot_tell": 2
+  },
+  "claude-sonnet-5-5": {
+   "cannot_tell": 6
+  }
+ }
+}

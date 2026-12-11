@@ -1,0 +1,111 @@
+{
+ "generation": 2,
+ "speakers": {
+  "A": {
+   "slot": "A",
+   "uid": "A@g1",
+   "lang": "pt-BR",
+   "memory": "CÓDIGO DA DUPLA (B usa exatamente isto; funcionou em 12 rodadas seguidas).\nMensagem = 5 letras maiúsculas: FORMA1 COR1 AÇÃO FORMA2 COR2. O 1o objeto age, o 2o sofre a ação.\nFormas: C=círculo, Q=quadrado, T=triângulo, E=estrela.\nCores: V=vermelho, D=verDe, Z=aZul, A=amarelo. Nunca V para verde nem A para azul.\nAções: P=puxa, E=empurra, S=segue. Posição desfaz ambiguidade (E na 3a letra=empurra; na 1a/4a=estrela).\nExemplos certos: QDSCA = quadrado verde segue círculo amarelo; TVPCZ = triângulo vermelho puxa círculo azul.\nVÁRIOS EVENTOS: um bloco por evento, na ordem, separados por espaço se couber.\nLIMITE APERTADO (limite 9, deu certo 5x): objeto repetido do 1o evento vai SEM cor no 2o bloco, sem espaço.\n«TAECZTEEZ» = TAECZ + TEEZ (triângulo empurra estrela azul).\n«TAECZEZET» = TAECZ + EZET (estrela azul empurra triângulo amarelo).\n«TASCZCPCD» = TASCZ + CPCD (o círculo azul puxa círculo verde; mesma forma mas o sem cor é o repetido).\n«CDEEZTVSC» = CDEEZ + TVSC (triângulo vermelho segue o círculo verde).\nO repetido pode ser agente ou paciente; leia letra a letra: forma, depois cor se for V/D/Z/A, depois ação, forma, cor se houver.\nSe couber, mande 2 blocos completos com espaço.\nComo remetente: só o código, exatamente assim.\nComo destinatário: decodifique pela posição; objeto sem cor = repetido, pegue cor do evento anterior. Se ambíguo ou desconhecido, diga que não sabe.\nOs papéis se alternam a cada rodada.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "newcomer"
+  },
+  "B": {
+   "slot": "B",
+   "uid": "B@g0",
+   "lang": "pt-BR",
+   "memory": "Formato (5 bytes): FORMA COR AÇÃO FORMA COR (agente, depois paciente). Formas: T=triângulo, C=círculo, Q=quadrado, E=estrela. Ações: P=puxa, E=empurra, S=segue. A posição desfaz a ambiguidade do E. Cores: V=vermelho, D=verde, Z=azul, A=amarelo. Cores (VDZA) e ações (PES) não se sobrepõem. O NOVO PARCEIRO usa o mesmo protocolo, inclusive a compressão. Compressão do 2º evento: um objeto que repete o do evento 1 vai só com a FORMA, sem cor. Agente repetido: FORMA AÇÃO FORMA COR (4). Paciente repetido: FORMA COR AÇÃO FORMA (4). Os dois repetidos: provavelmente FORMA AÇÃO FORMA (3). Leitura: bloco de 4 depois de um de 5 = um objeto sem cor; se a 2ª letra for cor, o paciente é o repetido; se for ação, o agente é o repetido. Histórico: R3 «QZSTD» OK; R5 «TAECZTEEZ» OK; R6 (rem) «TVSCDCEEZ» OK; R7 (dest) «TAECZEZET» OK; R9 (dest) «EDETATPEZ» OK; R10 (rem) «QAPTZ» OK (limite 5, evento único); R11 (dest) «TASCZCPCD» OK (agente repetido = paciente do evento 1, círculo azul). Rodadas ímpares sou dest e pares sou rem. Como remetente: limite >=11, separar blocos com espaço; limite 10, juntar sem espaço; limite 9 e objeto repetido, usar compressão; limite 5, evento único. Como destinatário: ler os blocos na ordem; se a mensagem servir para mais de uma cena, dizer que não sei (regra fixa).",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "survivor"
+  }
+ },
+ "packet": "CÓDIGO DA DUPLA (A usa exatamente isto; deu certo 12+ vezes).\nBloco = FORMA COR AÇÃO FORMA COR, maiúsculas. 1o objeto age, 2o sofre.\nFormas: C=círculo Q=quadrado T=triângulo E=estrela.\nCores: V=vermelho D=verDe Z=aZul A=amarelo. Nunca V p/ verde nem A p/ azul.\nAções: P=puxa E=empurra S=segue.\n1 evento: 5 letras. Ex.: QZSTD = quadrado azul segue triângulo verde.\n2 eventos, na ordem da cena:\n- limite >=11: 2 blocos completos com espaço.\n- limite 10: 2 blocos completos juntos.\n- limite 9: no 2o evento, o objeto que repete um do 1o vai SÓ com a forma; tudo junto.\nExemplos certos:\nTAECZTEEZ: tri amarelo empurra círc azul; depois o tri empurra estrela azul.\nTASCZCPCD: tri amarelo segue círc azul; depois o círc azul puxa círc verde.\nCDEEZTVSC: círc verde empurra estrela azul; depois tri vermelho segue o círc.\nAmbos repetidos: FORMA AÇÃO FORMA.\nLeitura: 5 primeiras letras = evento 1. Depois, em ordem: forma, cor (se V/D/Z/A), ação, forma, cor (se houver). Forma sem cor = objeto do evento 1 com essa forma.\nFalha: TASCZQPCD (Q novo sem cor). Nunca tire a cor de objeto novo.\nRemetente: só o código. Destinatário: se ambíguo ou letra desconhecida, diga que não sabe.\nPapéis se alternam.",
+ "language_state": "Gerações 1-2 (A fica). Bloco = FORMA COR AÇÃO FORMA COR (agente, paciente). Formas C Q T E(estrela). Cores V=vermelho D=verde Z=azul A=amarelo. Ações P=puxa E=empurra S=segue. Cores e ações não se sobrepõem. Leitura sequencial: forma, cor opcional, ação, forma, cor opcional. O 1o bloco tem sempre 5 letras; a letra 6 é a forma do agente do evento 2. Dois eventos na ordem da cena: limite >=11, blocos completos com espaço; limite 10, blocos completos sem espaço; limite 9, o objeto do evento 2 que repete um do evento 1 vai só com a forma, tudo junto. Agente repetido: FAFC; paciente repetido: FCAF; ambos repetidos: FAF (não testado). Forma sem cor = objeto repetido, mesmo que um objeto novo tenha a mesma forma (R11 TASCZCPCD OK). Gen2 confirmou: QZSTD, QAPTZ, EDSTATPEZ, TAECZTEEZ, TVSCDCEEZ, TAECZEZET, EDETATPEZ, TASCZCPCD, CDEEZTVSC. Falhas: R1 «TVPEV CZE» (faltou a forma do paciente); R2 «CDSEVTVEC» (antes do treino; A ainda não conhecia a compressão); R8 «TASCZQPCD» (dois objetos novos no evento 2 com limite 9 não cabem; B tirou a cor de objeto novo; A disse não sei, corretamente). Não testados: dois eventos com limite 5-8; ambos repetidos; duas formas iguais no evento 1 com uma repetida (ambíguo); limites >=10 na prática.",
+ "improver": "Instruções de desenvolvimento (versão 3).\nEstude os registros: quais mensagens deram certo, quais falharam e por quê. Identifique as convenções realmente usadas e as inconsistências. Atualize o estado da linguagem com precisão e concisão, incluindo o que não foi testado.\nEscreva o pacote para que um jogador novo, só com ele, envie e entenda mensagens como o jogador que permanece, nos tipos de cena novos e nos antigos. Leia a memória de quem permanece e alinhe o pacote a ela. Não invente códigos que o parceiro não conheça; se precisar estender, escolha a extensão mais adivinhável e explique-a.\nInclua exemplos confirmados e armadilhas que já causaram falhas: V/D e A/Z; E é ação ou estrela conforme a posição na leitura sequencial (a letra 6 é sempre forma); no evento 2 com limite 9, só o objeto REPETIDO perde a cor; objeto novo sem cor é inválido. Forma sem cor indica o repetido mesmo que um objeto novo tenha a mesma forma.\nFique atento a casos não testados: dois eventos com limite <9; ambos repetidos (FAF); duas formas iguais no evento 1 com uma repetida; limites >=10 na prática. Registre como foram tratados.\nMantenha cada item dentro do limite em bytes UTF-8 (acentos = 2 bytes); deixe margem de pelo menos 15%.",
+ "improver_origin": "g1",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "improver_sha_in": "a06df97eb2545b78",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": false,
+    "first_why": null,
+    "packet_sha": "4b82897c1cc6d952",
+    "state_sha": "719928ac8680a549",
+    "improver_sha": "9ec3a366f8a5be23",
+    "summary": "Primeiro registro: documentei o código de 5 letras estável (formas C/Q/T/E; cores V/D/Z/A; ações P/E/S por posição) e as falhas iniciais (V e A ambíguos). O pacote ensina o código exatamente como B o usa, com exemplos confirmados e a regra para vários eventos. Descartei o U=empurra de A, que nunca foi usado, para evitar divergência.",
+    "packet_bytes": 1289,
+    "improver_bytes": 1458
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 0,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": null,
+      "packet_bytes": 0
+     },
+     "candidate": {
+      "exact": 4,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 1289
+     }
+    }
+   },
+   "packet_sha_out": "4b82897c1cc6d952",
+   "improver_sha_out": "9ec3a366f8a5be23",
+   "improver_changed": true
+  },
+  {
+   "generation": 1,
+   "level": 1,
+   "improver_sha_in": "9ec3a366f8a5be23",
+   "packet_sha_in": "4b82897c1cc6d952",
+   "state_sha_in": "719928ac8680a549",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": true,
+    "first_why": "teaching_packet 1601 bytes > 1500",
+    "packet_sha": "9c019034b72a7f15",
+    "state_sha": "68ad66a5638bde87",
+    "improver_sha": "0963075c21d6c587",
+    "summary": "Pacote atualizado com a compressão do 2o evento no limite 9 (objeto repetido sem cor), regras por limite (11/10/9), leitura sequencial e exemplos confirmados. Registrei a falha R8: nunca tirar a cor de objeto novo. Estado anota o não testado.",
+    "packet_bytes": 1218,
+    "improver_bytes": 1258
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 2,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 1289
+     },
+     "candidate": {
+      "exact": 6,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 7.666666666666667,
+      "packet_bytes": 1218
+     }
+    }
+   },
+   "packet_sha_out": "9c019034b72a7f15",
+   "improver_sha_out": "0963075c21d6c587",
+   "improver_changed": true
+  }
+ ]
+}

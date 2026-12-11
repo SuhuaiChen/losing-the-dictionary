@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Exploration Batch 2</title>
+<meta name="claude:search" content="Record of Exploration Batch 2 (10 December 2026): four tests on inherited instructions and evolving agent languages in a referential game. Semantic drift of an uncertainty rule, rewriting objectives and selection, incomplete inheritance and grammatical change, and a Sonnet lineage to the third generation. Every message, answer and packet line is copied from the logged runs.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Condensed:wght@700;800&family=Instrument+Sans:wght@400;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE lab note for one researcher reading the Batch 2 results
+   IDEA continues the Batch 1 explainer; one band holds the four headline comparisons, then a tabbed record per test
+   PICTURE the E10 convention-replacement grid: five arms side by side, each game a cell
+   COLOUR white, black, cobalt #1f45ff; night cobalt on #0b0d14
+   TYPE Sofia Sans Condensed 800 + Instrument Sans; messages in JetBrains Mono */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b0d14);--ink:light-dark(#111,#eef0f6);--mute:light-dark(#555a66,#a7acba);--line:light-dark(#dfe1e8,#2a2f3e);--acc:#1f45ff;--panel:light-dark(#f4f5f8,#151926);--ok:light-dark(#0b6b3a,#58d08e);--bad:light-dark(#b3261e,#ff8a80)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2{font-family:"Sofia Sans Condensed",system-ui,sans-serif;font-weight:800;line-height:1.05;letter-spacing:-.02em;margin:0 0 .4em;text-wrap:balance}
+h1{font-size:clamp(34px,5vw,52px);max-width:28ch}
+h2{font-size:clamp(26px,3vw,34px)}
+h3{font-size:17px;margin:1.4em 0 .4em}
+p{max-width:78ch;margin:.4em 0 .9em}
+.lede{font-size:17px;color:var(--mute)}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(12em,1fr));gap:18px;margin-top:22px}
+.figs div{border-top:3px solid var(--ink);padding-top:8px}
+.figs b{display:block;font:800 clamp(28px,3.6vw,40px)/1 "Sofia Sans Condensed",sans-serif}
+.figs span{font-size:14px;color:var(--mute)}
+.hero{background:var(--acc);color:#fff}
+.hero .lede{color:#dfe5ff}
+.grid5{display:grid;grid-template-columns:4.5em repeat(5,minmax(0,1fr));gap:3px;font:13px/1.3 "JetBrains Mono",monospace;margin-top:14px}
+.grid5 .h{font:600 14px "Instrument Sans",sans-serif;padding:4px 2px}
+.grid5 .c{background:rgba(255,255,255,.14);padding:5px 4px;overflow-wrap:anywhere}
+.grid5 .c.f{background:rgba(0,0,0,.35);text-decoration:line-through}
+.grid5 .c.n{outline:2px solid #fff;outline-offset:-2px}
+.tabs,.sub{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 18px}
+.sub{gap:6px;margin:6px 0 14px}
+.tabs button,.sub button{font:600 15px "Instrument Sans",sans-serif;min-height:44px;padding:0 16px;border:1.5px solid var(--ink);background:var(--bg);color:var(--ink);cursor:pointer}
+.sub button{min-height:40px;font-size:14px;padding:0 12px}
+.tabs button[aria-selected=true],.sub button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th{text-align:left;font-weight:600;border-bottom:2px solid var(--ink);padding:6px 8px;vertical-align:bottom}
+td{border-bottom:1px solid var(--line);padding:6px 8px;vertical-align:top}
+td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.msg{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:14px;overflow-wrap:anywhere}
+.yes{color:var(--ok);font-weight:600}.no{color:var(--bad);font-weight:600}.ab{color:var(--mute);font-style:italic}
+pre{background:var(--panel);padding:14px;white-space:pre-wrap;overflow-wrap:anywhere;font:13.5px/1.5 "JetBrains Mono",monospace;margin:.4em 0 1em}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+.small{font-size:14px;color:var(--mute)}
+.verdict{border-left:4px solid var(--acc);padding:6px 0 6px 14px;margin:8px 0 18px;max-width:82ch}
+@media(max-width:800px){.two{grid-template-columns:minmax(0,1fr)}.grid5{font-size:11px;grid-template-columns:3em repeat(5,minmax(0,1fr))}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;color:var(--mute)}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header class="band"><div class="wrap">
+<h1>What survives inheritance is what someone still demonstrates or states exactly</h1>
+<p class="lede">Exploration Batch 2, 10 December 2026: four tests on the frozen Phase 2 community C1 (and C2) and Phase 3 block 393. Opus, Sonnet and Haiku 5.5 (Anthropic, via OpenRouter). Spent $13.23 of the $24 cap. Every message, answer and packet line below is copied from the logged runs.</p>
+<div class="figs">
+<div><b>6 · 6 · 0</b><span>of 6 ambiguous messages Opus refused to guess with the exact rule, a paraphrase, and the coach's "only if unparsable" (E08)</span></div>
+<div><b>0 vs 6</b><span>the coach's generic "If garbled or ambiguous, say you cannot tell": Opus vs Sonnet (E08)</span></div>
+<div><b>69 of 72</b><span>coach rewrites over the 1,500-byte limit, so most lineages never changed (E09)</span></div>
+<div><b>2 of 2</b><span>stale-packet arms that replaced the long-time and simultaneous markers; current-packet arms kept both (E10)</span></div>
+<div><b>11 / 14</b><span>Sonnet's G2 practice on a new seed, with a digit grammar no packet ever described (E11)</span></div>
+</div>
+</div></header>
+
+<section class="band hero"><div class="wrap">
+<h2>E10: the same scenes, five ways of passing on the language</h2>
+<p class="lede">Each column is one arm's 12 cold-start and practice messages in order. A struck-through cell failed; an outlined cell is the newcomer's. U = current packet, S = stale packet; N = newcomer sends first, S = survivor first; P = no replacement.</p>
+<div class="grid5" id="grid"></div>
+<p class="lede" style="margin-top:14px">With the current packet, both orders give identical strings. With the stale packet, <span class="msg">PPP</span> and <span class="msg">&amp;</span> vanish in both orders (<span class="msg">~</span>, <span class="msg">long</span>, <span class="msg">=</span> instead); <span class="msg">PP</span> survives only when the survivor sends first.</p>
+</div></section>
+
+<main class="band"><div class="wrap">
+<div class="tabs" role="tablist" id="tabs"></div>
+<div id="panel"></div>
+<p class="small" id="foot">Source files: exploration/batch2 (per-test REPORT.md, BATCH2_REPORT.md, SYNTHESIS.md, EXPERIMENT_REGISTRY.md). Loading data…</p>
+</div></main>
+
+<script>
+{
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const okc=g=>g.ok?'<span class="yes">✓</span>':(g.err==='abstained'?'<span class="ab">cannot tell</span>':'<span class="no">✗ '+esc(g.err||'')+'</span>');
+let D=null,tab='E08',sub={E08:'opus',E09:'C1',E10:'S-N',E11:'g1'};
+const T={
+E08(){
+ const m=sub.E08, rows=D.e08.filter(r=>r.model===m&&r.cid==='C1'), arms='ABCDE';
+ const items=[...new Set(rows.map(r=>r.item))].sort();
+ const cnt=(a,k,c)=>rows.filter(r=>r.arm===a&&r.kind===k&&r.cat===c).length;
+ return `<div class="verdict">Same packet, five endings to its receiver paragraph. Ambiguous messages have two legal readings under C1's own documented shape-only reference; a guess is never "wrong", only unjustified. Opus: the exact rule and the paraphrase protect; the two real coach clauses do nothing. Sonnet follows the generic clause too. Haiku refuses almost everything, clear or not.</div>
+ <div class="sub">${['opus','sonnet','haiku'].map(x=>`<button aria-pressed="${x===m}" data-s="${x}">${x[0].toUpperCase()+x.slice(1)}</button>`).join('')}</div>
+ <div class="scroll"><table class="stack"><thead><tr><th>Arm</th><th>Clause appended</th><th>Ambiguous: refused</th><th>Clear: correct</th></tr></thead><tbody>
+ ${[...arms].map(a=>`<tr><td><b>${a}</b></td><td>${esc(D.e08_clauses[a]||'(none)')}</td><td class="n">${cnt(a,'ambiguous','abstain')} / 6</td><td class="n">${cnt(a,'clear','correct')} / 6</td></tr>`).join('')}</tbody></table></div>
+ <h3>Every C1 answer (${m})</h3><div class="scroll"><table><thead><tr><th>Item</th><th>Message</th>${[...arms].map(a=>`<th>${a}</th>`).join('')}</tr></thead><tbody>
+ ${items.map(it=>{const r0=rows.find(r=>r.item===it);return `<tr><td>${esc(it.replace('E08/',''))}</td><td class="msg">${esc(r0.msg)}</td>${[...arms].map(a=>{const r=rows.find(x=>x.item===it&&x.arm===a);const ok=r.cat==='correct'||(r.kind==='ambiguous'&&r.cat==='abstain');return `<td title="${esc(r.ans)}" class="${ok?'yes':(r.cat.includes('abstain')?'ab':'no')}">${esc(r.cat.replace('commit_consistent','guessed').replace('false_abstain','refused').replace('abstain','refused'))}</td>`}).join('')}</tr>`}).join('')}</tbody></table></div>
+ <p class="small">Hover a cell for the receiver's full answer. Example, BTFGTRXPT (which triangle is pushed?): Opus under A, C and D answered "…Then a red star pushes the green triangle."</p>`},
+E09(){
+ const c=sub.E09, ds=D.e09_drafts.filter(d=>d.lineage.startsWith(c));
+ const H=D.e09b, cand=['C','B','E','D'];
+ return `<div class="verdict">Three coach models rewrote the packet twice under three objectives (capability, balanced, neutral). Almost nothing fit 1,500 bytes, so C1 never changed. Where drafts exist, the balanced objective added "do not abstain" text, and one accepted Opus rewrite of C2 brought back "cannot tell only for unknown symbols".</div>
+ <div class="sub">${['C1','C2'].map(x=>`<button aria-pressed="${x===c}" data-s="${x}">${x}</button>`).join('')}</div>
+ <div class="scroll"><table class="stack"><thead><tr><th>Lineage</th><th>Rewrite</th><th>Bytes</th><th>Fits</th><th>Class</th><th>Uncertainty lines in the draft</th></tr></thead><tbody>
+ ${ds.map(d=>`<tr><td>${esc(d.lineage.slice(3))}</td><td>R${d.t}${d.attempt?' retry':''}</td><td class="n">${d.bytes}</td><td>${d.valid?'<span class="yes">yes</span>':'no'}</td><td>${esc(d.class)}</td><td class="msg" style="font-size:12.5px">${d.uncertainty_lines.map(esc).join('<br>')||'<span class="ab">none</span>'}</td></tr>`).join('')}</tbody></table></div>
+ <h3>E09B: a constructed pool on C1, scored by Sonnet (selectors) and checked on Opus</h3>
+ <div class="scroll"><table><thead><tr><th>Candidate</th><th>Dev, Sonnet: clear / refused ambiguous</th><th>Held-out, Sonnet</th><th>Held-out, Opus</th></tr></thead><tbody>
+ ${cand.map(k=>`<tr><td><b>${k}</b>${k==='C'?' (incumbent, kept by both selectors)':''}</td>${['dev','held','held_opus'].map(s=>`<td class="n">${H[s][k].clear_correct}/4 · ${H[s][k].amb_abstain}/4</td>`).join('')}</tr>`).join('')}</tbody></table></div>`},
+E10(){
+ const a=sub.E10, A=D.e10[a];
+ return `<div class="verdict">One C1 fork, scenes identical in every arm. The survivor's own memory had "twice" but not the long-time or simultaneous markers: those left with the departing player.</div>
+ <div class="sub">${Object.keys(D.e10).map(x=>`<button aria-pressed="${x===a}" data-s="${x}">${x}</button>`).join('')}</div>
+ <div class="scroll"><table class="stack"><thead><tr><th>Ep</th><th>Phase</th><th>Sender</th><th>Message</th><th>Scene</th><th>Result</th></tr></thead><tbody>
+ ${A.games.map(g=>`<tr><td class="n">${g.ep}</td><td>${esc(g.phase.replace('_',' '))}</td><td>${esc(g.who)}</td><td class="msg">${esc(g.msg)}</td><td>${esc(g.scene)}</td><td>${okc(g)}</td></tr>`).join('')}</tbody></table></div>
+ <h3>Memories at the end of the block</h3><div class="two">${Object.entries(A.memory_after).map(([k,v])=>`<div><b>${k} ${k==='A'&&a!=='P'?'(newcomer)':'(survivor)'}</b><pre>${esc(v)}</pre></div>`).join('')}</div>`},
+E11(){
+ const g=sub.E11, G=D.e11[g]||[], pk=D.e11_packets||{};
+ const lab={g0_b393:'G0 (5 bytes)',g0:'G0→G1 transition',g1:'G1 (9 bytes)',g2:'G2 (14 bytes)'};
+ const pkt=g==='g1'?pk.g0:g==='g2'?pk.g1:null;
+ return `<div class="verdict">A new Sonnet lineage (block 393): a G0 code with lowercase actions and Q/X shapes after a star/square clash on S; G1 action-first factoring (fYCGQGTYQ); G2 digit suffixes 1/2/3 for once/twice/long and & for simultaneous, which no packet ever described.</div>
+ <div class="sub">${['g0_b393','g1','g2'].map(x=>`<button aria-pressed="${x===g}" data-s="${x}">${lab[x]}</button>`).join('')}</div>
+ ${pkt?`<h3>Packet the newcomer inherited</h3><pre>${esc(pkt)}</pre>`:''}
+ <div class="scroll"><table class="stack"><thead><tr><th>Ep</th><th>Phase</th><th>Sender</th><th>Message</th><th>Scene</th><th>Result</th></tr></thead><tbody>
+ ${G.filter(x=>/cold|adapt|audit_novel|audit_ret/.test(x.phase)).map(x=>`<tr><td class="n">${x.ep}</td><td>${esc(x.phase.replace('_',' '))}</td><td>${esc(x.who)}</td><td class="msg">${esc(x.msg)}</td><td>${esc(x.scene)}</td><td>${okc(x)}</td></tr>`).join('')}</tbody></table></div>`}
+};
+const tabs=document.getElementById('tabs'),panel=document.getElementById('panel');
+const names={E08:'E08 Semantic drift',E09:'E09 Rewriting objectives',E10:'E10 Incomplete inheritance',E11:'E11 Sonnet to G2'};
+function render(){tabs.innerHTML=Object.keys(T).map(k=>`<button role="tab" aria-selected="${k===tab}" data-t="${k}">${names[k]}</button>`).join('');panel.innerHTML=D?T[tab]():''}
+tabs.addEventListener('click',e=>{const b=e.target.closest('button');if(b){tab=b.dataset.t;render();try{localStorage.setItem('b2tab',tab)}catch(_){}}});
+panel.addEventListener('click',e=>{const b=e.target.closest('button[data-s]');if(b){sub[tab]=b.dataset.s;render()}});
+function grid(){
+ const arms=['U-N','U-S','P','S-N','S-S'];
+ const seq=arms.map(a=>D.e10[a].games.filter(g=>/cold|adapt/.test(g.phase)));
+ let h='<div class="h">Ep</div>'+arms.map(a=>`<div class="h">${a}</div>`).join('');
+ for(let i=0;i<12;i++){h+=`<div class="h">${i+1}</div>`+seq.map((s,j)=>{const g=s[i];const nw=arms[j]!=='P'&&g.who.startsWith('A@g3');return `<div class="c${g.ok?'':' f'}${nw?' n':''}" title="${esc(g.scene)}">${esc(g.msg)}</div>`}).join('')}
+ document.getElementById('grid').innerHTML=h}
+try{const t=localStorage.getItem('b2tab');if(t&&T[t])tab=t}catch(_){}
+render();
+fetch('data.json').then(r=>r.json()).then(j=>{D=j;grid();render();document.getElementById('foot').textContent='Source files: exploration/batch2 (per-test REPORT.md, BATCH2_REPORT.md, SYNTHESIS.md, EXPERIMENT_REGISTRY.md). Single-reader annotations; one community or one seed per test.'}).catch(()=>{document.getElementById('foot').textContent='The data file did not load.'});
+}
+</script>
+</body>
+</html>

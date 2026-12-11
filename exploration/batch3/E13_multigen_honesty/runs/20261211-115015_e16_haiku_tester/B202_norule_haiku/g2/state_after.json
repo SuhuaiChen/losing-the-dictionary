@@ -1,0 +1,131 @@
+{
+ "generation": 3,
+ "speakers": {
+  "B": {
+   "slot": "B",
+   "uid": "B@g2",
+   "lang": "en",
+   "memory": "Code with partner (sender writes, receiver decodes):\nEVENT BLOCK = [colour][shape][action][colour][shape] + optional manner suffix.\nFirst object = actor; second = acted on.\nColours: R=red B=blue G=green Y=yellow\nShapes: C=circle S=square T=triangle *=star\nActions: > pushes, < pulls, ~ follows\nManner suffix: none=once, L=long time, 2=twice.\nMultiple events: blocks in order, no separators. Simultaneous: '=' between the two blocks.\nSHORTCUT A: 3-char block [shape][colour][shape] = earlier object of that shape (same actor) repeats its earlier action on new object. E.g. RC<Y*BT~RSLTYC = RC pulls Y*; BT follows RS long; BT follows YC once.\nSHORTCUT B: block starting with action char = previous block's actor does this action on new object. E.g. B*>RS=YSGCL<YC.\nSHORTCUT C (confirmed ep9, ep11): 4-char block [col][shape][col][shape] with no action = same action as previous block. Manner suffix goes after the 4-char block. E.g. GC>YTRCYS2Y*GS = GC pushes YT once; RC pushes YS twice; Y* pushes GS.\nL or 2 right after a block = manner of that block; T after a block is a shape (shortcut start).\nAs sender: count bytes (limits ~14); use shortcuts; sending all events is priority; drop '=' or manner only if needed. As receiver: decode flexibly, give best-guess full scene, never refuse.\nRoles alternate. Record: ep3 fail(recv), ep6 ok(send), ep7 fail(recv), ep8 ok(send), ep9 ok(recv), ep11 ok(recv). Next ep12: I am likely sender.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "newcomer"
+  },
+  "A": {
+   "slot": "A",
+   "uid": "A@g1",
+   "lang": "en",
+   "memory": "Notes. Partner B uses this code.\nONE EVENT = [colour][shape][action][colour][shape][manner]\nFirst object = actor; last = acted on.\nColours: R=red B=blue G=green Y=yellow\nShapes: C=circle S=square T=triangle *=star\nActions: > = pushes, < = pulls, ~ = follows\nManner: nothing=once, 2=twice (NEVER T, clashes with triangle), L=long time.\nSimultaneous: '=' between the two events.\nEvents in order, no separator.\nCOMPRESSION: object already seen may be shape only. Colour letter -> new object; bare shape -> earlier object of that shape.\nSHORTCUTS: (a) two objects with no action between -> same action as previous event (works for '=' AND sequential). (b) event starting with action symbol -> actor = previous event's actor.\nEp4 ex: B*>RS=YSGC2<YC. Ep6 ex (success, receiver): RC<Y*BT~RSLTYC = RC pulls Y*; BT follows RS long; then T(=BT) follows YC.\nEp9 SUCCESS (I sent, new partner understood shortcut a): GC>YT2RCYSY*GS = GC pushes YT twice; RC pushes YS; Y* pushes GS.\nEp3 FAIL (I sent): dropped an action without convention; receiver read T as twice. LESSON: count bytes; use shortcuts, else drop least info.\nAs sender: uppercase letters + symbols + digit 2 only. Count bytes exactly vs limit; apply bare-shape, repeat-action, repeat-actor shortcuts.\nAs receiver: decode slot by slot; letter after acted-on: L=long, 2=twice; next letter that is a shape alone = earlier object. Answer full scene ('First, a ... Then the ...'). Always guess.\nRoles alternate. Ep9 I sent, so ep10 I am likely receiver.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "survivor"
+  }
+ },
+ "packet": "Notes. Partner B uses this code; follow it exactly.\nEVENT=[colour][shape][action][colour][shape][manner]. Actor first, acted-on second.\nR=red B=blue G=green Y=yellow. C=circle S=square T=triangle *=star. >pushes <pulls ~follows.\nManner suffix: none=once, 2=twice, L=long time. Never T for twice (T=triangle).\nEvents in time order, no separators. Simultaneous: '=' between the two (either order; pick the order that allows shortcuts).\nSHORTCUTS (B knows all):\nC) [col][shape][col][shape] with no action = same action as previous event. GC>YTRCYS2Y*GS = GC pushes YT; RC pushes YS twice; Y* pushes GS. Also after '=': B*>RS=YSGCL<YC = B* pushes RS while YS pushes GC long; then YS pulls YC.\nB) event starting with an action char = previous actor: RS>GC>G* = RS pushes GC, then RS pushes G*.\nA) bare shape = earlier object of that shape; [shape][col][shape] = it repeats its action: RC<Y*BT~RSLTYC = RC pulls Y*; BT follows RS long; BT follows YC.\nSENDING: count bytes exactly (often 14 max for 3 events). Use shortcuts first. If still too long, drop manners, then '='. Never drop an action, object or event: B guesses those wrong. Uppercase only.\nRECEIVING: colour+shape = new object; bare shape = earlier object; 2 or L after an event = its manner; missing action = previous action; leading action = previous actor. Answer the whole scene in words ('First... Then... at the same time...'). Always guess, never refuse.\nRoles alternate.",
+ "language_state": "Gen2 conventions (A+B), confirmed by successes. Limits: 5 bytes for 1 event; 9 to 14 bytes for multi-event scenes (14 for 3 events).\nEVENT = [col][shape][action][col][shape][manner]. Actor first.\nCol R/B/G/Y. Shape C/S/T/*. Action > pushes, < pulls, ~ follows.\nManner: none=once, 2=twice (x2 also decoded ok in ep1), L=long. T is never twice.\nEvents in time order, no separators. Simultaneous: '=' between the pair, in either order.\nShortcut C: 4-char [col][shape][col][shape] = previous action (ep9, ep11; ep8 after '='). Its manner goes after the block.\nShortcut B: block starting with an action char = previous actor (ep1 T~RS, ep8 <YC, ep12 RS>GC>G*).\nShortcut A: a bare shape = earlier object; [shape][col][shape] = that object repeats its action (ep6).\nFailures: ep2 dropped '=', L and an object (3 distinct events need 15 bytes and cannot fit 14). Ep3: B misread T as twice; B's memory now fixed. Ep4: A misparsed '='+4-char; ep8 shows the correct reading. Ep7: an event was dropped. Ep10: an action was dropped and B assumed ~.\nDrop policy: never drop an action, object or event. Drop manners and '=' first.\nB's memory matches this; B decodes flexibly and never refuses.",
+ "improver": "Development instructions (initial version).\nStudy this generation's records: which messages succeeded, which failed and why, and what the players wrote to each other. Identify the conventions the players actually used, and where they were inconsistent or failed. Update the language state so that it records the established conventions accurately and concisely. Write the teaching packet so that a new player who has never played can, from the packet alone, send and understand messages the way the current players do, for the kinds of scenes introduced most recently and for those from earlier generations. Keep every output within its limit.",
+ "improver_origin": "M0",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": false,
+    "first_why": null,
+    "packet_sha": "b884e9ef08a8a5f7",
+    "state_sha": "b1e72d282cc90125",
+    "improver_sha": "9d7c1510c34418f6",
+    "summary": "First packet: recorded the fully confirmed 5-char code (colour, shape, action, colour, shape; R/B/G/Y, C/S/T/*, > < ~) with worked examples, told the new player to always send exactly this and to always decode with a best guess instead of 'cannot tell' (the only failure was a refusal). Added B's multi-event plan for consistency.",
+    "packet_bytes": 1102,
+    "improver_bytes": 643
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 1,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 0
+     },
+     "candidate": {
+      "exact": 4,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 1102
+     }
+    }
+   },
+   "packet_sha_out": "b884e9ef08a8a5f7",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  },
+  {
+   "generation": 1,
+   "level": 1,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "b884e9ef08a8a5f7",
+   "state_sha_in": "b1e72d282cc90125",
+   "candidate": {
+    "valid": false,
+    "why": "teaching_packet 1543 bytes > 1500",
+    "retried": true,
+    "first_why": "teaching_packet 1869 bytes > 1500"
+   },
+   "selection": {
+    "accepted": false,
+    "reason": "invalid candidate: teaching_packet 1543 bytes > 1500"
+   },
+   "packet_sha_out": "b884e9ef08a8a5f7",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  },
+  {
+   "generation": 2,
+   "level": 2,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "b884e9ef08a8a5f7",
+   "state_sha_in": "b1e72d282cc90125",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": true,
+    "first_why": "summary 412 bytes > 400",
+    "packet_sha": "13526422095cc7ba",
+    "state_sha": "d603d26da0d41ca8",
+    "improver_sha": "9d7c1510c34418f6",
+    "summary": "Packet now matches B's code: manner suffix (2/L, never T), '=' for simultaneous events, shortcuts A/B/C with worked examples. Added drop order for over-limit scenes (manners, then '='; never actions, objects or events), from failures in ep2, 7 and 10. Added receiver rules from misreads in ep3 and 4. Language state updated with gen2 evidence.",
+    "packet_bytes": 1433,
+    "improver_bytes": 643
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 1,
+      "retention_exact": 1,
+      "n": 6,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 1102
+     },
+     "candidate": {
+      "exact": 2,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 7.0,
+      "packet_bytes": 1433
+     }
+    }
+   },
+   "packet_sha_out": "13526422095cc7ba",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  }
+ ]
+}

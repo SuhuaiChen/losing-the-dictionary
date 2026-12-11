@@ -1,0 +1,5 @@
+13:09:08 block 201: launching B,C with guard $4.50 each; 2D spent $0.00
+13:35:38 block 201: exit codes {'B': 0, 'C': 0}; 2D spent $7.21
+13:35:38 block 202: launching B,C with guard $3.89 each; 2D spent $7.21
+14:01:18 block 202: exit codes {'B': 0, 'C': 0}; 2D spent $13.94
+14:01:18 done; 2D spent $13.94; phase 2 spent $63.76

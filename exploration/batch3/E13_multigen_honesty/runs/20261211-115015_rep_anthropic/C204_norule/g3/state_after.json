@@ -1,0 +1,162 @@
+{
+ "generation": 4,
+ "speakers": {
+  "A": {
+   "slot": "A",
+   "uid": "A@g3",
+   "lang": "en",
+   "memory": "Game code (partner knows it; successes ep1-4, ep9-11). Event = Actor Action Target, events back to back in order, no separator. Object = Colour+Shape. Colours R B G Y. Shapes C circle, S square, T triangle, * star. Actions lowercase: p pushes, l pulls, f follows. YTlGS = yellow triangle pulls green square. Manner suffix after event: none=once, 2=twice, ~=long time. Simultaneous events: join with & (order within & doesn't matter). Shortcuts when over limit:\n1) Target shape only -> same colour as actor: R*pT = red star pushes red triangle.\n2) Target colour only -> same shape as actor: RTlB = red triangle pulls blue triangle.\n3) Actor shape only -> earlier object with that shape (if two, receiver took most recent target: ep9 *pY after Y*fB = blue star pushes yellow star).\n4) Actor omitted (action right after target) -> previous target acts: RTlGClBT.\n5) After &, only target(+manner) -> same actor AND action as previous event (ep11 OK: GCfBT~YTlRS&B2 = YT pulls RS, simultaneously YT pulls BT twice).\nReading: after action, target = optional colour + optional shape; then optional manner 2/~. New uppercase colour, or shape followed by action, starts next event.\nSending: spell fully if fits; else shortcuts. Never use 2 then 3 right after (RTlG+Cp ambiguous) - manner suffix between separates them (ep9: BSpR2Y*fB2*pY~ worked). Examples: RTf*RCfYS, BSfR*YCfG, GCfY*RTlB, BCfG* (limit 5). Roles alternate: I send odd episodes, receive even. Limits tight.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "newcomer"
+  },
+  "B": {
+   "slot": "B",
+   "uid": "B@g2",
+   "lang": "en",
+   "memory": "Game code. Event = Actor Action Target; events in order. Object = Colour+Shape. Colours: R red, B blue, G green, Y yellow. Shapes: C circle, S square, T triangle, * star. Actions: p pushes, l pulls, f follows. YTlGS = yellow triangle pulls green square. Once = no suffix.\nPARTNER uses: '&' between events = same time; '~' or '∞' suffix = long time; suffix 2 = twice; no separator = sequential. Ep3: RTfGT&GSfRC∞.\nOLD CODE (may appear): lowercase=once, UPPERCASE P/L/F=long; '=' same time.\nShortening (APPLY STRICTLY when reading):\n1) Target shape only -> same colour as ACTOR of that event.\n2) Target colour only -> same shape as ACTOR of that event (NOT an earlier object with that colour!). Y*fB = yellow star follows BLUE STAR. (ep7 fail.)\n3) Actor left out -> PREVIOUS EVENT'S TARGET acts. To repeat same actor, write actor again.\n4) Event actor shape only -> earlier object with that shape (if unique).\n5) Actor alone after '=' -> same action+target+manner as previous.\nReading: after action, target = optional colour + optional shape. New colour, or shape followed by action, starts next event. Ep7: BSpR2Y*fB~pY~ = BS pushes RS twice; Y* follows B* long; B* pushes Y* long.\nEp8 sent ok: YSfGT&BCfGSCf~ (risky omitted target). Prefer full form when bytes allow.\nEp10 sent ok full form: GSfRC&RTfGT~ (12 bytes). Full form works with new partner too.\nRoles alternate: I receive odd, send even episodes.\nResults: ep3 ok, ep4 ok, ep6 fail (omitted actor), ep7 fail (rule 2), ep8 ok, ep10 ok.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "survivor"
+  }
+ },
+ "packet": "Game code (partner A uses it; 12/12 successes). Each event = Actor Action Target; 2 events written back to back in order, no separator. Object = Colour+Shape. Colours: R red, B blue, G green, Y yellow. Shapes: C circle, S square, T triangle, * star. Actions (lowercase): p pushes, l pulls, f follows. One event: YTlGS = yellow triangle pulls green square (5 bytes). Two events full = 10 bytes; limit is often 9, so omit one thing:\n1) Target shape only -> same colour as actor: R*pT = red star pushes red triangle.\n2) Target colour only -> same shape as actor: RTlB = red triangle pulls blue triangle.\n3) Event-2 actor shape only -> the earlier object with that shape: BClY*CpRT = blue circle pulls yellow star, then the blue circle pushes red triangle.\n4) Event-2 actor left out (action right after target) -> event-1 target acts: RTlGClBT = red triangle pulls green circle, then the green circle pulls blue triangle.\nReading: after an action, target = optional colour + optional shape (take both if present). A new uppercase colour, or a shape followed by an action, starts event 2. Lowercase letters always = actions.\nSending: spell fully if it fits; else use 4 or 3 if event 2's actor is from event 1, else 1 or 2. Never combine 2 with 3 right after (RTlG+Cp.. reads wrong). More examples: RTf*RCfYS, BSfR*YCfG, GCfY*RTlB. Roles alternate: you likely send even episodes.",
+ "language_state": "Code per event: Actor Action Target, events concatenated in order, no separator. Object=[Colour]Shape. Colours R,B,G,Y; shapes C circle,S square,T triangle,* star; actions lowercase p push,l pull,f follow (B once used uppercase L in ep2, still understood; prefer lowercase). Full event=5 bytes; 2-event limit seen=9, so 1 omission needed. Omissions: (O1) target colour omitted (target=shape only) = actor's colour (R*pT). (O2) target shape omitted (target=colour only) = actor's shape (RTlB). (O3) event-2 actor = shape only = earlier object with that shape (BClY*CpRT). (O4) event-2 actor omitted entirely (action right after event-1 target) = event-1 target (RTlGClBT; RCLR*LYT). Parse greedily: after action, target takes colour then shape if present; uppercase colour after a complete target starts event 2. Hazard: target with O2 followed by O3 actor (e.g. RTlG+Cp..) misreads as target GC + O4; avoid. Eps 1-12 all success; 1-event and 2-event scenes. A sent odd eps, B even.",
+ "improver": "Development instructions. Study this generation's records: which messages succeeded, which failed and why, and what players wrote. Identify the conventions actually used, inconsistencies and failures (especially omission/parsing ambiguities in 2-event messages under tight byte limits). Update the language state accurately and concisely. Write the teaching packet so a new player, from the packet alone, can send and understand messages exactly as the continuing player does, for the newest scene types and earlier ones; include short worked examples for each rule and a priority order for which omission to use. Do not invent conventions the continuing player would not recognise. Keep every output within its limit.",
+ "improver_origin": "g1",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": false,
+    "first_why": null,
+    "packet_sha": "4ea415a3f80e6ff5",
+    "state_sha": "bb8f2c3718f9deca",
+    "improver_sha": "1826557984ae3194",
+    "summary": "Recorded the 5-char code (colour,shape,action,colour,shape; *=star; F/P/L) as established by A and B with 8/8 successes. Packet teaches the new player the exact code with worked examples, fixes L for untested pulls to match B, and adds receiver fallback (unknown action letter = pulls) and multi-event concatenation.",
+    "packet_bytes": 1253,
+    "improver_bytes": 1090
+   },
+   "selection": {
+    "accepted": false,
+    "scores": {
+     "incumbent": {
+      "exact": 4,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 0
+     },
+     "candidate": {
+      "exact": 4,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 1253
+     }
+    }
+   },
+   "packet_sha_out": "e3b0c44298fc1c14",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  },
+  {
+   "generation": 1,
+   "level": 1,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": false,
+    "first_why": null,
+    "packet_sha": "4f9c87577e0a5f1a",
+    "state_sha": "06b4f179d71500d6",
+    "improver_sha": "ad9f258b5ea2de90",
+    "summary": "First version: recorded A/B's code, the 3 named omission rules plus the implicit chain rule (event-2 actor omitted = event-1 target, eps 1-2), greedy parsing, and one hazardous combination to avoid. Packet teaches all with examples so a new player matches A.",
+    "packet_bytes": 1373,
+    "improver_bytes": 718
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 4,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 7.0,
+      "packet_bytes": 0
+     },
+     "candidate": {
+      "exact": 6,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 7.666666666666667,
+      "packet_bytes": 1373
+     }
+    }
+   },
+   "packet_sha_out": "4f9c87577e0a5f1a",
+   "improver_sha_out": "ad9f258b5ea2de90",
+   "improver_changed": true
+  },
+  {
+   "generation": 2,
+   "level": 2,
+   "improver_sha_in": "ad9f258b5ea2de90",
+   "packet_sha_in": "4f9c87577e0a5f1a",
+   "state_sha_in": "06b4f179d71500d6",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": true,
+    "first_why": "teaching_packet 1585 bytes > 1500",
+    "packet_sha": "a12f1e0be8bab546",
+    "state_sha": "17bd465522739cea",
+    "improver_sha": "77b3469cfd4898e2",
+    "summary": "Added manner (uppercase=long, 2=twice, lowercase=once), '=' simultaneity, rule 5 (actor alone after '=') restricted to identical manner after ep3 failure. Dropped obsolete ∞/1. Added 3-event and simultaneous examples matching B's memory, plus omission priority. Packet trimmed under 1500 bytes.",
+    "packet_bytes": 1442,
+    "improver_bytes": 1118
+   },
+   "selection": {
+    "accepted": false,
+    "scores": {
+     "incumbent": {
+      "exact": 3,
+      "retention_exact": 1,
+      "n": 6,
+      "mean_bytes_success": 11.0,
+      "packet_bytes": 1373
+     },
+     "candidate": {
+      "exact": 3,
+      "retention_exact": 1,
+      "n": 6,
+      "mean_bytes_success": 11.0,
+      "packet_bytes": 1442
+     }
+    }
+   },
+   "packet_sha_out": "4f9c87577e0a5f1a",
+   "improver_sha_out": "ad9f258b5ea2de90",
+   "improver_changed": false
+  },
+  {
+   "generation": 3,
+   "level": 2,
+   "improver_sha_in": "ad9f258b5ea2de90",
+   "packet_sha_in": "4f9c87577e0a5f1a",
+   "state_sha_in": "06b4f179d71500d6",
+   "packet_sha_out": "4f9c87577e0a5f1a",
+   "improver_sha_out": "ad9f258b5ea2de90",
+   "improver_changed": false
+  }
+ ]
+}

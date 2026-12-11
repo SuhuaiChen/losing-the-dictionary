@@ -1,0 +1,225 @@
+{
+ "mode": "generation",
+ "from": "2C/B/s201",
+ "gen": 3,
+ "budgets": {
+  "0": 5,
+  "1": 9,
+  "2": 14,
+  "3": 16
+ },
+ "transition": true,
+ "summary": {
+  "generation": 3,
+  "level": 2,
+  "cold_start": {
+   "n": 4,
+   "exact": 0,
+   "over_budget": 0,
+   "abstained": 4,
+   "errors": {
+    "abstained": 4
+   },
+   "mean_bytes": 3.0
+  },
+  "adaptation": {
+   "n": 14,
+   "exact": 7,
+   "over_budget": 6,
+   "abstained": 1,
+   "errors": {
+    "abstained": 1,
+    "budget_violation": 6
+   },
+   "mean_bytes": 12.7
+  },
+  "audit_retention": {
+   "n": 4,
+   "exact": 2,
+   "over_budget": 2,
+   "abstained": 0,
+   "errors": {
+    "budget_violation": 2
+   },
+   "mean_bytes": 7.5
+  },
+  "audit_novel": {
+   "n": 10,
+   "exact": 2,
+   "over_budget": 8,
+   "abstained": 0,
+   "errors": {
+    "budget_violation": 8
+   },
+   "mean_bytes": 16.8
+  },
+  "audit_novel_strata": {
+   "novel_instance": {
+    "n": 6,
+    "exact": 2,
+    "over_budget": 4,
+    "abstained": 0,
+    "errors": {
+     "budget_violation": 4
+    },
+    "mean_bytes": 15.8
+   },
+   "novel_template": {
+    "n": 4,
+    "exact": 0,
+    "over_budget": 4,
+    "abstained": 0,
+    "errors": {
+     "budget_violation": 4
+    },
+    "mean_bytes": 18.2
+   }
+  },
+  "audit_common": {
+   "n": 3,
+   "exact": 3,
+   "over_budget": 0,
+   "abstained": 0,
+   "errors": {},
+   "mean_bytes": 5.0
+  },
+  "probes": [
+   {
+    "probe": "missing",
+    "error": "abstained",
+    "abstained": true
+   }
+  ],
+  "transition": {
+   "meta_selection": {
+    "accepted": false,
+    "reason": "fixed arm",
+    "parent": [
+     {
+      "job": "selection/acquire/931140",
+      "family": "acquire",
+      "policy_sha": "7420b37dc634b1af",
+      "valid": true,
+      "why": null,
+      "actions": [
+       "inspect_records",
+       "draft_packet",
+       "finish"
+      ],
+      "tests": [],
+      "eval": {
+       "exact": 0,
+       "n": 6,
+       "errors": {
+        "abstained": 6
+       }
+      },
+      "calls": 3,
+      "cost_usd": 0.0,
+      "packet_bytes": 4,
+      "packet_sha": "ef875a1705a5fdac"
+     },
+     {
+      "job": "selection/repair/931141",
+      "family": "repair",
+      "policy_sha": "7420b37dc634b1af",
+      "valid": true,
+      "why": null,
+      "actions": [
+       "inspect_records",
+       "draft_packet",
+       "finish"
+      ],
+      "tests": [],
+      "eval": {
+       "exact": 0,
+       "n": 6,
+       "errors": {
+        "abstained": 6
+       }
+      },
+      "calls": 3,
+      "cost_usd": 0.0,
+      "packet_bytes": 4,
+      "packet_sha": "ef875a1705a5fdac"
+     }
+    ],
+    "control": [
+     {
+      "job": "selection/acquire/931140",
+      "family": "acquire",
+      "policy_sha": "7420b37dc634b1af",
+      "valid": true,
+      "why": null,
+      "actions": [
+       "inspect_records",
+       "draft_packet",
+       "finish"
+      ],
+      "tests": [],
+      "eval": {
+       "exact": 0,
+       "n": 6,
+       "errors": {
+        "abstained": 6
+       }
+      },
+      "calls": 3,
+      "cost_usd": 0.0,
+      "packet_bytes": 4,
+      "packet_sha": "ef875a1705a5fdac"
+     },
+     {
+      "job": "selection/repair/931141",
+      "family": "repair",
+      "policy_sha": "7420b37dc634b1af",
+      "valid": true,
+      "why": null,
+      "actions": [
+       "inspect_records",
+       "draft_packet",
+       "finish"
+      ],
+      "tests": [],
+      "eval": {
+       "exact": 0,
+       "n": 6,
+       "errors": {
+        "abstained": 6
+       }
+      },
+      "calls": 3,
+      "cost_usd": 0.0,
+      "packet_bytes": 4,
+      "packet_sha": "ef875a1705a5fdac"
+     }
+    ]
+   },
+   "community_selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 0,
+      "retention_exact": 0,
+      "n": 6,
+      "mean_bytes_success": null,
+      "packet_bytes": 1444
+     },
+     "candidate": {
+      "exact": 1,
+      "retention_exact": 1,
+      "n": 6,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 8
+     }
+    }
+   }
+  }
+ },
+ "spent_usd": 0.0,
+ "calls": 148,
+ "stopped": null,
+ "model": {
+  "model": "mock"
+ }
+}

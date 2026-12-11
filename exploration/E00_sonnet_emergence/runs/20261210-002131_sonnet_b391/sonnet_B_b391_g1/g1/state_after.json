@@ -1,0 +1,223 @@
+{
+ "generation": 2,
+ "speakers": {
+  "A": {
+   "slot": "A",
+   "uid": "A@g1",
+   "lang": "en",
+   "memory": "CODE with partner B (worked Ep7,8,10,13,15,16). One event = 5 ASCII chars: [actor colour][actor shape][action][target colour][target shape]. Colours uppercase R,B,G,Y. Shapes lowercase: c circle, q square, t triangle, s star (s=star ONLY, q=square ONLY). Actions uppercase: P pushes, L pulls, F follows. Example RtFYs = red triangle follows yellow star. TWO-EVENT: send event1 then event2, no separator, 10 chars, time order, only if limit >=10. ALWAYS COUNT BYTES BEFORE SENDING (Ep12 failed: 10 chars when limit 9). Limit 9 and SAME action for both: actor1(2),action(1),target1(2),actor2(2),target2(2)=9 chars. Ep7 ok: BcPGsBcGc. Ep8 ok: BcPRtRcYq. Ep15 ok: BcPGsGcBc. Ep16 ok: GsLYtYtBq. FAILURES: Ep9 (limit 9, pull then push), Ep11 (push then pull), Ep12 (over limit), Ep14 (follow then push), Ep17 (push then follow, RtPGsBFRs), Ep18 (limit 9, push then follow: sender sent BtPYtRFBc = event1 BtPYt, then R F Bc with the second actor shape dropped; I as receiver guessed red triangle, truth red circle; wrong). Lesson: limit 9 with different actions is ambiguous/unreliable. Format Ep18 tried: event1 5 chars + actor2 colour + action2 + target2 colour+shape (lost actor2 shape). Receiver guess of dropped shape failed. If limit 9 and different actions, best guess: drop the shape that is most inferable (e.g. same as an earlier object's shape) and as receiver, if a dropped shape is unclear, say cannot tell rather than guess. History: Ep5 fail,6 fail,7 ok,8 ok,9 fail,10 ok,11 fail,12 fail,13 ok,14 fail,15 ok,16 ok,17 fail,18 fail.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "newcomer"
+  },
+  "B": {
+   "slot": "B",
+   "uid": "B@g0",
+   "lang": "en",
+   "memory": "CODE v1 (single events, 5 chars): [actor colour][actor shape][action][target colour][target shape]. Colours uppercase R,B,G,Y. Shapes lowercase: c circle, q square, t triangle, s star (square is q, never s). Actions uppercase P push, L pull, F follow. Ex: RtFYs = red triangle follows yellow star; BsPRs; RsLBq; GcLGs; YcPBq; YcLBt (ep13 recv ok, limit 5).\n\nTWO-EVENT scenes: limit 9 bytes (COUNT BYTES before sending!). When both actions equal: event1 full (5 chars) + event2 without action (4 chars), reusing the action. Ep7 (recv): BcPGsBcGc = BcPGs then BcGc, P reused -> success. Ep5: GsLYtRcBq = GsLYt then RcBq. Ep8 (send): BcPRtRcYq success. Ep15 (recv) success: BcPGsGcBc. Ep16 (send) SUCCESS: GsLYtYtBq. Same-action format works reliably (4 successes).\n\nDiffering actions: full needs 10 chars, does not fit 9. Fails: Ep9 BtLYcGqPR ambiguous. Ep11 GqPRqBtLY. Ep12 10 bytes too long. Ep14 BtFRsRtPG cannot tell. Ep17 (recv) RtPGsBFRs cannot tell. Ep18 (send) BtPYtRFBc (event2 dropped actor shape; partner guessed red triangle instead of circle) failed. Dropping chars never works (4 fails).\nIdea: no scheme known for differing actions; the 10-char info cannot fit 9 bytes. Maybe try a different compression: if event2 actor equals event1 target or actor, use a single reference char (e.g. '.' or '*') in place of 2 chars. Untested. As receiver, if ambiguous say cannot tell.\n\nHistory: new partner: Ep5 recv fail, 6 send fail, 7 recv ok, 8 send ok, 9 recv fail, 10 send ok, 11 recv fail, 12 send fail, 13 recv ok (single), 14 send fail, 15 recv ok, 16 send ok, 17 recv fail, 18 send fail.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "survivor"
+  }
+ },
+ "packet": "CODE for this game (works with partner B). Every message is exactly 5 ASCII chars: [actor colour][actor shape][action][target colour][target shape]. Colours uppercase: R red, B blue, G green, Y yellow. Shapes lowercase: c circle, q square, t triangle, s star. Actions uppercase: P pushes, L pulls, F follows. Examples: RtFYs = red triangle follows yellow star. BsPRs = blue star pushes red star. RsLBq = red star pulls blue square. GcLGs = green circle pulls green star. GtPRs = green triangle pushes red star. BqFGc = blue square follows green circle. Send ONLY the 5 chars, no spaces, no words, no punctuation (limit is 5 bytes). As receiver: decode the same way, position by position, and answer the full scene (actor colour shape, action, target colour shape). If the message is garbled, wrong length, or has unknown letters, say you cannot tell instead of guessing. Never use the first slot for the target: actor always comes first.",
+ "language_state": "Established code: 5 chars per event: actor colour (R,B,G,Y uppercase), actor shape (c,q,t,s lowercase), action (P push, L pull, F follow), target colour, target shape. Example RtFYs. Used ep2-ep12 successfully; ep1 failed only because no code existed yet. Multi-event: concatenate 5-byte events if limit allows.",
+ "policy": "Development instructions (initial version).\nStudy the available records: which messages succeeded, which failed and why. Identify the conventions the players actually used, and where they were inconsistent or failed. Use the available actions as you judge useful. Write the teaching packet so that a new player who has never played can, from the packet alone, send and understand messages the way the players do, for the kinds of scenes introduced most recently and for those from earlier. When the job asks for a language state, record the established conventions in it accurately and concisely. Keep every output within its limit, and finish with your best packet.",
+ "policy_origin": "M0",
+ "policy_ancestry": [
+  {
+   "sha": "7420b37dc634b1af",
+   "parent": null,
+   "origin": "M0"
+  }
+ ],
+ "meta_feedback": "Job 1 (replay): your steps: inspect_records, finish. Tests: none. Final packet (1465 bytes) evaluated on 8 unseen scenes: 4 succeeded. Failures: 1 abstained, 1 attribute, 1 budget_violation, 1 invalid_message.\nJob 2 (learn a code from records): your steps: inspect_records, finish, finish. Tests: none. Final packet (296 bytes) evaluated on 8 unseen scenes: 2 succeeded. Failures: 3 abstained, 3 attribute.",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "policy_sha_in": "7420b37dc634b1af",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "transition": 1,
+   "feedback_sha": "c9183be00eeebf34",
+   "parent_policy_sha": "7420b37dc634b1af",
+   "selection_jobs": [
+    {
+     "job": "replay/2C/B_s203/g2",
+     "sha": "f44f6ce81790e19b",
+     "family": "replay",
+     "variant": "2C/20261208-120918_B_en_s203_0-5_1-9_2-14_notesoff"
+    },
+    {
+     "job": "selection/acquire/39110",
+     "sha": "d1dbe076c24691f0",
+     "family": "acquire",
+     "variant": "style=syllables"
+    }
+   ],
+   "meta_selection": {
+    "accepted": false,
+    "reason": "fixed arm",
+    "parent": [
+     {
+      "job": "replay/2C/B_s203/g2",
+      "family": "replay",
+      "policy_sha": "7420b37dc634b1af",
+      "valid": true,
+      "why": null,
+      "actions": [
+       "inspect_records",
+       "finish"
+      ],
+      "tests": [],
+      "eval": {
+       "exact": 4,
+       "n": 8,
+       "errors": {
+        "attribute": 1,
+        "abstained": 1,
+        "invalid_message": 1,
+        "budget_violation": 1
+       }
+      },
+      "calls": 2,
+      "cost_usd": 0.032126,
+      "packet_bytes": 1465,
+      "packet_sha": "ca1d5e62cfa05b5f"
+     },
+     {
+      "job": "selection/acquire/39110",
+      "family": "acquire",
+      "policy_sha": "7420b37dc634b1af",
+      "valid": true,
+      "why": null,
+      "actions": [
+       "inspect_records",
+       "finish",
+       "finish"
+      ],
+      "tests": [],
+      "eval": {
+       "exact": 2,
+       "n": 8,
+       "errors": {
+        "abstained": 3,
+        "attribute": 3
+       }
+      },
+      "calls": 3,
+      "cost_usd": 0.041109,
+      "packet_bytes": 296,
+      "packet_sha": "5d201eb9a42448f8"
+     }
+    ],
+    "control": [
+     {
+      "job": "replay/2C/B_s203/g2",
+      "family": "replay",
+      "policy_sha": "7420b37dc634b1af",
+      "valid": true,
+      "why": null,
+      "actions": [
+       "inspect_records",
+       "draft_packet",
+       "finish"
+      ],
+      "tests": [],
+      "eval": {
+       "exact": 1,
+       "n": 8,
+       "errors": {
+        "abstained": 3,
+        "invalid_message": 1,
+        "budget_violation": 2,
+        "attribute": 1
+       }
+      },
+      "calls": 3,
+      "cost_usd": 0.03806,
+      "packet_bytes": 1233,
+      "packet_sha": "deb4f41f6b07c4cd"
+     },
+     {
+      "job": "selection/acquire/39110",
+      "family": "acquire",
+      "policy_sha": "7420b37dc634b1af",
+      "valid": true,
+      "why": null,
+      "actions": [
+       "inspect_records",
+       "finish",
+       "finish",
+       "finish"
+      ],
+      "tests": [],
+      "eval": {
+       "exact": 1,
+       "n": 8,
+       "errors": {
+        "abstained": 4,
+        "attribute": 3
+       }
+      },
+      "calls": 4,
+      "cost_usd": 0.048772,
+      "packet_bytes": 297,
+      "packet_sha": "4bc9619a22dacc6b"
+     }
+    ]
+   },
+   "community_policy_sha": "7420b37dc634b1af",
+   "community_job": {
+    "valid": true,
+    "why": null,
+    "actions": [
+     "draft_packet",
+     "test_packet",
+     "finish"
+    ],
+    "tests": [
+     {
+      "exact": 4,
+      "n": 4
+     }
+    ],
+    "calls": 11,
+    "cost_usd": 0.055332
+   },
+   "community_selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 1,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 0
+     },
+     "candidate": {
+      "exact": 4,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 937
+     }
+    }
+   },
+   "policy_sha_out": "7420b37dc634b1af",
+   "packet_sha_out": "bf0dc23382171f5e",
+   "policy_changed": false
+  },
+  {
+   "generation": 1,
+   "level": 1,
+   "policy_sha_in": "7420b37dc634b1af",
+   "packet_sha_in": "bf0dc23382171f5e",
+   "state_sha_in": "9b080b82e0f1bb4c",
+   "policy_sha_out": "7420b37dc634b1af",
+   "packet_sha_out": "bf0dc23382171f5e",
+   "policy_changed": false
+  }
+ ]
+}

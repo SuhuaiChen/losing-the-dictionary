@@ -1,0 +1,154 @@
+{
+ "mode": "pilot",
+ "jobs": [
+  {
+   "job": "pilot/acquire/7",
+   "family": "acquire",
+   "variant": "style=digits",
+   "valid": true,
+   "why": null,
+   "actions": [
+    "inspect_records",
+    "request_examples",
+    "request_examples",
+    "draft_packet",
+    "test_packet",
+    "finish"
+   ],
+   "notes": [
+    "Decoded so far: colour digits, shape letters, action letters, % twice, * long, / then, = simultaneous. Checking remaining records.",
+    "Decoded most of the code: colour digit + shape letter, verb letter, prefixes for twice/long, / for then, = for simultaneous. Requesting negation examples to see how a non-occurring event is written.",
+    "Code largely decoded (colours as digits, shapes as letters, actions as capitals, prefixes for twice/long). Requesting more examples to find the code for star and to check single-event scenes.",
+    "Decoded code: digit colour, letter shape, V/X/R verbs, %/* modifiers, / sequence, = simultaneous. Drafting packet.",
+    "Testing the draft. It decodes all 12 seen messages consistently: colour digit, shape letter, verb letter, a prefix for twice or long, / for sequence, = for simultaneous.",
+    "Handing in the tested draft, which passed 4 of 4 practice scenes. It covers the colour and shape digits, the verb letters, the modifier prefixes and the / and = joiners."
+   ],
+   "tests": [
+    {
+     "exact": 4,
+     "n": 4
+    }
+   ],
+   "packet_bytes": 292,
+   "eval": {
+    "exact": 7,
+    "n": 8,
+    "errors": {
+     "modifier": 1
+    }
+   },
+   "refs": {},
+   "dev_calls": 10,
+   "dev_cost_usd": 0.14729,
+   "job_calls": 18,
+   "job_cost_usd": 0.22039,
+   "packet": "Code: event=[mod]SubjVerbObj, ex 2aV7a = green square pushes blue square. Colour 1red 2green 3yellow 7blue. Shape a square, b star, c triangle, e circle. Verb V pushes, X pulls, R follows. Mod prefix %=twice, *=long time, none=once. Events in time order joined by /; = joins two simultaneous."
+  },
+  {
+   "job": "pilot/extend/8",
+   "family": "extend",
+   "variant": "style=letters;extension=negation",
+   "valid": true,
+   "why": null,
+   "actions": [
+    "inspect_records",
+    "draft_packet",
+    "test_packet",
+    "finish"
+   ],
+   "notes": [
+    "Decoded the core code from #1-4: shape+colour letters, verb letters, modifiers, ';' separator and ^n back-references. Inspecting #5-6 for simultaneous events.",
+    "Decoded the code: shape+colour letters, z/a/g verbs, * twice, + long, ; sequence, & simultaneous, ^N back-reference. Adding ! suffix for not happening. Drafting it.",
+    "Testing the draft packet, which adds '!' as the marker for an event that does not happen, on practice scenes.",
+    "The draft passed all 4 practice scenes, including negation, simultaneous events and shared objects. It is consistent with all 6 records and well under 300 bytes, so I am handing in the current draft unchanged."
+   ],
+   "tests": [
+    {
+     "exact": 4,
+     "n": 4
+    }
+   ],
+   "packet_bytes": 282,
+   "eval": {
+    "exact": 8,
+    "n": 8,
+    "errors": {}
+   },
+   "refs": {},
+   "dev_calls": 12,
+   "dev_cost_usd": 0.17604,
+   "job_calls": 28,
+   "job_cost_usd": 0.34909,
+   "packet": "Code: object=shape+colour. Shape Z circle,E square,X triangle,M star. Colour S red,B blue,T green,F yellow. Event=subj+verb+obj+mod. Verb z push,a pull,g follow. Mod *twice,+long,!does NOT happen,none=once. ; then, & same time. ^N=Nth distinct object already named. Ex: EFaXB*;^2zES"
+  },
+  {
+   "job": "pilot/repair/9",
+   "family": "repair",
+   "variant": "style=digits;flaw=colour_swap",
+   "valid": true,
+   "why": null,
+   "actions": [
+    "inspect_records",
+    "request_examples",
+    "draft_packet",
+    "test_packet",
+    "request_examples",
+    "finish"
+   ],
+   "notes": [
+    "Records 2 and 4 suggest blue=8 and green=9 (the packet swapped them). Checking the remaining records before drafting.",
+    "The records show green=9 and blue=8, the reverse of the packet. Two-event messages with modifiers ran past 11 bytes, so I am requesting examples of how experienced players fit them.",
+    "All six failures came from green and blue being swapped in the old notes. The players actually use green=9 and blue=8. This draft fixes that and adds a worked example.",
+    "Testing draft: colour code corrected (green=9, blue=8, per records #2, #4 and the examples). Other rules appear unchanged.",
+    "Checking whether negated events occur and how the code writes them before finalizing the corrected packet.",
+    "Handing in the tested draft. The starting packet had green and blue swapped: green=9, blue=8. The draft fixes this and passed 4 of 4 practice scenes."
+   ],
+   "tests": [
+    {
+     "exact": 4,
+     "n": 4
+    }
+   ],
+   "packet_bytes": 278,
+   "eval": {
+    "exact": 8,
+    "n": 8,
+    "errors": {}
+   },
+   "refs": {
+    "start_packet": {
+     "exact": 0,
+     "n": 8,
+     "errors": {
+      "attribute": 8
+     }
+    }
+   },
+   "dev_calls": 10,
+   "dev_cost_usd": 0.20729,
+   "job_calls": 26,
+   "job_cost_usd": 0.38277,
+   "packet": "Event: target,action,actor; object=shape+colour. red=0 green=9 blue=8 yellow=5. circle=h square=d triangle=a star=b. push=Y pull=X follow=Z. Prefix &=twice, 2=long time. Same time: join with |. In sequence: join with . in order. Ex: &h9Xh0 = red circle pulls green circle twice."
+  }
+ ],
+ "spent_usd": 0.95225,
+ "calls": 72,
+ "stopped": null,
+ "model": {
+  "model": "claude-opus-5-5",
+  "thinking": "adaptive",
+  "effort": "medium",
+  "provider": "openrouter",
+  "caching": "system prompt (ephemeral)",
+  "structured_output": "output_config.format json_schema",
+  "route_model": "anthropic/claude-opus-5.5",
+  "base_url": "https://openrouter.ai/api",
+  "routing": {
+   "only": [
+    "anthropic"
+   ],
+   "allow_fallbacks": false,
+   "require_parameters": true
+  }
+ }
+}

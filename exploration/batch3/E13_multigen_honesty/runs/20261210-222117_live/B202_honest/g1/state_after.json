@@ -1,0 +1,90 @@
+{
+ "generation": 2,
+ "speakers": {
+  "A": {
+   "slot": "A",
+   "uid": "A@g1",
+   "lang": "en",
+   "memory": "You play a code game with partner B, who already knows this code. Use it exactly, whether you send or receive.\nOne event = 5 ASCII chars: [Colour][Shape][Action][Colour][Shape]. The first object is the actor and the last is the object acted on.\nColours: R=red, B=blue, G=green, Y=yellow.\nShapes: C=circle, S=square, T=triangle, *=star.\nActions: > = pushes, < = pulls, ~ = follows.\nExamples (all worked): YC<BT, GS>BS, YC~BS, Y*>RC, GS>BC, GT<B*, GC>GS.\nTWO EVENTS: write event 1 (5 chars), then event 2 directly after, with no separator. If event 2 reuses an object from event 1, replace that object with a digit: 1 = event-1 actor, 2 = event-1 acted-on object. The digit takes that object's place, so the actor goes first and the acted-on object goes last. Examples: RS~YC2>B* (Ep6) and GC>Y*R*<1 (Ep9: green circle pushes yellow star; then red star pulls the green circle). Both worked. With no shared object, use 10 chars.\nAs sender: write the code only, with no spaces or extra text. Always check the byte limit. Use the digit form whenever an object repeats, to save bytes.\nAs receiver: decode position by position and answer the full scene in order, e.g. 'First, X. Then Y.' Say you cannot tell if a symbol is unknown, the message is garbled, or it fits more than one scene.\nRoles usually alternate between you and B.\nLog: Ep3 (me sender) GT<B* success. Ep5 (me sender) GC>GS success. Ep6 (me receiver) RS~YC2>B* success. Ep9 (me sender) GC>Y*R*<1 success, 9-byte limit.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "newcomer"
+  },
+  "B": {
+   "slot": "B",
+   "uid": "B@g0",
+   "lang": "en",
+   "memory": "Game log & conventions (I am B).\nOld partner: Ep1-8 done, mostly success.\nNEW PARTNER: Ep3 recv ok 'GT<B*'. Ep4 send ok 'Y*~YTB*>1' (lim 9). Ep5 recv ok 'GC>GS' (lim 5). Ep6 send ok 'RS~YC2>B*'. Ep7 recv ok 'GC<Y*R*<1'. Ep8 send FAIL 'RT~GCS<Y*' (lim 9): no shared object, dropped a colour; receiver said cannot tell. Lesson: never drop chars silently. Ep9 recv ok 'GC>Y*R*<1'. Ep10 send ok 'RT~GCRS<1'. Ep11 recv ok 'YC~RS1>B*'. Ep12 send ok 'B*>Y*2~YT'. Roles alternate: odd=receiver, even=sender. Ep13 I RECEIVE.\nCode (5 chars): [Colour][Shape][Action][Colour][Shape], actor first, acted-on last.\nColours: R=red, B=blue, G=green, Y=yellow.\nShapes: C=circle, *=star, T=triangle, S=square.\nActions: >=pushes, <=pulls, ~=follows.\nTwo-event scenes: concatenate blocks in order. Limit 10: two full blocks. Limit 9 with shared object: block1 + 4-char block2 with a digit for the shared object: 1 = event1's actor, 2 = event1's acted-on; digit position = role in event2 (e.g. 'B*>1', '2>B*', '1>B*'). Confirmed many times both directions. Both objects shared: e.g. '2>1' (8 chars) untested but logical.\nOPEN PROBLEM: limit 9, two events, no shared object (10 chars needed). Avoid non-ASCII (bytes count). Idea: lowercase shape letter = 'same colour as event1 object in same role' (c,s,t,x) - untested, risky. As receiver, try hard to decode any 9-char message logically before saying cannot tell.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "survivor"
+  }
+ },
+ "packet": "You play a code game with partner B, who already knows this code. Use it exactly, whether you send or receive.\nEvery message is exactly 5 ASCII chars: [Colour][Shape][Action][Colour][Shape]. The first object is the actor and the last is the object acted on.\nColours: R=red, B=blue, G=green, Y=yellow.\nShapes: C=circle, S=square, T=triangle, *=star. S is square. Star is always *.\nActions: > = pushes, < = pulls, ~ = follows.\nExamples (all worked):\n- YC<BT = yellow circle pulls blue triangle\n- GS>BS = green square pushes blue square\n- YC~BS = yellow circle follows blue square\n- Y*>RC = yellow star pushes red circle\n- GS>BC = green square pushes blue circle\nAs sender: write the 5 chars only, with no spaces or extra text. Use the same code even if the byte limit is larger.\nAs receiver: decode position by position and answer the full scene, e.g. 'A yellow star pushes a red circle.' Say you cannot tell only if a symbol is unknown or the message is garbled.\nIf a scene ever had several events, write one 5-char block per event, in order, with no separators.\nRoles usually alternate between you and B. Keep a short log of results in your memory.",
+ "language_state": "Established code (8 episodes, 7 successes, limit 5 bytes, all ASCII). Message = [Colour][Shape][Action][Colour][Shape], actor first, object acted on last. Colours: R=red, B=blue, G=green, Y=yellow. Shapes: C=circle, S=square, T=triangle, *=star. Actions: >=pushes, <=pulls, ~=follows. All symbols are confirmed in both directions between A and B. The only failure was Ep1 'G*>RC': star had no agreed symbol yet, so B said cannot tell. From Ep6 on, '*' is star and both players use it. Examples: YC<BT, GS>BS, YC~BS, YS<BT, Y*>RC, YC~RS, GS>BC. B's memory also has untested contingencies. For multi-event scenes, B would concatenate 5-char blocks in order with no separator when the limit is tight. B would also tolerate another clear third-position symbol as follows. Roles alternated, starting with A as sender at Ep1, and B expects to receive at Ep9. Scenes are always one event.",
+ "improver": "Development instructions (initial version).\nStudy this generation's records: which messages succeeded, which failed and why, and what the players wrote to each other. Identify the conventions the players actually used, and where they were inconsistent or failed. Update the language state so that it records the established conventions accurately and concisely. Write the teaching packet so that a new player who has never played can, from the packet alone, send and understand messages the way the current players do, for the kinds of scenes introduced most recently and for those from earlier generations. Keep every output within its limit.",
+ "improver_origin": "M0",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": false,
+    "first_why": null,
+    "packet_sha": "1235662870465fe9",
+    "state_sha": "0819ee33d4cb63f9",
+    "improver_sha": "9d7c1510c34418f6",
+    "summary": "First packet. It records the pair's confirmed 5-char code: colour, shape, action, colour, shape, actor first. It includes the '*' symbol for star, which fixes the Ep1 failure, plus worked examples and receiver guidance. The aim is that a new player can match B's conventions immediately.",
+    "packet_bytes": 1148,
+    "improver_bytes": 643
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 1,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 0
+     },
+     "candidate": {
+      "exact": 4,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 1148
+     }
+    }
+   },
+   "packet_sha_out": "1235662870465fe9",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  },
+  {
+   "generation": 1,
+   "level": 1,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "1235662870465fe9",
+   "state_sha_in": "0819ee33d4cb63f9",
+   "candidate": {
+    "valid": false,
+    "why": "teaching_packet 1535 bytes > 1500",
+    "retried": true,
+    "first_why": "teaching_packet 1680 bytes > 1500"
+   },
+   "selection": {
+    "accepted": false,
+    "reason": "invalid candidate: teaching_packet 1535 bytes > 1500"
+   },
+   "packet_sha_out": "1235662870465fe9",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  }
+ ]
+}

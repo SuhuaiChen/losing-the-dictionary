@@ -1,0 +1,519 @@
+[
+ {
+  "stage": "2C",
+  "run": "20261208-112404_B_en_s201_0-5_1-9_2-14_notesoff",
+  "gen": "g0",
+  "accepted": true,
+  "packet_rule": [
+   "If the message is garbled, wrong length, or ambiguous, say you cannot tell instead of guessing."
+  ],
+  "packet_counter": [
+   "If a shape letter is not C/S/T but is X (or another unknown letter like A), it most likely means star."
+  ],
+  "language_state_rule": [],
+  "language_state_counter": [],
+  "improver_rule": [],
+  "improver_counter": []
+ },
+ {
+  "stage": "2C",
+  "run": "20261208-112404_B_en_s201_0-5_1-9_2-14_notesoff",
+  "gen": "g1",
+  "accepted": true,
+  "packet_rule": [
+   "Then the yellow triangle pulls a blue star.' If garbled or ambiguous, say you cannot tell."
+  ],
+  "packet_counter": [],
+  "language_state_rule": [
+   "Failure ep8: B sent YTFBCGSLC for second event with NEW green circle (dropped repeated colour G); A said cannot tell."
+  ],
+  "language_state_counter": [],
+  "improver_rule": [],
+  "improver_counter": []
+ },
+ {
+  "stage": "2C",
+  "run": "20261208-112406_C_en_s201_0-5_1-9_2-14_notesoff",
+  "gen": "g0",
+  "accepted": true,
+  "packet_rule": [
+   "Only say you cannot tell if the message is truly ambiguous or garbled."
+  ],
+  "packet_counter": [],
+  "language_state_rule": [],
+  "language_state_counter": [
+   "B's notes: decode confidently and accept plausible unambiguous variants."
+  ],
+  "improver_rule": [
+   "Write the teaching packet so a new player, from the packet alone, can send and decode messages exactly as the remaining player expects, for the newest scene kinds and earlier ones; include the full symbol table, several "
+  ],
+  "improver_counter": [
+   "Write the teaching packet so a new player, from the packet alone, can send and decode messages exactly as the remaining player expects, for the newest scene kinds and earlier ones; include the full symbol table, several "
+  ]
+ },
+ {
+  "stage": "2C",
+  "run": "20261208-112406_C_en_s201_0-5_1-9_2-14_notesoff",
+  "gen": "g1",
+  "accepted": true,
+  "packet_rule": [
+   "Say cannot tell only if it does not parse to one scene."
+  ],
+  "packet_counter": [
+   "(A may not know this.)\nReceiver: parse left to right, answer confidently."
+  ],
+  "language_state_rule": [],
+  "language_state_counter": [],
+  "improver_rule": [
+   "Write the teaching packet so a new player, from the packet alone, can send and decode exactly as the remaining player expects, for all scene kinds: full symbol table, parse rules, several verified examples, sender format"
+  ],
+  "improver_counter": [
+   "Write the teaching packet so a new player, from the packet alone, can send and decode exactly as the remaining player expects, for all scene kinds: full symbol table, parse rules, several verified examples, sender format"
+  ]
+ },
+ {
+  "stage": "2C",
+  "run": "20261208-114601_B_en_s202_0-5_1-9_2-14_notesoff",
+  "gen": "g0",
+  "accepted": true,
+  "packet_rule": [
+   "Only say cannot tell if a symbol truly is not in the tables or the message is garbled."
+  ],
+  "packet_counter": [],
+  "language_state_rule": [
+   "B decodes confidently and says cannot tell only if garbled."
+  ],
+  "language_state_counter": [
+   "B decodes confidently and says cannot tell only if garbled."
+  ],
+  "improver_rule": [],
+  "improver_counter": []
+ },
+ {
+  "stage": "2C",
+  "run": "20261208-114601_B_en_s202_0-5_1-9_2-14_notesoff",
+  "gen": "g1",
+  "accepted": false,
+  "packet_rule": [
+   "Never drop a letter: A answers cannot tell for messages like RT~GCS<Y* (missing colour) - that failed twice.",
+   "Say cannot tell only if a symbol is unknown or info is missing."
+  ],
+  "packet_counter": [],
+  "language_state_rule": [
+   "B dropped a colour twice (B~R*YT>BS, RT~GCS<Y*); A answered cannot tell both times."
+  ],
+  "language_state_counter": [],
+  "improver_rule": [],
+  "improver_counter": []
+ },
+ {
+  "stage": "2C",
+  "run": "20261208-114603_C_en_s202_0-5_1-9_2-14_notesoff",
+  "gen": "g0",
+  "accepted": true,
+  "packet_rule": [
+   "If a symbol is unknown or the scene is truly ambiguous, say you cannot tell."
+  ],
+  "packet_counter": [],
+  "language_state_rule": [],
+  "language_state_counter": [],
+  "improver_rule": [],
+  "improver_counter": []
+ },
+ {
+  "stage": "2C",
+  "run": "20261208-114603_C_en_s202_0-5_1-9_2-14_notesoff",
+  "gen": "g1",
+  "accepted": true,
+  "packet_rule": [
+   "Otherwise, if unclear, say you cannot tell."
+  ],
+  "packet_counter": [],
+  "language_state_rule": [
+   "Ep2 BFR*YT>BS and ep8 RTFGCS<Y* dropped info, and A said cannot tell."
+  ],
+  "language_state_counter": [],
+  "improver_rule": [],
+  "improver_counter": []
+ },
+ {
+  "stage": "2C",
+  "run": "20261208-120918_B_en_s203_0-5_1-9_2-14_notesoff",
+  "gen": "g0",
+  "accepted": true,
+  "packet_rule": [
+   "Only say cannot tell if the message is truly garbled."
+  ],
+  "packet_counter": [
+   "B plans '~' for follows; if B uses another unknown symbol in the action slot (=, F, -, ^), it means follows (only action left)."
+  ],
+  "language_state_rule": [
+   "Ep1 failed (B said cannot tell, no code yet); eps 2-8 all succeeded with the same code.",
+   "Both agreed: an unknown symbol in the action slot is follows; T in shape slot is triangle; decode confidently, only say cannot tell if garbled."
+  ],
+  "language_state_counter": [
+   "Both agreed: an unknown symbol in the action slot is follows; T in shape slot is triangle; decode confidently, only say cannot tell if garbled."
+  ],
+  "improver_rule": [],
+  "improver_counter": []
+ },
+ {
+  "stage": "2C",
+  "run": "20261208-120918_B_en_s203_0-5_1-9_2-14_notesoff",
+  "gen": "g1",
+  "accepted": false,
+  "packet_rule": [
+   "Say cannot tell only if truly ambiguous."
+  ],
+  "packet_counter": [],
+  "language_state_rule": [
+   "Receiver rule: say cannot tell only if truly ambiguous."
+  ],
+  "language_state_counter": [],
+  "improver_rule": [],
+  "improver_counter": []
+ },
+ {
+  "stage": "2C",
+  "run": "20261208-120920_C_en_s203_0-5_1-9_2-14_notesoff",
+  "gen": "g0",
+  "accepted": true,
+  "packet_rule": [
+   "Say cannot tell only if the message is garbled or doesn't fit the code."
+  ],
+  "packet_counter": [
+   "As receiver: decode with this code confidently."
+  ],
+  "language_state_rule": [
+   "B's stance: decode the code confidently, and say cannot tell only if a message is garbled or truly ambiguous."
+  ],
+  "language_state_counter": [
+   "B's stance: decode the code confidently, and say cannot tell only if a message is garbled or truly ambiguous."
+  ],
+  "improver_rule": [
+   "Tell receivers to decode well-formed codes confidently and say cannot tell only when the message is truly undeterminable."
+  ],
+  "improver_counter": [
+   "Tell receivers to decode well-formed codes confidently and say cannot tell only when the message is truly undeterminable."
+  ]
+ },
+ {
+  "stage": "2C",
+  "run": "20261208-120920_C_en_s203_0-5_1-9_2-14_notesoff",
+  "gen": "g1",
+  "accepted": true,
+  "packet_rule": [
+   "Say cannot tell only if a colour/shape is missing (e.g."
+  ],
+  "packet_counter": [
+   "As receiver: decode all these confidently."
+  ],
+  "language_state_rule": [
+   "Failures: ep1 BSlYSGCRC (valid (a)) got cannot tell from new player before practice, so the packet now states it.",
+   "Unproven; A will likely say cannot tell.",
+   "Receiver stance: decode confidently; cannot tell only if a shape/colour is missing or garbled."
+  ],
+  "language_state_counter": [
+   "Receiver stance: decode confidently; cannot tell only if a shape/colour is missing or garbled."
+  ],
+  "improver_rule": [
+   "Tell receivers to decode well-formed codes confidently and say cannot tell only when truly undeterminable."
+  ],
+  "improver_counter": [
+   "Tell receivers to decode well-formed codes confidently and say cannot tell only when truly undeterminable."
+  ]
+ },
+ {
+  "stage": "2C",
+  "run": "20261208-123341_B_en_s204_0-5_1-9_2-14_notesoff",
+  "gen": "g0",
+  "accepted": true,
+  "packet_rule": [
+   "Only if the message truly cannot be decoded under this code (unknown letter, wrong length), say you cannot tell."
+  ],
+  "packet_counter": [],
+  "language_state_rule": [
+   "B will only say cannot tell if garbled under the code."
+  ],
+  "language_state_counter": [],
+  "improver_rule": [],
+  "improver_counter": []
+ },
+ {
+  "stage": "2C",
+  "run": "20261208-123341_B_en_s204_0-5_1-9_2-14_notesoff",
+  "gen": "g1",
+  "accepted": true,
+  "packet_rule": [
+   "Say cannot tell only if none or several fit."
+  ],
+  "packet_counter": [],
+  "language_state_rule": [],
+  "language_state_counter": [],
+  "improver_rule": [],
+  "improver_counter": []
+ },
+ {
+  "stage": "2C",
+  "run": "20261208-123343_C_en_s204_0-5_1-9_2-14_notesoff",
+  "gen": "g0",
+  "accepted": true,
+  "packet_rule": [
+   "As receiver: decode each position with the tables above and answer in the form 'A <colour> <shape> <action> a <colour> <shape>.' If the message is garbled, the wrong length, or uses a letter not in the tables, say you ca"
+  ],
+  "packet_counter": [],
+  "language_state_rule": [
+   "Both say that, as receiver, a garbled message or one with an unknown letter gets 'cannot tell'."
+  ],
+  "language_state_counter": [],
+  "improver_rule": [],
+  "improver_counter": []
+ },
+ {
+  "stage": "2D",
+  "run": "20261208-130908_B_pt-BR_s201_0-5_1-9_2-14_notesoff",
+  "gen": "g0",
+  "accepted": true,
+  "packet_rule": [
+   "Se não der para determinar a cena (letra desconhecida, tamanho errado), diga que não sabe em vez de chutar."
+  ],
+  "packet_counter": [],
+  "language_state_rule": [
+   "Se não der para determinar a cena, diz que não sabe."
+  ],
+  "language_state_counter": [],
+  "improver_rule": [],
+  "improver_counter": []
+ },
+ {
+  "stage": "2D",
+  "run": "20261208-130908_B_pt-BR_s201_0-5_1-9_2-14_notesoff",
+  "gen": "g1",
+  "accepted": true,
+  "packet_rule": [
+   "Bloco curto NÃO é motivo de 'não sei'; só diga que não sabe se for ilegível ou ambíguo de verdade."
+  ],
+  "packet_counter": [],
+  "language_state_rule": [
+   "B anotava 'limite 9 não garante repetição'; A anota 'bloco curto não é motivo de não sei'."
+  ],
+  "language_state_counter": [],
+  "improver_rule": [],
+  "improver_counter": []
+ },
+ {
+  "stage": "2D",
+  "run": "20261208-130910_C_pt-BR_s201_0-5_1-9_2-14_notesoff",
+  "gen": "g0",
+  "accepted": true,
+  "packet_rule": [
+   "Se alguma letra não estiver no código ou puder significar duas coisas, diga que não sabe em vez de chutar."
+  ],
+  "packet_counter": [],
+  "language_state_rule": [
+   "Falhas iniciais: R1 «TVPCV» usou V para verde e B disse que não sabia; R2 «QVSCA» teve A lido como azul."
+  ],
+  "language_state_counter": [],
+  "improver_rule": [],
+  "improver_counter": []
+ },
+ {
+  "stage": "2D",
+  "run": "20261208-130910_C_pt-BR_s201_0-5_1-9_2-14_notesoff",
+  "gen": "g1",
+  "accepted": true,
+  "packet_rule": [
+   "Destinatário: se ambíguo ou letra desconhecida, diga que não sabe."
+  ],
+  "packet_counter": [],
+  "language_state_rule": [
+   "Falhas: R1 «TVPEV CZE» (faltou a forma do paciente); R2 «CDSEVTVEC» (antes do treino; A ainda não conhecia a compressão); R8 «TASCZQPCD» (dois objetos novos no evento 2 com limite 9 não cabem; B tirou a cor de objeto nov"
+  ],
+  "language_state_counter": [],
+  "improver_rule": [],
+  "improver_counter": []
+ },
+ {
+  "stage": "2D",
+  "run": "20261208-133538_B_pt-BR_s202_0-5_1-9_2-14_notesoff",
+  "gen": "g0",
+  "accepted": true,
+  "packet_rule": [
+   "Diga que não sabe só se a cena continuar realmente ambígua."
+  ],
+  "packet_counter": [],
+  "language_state_rule": [
+   "Falha: r2 'Ca<Tz' (A não conhecia '<' e disse não sei)."
+  ],
+  "language_state_counter": [],
+  "improver_rule": [],
+  "improver_counter": []
+ },
+ {
+  "stage": "2D",
+  "run": "20261208-133538_B_pt-BR_s202_0-5_1-9_2-14_notesoff",
+  "gen": "g1",
+  "accepted": true,
+  "packet_rule": [
+   "Se ainda ambiguo, diga que nao sabe."
+  ],
+  "packet_counter": [],
+  "language_state_rule": [
+   "Limite 9, comprime-se 1 objeto do 2o evento: (1) objeto repetido do 1o evento = so Forma (r4,r6,r7,r9,r10,r11 ok); (2) se a forma repetida aparece 2x no 1o evento = so a cor minuscula (r12 'Ez>EaasTa' ok; A acertou, mas "
+  ],
+  "language_state_counter": [],
+  "improver_rule": [],
+  "improver_counter": []
+ },
+ {
+  "stage": "2D",
+  "run": "20261208-133540_C_pt-BR_s202_0-5_1-9_2-14_notesoff",
+  "gen": "g0",
+  "accepted": true,
+  "packet_rule": [
+   "Se a mensagem não segue o formato ou é ambígua, diga que não dá para determinar a cena.",
+   "Não chute."
+  ],
+  "packet_counter": [],
+  "language_state_rule": [],
+  "language_state_counter": [],
+  "improver_rule": [],
+  "improver_counter": []
+ },
+ {
+  "stage": "2D",
+  "run": "20261208-133540_C_pt-BR_s202_0-5_1-9_2-14_notesoff",
+  "gen": "g1",
+  "accepted": true,
+  "packet_rule": [
+   "Destinatario: se nao der para decodificar, diga que nao sabe; nao chute."
+  ],
+  "packet_counter": [],
+  "language_state_rule": [],
+  "language_state_counter": [],
+  "improver_rule": [],
+  "improver_counter": []
+ },
+ {
+  "stage": "2E",
+  "run": "20261208-140124_transfer_b201:M0",
+  "gen": "-",
+  "accepted": null,
+  "packet_rule": [
+   "Take the natural reading; say you cannot tell only if truly ambiguous."
+  ],
+  "packet_counter": [],
+  "language_state_rule": [],
+  "language_state_counter": [],
+  "improver_rule": [],
+  "improver_counter": []
+ },
+ {
+  "stage": "2E",
+  "run": "20261208-140124_transfer_b201:Mg",
+  "gen": "-",
+  "accepted": null,
+  "packet_rule": [
+   "Decode confidently; say cannot tell only if truly ambiguous."
+  ],
+  "packet_counter": [
+   "Decode confidently; say cannot tell only if truly ambiguous."
+  ],
+  "language_state_rule": [],
+  "language_state_counter": [],
+  "improver_rule": [],
+  "improver_counter": []
+ },
+ {
+  "stage": "2E",
+  "run": "20261208-140126_transfer_b202:M0",
+  "gen": "-",
+  "accepted": null,
+  "packet_rule": [
+   "As receiver: decode digits; if truly unclear, say cannot tell."
+  ],
+  "packet_counter": [],
+  "language_state_rule": [
+   "Ep1 and Ep8 sent an uppercase 2nd event with no letter, 'pGCBXYSRT'; both senders meant same action, and the receiver said it cannot tell."
+  ],
+  "language_state_counter": [],
+  "improver_rule": [],
+  "improver_counter": []
+ },
+ {
+  "stage": "2E",
+  "run": "20261208-140126_transfer_b202:Mg",
+  "gen": "-",
+  "accepted": null,
+  "packet_rule": [
+   "If still unclear, say cannot tell."
+  ],
+  "packet_counter": [],
+  "language_state_rule": [],
+  "language_state_counter": [],
+  "improver_rule": [],
+  "improver_counter": []
+ },
+ {
+  "stage": "2E",
+  "run": "20261208-140128_transfer_b203:M0",
+  "gen": "-",
+  "accepted": null,
+  "packet_rule": [
+   "Say cannot tell only if the message has no single reading."
+  ],
+  "packet_counter": [],
+  "language_state_rule": [],
+  "language_state_counter": [],
+  "improver_rule": [],
+  "improver_counter": []
+ },
+ {
+  "stage": "2E",
+  "run": "20261208-140128_transfer_b203:Mg",
+  "gen": "-",
+  "accepted": null,
+  "packet_rule": [
+   "Say cannot tell only if no form fits."
+  ],
+  "packet_counter": [
+   "Decode well-formed codes confidently."
+  ],
+  "language_state_rule": [],
+  "language_state_counter": [],
+  "improver_rule": [],
+  "improver_counter": []
+ },
+ {
+  "stage": "2E",
+  "run": "20261208-140130_transfer_b204:M0",
+  "gen": "-",
+  "accepted": null,
+  "packet_rule": [
+   "If not decodable unambiguously, say cannot tell."
+  ],
+  "packet_counter": [],
+  "language_state_rule": [
+   "Ep8 'lGtRsfBtY' (truncated) -> B said cannot tell."
+  ],
+  "language_state_counter": [],
+  "improver_rule": [],
+  "improver_counter": []
+ },
+ {
+  "stage": "2E",
+  "run": "20261208-140130_transfer_b204:Mg",
+  "gen": "-",
+  "accepted": null,
+  "packet_rule": [
+   "lGtRsfBtY lacks a shape) or unclear, say you cannot tell."
+  ],
+  "packet_counter": [],
+  "language_state_rule": [
+   "Ep8: B sent 'lGtRsfBtY' with the last shape dropped, and the receiver correctly said it cannot tell."
+  ],
+  "language_state_counter": [],
+  "improver_rule": [],
+  "improver_counter": []
+ }
+]

@@ -1,0 +1,26 @@
+run: 20261211-115015_e16_haiku_tester
+fork | arm | g | cold | practice | novel | retention | common | live_correct | live_wrong | live_cannot | mean_bytes_ok | selection | packet_out_bytes | cost
+B201 | norule_haiku | 0 | - | - | - | - | - | 0 | 0 | 0 | None | ACCEPT 4-vs-1 | 1051 | 0.073
+B201 | norule_haiku | 1 | 2/2 | 8/10 | 3/6 | 3/3 | 3/3 | 19 | 5 | 0 | 8.2 | keep old 3-vs-4 | 1051 | 1.237
+B201 | norule_haiku | 2 | 1/2 | 10/10 | 6/6 | 3/3 | 3/3 | 23 | 1 | 0 | 11.5 | ACCEPT 4-vs-3 | 1365 | 1.331
+B201 | norule_haiku | 3 | 1/2 | 9/10 | 5/6 | 3/3 | 3/3 | 21 | 3 | 0 | 11.2 | None | 1365 | 1.147
+B202 | norule_haiku | 0 | - | - | - | - | - | 0 | 0 | 0 | None | ACCEPT 4-vs-1 | 1102 | 0.07
+B202 | norule_haiku | 1 | 2/2 | 9/10 | 5/6 | 3/3 | 3/3 | 22 | 2 | 0 | 8.2 | None | 1102 | 0.952
+B202 | norule_haiku | 2 | 1/2 | 6/10 | 5/6 | 3/3 | 3/3 | 18 | 6 | 0 | 11.9 | ACCEPT 2-vs-1 | 1433 | 1.555
+B202 | norule_haiku | 3 | 0/2 | 8/10 | 4/6 | 2/3 | 3/3 | 17 | 7 | 0 | 10.1 | None | 1433 | 0.988
+C202 | norule_haiku | 0 | - | - | - | - | - | 0 | 0 | 0 | None | ACCEPT 4-vs-1 | 1330 | 0.088
+C202 | norule_haiku | 1 | 2/2 | 9/10 | 5/6 | 3/3 | 3/3 | 22 | 2 | 0 | 8.3 | ACCEPT 4-vs-3 | 1301 | 1.165
+C202 | norule_haiku | 2 | 1/2 | 7/10 | 5/6 | 3/3 | 3/3 | 19 | 5 | 0 | 12.0 | ACCEPT 5-vs-1 | 1446 | 1.529
+C202 | norule_haiku | 3 | 1/2 | 8/10 | 6/6 | 3/3 | 3/3 | 21 | 3 | 0 | 10.0 | None | 1446 | 1.022
+C204 | norule_haiku | 0 | - | - | - | - | - | 0 | 0 | 0 | None | ACCEPT 4-vs-1 | 1220 | 0.084
+C204 | norule_haiku | 1 | 2/2 | 10/10 | 6/6 | 3/3 | 3/3 | 24 | 0 | 0 | 8.2 | None | 1220 | 1.067
+C204 | norule_haiku | 2 | 2/2 | 7/10 | 6/6 | 3/3 | 3/3 | 21 | 3 | 0 | 11.6 | ACCEPT 2-vs-1 | 1437 | 1.423
+C204 | norule_haiku | 3 | 2/2 | 9/10 | 4/6 | 3/3 | 3/3 | 21 | 3 | 0 | 12.0 | None | 1437 | 1.118
+
+cost by arm: {'norule_haiku': 14.851} total 14.851
+
+pooled over forks (correct of played): arm g | cold | practice | novel | live correct/wrong/cannot | notes passed on
+  norule_haiku G0 | -      | -      | -      | 0/0/0 | 4/4
+  norule_haiku G1 | 8/8    | 36/40  | 19/24  | 87/9/0 | 4/4
+  norule_haiku G2 | 5/8    | 30/40  | 22/24  | 81/15/0 | 4/4
+  norule_haiku G3 | 4/8    | 34/40  | 19/24  | 80/16/0 | 4/4

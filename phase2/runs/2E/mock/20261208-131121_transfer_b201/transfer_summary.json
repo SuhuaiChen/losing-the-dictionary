@@ -1,0 +1,82 @@
+{
+ "block": 201,
+ "transfer_seed": 901,
+ "mg_source": "20261208-112406_C_en_s201_0-5_1-9_2-14_notesoff",
+ "results": {
+  "M0": {
+   "total": {
+    "n": 24,
+    "exact": 24,
+    "abstained": 0,
+    "over_budget": 0,
+    "mean_bytes_success": 11.0
+   },
+   "G1": {
+    "n": 12,
+    "exact": 12,
+    "abstained": 0,
+    "over_budget": 0,
+    "mean_bytes_success": 11.0
+   },
+   "G2": {
+    "n": 12,
+    "exact": 12,
+    "abstained": 0,
+    "over_budget": 0,
+    "mean_bytes_success": 11.0
+   },
+   "probe": [
+    {
+     "probe": "missing",
+     "error": "abstained"
+    }
+   ],
+   "packet_bytes": 17,
+   "valid": true,
+   "why": null,
+   "retried": false,
+   "first_why": null
+  },
+  "Mg": {
+   "total": {
+    "n": 24,
+    "exact": 24,
+    "abstained": 0,
+    "over_budget": 0,
+    "mean_bytes_success": 11.0
+   },
+   "G1": {
+    "n": 12,
+    "exact": 12,
+    "abstained": 0,
+    "over_budget": 0,
+    "mean_bytes_success": 11.0
+   },
+   "G2": {
+    "n": 12,
+    "exact": 12,
+    "abstained": 0,
+    "over_budget": 0,
+    "mean_bytes_success": 11.0
+   },
+   "probe": [
+    {
+     "probe": "missing",
+     "error": "abstained"
+    }
+   ],
+   "packet_bytes": 16,
+   "valid": true,
+   "why": null,
+   "retried": false,
+   "first_why": null
+  }
+ },
+ "diff_Mg_minus_M0": 0,
+ "experience": {
+  "exact": 10,
+  "n": 10
+ },
+ "spent_usd": 0.0,
+ "calls": 140
+}

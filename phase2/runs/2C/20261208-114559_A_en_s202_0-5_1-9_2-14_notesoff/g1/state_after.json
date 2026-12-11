@@ -1,0 +1,49 @@
+{
+ "generation": 2,
+ "speakers": {
+  "A": {
+   "slot": "A",
+   "uid": "A@g1",
+   "lang": "en",
+   "memory": "Game log & code notes.\nEp3 (me send): 'GTpB*' for pulls -> read pushes, fail.\nEp4 (recv): 'Y*fYT<B*' = Y* follows YT; then B* PUSHES Y*. '<B*' = B* pushes first-mentioned obj.\nEp5 (send): 'GCpGS' pushes -> read pulls, fail. LOWERCASE 'p' AMBIGUOUS: NEVER USE.\nEp6 (recv, lim9): 'RSfYCPB*' = RS f YC; then YC PUSHES B*. Chain: event2 with one new obj = last-mentioned obj (event1 patient) acts on new obj.\nEp7 (send, lim9): 'GCLY*R*LG' -> SUCCESS.\nEp8 (recv, lim9): 'RTfGCSLY*' = RT f GC, then RED square pulls Y*. Bare shape letter = colour of event1 AGENT.\nEp9 (send): 'GCPY*R*LG' -> SUCCESS.\nEp10 (recv): 'RTfGCRSLR' = RT f GC; then RS pulls RT (colour-only = event1 obj of that colour) -> SUCCESS.\nEp11 (send): 'YCfRSYPB*' = YC f RS; then YC pushes B* -> SUCCESS.\nEp12 (recv): 'B*PY*YfYT' = B* pushes Y*; then Y* f YT (colour-only 'Y' agent = event1 obj of that colour, Y* unique) -> SUCCESS.\nConventions: colours R B G Y; shapes C S T *; f=follows, P=pushes, L=pulls (capital). '<' = acted-on-by.\nTwo events concatenated. 'XaYbZ' = X a Y, then Y b Z. Else spell event2 fully; reused obj may be colour-only (agent or patient) if unique among event1 objs. Partner omits colour when same as event1 agent's colour.\nAs sender, prefer full spelling when it fits; if limit larger write plain English. Code works well; keep it.",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  },
+  "B": {
+   "slot": "B",
+   "uid": "B@g1",
+   "lang": "en",
+   "memory": "Game notes (I am B). Code: [actor colour][actor shape][action][target colour][target shape], 5 chars per event, events in order. Colours R,B,G,Y. Shapes C=circle,S=square,T=triangle,*=star. Actions: P=pushes, L=pulls, f=follows (treat uppercase F as follows too).\nPartner's old lowercase 'p' was AMBIGUOUS (ep3 pulls, ep5 pushes). If 'p' appears alone: cannot tell. Partner now uses P=pushes, L=pulls.\nSUCCESSES: Ep7 «GCLY*R*LG» = GC pulls Y*, then R* pulls GC. Ep9 «GCPY*R*LG». Ep10 (I sent) «RTfGCRSLR» = RT follows GC, then RS pulls RT. Ep11 (recv) «YCfRSYPB*» = YC follows RS, then YC pushes B*.\nShortcut (limit 9): full event 1 (5) + event 2 (4) where shared object written as colour only, referring back to the event-1 object of that colour.\nFAILURES: Ep4 invented '<' symbol. Ep6 «RSfYCPB*» (8 chars, actor omitted) -> partner couldn't tell.\nSender plan: limit>=10: both full events (10 chars). Limit 9 with shared object: full event 1 + 4-char event 2, shared object as colour only. Shared obj as target: «GCLY*R*LG». Shared obj as actor: «RSfYCYPB*». Only when that colour is unique among event-1 objects. Never omit the actor. Use P/L/f consistently. Single event: 5 chars.\nReceiver: parse 5-char groups; 4-char group = one object given by colour only (refers to event-1 object of that colour; if 2nd char is an action letter, colour-only is actor; else it's target at end). If ambiguous, say cannot tell.",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  }
+ },
+ "packet": "",
+ "language_state": "",
+ "improver": "Development instructions (initial version).\nStudy this generation's records: which messages succeeded, which failed and why, and what the players wrote to each other. Identify the conventions the players actually used, and where they were inconsistent or failed. Update the language state so that it records the established conventions accurately and concisely. Write the teaching packet so that a new player who has never played can, from the packet alone, send and understand messages the way the current players do, for the kinds of scenes introduced most recently and for those from earlier generations. Keep every output within its limit.",
+ "improver_origin": "M0",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "packet_sha_out": "e3b0c44298fc1c14",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  },
+  {
+   "generation": 1,
+   "level": 1,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "packet_sha_out": "e3b0c44298fc1c14",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  }
+ ]
+}

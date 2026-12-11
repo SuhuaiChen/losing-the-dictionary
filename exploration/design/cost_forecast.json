@@ -1,0 +1,79 @@
+{
+ "unit_costs_usd": {
+  "opus_receive": 0.011,
+  "opus_observe": 0.01,
+  "sonnet_receive": 0.006,
+  "haiku_receive": 0.0015,
+  "m0_proposal": 0.13,
+  "opus_episode_frozen": 0.02,
+  "sonnet_g0_b391": 0.35,
+  "sonnet_b_transition_plus_g1": 1.8,
+  "opus_g2_generation_mem2500": 1.3,
+  "opus_transition": 0.34
+ },
+ "unit_sources": {
+  "opus_receive": "2E part B: 64 calls $0.66 (phase2/ledger.jsonl)",
+  "opus_observe": "2E part C: 80 calls $0.65",
+  "m0_proposal": "2C B s201 G1 propose $0.129",
+  "sonnet_g0_b391": "Opus shared G0 b391 $0.65 x Sonnet/Opus price ratio 0.5",
+  "sonnet_b_transition_plus_g1": "Opus 3B B: transition ~$2.26 + G1 play ~$1.33, x0.5",
+  "opus_g2_generation_mem2500": "2C B s201 G2 $1.07 x ~1.2 for the larger memory cap",
+  "opus_transition": "2C B s201 G1 propose+selection $0.34",
+  "sonnet_receive": "Opus x 0.5",
+  "haiku_receive": "Opus x ~0.15 (Haiku writes longer)"
+ },
+ "forecast": {
+  "E00": {
+   "calls": "G0 ~71 + transition/G1 ~250 (or 3 G0s at b392)",
+   "expected": 2.15,
+   "max": 4.0
+  },
+  "proposals": {
+   "calls": "4 (+<=4 retries)",
+   "expected": 0.52,
+   "max": 1.04
+  },
+  "E01": {
+   "calls": "Opus 96 + Sonnet 48",
+   "expected": 1.344,
+   "max": 4.5
+  },
+  "E02": {
+   "calls": "64 + proposal p1 x2",
+   "expected": 1.092,
+   "max": 2.6
+  },
+  "E05": {
+   "calls": "stage A 96; stage B ~16 frozen episodes + 2-4 successor + ~28 receives",
+   "expected": 1.062,
+   "max": 5.3
+  },
+  "E07": {
+   "calls": "dev 48 + test <=72 + proposal p2 x2",
+   "expected": 1.58,
+   "max": 4.1
+  },
+  "E03": {
+   "calls": "bridge + 2-3 G2-level blocks x 2 arms",
+   "expected_2_blocks": 5.88,
+   "expected_3_blocks": 8.82,
+   "max": 8.0
+  }
+ },
+ "expected_total_2_blocks": 13.63,
+ "caps": {
+  "E00": 4,
+  "E01": 7,
+  "E02": 4,
+  "E05": 6,
+  "E07": 5,
+  "E03": 8,
+  "batch": 34
+ },
+ "balance_before": {
+  "account_remaining": 209.37,
+  "key_limit_remaining": 144.24,
+  "checked": "2026-12-10"
+ },
+ "note": "Caps are ceilings; guards stop each session at the remaining test cap. Proposals are charged p1 -> E02, p2 -> E07."
+}

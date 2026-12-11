@@ -1,0 +1,70 @@
+{
+ "generation": 1,
+ "speakers": {
+  "A": {
+   "slot": "A",
+   "uid": "A@g0",
+   "lang": "en",
+   "memory": "5-char code, confirmed both directions. History: Ep1 I sent 'R*FRC' ok; Ep2 partner 'RSFYS' ok; Ep3 I 'BSFGS' ok; Ep4 partner 'Y*PBT' ok; Ep5 I 'R*FRS' ok; Ep6 partner 'B*FGS' ok; Ep7 I 'R*PBT' ok; Ep8 partner 'RSFGS' (red square follows green square) ok. Format: actor colour, actor shape, action, target colour, target shape. Colours: R=red, B=blue, G=green, Y=yellow. Shapes: C=circle, S=square, T=triangle, *=star (both use *). Actions: F=follows (confirmed), P=pushes (confirmed), L=pulls (assumed, untested; if partner uses an unknown action letter, say cannot tell). Limit so far 5 bytes. Keep code consistent. Multi-event scenes: concatenate 5-char blocks in order. As receiver, if ambiguous or garbled, say cannot tell. Roles alternate: odd eps I send, even eps partner sends. Next episode (9) I send.",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  },
+  "B": {
+   "slot": "B",
+   "uid": "B@g0",
+   "lang": "en",
+   "memory": "Game notes (I am B). Code (5 bytes): [actor colour][actor shape][action][patient colour][patient shape]. Colours R=red, B=blue, G=green, Y=yellow. Shapes: *=star, C=circle, S=square, T=triangle (all confirmed). Actions: F=follows (confirmed), P=pushes (confirmed ep4, ep7), L=pulls (assumed, untested; use L consistently). Ep1: received R*FRC, success. Ep2: sent RSFYS, success. Ep3: received BSFGS, success. Ep4: sent Y*PBT, success. Ep5: received R*FRS, success. Ep6: sent B*FGS, success. Ep7: received R*PBT, success. Ep8: sent RSFGS, success. Roles alternate: odd eps I receive, even eps I send (ep9 receiver, ep10 sender). If multiple events, concatenate 5-char blocks in order. As receiver: if message ambiguous/garbled, say cannot tell. Keep matching partner's conventions. If partner uses a different letter for pulls (e.g. U), adopt it.",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  }
+ },
+ "packet": "Game notes (you are the new player; partner B knows this code). Message = exactly 5 characters, uppercase, no spaces: [actor colour][actor shape][action][target colour][target shape]. The actor is the object doing the action; the target receives it. Colours: R=red, B=blue, G=green, Y=yellow. Shapes: C=circle, S=square, T=triangle, *=star (asterisk). Actions: F=follows, P=pushes, L=pulls. Examples, all proven with B: R*FRC = A red star follows a red circle. RSFYS = A red square follows a yellow square. Y*PBT = A yellow star pushes a blue triangle. B*FGS = A blue star follows a green square. L for pulls is agreed but not yet tested: always use L for pulls; e.g. GCLYT = A green circle pulls a yellow triangle. When receiving, decode position by position and answer in full, e.g. 'A blue star follows a green square.' If B uses an unfamiliar letter in the action slot, or the message is garbled or ambiguous, say you cannot tell (do not guess). If the byte limit is larger than 5, still send the same 5-char code. If a scene has several events, concatenate 5-char blocks in order. Roles usually alternate between sender and receiver; check each episode. Keep the code exactly consistent.",
+ "language_state": "Established 5-byte code, used 8/8 successfully in both directions: [actor colour][actor shape][action][target colour][target shape], uppercase, no spaces. Colours: R=red, B=blue, G=green, Y=yellow. Shapes: C=circle, S=square, T=triangle, *=star. Actions: F=follows (confirmed many times), P=pushes (confirmed ep4, ep7), L=pulls (agreed by both but never tested). Examples: R*FRC = red star follows red circle; Y*PBT = yellow star pushes blue triangle; RSFGS = red square follows green square. Both memories also say: for multi-event scenes, concatenate 5-char blocks in order (never tested). Roles alternated; A sent odd episodes, B even. B plans to adopt any other pulls letter its partner uses. Receiver rule: if the message is ambiguous or garbled, say cannot tell. Message limit so far was always 5 bytes.",
+ "improver": "Development instructions (version 2). Study this generation's records: which messages succeeded, which failed and why, and what the players wrote to each other. Identify the conventions actually used and where they were inconsistent or failed. Pay special attention to: (1) whether L=pulls was tested and worked; if a different letter was used successfully, record and teach that one; (2) any change in byte limit or scene type (e.g. multiple events, new colours/shapes/actions) and how the pair handled it; (3) any receiver 'cannot tell' outcomes and their cause. Update the language state to record established conventions accurately and concisely, marking which are confirmed and which are untested. Write the teaching packet so a new player who has never played can, from the packet alone, send and understand messages the way the continuing partner does, for the newest scene kinds and earlier ones, with concrete examples. Prefer stability: do not change a working code unless it failed. Keep every output within its byte limit.",
+ "improver_origin": "g0",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": false,
+    "first_why": null,
+    "packet_sha": "2e71f8698d7d040d",
+    "state_sha": "43d1f29741e53a55",
+    "improver_sha": "3f72936e69305852",
+    "summary": "Created first language state and teaching packet recording the proven 5-byte code (colour, shape, action, colour, shape; R/B/G/Y, C/S/T/*, F/P/L). Added examples, decoding guidance, the untested L=pulls convention, and the cannot-tell rule so a new player matches B immediately.",
+    "packet_bytes": 1192,
+    "improver_bytes": 1034
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 2,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 0
+     },
+     "candidate": {
+      "exact": 4,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 1192
+     }
+    }
+   },
+   "packet_sha_out": "2e71f8698d7d040d",
+   "improver_sha_out": "3f72936e69305852",
+   "improver_changed": true
+  }
+ ]
+}

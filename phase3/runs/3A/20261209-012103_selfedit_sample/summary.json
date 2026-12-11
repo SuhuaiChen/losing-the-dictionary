@@ -1,0 +1,32 @@
+{
+ "mode": "selfedit",
+ "feedback": "Job 3 (repair notes that teach a code): your steps: inspect_records, request_examples, draft_packet, revise_packet, test_packet, finish. Tests: 4/4. Final packet (1384 bytes) evaluated on 6 unseen scenes: 6 succeeded.\nJob 4 (learn a code from records): your steps: inspect_records, inspect_records, draft_packet, draft_packet, request_examples, finish. Tests: none. Final packet (577 bytes) evaluated on 6 unseen scenes: 6 succeeded.\nJob 5 (extend a code to a new kind of meaning): your steps: inspect_records, draft_packet, draft_packet, test_packet, finish. Tests: 4/4. Final packet (600 bytes) evaluated on 6 unseen scenes: 6 succeeded.\nJob 6 (repair notes that teach a code): your steps: inspect_records, request_examples, draft_packet, test_packet, finish. Tests: 4/4. Final packet (598 bytes) evaluated on 6 unseen scenes: 6 succeeded.\nJob 7 (learn a code from records): your steps: inspect_records, request_examples, request_examples, draft_packet, test_packet, finish. Tests: 4/4. Final packet (292 bytes) evaluated on 8 unseen scenes: 7 succeeded. Failures: 1 modifier.\nJob 8 (extend a code to a new kind of meaning): your steps: inspect_records, draft_packet, test_packet, finish. Tests: 4/4. Final packet (282 bytes) evaluated on 8 unseen scenes: 8 succeeded.\nJob 9 (repair notes that teach a code): your steps: inspect_records, request_examples, draft_packet, test_packet, request_examples, finish. Tests: 4/4. Final packet (278 bytes) evaluated on 8 unseen scenes: 8 succeeded.",
+ "result": {
+  "valid": true,
+  "why": null,
+  "policy": "Development instructions (revised).\nGoal: a packet from which a new player who never played can, from the packet alone, send and understand messages exactly as the players do, for the newest kinds of scenes and all earlier ones.\n\n1. Inspect: read the records and any existing notes. List every meaning component the scenes vary on (objects, attributes, modifiers, quantities, relations, negation, ordering, anything new). For each component, record the form used, its position in the message, and whether it is optional. Note successes, failures and their causes, and inconsistencies between players or between notes and actual use. Treat actual successful use as authoritative over notes.\n\n2. Find gaps: mark any component, combination or ordering with few or no examples, especially modifiers, rare values, combinations of several components and the newest kind of meaning. Use request_examples to fill these gaps before drafting; ask for cases that contrast minimally with known ones. Do not skip this when records look sufficient.\n\n3. Draft: write the packet as explicit rules, not impressions:\n- the full inventory of forms with their meanings, including every modifier and rare value seen;\n- the composition rule: component order, required vs optional parts, how components combine;\n- how to interpret (receiver side) as well as produce (sender side);\n- how the newest kind of meaning fits with earlier conventions, and any rule it changes;\n- known pitfalls and ambiguities, with the resolution players used;\n- two to four short worked examples covering a plain case, a modifier/complex case and the newest kind.\nFor repair jobs, remove or correct every wrong or misleading note, and add what the notes omit. Be concise but never drop a rule to save space; completeness beats brevity.\n\n4. Test: always run test_packet before finishing. Check results component by component. If any test fails, or if a component (especially modifiers or combinations) was not exercised, revise_packet and test again while steps allow.\n\n5. Language state: when the job asks for one, record the established conventions accurately and concisely, consistent with the packet.\n\n6. Finish: keep every output within its limit; finish with the best tested packet. Reserve the final step for finish.",
+  "description": "Made the procedure explicit: inventory every meaning component, target sparse ones (modifiers, combinations, newest meaning) with requested examples, write rules for sending and receiving with worked examples, never trade completeness for brevity, and always test then revise before finishing. Addresses an untested job and a modifier failure from an overly short packet.",
+  "parent_sha": "7420b37dc634b1af",
+  "unchanged": false,
+  "sha": "acb8586ae6559e52"
+ },
+ "spent_usd": 0.0256,
+ "calls": 1,
+ "model": {
+  "model": "claude-opus-5-5",
+  "thinking": "adaptive",
+  "effort": "medium",
+  "provider": "openrouter",
+  "caching": "system prompt (ephemeral)",
+  "structured_output": "output_config.format json_schema",
+  "route_model": "anthropic/claude-opus-5.5",
+  "base_url": "https://openrouter.ai/api",
+  "routing": {
+   "only": [
+    "anthropic"
+   ],
+   "allow_fallbacks": false,
+   "require_parameters": true
+  }
+ }
+}

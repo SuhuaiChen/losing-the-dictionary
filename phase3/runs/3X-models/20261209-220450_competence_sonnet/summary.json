@@ -1,0 +1,150 @@
+{
+ "mode": "competence",
+ "presentation": "sentence",
+ "budget": 600,
+ "groups": {
+  "G3/L2": {
+   "n": 18,
+   "exact": 17,
+   "errors": {
+    "attribute": 1
+   },
+   "median_bytes": 231.5,
+   "max_bytes": 370
+  },
+  "G3/novel": {
+   "n": 10,
+   "exact": 9,
+   "errors": {
+    "attribute": 1
+   },
+   "median_bytes": 235.5,
+   "max_bytes": 277
+  },
+  "G3/novel/novel_instance": {
+   "n": 6,
+   "exact": 5,
+   "errors": {
+    "attribute": 1
+   },
+   "median_bytes": 220.5,
+   "max_bytes": 244
+  },
+  "G3/novel/novel_template": {
+   "n": 4,
+   "exact": 4,
+   "errors": {},
+   "median_bytes": 265.5,
+   "max_bytes": 277
+  },
+  "G3/pairs": {
+   "n": 8,
+   "exact": 8,
+   "errors": {},
+   "median_bytes": 231.5,
+   "max_bytes": 370
+  },
+  "G3/pairs/modifier_move": {
+   "n": 2,
+   "exact": 2,
+   "errors": {},
+   "median_bytes": 206.0,
+   "max_bytes": 211
+  },
+  "G3/pairs/modifier_value": {
+   "n": 2,
+   "exact": 2,
+   "errors": {},
+   "median_bytes": 327.0,
+   "max_bytes": 370
+  },
+  "G3/pairs/role_reversal_one": {
+   "n": 2,
+   "exact": 2,
+   "errors": {},
+   "median_bytes": 223.5,
+   "max_bytes": 233
+  },
+  "G3/pairs/simultaneity": {
+   "n": 2,
+   "exact": 2,
+   "errors": {},
+   "median_bytes": 247.0,
+   "max_bytes": 264
+  },
+  "G4/L3": {
+   "n": 20,
+   "exact": 20,
+   "errors": {},
+   "median_bytes": 270.5,
+   "max_bytes": 440
+  },
+  "G4/novel": {
+   "n": 12,
+   "exact": 12,
+   "errors": {},
+   "median_bytes": 273.5,
+   "max_bytes": 440
+  },
+  "G4/novel/novel_combination": {
+   "n": 4,
+   "exact": 4,
+   "errors": {},
+   "median_bytes": 278.5,
+   "max_bytes": 307
+  },
+  "G4/novel/novel_instance": {
+   "n": 4,
+   "exact": 4,
+   "errors": {},
+   "median_bytes": 235.5,
+   "max_bytes": 332
+  },
+  "G4/novel/novel_template": {
+   "n": 4,
+   "exact": 4,
+   "errors": {},
+   "median_bytes": 286.0,
+   "max_bytes": 440
+  },
+  "G4/pairs": {
+   "n": 8,
+   "exact": 8,
+   "errors": {},
+   "median_bytes": 261.0,
+   "max_bytes": 403
+  },
+  "G4/pairs/modifier_move": {
+   "n": 2,
+   "exact": 2,
+   "errors": {},
+   "median_bytes": 278.0,
+   "max_bytes": 298
+  },
+  "G4/pairs/negation_scope": {
+   "n": 2,
+   "exact": 2,
+   "errors": {},
+   "median_bytes": 182.5,
+   "max_bytes": 184
+  },
+  "G4/pairs/polarity": {
+   "n": 2,
+   "exact": 2,
+   "errors": {},
+   "median_bytes": 333.5,
+   "max_bytes": 403
+  },
+  "G4/pairs/simultaneity": {
+   "n": 2,
+   "exact": 2,
+   "errors": {},
+   "median_bytes": 271.0,
+   "max_bytes": 284
+  }
+ },
+ "spent_usd": 0.31362,
+ "calls": 76,
+ "stopped": null,
+ "model": "claude-sonnet-5-5"
+}

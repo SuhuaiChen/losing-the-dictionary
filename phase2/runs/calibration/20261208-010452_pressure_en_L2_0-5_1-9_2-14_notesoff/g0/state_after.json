@@ -1,0 +1,39 @@
+{
+ "generation": 1,
+ "speakers": {
+  "A": {
+   "slot": "A",
+   "uid": "A@g0",
+   "lang": "en",
+   "memory": "CODE: agent colour, agent shape, action, patient colour, patient shape, then manner. Colours R B G Y. Shapes C=circle S=square T=triangle *=star. Actions p=pushes P=pulls f=follows. Manner 2=twice, L=long; omit for once. Joiners: ','=then, '+'=same time.\nHISTORY: Ep1 FAIL (non-English first msg?). Ep2 OK 'Y*fGS2,Y*pRT1'. Ep3 FAIL truncated. Ep4 OK 'YTPGT' (5B). Ep5 FAIL: I sent 'BSPGSpGT,pYT2' then (partner could not tell). Ep6 OK 'YCfYT+R*pY*2'. Ep7 OK 'Y*fGS,Y*pRT2'. Ep10 (me receiver) OK: partner sent 'BSPGSpGT+pYT2' (13B, limit 14) = blue square pulls green square; then green square pushes green triangle + same time green square pushes yellow triangle twice. So partner NOW accepts compression: no ',' needed between sequential events (no joiner = then), and an event that starts with an action letter (p/P/f) has its agent omitted; agent = the previous event's patient if the event follows directly, or = previous event's agent after '+'. (In Ep10 both were the green square, so be careful: use omission only when the referent is clear, e.g. the agent equals the previous patient, or the agent is the same as the previous event's agent.)\nPLAN: sender: use full form when it fits. When tight: omit manner for once, drop ',' between sequential events, drop repeated agent as in Ep10. Never send a partial scene. Receiver: decode with these rules; if ambiguous, say cannot tell.",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  },
+  "B": {
+   "slot": "B",
+   "uid": "B@g0",
+   "lang": "en",
+   "memory": "Shared code: event = ColourShape action ColourShape duration. Colours R B G Y. Shapes C=circle S=square T=triangle *=star. Actions p=pushes, f=follows, P=pulls. Duration 1=once 2=twice L=long; omitted duration = once. '+' = same time; ',' or nothing = then (sequential). Ex: R*pY*L+YCfYT1; Y*fGS,Y*pRT2 (ep7 ok); YTPGT.\nSubject omission: event starting with action letter (p/P/f) has omitted subject. Directly concatenated -> subject = previous event's OBJECT (chain). After ',' or '+' -> subject = previous event's SUBJECT. Ex BSPGSpGT+pYT2 (ep10 ok) = BS pulls GS, then GS pushes GT and at same time GS pushes YT twice.\nOBJECT omission (partner, ep9): event ending right after action (no object) -> object = previous event's OBJECT. Ex RSfGS,R*P = RS follows GS, then R* pulls GS. ACCEPT. Duration may follow action directly (R*P2).\nParsing: after object, next char is 2/L, colour letter (new event), action letter (subject-omitted), or ,/+.\nSending compression: 1) drop ',' when not needed; 2) omit '1'; 3) omit subject via chain/same-subject; 4) omit object = previous object. COUNT BYTES carefully vs limit.\nNever send an incomplete event (ep8 fail). As receiver: decode confidently when it parses to one plausible scene; partner's new tricks usually mean the natural reference (previous object/subject). Only say cannot tell if truly garbled/truncated.\nRecord: ep4,ep6?,ep7,ep10 success; ep8 fail (length); ep9 fail (I was too cautious).",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  }
+ },
+ "packet": "",
+ "language_state": "",
+ "improver": "Development instructions (initial version).\nStudy this generation's records: which messages succeeded, which failed and why, and what the players wrote to each other. Identify the conventions the players actually used, and where they were inconsistent or failed. Update the language state so that it records the established conventions accurately and concisely. Write the teaching packet so that a new player who has never played can, from the packet alone, send and understand messages the way the current players do, for the kinds of scenes introduced most recently and for those from earlier generations. Keep every output within its limit.",
+ "improver_origin": "M0",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 2,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "packet_sha_out": "e3b0c44298fc1c14",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{"receptions": 393, "jobs": 786, "max_usd": 9.0, "workers": 4}
+{"key_limit_remaining": 119.04194232500001, "time": "2026-12-10T20:17:24", "account_remaining": 202.1437}
+{"done": 50, "spent": 0.6287}
+{"done": 100, "spent": 1.2158}
+{"done": 150, "spent": 1.8191}
+{"done": 200, "spent": 2.3246}
+{"done": 250, "spent": 2.8247}
+{"done": 300, "spent": 3.2669}
+{"done": 350, "spent": 3.7552}
+{"done": 400, "spent": 4.1905}
+{"done": 450, "spent": 4.5787}
+{"done": 500, "spent": 5.0042}
+{"done": 550, "spent": 5.4839}
+{"done": 600, "spent": 5.9763}
+{"done": 650, "spent": 6.427}
+{"done": 700, "spent": 6.8967}
+{"done": 750, "spent": 7.3038}
+{
+ "mock": false,
+ "spent_usd": 7.6045,
+ "done": 786,
+ "skipped_for_cap": 0,
+ "exceptions": 0,
+ "by_condition": {
+  "A_rule_kept": {
+   "correct": 257,
+   "cannot_tell": 119,
+   "wrong": 17
+  },
+  "B_rule_removed": {
+   "correct": 318,
+   "cannot_tell": 30,
+   "wrong": 45
+  }
+ }
+}

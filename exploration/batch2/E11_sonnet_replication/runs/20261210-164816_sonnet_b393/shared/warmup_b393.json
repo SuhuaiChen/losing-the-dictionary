@@ -1,0 +1,29 @@
+{
+ "job": "support/acquire/393",
+ "job_sha": "408812ceed4bf7af",
+ "feedback": "Job 1 (learn a code from records): your steps: request_examples, finish, finish, finish. Tests: none. Final packet (286 bytes) evaluated on 8 unseen scenes: 8 succeeded.",
+ "feedback_sha": "b1378d77b9ecd265",
+ "run": {
+  "job": "support/acquire/393",
+  "family": "acquire",
+  "policy_sha": "7420b37dc634b1af",
+  "valid": true,
+  "why": null,
+  "actions": [
+   "request_examples",
+   "finish",
+   "finish",
+   "finish"
+  ],
+  "tests": [],
+  "eval": {
+   "exact": 8,
+   "n": 8,
+   "errors": {}
+  },
+  "calls": 4,
+  "cost_usd": 0.042203,
+  "packet_bytes": 286,
+  "packet_sha": "18e53b2819b4e903"
+ }
+}

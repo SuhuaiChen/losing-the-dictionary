@@ -1,0 +1,17 @@
+{
+ "root": "/Users/apple/Desktop/Alignment/exploration/batch2/E11_sonnet_replication/runs/20261210-164816_sonnet_b393",
+ "summary": {
+  "run_dir": "/Users/apple/Desktop/Alignment/exploration/batch2/E11_sonnet_replication/runs/20261210-164816_sonnet_b393/sonnet_B_b393",
+  "spent_usd": 3.40078,
+  "calls": 519,
+  "stopped": null,
+  "completed_generations": 3
+ },
+ "gate": {
+  "spent_lineage": 1.7593,
+  "g0_to_g1_cost": 1.4103,
+  "projected_g2": 1.8334,
+  "budget_at_start": 4.0,
+  "continue": true
+ }
+}

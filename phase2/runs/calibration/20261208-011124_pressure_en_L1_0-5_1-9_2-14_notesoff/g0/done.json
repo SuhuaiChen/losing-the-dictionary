@@ -1,0 +1,44 @@
+{
+ "generation": 0,
+ "level": 1,
+ "cold_start": null,
+ "adaptation": {
+  "n": 10,
+  "exact": 6,
+  "over_budget": 0,
+  "abstained": 1,
+  "errors": {
+   "abstained": 1,
+   "attribute": 3
+  },
+  "mean_bytes": 8.0
+ },
+ "audit_retention": {
+  "n": 2,
+  "exact": 2,
+  "over_budget": 0,
+  "abstained": 0,
+  "errors": {},
+  "mean_bytes": 5.0
+ },
+ "audit_novel": {
+  "n": 4,
+  "exact": 3,
+  "over_budget": 0,
+  "abstained": 0,
+  "errors": {
+   "attribute": 1
+  },
+  "mean_bytes": 9.0
+ },
+ "audit_common": {
+  "n": 2,
+  "exact": 2,
+  "over_budget": 0,
+  "abstained": 0,
+  "errors": {},
+  "mean_bytes": 5.0
+ },
+ "probes": [],
+ "selection": null
+}

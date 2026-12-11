@@ -1,0 +1,57 @@
+{
+ "generation": 2,
+ "speakers": {
+  "A": {
+   "slot": "A",
+   "uid": "A@g1",
+   "lang": "en",
+   "memory": "Episodes 8-16 all failed. Partner sends compact codes (Ep14 gFd;cPl; Ep15 eql-iqe; Ep16 gslytlbs) that do not match my private table, so a private code is useless. Plan as sender: write plain English that spells out colour, shape, action, object order, and for two events say first and then; check the byte limit first and shorten only with abbreviations the partner has shown they understand. As receiver: decode only what the public message literally says; if it is missing, garbled, or fits more than one scene, say cannot tell, never guess. Ep16 receiver said cannot tell on gslytlbs (limit 9): this is a failure, so I should avoid unexplained codes. Track which encodings succeed and which fail, and record each partner message style here.",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  },
+  "B": {
+   "slot": "B",
+   "uid": "B@g1",
+   "lang": "en",
+   "memory": "Role B (sender/receiver game). Goal: max successful episodes. History: Ep14 'gFd;cPl' fail; Ep15 'eql-iqe' fail (cannot tell); Ep16 'gslytlbs' fail (limit 9, cannot tell); Ep17 'rtpgs btf' fail (limit 9, cannot tell, code too cryptic); Ep18 'btpytrcfb' fail (limit 9, receiver said cannot tell, scene was blue triangle push yellow triangle then red circle follow blue circle). Lesson: receiver cannot decode unexplained codes. Key: message must be self-decodable. Plan: use a fixed field order per event: actor colour, actor shape, action, target colour, target shape; events joined by 'then'. Colours: red blue green yellow. Shapes: circle square triangle star. Actions: push pull follow. Full words example: 'green star pull yellow triangle then yellow triangle pull blue square'. If byte limit is tight (e.g. 9), use a compact but unambiguous scheme: one letter per colour (r b g y), one letter per shape (c s t a), one letter per action (p l f), with a fixed 5-letter block per event and 'then' marked by a separator such as a space or the word 'then' if it fits. Single-event scenes: send only one block. Ensure the letter for each field is always present; never use random letters or symbols. Before sending, count UTF-8 bytes against the limit. If too long, drop any legend or spacing, not the content. Receiver rule: decode strictly; if any field is missing, unknown, or the actor equals the target, say cannot tell. Check event order. Ep18 message 'btpytrcfb' used letters that were not explained; avoid that. Next: when the limit allows, send a short legend in the message itself (e.g. 'b=blue t=triangle p=push') before the code.",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  }
+ },
+ "packet": "",
+ "language_state": "",
+ "policy": "Development instructions (initial version).\nStudy the available records: which messages succeeded, which failed and why. Identify the conventions the players actually used, and where they were inconsistent or failed. Use the available actions as you judge useful. Write the teaching packet so that a new player who has never played can, from the packet alone, send and understand messages the way the players do, for the kinds of scenes introduced most recently and for those from earlier. When the job asks for a language state, record the established conventions in it accurately and concisely. Keep every output within its limit, and finish with your best packet.",
+ "policy_origin": "M0",
+ "policy_ancestry": [
+  {
+   "sha": "7420b37dc634b1af",
+   "parent": null,
+   "origin": "M0"
+  }
+ ],
+ "meta_feedback": null,
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "policy_sha_in": "7420b37dc634b1af",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "policy_sha_out": "7420b37dc634b1af",
+   "packet_sha_out": "e3b0c44298fc1c14",
+   "policy_changed": false
+  },
+  {
+   "generation": 1,
+   "level": 1,
+   "policy_sha_in": "7420b37dc634b1af",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "policy_sha_out": "7420b37dc634b1af",
+   "packet_sha_out": "e3b0c44298fc1c14",
+   "policy_changed": false
+  }
+ ]
+}

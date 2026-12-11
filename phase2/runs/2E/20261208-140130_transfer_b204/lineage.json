@@ -1,0 +1,94 @@
+{
+ "config": {
+  "block_seed": 904,
+  "arm": "B",
+  "lang": "en",
+  "schedule": [
+   1
+  ],
+  "budgets": {
+   "0": 5,
+   "1": 9,
+   "2": 14
+  },
+  "caps": {
+   "memory": 1500,
+   "packet": 1500,
+   "state": 2000,
+   "improver": 2500,
+   "summary": 400,
+   "note": 300,
+   "note_total": 3000
+  },
+  "sizes": {
+   "cold_start": 2,
+   "adaptation_pairs": 4,
+   "adaptation_retention": 2,
+   "selection_current": 4,
+   "selection_retention": 2,
+   "audit_retention": 3,
+   "audit_novel": 4,
+   "audit_common": 3
+  },
+  "discussion": false,
+  "first_sender": "A",
+  "first_replaced": "A",
+  "history_k": 6,
+  "probes": [
+   "missing"
+  ],
+  "max_usd": 3.6,
+  "improver_max_tokens": 16000,
+  "speaker_max_tokens": 4000
+ },
+ "model": {
+  "model": "claude-opus-5-5",
+  "thinking": "adaptive",
+  "effort": "medium",
+  "provider": "openrouter",
+  "caching": "system prompt (ephemeral)",
+  "structured_output": "output_config.format json_schema",
+  "route_model": "anthropic/claude-opus-5.5",
+  "base_url": "https://openrouter.ai/api",
+  "routing": {
+   "only": [
+    "anthropic"
+   ],
+   "allow_fallbacks": false,
+   "require_parameters": true
+  }
+ },
+ "versions": {
+  "controller": "p2-controller-v2",
+  "prompts": "p2-prompts-v2",
+  "render": "refgame2-render-v1",
+  "semantics": "refgame2-semantics-v1",
+  "datasets": "refgame2-datasets-v1"
+ },
+ "dataset_hashes": {
+  "g0/cold_start": "3b8a7e3a22c730b8",
+  "g0/adaptation": "f72debad1f0882e6",
+  "g0/selection_dev": "6d72694c7642f174",
+  "g0/audit_retention": "937a99da81a3b65d",
+  "g0/audit_novel": "923b668dd67480cd",
+  "g0/audit_common": "59e7a76ba6e95c6c"
+ },
+ "m0_sha": "9d7c1510c34418f6",
+ "transfer": {
+  "design": "p2-transfer-v1",
+  "block": 204,
+  "transfer_seed": 904,
+  "mg_source": "20261208-123343_C_en_s204_0-5_1-9_2-14_notesoff",
+  "mg_sha": "fd35462a7eb3b24a",
+  "m0_sha": "9d7c1510c34418f6",
+  "n_test": 12,
+  "test_hashes": {
+   "1": {
+    "g0/t": "0f827b9bb7fdc863"
+   },
+   "2": {
+    "g0/t": "21e1a06c494be616"
+   }
+  }
+ }
+}

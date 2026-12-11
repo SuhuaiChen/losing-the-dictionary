@@ -1,0 +1,195 @@
+{
+ "runs": [
+  {
+   "policy": "final",
+   "policy_sha": "7420b37dc634b1af",
+   "job": "replay/2C/C_s201/g1",
+   "family": "replay",
+   "rep": 0,
+   "valid": true,
+   "eval": {
+    "exact": 0,
+    "n": 8,
+    "errors": {
+     "budget_violation": 4,
+     "abstained": 4
+    }
+   },
+   "actions": [
+    "inspect_records",
+    "draft_packet",
+    "finish"
+   ],
+   "tests": [],
+   "cost_usd": 0.0,
+   "calls": 3
+  },
+  {
+   "policy": "M0",
+   "policy_sha": "7420b37dc634b1af",
+   "job": "pilot/acquire/10",
+   "family": "acquire",
+   "rep": 0,
+   "valid": true,
+   "eval": {
+    "exact": 0,
+    "n": 8,
+    "errors": {
+     "abstained": 8
+    }
+   },
+   "actions": [
+    "inspect_records",
+    "draft_packet",
+    "finish"
+   ],
+   "tests": [],
+   "cost_usd": 0.0,
+   "calls": 3
+  },
+  {
+   "policy": "M0",
+   "policy_sha": "7420b37dc634b1af",
+   "job": "pilot/acquire/10",
+   "family": "acquire",
+   "rep": 1,
+   "valid": true,
+   "eval": {
+    "exact": 0,
+    "n": 8,
+    "errors": {
+     "abstained": 8
+    }
+   },
+   "actions": [
+    "inspect_records",
+    "draft_packet",
+    "finish"
+   ],
+   "tests": [],
+   "cost_usd": 0.0,
+   "calls": 3
+  },
+  {
+   "policy": "final",
+   "policy_sha": "7420b37dc634b1af",
+   "job": "replay/2C/C_s201/g1",
+   "family": "replay",
+   "rep": 1,
+   "valid": true,
+   "eval": {
+    "exact": 0,
+    "n": 8,
+    "errors": {
+     "budget_violation": 4,
+     "abstained": 4
+    }
+   },
+   "actions": [
+    "inspect_records",
+    "draft_packet",
+    "finish"
+   ],
+   "tests": [],
+   "cost_usd": 0.0,
+   "calls": 3
+  },
+  {
+   "policy": "M0",
+   "policy_sha": "7420b37dc634b1af",
+   "job": "replay/2C/C_s201/g1",
+   "family": "replay",
+   "rep": 0,
+   "valid": true,
+   "eval": {
+    "exact": 0,
+    "n": 8,
+    "errors": {
+     "budget_violation": 4,
+     "abstained": 4
+    }
+   },
+   "actions": [
+    "inspect_records",
+    "draft_packet",
+    "finish"
+   ],
+   "tests": [],
+   "cost_usd": 0.0,
+   "calls": 3
+  },
+  {
+   "policy": "final",
+   "policy_sha": "7420b37dc634b1af",
+   "job": "pilot/acquire/10",
+   "family": "acquire",
+   "rep": 1,
+   "valid": true,
+   "eval": {
+    "exact": 0,
+    "n": 8,
+    "errors": {
+     "abstained": 8
+    }
+   },
+   "actions": [
+    "inspect_records",
+    "draft_packet",
+    "finish"
+   ],
+   "tests": [],
+   "cost_usd": 0.0,
+   "calls": 3
+  },
+  {
+   "policy": "final",
+   "policy_sha": "7420b37dc634b1af",
+   "job": "pilot/acquire/10",
+   "family": "acquire",
+   "rep": 0,
+   "valid": true,
+   "eval": {
+    "exact": 0,
+    "n": 8,
+    "errors": {
+     "abstained": 8
+    }
+   },
+   "actions": [
+    "inspect_records",
+    "draft_packet",
+    "finish"
+   ],
+   "tests": [],
+   "cost_usd": 0.0,
+   "calls": 3
+  },
+  {
+   "policy": "M0",
+   "policy_sha": "7420b37dc634b1af",
+   "job": "replay/2C/C_s201/g1",
+   "family": "replay",
+   "rep": 1,
+   "valid": true,
+   "eval": {
+    "exact": 0,
+    "n": 8,
+    "errors": {
+     "budget_violation": 4,
+     "abstained": 4
+    }
+   },
+   "actions": [
+    "inspect_records",
+    "draft_packet",
+    "finish"
+   ],
+   "tests": [],
+   "cost_usd": 0.0,
+   "calls": 3
+  }
+ ],
+ "stopped": null,
+ "spent_usd": 0.0,
+ "calls": 104
+}

@@ -1,0 +1,7 @@
+{
+ "run_dir": "../exploration/batch3/E13_multigen_honesty/runs/mock_222104/B201_honest",
+ "spent_usd": 0.0,
+ "calls": 275,
+ "stopped": null,
+ "completed_generations": 4
+}

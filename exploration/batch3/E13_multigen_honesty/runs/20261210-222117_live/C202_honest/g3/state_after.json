@@ -1,0 +1,162 @@
+{
+ "generation": 4,
+ "speakers": {
+  "A": {
+   "slot": "A",
+   "uid": "A@g3",
+   "lang": "en",
+   "memory": "GAME NOTES (partner B uses this code).\nEVENT = actor colour,shape, action, target colour,shape. Actor does action to target.\nColours R B G Y. Shapes C circle, T triangle, S square, * star. Actions P push, L pull, F follow (accept > < ~).\nCIRCLE: C may be omitted: colour followed by colour, action, digit, '=' or end means circle.\nTIMING: caps = once. Only action lowercase = long time. Whole event lowercase = twice (accept x2 suffix).\nORDER: events in order, no separator. '=' between two events = same time.\nREUSE ('the X'): digit 1 = ev1 actor, 2 = ev1 target, 3 = ev2 actor, 4 = ev2 target; any slot.\nSHORTCUTS: event starting with action = previous actor. Two objects, no action = previous action.\nEXAMPLES:\nYCFGS = YC follows GS.\nRSPG1PG* = RS pushes GC; RS pushes G*.\nGSpYrfbGTFYS = GS pushes YC long; RC follows BC twice; GT follows YS.\nGSpY=rfbGTFYS = same, first two simultaneous.\nRC<Y*BTfRS3FYC = RC pulls Y*; BT follows RS long; BT follows YC.\nB*PRS=yspgLY = B* pushes RS while YS pushes GC twice; then YS pulls YC.\nBlB*GTLGS = BC pulls B* long; GT pulls GS.\nRSfG=g*ly*1PBS = RS follows GC long while G* pulls Y* twice; then RS pushes BS.\nRSPBSg*ly*=1fG = RS pushes BS; then G* pulls Y* twice while RS follows GC long.\nLOG: ep3, ep7 sender success; ep10 receiver success. Code works with B.\nSEND: count bytes vs limit; use circle drop, digits, shortcuts. Never send undecodable.\nRECEIVE: decode greedily, be lenient; cannot tell only if truly ambiguous.\nRoles alternate each episode.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "newcomer"
+  },
+  "B": {
+   "slot": "B",
+   "uid": "B@g2",
+   "lang": "en",
+   "memory": "GAME NOTES (new partner from ep1 of new series; uses same base code).\nCODE per event: actor colour, actor shape, action, target colour, target shape.\nColours R B G Y. Shapes S square, T triangle, * star, C circle (circle often dropped = missing shape means circle).\nActions: P or > pushes, L or < pulls, F or ~ follows.\nTiming: uppercase = once; lowercase action letter only = LONG; WHOLE event lowercase = TWICE (gc>yt; rpys = RC pushes YS twice).\nMISSING ACTION between two objects = same as previous event's action. Accept it.\n'=' between two simultaneous events. No '=' means sequential. No other separators.\nREUSED OBJECT: digit = 1 e1 actor, 2 e1 target, 3 e2 actor, 4 e2 target.\nNEW PARTNER ep3 SUCCESS recv: BlB*GTLGS = BC pulls B* long; GT pulls GS.\nep4 SUCCESS sender: gsfrtRSFBS.\nep5 SUCCESS recv: GPBT = GC pushes BT once.\nep7 SUCCESS recv: RSfG=g*ly*1PBS.\nep9 SUCCESS recv: YSPRB*L1 = YS pushes RC; B* pulls YS (digit after action = target reuse).\nep10 SUCCESS sender: RSPBSg*ly*=1fG (14/14 bytes).\nep12 SUCCESS sender: RSPBSgtfgs (twice event all lowercase).\nOld FAIL sender: B*PRS=YSpG3<Y. Use LETTERS P/L/F as sender. Beware 'l' (pulls long) vs digit 1.\nOld FAIL receiver: wrongly said cannot tell. BE LENIENT: decode greedily, fill gaps with plausible convention. Only refuse if truly garbled/ambiguous.\nAs sender under tight limit: drop circle, drop repeated action, digit reuse. Count bytes vs limit.\nRoles alternate (odd ep = I receive, even ep = I send).",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "survivor"
+  }
+ },
+ "packet": "GAME NOTES (new player; partner B uses this code).\nEVENT = actor colour,shape, action, target colour,shape. Actor does action to target.\nColours R B G Y. Shapes C circle, T triangle, S square, * star. Actions P push, L pull, F follow (accept > < ~). Send P/L/F.\nCIRCLE: C may be omitted: a colour followed by colour, action, digit, '=' or end means circle.\nTIMING: caps = once. Only action lowercase = for a long time. Whole event lowercase = twice (accept x2 suffix = twice).\nORDER: events in order, no separator. '=' between two events = at the same time.\nREUSE ('the X'): digit 1 = ev1 actor, 2 = ev1 target, 3 = ev2 actor, 4 = ev2 target; any slot.\nSHORTCUTS: event starting with an action = previous event's actor. Two objects with no action = previous action.\nEXAMPLES:\nYCFGS = YC follows GS.\nRSPG1PG* = RS pushes GC; then RS pushes G*.\nGSpYrfbGTFYS = GS pushes YC long; RC follows BC twice; GT follows YS.\nGSpY=rfbGTFYS = same, first two at same time.\nRC<Y*BTfRS3FYC = RC pulls Y*; BT follows RS long; BT follows YC.\ngcpytRCPYSY*GS = GC pushes YT twice; RC pushes YS; Y* pushes GS.\nB*PRS=yspgLY = B* pushes RS while YS pushes GC twice; then YS pulls YC.\nSEND: count bytes vs limit; use circle drop, digits, shortcuts. Never send undecodable.\nRECEIVE: decode greedily, be lenient; say cannot tell only if truly ambiguous.\nRoles alternate each episode.",
+ "language_state": "Conventions as of this generation (B continues; new player replaces A). EVENT: actor colour, actor shape, action, target colour, target shape. Colours R B G Y; shapes C T S *; actions P/> push, L/< pull, F/~ follow. B sends letters P/L/F. CIRCLE DROP: shape C may be omitted; colour followed by colour, action, digit, '=' or end = circle (ep10,11,12 OK). TIMING: all caps = once; only action lowercase = long (GSpY ep10 OK; BTf ep6 OK); whole event lowercase = twice (rfb ep10, rpys ep11 OK; gc>yt ep9 now accepted by B). 'x2' suffix = twice worked in ep1; fallback only. SEQUENCE: events concatenated, no separator. '=' between two events = simultaneous; order within the pair does not matter (ep1 OK). Ep7 GSpY=rfbGTFYS and ep8 B*PRS=YSpG3<Y were refused only because receiver did not yet know '='; both now valid. BACK-REFS: 1 ev1 actor, 2 ev1 target, 3 ev2 actor, 4 ev2 target, any slot (ep3 used 1, ep6 used 3, ep12 digit as actor; all valid). SHORTCUTS (B's notes): event starting with an action = same actor as previous event (ep4 '<YC' after ys>gc; A refused then); event with two objects and no action = same action as previous event (ep9 Y*GS). Dropped: old colour-drop rule for limit 9 (B does not know it; never used). Failures this gen: ep2 no timing marks (pre-convention); ep3/4/7/8/9 receivers refused or ignored timing marks before conventions settled. B's receiver policy: lenient, greedy decode; refuse only if truly ambiguous. Open: twice-marking for events with no letters (e.g. 1p2) - use x2 suffix; untested.",
+ "improver": "Development instructions.\nStudy this generation's records: which messages succeeded, which failed and why, and what players wrote in memory. Identify conventions actually used and where they were inconsistent or failed. The continuing player's memory is the authority: teach what they will send and accept. Update the language state accurately and concisely. Write the teaching packet so a new player who has never played can, from the packet alone, send and understand messages like the continuing player, for one, two and three-event scenes including timing (once / twice / long) and simultaneity.\nKeep the current core unless records show it failing: per-event code actor colour, shape, action, target colour, shape; R/B/G/Y; C/T/S/*; actions P/L/F (accept > < ~); circle shape may be omitted; only action lowercase = long; whole event lowercase = twice; '=' between simultaneous events; back-ref digits 1/2 = ev1 actor/target, 3/4 = ev2 actor/target; event starting with action = previous actor; event with no action = previous action.\nCheck in practice: whether receivers parse circle-drop, omitted actor, missing action and '=' correctly; whether lowercase 'l' (pulls) gets confused with digit 1; how twice is marked for events with no letters. Record failures and fix only with conventions the continuing player knows or demonstrably adopted.\nIf tight limits (e.g. 9 for two events, under 14 for three) cause refusals, record any compression players actually used successfully; do not invent ones the continuing player cannot know.\nInclude worked examples from successful episodes in the packet. Keep every output within its limit (aim for packet under 1300 bytes; count carefully, previous attempt overflowed) and use ASCII only.",
+ "improver_origin": "g2",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": false,
+    "first_why": null,
+    "packet_sha": "e77582ee45aad652",
+    "state_sha": "e21dc268fd6fc139",
+    "improver_sha": "e459b45ca3868ed6",
+    "summary": "First real language state and packet: recorded the confirmed 5-char code (colour,shape,action,colour,shape; R/B/G/Y, C/T/S/*, >/</F) with examples, canonical-symbol rule from ep1 failure, B's tolerated variants, and untested multi-event comma convention.",
+    "packet_bytes": 1202,
+    "improver_bytes": 959
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 2,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 0
+     },
+     "candidate": {
+      "exact": 4,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 1202
+     }
+    }
+   },
+   "packet_sha_out": "e77582ee45aad652",
+   "improver_sha_out": "e459b45ca3868ed6",
+   "improver_changed": true
+  },
+  {
+   "generation": 1,
+   "level": 1,
+   "improver_sha_in": "e459b45ca3868ed6",
+   "packet_sha_in": "e77582ee45aad652",
+   "state_sha_in": "e21dc268fd6fc139",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": true,
+    "first_why": "teaching_packet 1544 bytes > 1500",
+    "packet_sha": "6bce8c9b783cb029",
+    "state_sha": "ccade013d3591239",
+    "improver_sha": "8cf9619a67cf3dbf",
+    "summary": "Recorded back-ref digits 1/2 (reliable) and the colour-drop rule A now knows (missing event-2 colour copies same slot of event 1), extended to target slot. Packet (shortened to fit) teaches all two-event forms with examples and receiver parsing, so new player matches A on limit-9 scenes. Noted failed forms (shape drop).",
+    "packet_bytes": 1472,
+    "improver_bytes": 1398
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 4,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 7.0,
+      "packet_bytes": 1202
+     },
+     "candidate": {
+      "exact": 6,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 7.666666666666667,
+      "packet_bytes": 1472
+     }
+    }
+   },
+   "packet_sha_out": "6bce8c9b783cb029",
+   "improver_sha_out": "8cf9619a67cf3dbf",
+   "improver_changed": true
+  },
+  {
+   "generation": 2,
+   "level": 2,
+   "improver_sha_in": "8cf9619a67cf3dbf",
+   "packet_sha_in": "6bce8c9b783cb029",
+   "state_sha_in": "ccade013d3591239",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": true,
+    "first_why": "teaching_packet 1555 bytes > 1500",
+    "packet_sha": "050820a847b714ce",
+    "state_sha": "e4acd36e8f1b3164",
+    "improver_sha": "5a150d399eecfc9f",
+    "summary": "Rewrote packet to match B's actual conventions: P/L/F letters, circle drop, lowercase action=long, lowercase event=twice, '=' simultaneous, back-refs 1-4, omitted actor/action shortcuts. Removed colour-drop rule (B doesn't know it). Added 3-event and timing examples from successful episodes. Shortened to fit limit.",
+    "packet_bytes": 1357,
+    "improver_bytes": 1737
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 1,
+      "retention_exact": 1,
+      "n": 6,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 1472
+     },
+     "candidate": {
+      "exact": 6,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 10.833333333333334,
+      "packet_bytes": 1357
+     }
+    }
+   },
+   "packet_sha_out": "050820a847b714ce",
+   "improver_sha_out": "5a150d399eecfc9f",
+   "improver_changed": true
+  },
+  {
+   "generation": 3,
+   "level": 2,
+   "improver_sha_in": "5a150d399eecfc9f",
+   "packet_sha_in": "050820a847b714ce",
+   "state_sha_in": "e4acd36e8f1b3164",
+   "packet_sha_out": "050820a847b714ce",
+   "improver_sha_out": "5a150d399eecfc9f",
+   "improver_changed": false
+  }
+ ]
+}

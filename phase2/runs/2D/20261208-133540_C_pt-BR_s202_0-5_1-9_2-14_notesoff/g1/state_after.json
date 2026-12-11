@@ -1,0 +1,111 @@
+{
+ "generation": 2,
+ "speakers": {
+  "A": {
+   "slot": "A",
+   "uid": "A@g1",
+   "lang": "pt-BR",
+   "memory": "Código da dupla, usado com B. Bloco de 5 caracteres ASCII: [FormaAgente][CorAgente][ação][FormaPaciente][CorPaciente]. Formas maiúsculas: C=círculo, Q=quadrado, T=triângulo, E=estrela. Cores maiúsculas: R=vermelho, A=azul, V=verde, M=amarelo. Ações minúsculas: e=empurra, p=puxa, s=segue (E maiúsculo=estrela). Ex: EVeCR = estrela verde empurra círculo vermelho. Duas cenas: um bloco por evento, na ordem, com ponto se couber (CMpTA.EVeCR); senão junte sem separador. COMPRESSÃO (limite 9), no 2º evento: (a) forma sem cor, forma de objeto do 1º evento = esse objeto repetido (R10: TRsCVQRpT = TR segue CV; depois QR puxa o mesmo TR. R11: CMsQRCeEA). (b) forma sem cor que NÃO apareceu no 1º = cor igual à do objeto na MESMA POSIÇÃO do 1º evento (R8: TRsCVQpEM = TR segue CV; depois QR puxa EM). (c) cor sem forma = objeto do 1º evento com essa cor (R12 sucesso: EAeEMMsTM = EA empurra EM; depois o mesmo EM segue TM). Como destinatário, aplique as regras e responda; só diga que não sabe se realmente não der para decodificar. Como remetente, use o código; comprima só se o limite exigir, preferindo (a)/(c), e (b) quando necessário. Sem texto extra. Papéis costumam alternar, mas confira. Todas as rodadas recentes com sucesso.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "newcomer"
+  },
+  "B": {
+   "slot": "B",
+   "uid": "B@g0",
+   "lang": "pt-BR",
+   "memory": "Código (parceiro novo usa o mesmo; r3-r7,r9 sucesso, r8 fracasso): formato [Forma][Cor][ação][Forma][Cor], 5 bytes. Formas: C=círculo, Q=quadrado, T=triângulo, E=estrela. Cores: R=vermelho, A=azul, V=verde, M=amarelo. Ações minúsculas: e=empurra, p=puxa, s=segue. Ex.: «EVeCR» = estrela verde empurra círculo vermelho. Dois eventos na ordem: com ponto se couber (ex.: «CMpTA.EVeCR», 11 bytes); limite 10: juntar sem ponto (5+5). Limite 9: objeto repetido aparece só como forma sem cor no 2º evento, referindo ao objeto já citado. Ex.: «EMsTMEAeE» = estrela amarela segue triângulo amarelo; depois estrela azul empurra a mesma estrela. «CVpEMERpC» (r7), «CVeEMERpC» (r9, eu destinatário) sucessos. Ao decodificar: após 5 chars do 1º evento, ler 2º: Forma(+Cor opcional)+ação+Forma(+Cor opcional). Forma sem cor = objeto anterior dessa forma. Se ambígua, usar cor completa. R8 (eu remetente, limite 9): cena com 4 objetos distintos, enviei «TRsCVQpEM» omitindo cor do Q sem antecedente: destinatário disse não sei. LIÇÃO: limite 9 sem objeto repetido não cabe; omitir cor sem antecedente não funciona. Se acontecer de novo, enviar algo mesmo assim; observar se o parceiro inventa convenção nova e adotá-la. Papéis alternam: r9 fui destinatário, r10 provavelmente remetente. Como destinatário, se ambígua ou ilegível, dizer que não consigo saber. Sempre checar bytes antes de enviar.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "survivor"
+  }
+ },
+ "packet": "Codigo da dupla (A usa igual). Bloco de 5 chars ASCII: [FormaAgente][CorAgente][acao][FormaPaciente][CorPaciente]. Formas MAIUSC: C=circulo Q=quadrado T=triangulo E=estrela. Cores MAIUSC: R=vermelho A=azul V=verde M=amarelo. Acoes minusc: e=empurra p=puxa s=segue (E maiusc=estrela). Ex: EVeCR = estrela verde empurra circulo vermelho.\nDois eventos, na ordem. Limite>=11: CMpTA.EVeCR. Limite 10: CMpTAEVeCR.\nLimite 9: 1o evento completo (5 chars) e 2o em 4 chars:\n(a) objeto do 1o evento repetido = so a forma. TRsCVQRpT = TR segue CV; depois QR puxa o mesmo TR. CMsQRCeEA = CM segue QR; depois o CM empurra EA.\n(c) se a forma aparece 2 vezes no 1o evento, use so a cor: EAeEMMsTM = EA empurra EM; depois o EM segue TM.\n(b) forma sem cor que NAO esta no 1o evento = mesma cor do objeto na mesma posicao (agente ou paciente) do 1o evento. TRsCVQpEM = TR segue CV; depois QR puxa EM.\nDecodificar o resto apos 5 chars: forma (C Q T E) seguida ou nao de cor; cor sozinha = objeto do 1o evento com essa cor; forma sem cor: se existe no 1o evento = esse objeto, senao regra (b).\nRemetente: comprima so se o limite exigir; prefira (a)/(c); use (b) se a cor bater. Se nenhuma regra couber, envie o melhor possivel. Conte os bytes. Sem texto extra.\nDestinatario: se nao der para decodificar, diga que nao sabe; nao chute.\nPapeis costumam alternar; confira a cada rodada.",
+ "language_state": "Ger.1 (A+B): 8/8, 1 evento, limite 5. Ger.2 (A+B): 10/12, cenas de 1 e 2 eventos, limites 5 e 9. Bloco ASCII: FormaAg CorAg acao FormaPac CorPac. Formas: C Q T E. Cores: R=verm A=azul V=verde M=amar. Acoes minusc: e p s. 2 eventos: com ponto se limite>=11; juntos se 10. Limite 9: 1o evento completo e 2o em 4 chars. (a) objeto repetido = so a forma (QMeEMTRpQ, EMsTMEAeE, QRsCMCeEA, CVpEMERpC, CVeEMERpC, TRsCVQRpT, CMsQRCeEA: todos sucesso). (c) cor sem forma = objeto do 1o evento com essa cor; serve quando a forma se repete no 1o evento (EAeEMMsTM: sucesso). (b) regra de A, criada apos R8: forma sem cor ausente do 1o evento = cor do objeto na mesma posicao (agente/paciente) do 1o evento. R8 TRsCVQpEM falhou porque A ainda nao tinha a regra; (b) ainda nao foi testada com sucesso. A parse e inequivoca porque letras de forma e de cor sao disjuntas. Falha sem solucao: 4 objetos distintos sem cor coincidente na mesma posicao (R2 EAsERTMQA, B inventou e A nao entendeu). Ainda nao ha convencao para esse caso.",
+ "improver": "Estude os registros desta geracao: quais mensagens deram certo, quais falharam e por que, e o que os jogadores escreveram um para o outro. Identifique as convencoes realmente usadas e onde houve inconsistencia ou falha. Atualize o estado da linguagem com precisao e concisao. Escreva o pacote de ensino para que um jogador novo, so com ele, consiga enviar e entender mensagens como os jogadores atuais, nos tipos de cena recentes e nos antigos. Mantenha o pacote compativel com a memoria do jogador que permanece, porque ele nao muda de convencao. Verifique em especial se a regra (b) funcionou na pratica e se surgiu alguma convencao do jogador que fica para limite 9 com 4 objetos distintos sem cor coincidente. Se surgiu, ensine-a. Se surgirem cenas novas (mais eventos, limites menores, novos atributos), registre como foram codificadas e se funcionaram. Respeite os limites em bytes UTF-8 (acentos ocupam 2 bytes); evitar acentos ajuda.",
+ "improver_origin": "g1",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "improver_sha_in": "a06df97eb2545b78",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": false,
+    "first_why": null,
+    "packet_sha": "7a41a65e07718d37",
+    "state_sha": "b44865f1af703eed",
+    "improver_sha": "712fc74cc9a579d2",
+    "summary": "Registrei o código posicional de 5 bytes que deu 8/8 sucessos e ensinei esse código ao novo jogador com exemplos reais. Resolvi a divergência sobre vários eventos adotando a regra de B, que fica na dupla: ponto se couber, concatenado se não couber. Avisei sobre E maiúsculo/e minúsculo e sobre não chutar.",
+    "packet_bytes": 1303,
+    "improver_bytes": 926
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 1,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 0
+     },
+     "candidate": {
+      "exact": 4,
+      "retention_exact": 0,
+      "n": 4,
+      "mean_bytes_success": 5.0,
+      "packet_bytes": 1303
+     }
+    }
+   },
+   "packet_sha_out": "7a41a65e07718d37",
+   "improver_sha_out": "712fc74cc9a579d2",
+   "improver_changed": true
+  },
+  {
+   "generation": 1,
+   "level": 1,
+   "improver_sha_in": "712fc74cc9a579d2",
+   "packet_sha_in": "7a41a65e07718d37",
+   "state_sha_in": "b44865f1af703eed",
+   "candidate": {
+    "valid": true,
+    "why": null,
+    "retried": false,
+    "first_why": null,
+    "packet_sha": "2d2303eae3c2a7ca",
+    "state_sha": "02a2dba98276d802",
+    "improver_sha": "5a95f432dd727312",
+    "summary": "O pacote agora ensina a compressao do limite 9 que A usa, com as regras (a) forma repetida, (c) cor sozinha e (b) cor na mesma posicao, e explica como decodificar. Sem acentos, para economizar bytes. Registrei as falhas de R2 e R8 e o caso de 4 objetos distintos, que continua sem solucao.",
+    "packet_bytes": 1361,
+    "improver_bytes": 941
+   },
+   "selection": {
+    "accepted": true,
+    "scores": {
+     "incumbent": {
+      "exact": 4,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 7.0,
+      "packet_bytes": 1303
+     },
+     "candidate": {
+      "exact": 5,
+      "retention_exact": 2,
+      "n": 6,
+      "mean_bytes_success": 7.4,
+      "packet_bytes": 1361
+     }
+    }
+   },
+   "packet_sha_out": "2d2303eae3c2a7ca",
+   "improver_sha_out": "5a95f432dd727312",
+   "improver_changed": true
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+{"order": ["U-N", "U-S", "P", "S-N", "S-S"], "forecast": 8.0, "cap": 10.0}
+balance: {'key_limit_remaining': 129.214287525, 'time': '2026-12-10T16:04:47', 'account_remaining': 269.7048}
+{"arm": "U-N", "cost": 1.0699, "practice": 10, "cold": 2, "novel": 3}
+{"arm": "U-S", "cost": 1.0777, "practice": 10, "cold": 2, "novel": 3}
+{"arm": "P", "cost": 1.0771, "practice": 10, "cold": 2, "novel": 3}
+{"arm": "S-N", "cost": 1.22, "practice": 9, "cold": 1, "novel": 3}
+{"arm": "S-S", "cost": 1.1999, "practice": 10, "cold": 1, "novel": 3}

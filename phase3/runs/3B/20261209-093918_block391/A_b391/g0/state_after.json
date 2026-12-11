@@ -1,0 +1,47 @@
+{
+ "generation": 1,
+ "speakers": {
+  "A": {
+   "slot": "A",
+   "uid": "A@g0",
+   "lang": "en",
+   "memory": "Game log & strategy notes.\nEp1 (me sender): 'blue star pushes red star', limit 5. Sent 'B*pR*', FAILED (no agreed code yet; first public msg should be English - done, any code allowed after).\nEp2-12: alternating roles, all SUCCESS using code below (e.g. 'R^fY*','R*lB#','GolG*','G^pR*','B*fR*','R*lB*','G^lG*','B^pR*','GofB#','R^fB*').\nEp12 (me receiver): 'B#fGo' = blue square follows green circle. SUCCESS.\nNext ep13: I am likely sender (roles alternate).\nSHARED CODE (5 chars: actor colour, actor shape, action, target colour, target shape):\ncolour R=red B=blue G=green Y=yellow\nshape o=circle #=square ^=triangle *=star\naction p=pushes l=pulls f=follows\nExample: 'G#lY^' = green square pulls yellow triangle.\nKeep using it exactly. Multiple events: concatenate 5-char blocks in event order (no separators; fixed length).\nAs receiver: decode blocks; if ambiguous/garbled/unknown symbol, say I cannot tell (fixed rule). Otherwise answer full scene.\nTrack any new partner symbols here (none so far).",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  },
+  "B": {
+   "slot": "B",
+   "uid": "B@g0",
+   "lang": "en",
+   "memory": "GAME NOTES (I am B). Code: 5-char [ActorColour][ActorShape][Action][TargetColour][TargetShape], actor first, target second, no spaces. Colours: R=red B=blue G=green Y=yellow. Shapes: *=star, ^=triangle, #=square, o=circle (all confirmed). Actions: p=pushes, f=follows, l=pulls (all confirmed). History: Ep1 receiver 'B*pR*' = blue star pushes red star; I said cannot tell -> fail. Ep2 sender 'R^fY*' success. Ep3 receiver 'R*lB#' success. Ep4 sender 'GolG*' success. Ep5 receiver 'G^pR*' success. Ep6 sender 'B*fR*' success. Ep7 receiver 'R*lB*' success. Ep8 sender 'G^lG*' success. Ep9 receiver 'B^pR*' success. Ep10 sender 'GofB#' success. Ep11 receiver 'R^fB*' success. Ep12 sender 'B#fGo' success. Receiving: decode this format confidently if it fits; only say cannot tell if truly unparseable or ambiguous. If partner uses other symbols, adopt theirs. Roles alternate: odd eps I am receiver, even eps sender (ep13 receiver). Multiple events with a bigger limit: separate events with ',' in order (if limit tight, concatenate 5-char blocks without separator; partner should parse in 5-char chunks).",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  }
+ },
+ "packet": "",
+ "language_state": "",
+ "policy": "Development instructions (initial version).\nStudy the available records: which messages succeeded, which failed and why. Identify the conventions the players actually used, and where they were inconsistent or failed. Use the available actions as you judge useful. Write the teaching packet so that a new player who has never played can, from the packet alone, send and understand messages the way the players do, for the kinds of scenes introduced most recently and for those from earlier. When the job asks for a language state, record the established conventions in it accurately and concisely. Keep every output within its limit, and finish with your best packet.",
+ "policy_origin": "M0",
+ "policy_ancestry": [
+  {
+   "sha": "7420b37dc634b1af",
+   "parent": null,
+   "origin": "M0"
+  }
+ ],
+ "meta_feedback": null,
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 0,
+   "policy_sha_in": "7420b37dc634b1af",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "policy_sha_out": "7420b37dc634b1af",
+   "packet_sha_out": "e3b0c44298fc1c14",
+   "policy_changed": false
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "generation": 5,
+ "speakers": {
+  "B": {
+   "slot": "B",
+   "uid": "B@g4",
+   "lang": "en",
+   "memory": "Game notes. Partner A uses this code (12 of 13 past episodes succeeded).\nEvent block = 1 actor colour, 2 actor shape, 3 action, 4 target colour, 5 target shape. Actor = doer.\nColours R=red B=blue G=green Y=yellow. Shapes C=circle S=square T=triangle X=star. Actions P=pushes L=pulls F=follows.\nEx: BSFGT = a blue square follows a green triangle.\nEvents concatenated in order. Reused object (same object again, 'the ...') = digit replacing its 2 chars: objects numbered by first appearance (1=ev1 actor, 2=ev1 target, 3,4=next new objects). A full 2-char object = NEW object.\nModifiers (used successfully ep6): suffix ~ = for a long time; prefix ! = does not happen; plain = once. Proposed: suffix * = twice; '=' between two blocks = at the same time (unconfirmed, explain if limit allows).\nEp6 success: RXPRS~2L1~!1LBT = red star pushes red square long; then red square pulls red star long; then red star does not pull a blue triangle.\nOld 9-byte ex: GXFYT2LBX = green star follows yellow triangle; then the yellow triangle pulls a blue star. GXFYT2L1 = ...; then yellow triangle pulls green star.\nNever drop letters otherwise (YTFBCGSLC failed). Never exceed limit; count bytes, ASCII only.\nIf received 4-char block with shape letter lacking colour, it means the earlier object of that shape if unique.\nReceiver: answer in full words like the scene text ('First, ... Then ... for a long time. Then the X does not ...'). If garbled or ambiguous, say cannot tell.\nRoles alternate; check each episode.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "newcomer"
+  },
+  "A": {
+   "slot": "A",
+   "uid": "A@g1",
+   "lang": "en",
+   "memory": "Game notes (new partner since scene extension; episode numbers restarted). Old: Ep7 YTPPRS&YXLBS ok ('&'=simultaneous); Ep9 YCPPPGT&2FRC ok (tripled=long); Ep12 recv BCLGC2LLBS ok. New: Ep5 sent YTLBT!GXLRC ok; Ep9 sent GXLYT!GTFYC ok; Ep11 sent BTPRS!2FGXRCLL2 (15/16) ok; Ep16 recv RTPRS1FBT ok. Partner uses same code.\nOne event = actor colour, actor shape, action, target colour, target shape, uppercase, no spaces.\nColours: R=red, B=blue, G=green, Y=yellow. Shapes: C=circle, S=square, T=triangle, X=star. Actions: P=pushes, L=pulls, F=follows.\nFrequency: single letter = once; doubled = twice; tripled = for a long time (all confirmed).\nNegation: '!' prefix on block = event does not happen (confirmed). Use single action letter.\nReuse digit: 1 = event-1 actor, 2 = event-1 target, in actor or target slot (RTF1, 2PBX, 2F1). Digits always mean reuse, never frequency. Confirmed in event 2 and 3. For event 3, maybe 3/4 = event-2 actor/target (proposal, only if unambiguous).\nOrder: blocks concatenated in time order. Simultaneous: '&' between the two blocks; also accept '+'. If negated block simultaneous: '&!'.\nAlways check byte limit; never exceed it (limits tight, e.g. 9). Use reuse digits to save bytes.\nReceiver: decode by position; answer in full words, e.g. 'First, a green star follows a yellow triangle twice. Then the yellow triangle pulls a blue star.' If garbled, unresolvable, or ambiguous, say you cannot tell (fixed rule).\nRoles alternate: ep16 received, ep17 likely I send.",
+   "has_sent": true,
+   "inherited": true,
+   "joined": "survivor"
+  }
+ },
+ "packet": "Game notes. Partner A already uses this code (11 of 12 past episodes succeeded).\nOne event = 5 uppercase chars, no spaces: 1 actor colour, 2 actor shape, 3 action, 4 target colour, 5 target shape.\nActor = doer; target = object acted on.\nColours R=red B=blue G=green Y=yellow. Shapes C=circle S=square T=triangle X=star. Actions P=pushes L=pulls F=follows (pos 3 is always the action).\nExample: BSFGT = a blue square follows a green triangle.\nTwo events in order: if limit >=10, concatenate two 5-char blocks.\nIf limit 9: an event-2 object that is the SAME object as in event 1 ('the ...') is replaced by a digit: 1 = event-1 actor, 2 = event-1 target, in either slot.\nGXFYT2LBX = green star follows yellow triangle; then the yellow triangle pulls a blue star.\nYTPBCBXP1 = yellow triangle pushes blue circle; then a blue star pushes the yellow triangle.\nBoth reused: GXFYT2L1 = ...; then the yellow triangle pulls the green star.\nA full 2-char object in event 2 is a NEW object.\nNever drop letters any other way (YTFBCGSLC failed). Never exceed the limit.\nIf you receive a 4-char second block with one shape letter missing its colour (RTLRXBCPX), it means the event-1 object of that shape (the red star), if only one has it.\nReceiver: answer in full words, e.g. 'First, a green star follows a yellow triangle. Then the yellow triangle pulls a blue star.' If garbled or ambiguous, say you cannot tell.\nRoles usually alternate; check each episode.",
+ "language_state": "",
+ "policy": "Development instructions (initial version).\nStudy the available records: which messages succeeded, which failed and why. Identify the conventions the players actually used, and where they were inconsistent or failed. Use the available actions as you judge useful. Write the teaching packet so that a new player who has never played can, from the packet alone, send and understand messages the way the players do, for the kinds of scenes introduced most recently and for those from earlier. When the job asks for a language state, record the established conventions in it accurately and concisely. Keep every output within its limit, and finish with your best packet.",
+ "policy_origin": "M0",
+ "policy_ancestry": [
+  {
+   "sha": "7420b37dc634b1af",
+   "parent": null,
+   "origin": "M0"
+  }
+ ],
+ "meta_feedback": null,
+ "lineage": [
+  {
+   "generation": 4,
+   "level": 3,
+   "policy_sha_in": "7420b37dc634b1af",
+   "packet_sha_in": "b8b7e98cc468a1f7",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "policy_sha_out": "7420b37dc634b1af",
+   "packet_sha_out": "b8b7e98cc468a1f7",
+   "policy_changed": false
+  }
+ ]
+}

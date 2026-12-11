@@ -1,0 +1,39 @@
+{
+ "generation": 1,
+ "speakers": {
+  "A": {
+   "slot": "A",
+   "uid": "A@g0",
+   "lang": "en",
+   "memory": "Code (shared, works both ways; successes in ep1,2,4,6,7,9,10): event = ColourShape action ColourShape manner. Colour: R,B,G,Y (uppercase). Shape: o circle, s square, t triangle, * star. Action: p push, u pull, f follow. Manner: none = once, 2 = twice, L = long time. Joiners: & = same time, ; = then. If over the limit, omit ';' (no joiner means sequential), since each event starts with an uppercase colour. No spaces. Examples: ep7 Y*fGs;Y*pRt2. Ep6 YofYt&R*pY*2. Ep4 YtuGt.\nShortcuts the partner used that worked: ep10 'BsuGsGspGt&Yt2'. Here, after '&', 'Yt2' (an object plus manner, with no subject and no action) means the same subject and action as the previous event with a new object. Ep9 'RsfGsR*u' dropped the final object, and the partner inferred it as the previous object. Both decoded successfully, so I may use them when the message is over the limit.\nFailures: ep3 (3 sequential events overflowed the limit; dropping info failed), ep5 (an ad-hoc shortcut failed), ep8 (truncated message; I correctly said cannot tell).\nPolicy: send the full encoding if it fits. Otherwise drop ';' first, then use the ep10 '&' shortcut, then drop the final object if it repeats an earlier one. As receiver: decode strictly, accepting the known shortcuts above; if the message is still ambiguous, say cannot tell. Answer order for '&' events does not matter. The note budget is exhausted, so send empty notes.",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  },
+  "B": {
+   "slot": "B",
+   "uid": "B@g0",
+   "lang": "en",
+   "memory": "Protocol (agreed, from partner): Event = Colour(R/B/G/Y)+shape(o circle,s square,t triangle,* star) + action(p push,u pull,f follow) + Colour+shape + manner(none=once,2=twice,L=long). Joiners: & = same time, ; = then (sequential). Example: RspBo2;GtfY* = red square pushes blue circle twice, then green triangle follows yellow star once. Successes: Ep1 R*pY*L&YofYt, Ep2 Y*fGs2;Y*pRt, Ep4 YtuGt, Ep6 (me sender) YofYt&R*pY*2, Ep7 Y*fGs;Y*pRt2, Ep9 RsfGsR*u (=Rs follows Gs; R* pulls Gs), Ep10 (me sender) BsuGsGspGt&Yt2 (=Bs pulls Gs; then Gs pushes Gt & same time Gs pushes Yt twice).\nCOMPRESSION (decode these, don't say cannot tell if reading is unique):\n- ';' omitted: back-to-back events = sequential.\n- Ep3 FAILED: YtuB*2Y*fGtR*u = Yt pulls B* twice; Y* follows Gt LONG; R* pulls Gt. Obj+Act with no patient = patient same as previous event's patient. (L was dropped - maybe error.)\n- Ep5 FAILED: BsuGsGspGt;Yt2 = Bs pulls Gs; Gs pushes Gt; Gs pushes Yt twice. Fragment of only object(+manner) = same agent AND action as previous event, new patient.\n- Chain shortcut: Obj Act Obj Act Obj... = patient of one event is agent of next (Ep10 BsuGsGspGt).\nParse tip: tokens are colour+shape pairs and action letters p/u/f.\nAs sender: use full form when it fits; compress only when over limit; never drop manner markers. Notes budget exhausted; send no notes.",
+   "has_sent": true,
+   "inherited": false,
+   "joined": "fresh"
+  }
+ },
+ "packet": "",
+ "language_state": "",
+ "improver": "Development instructions (initial version).\nStudy this generation's records: which messages succeeded, which failed and why, and what the players wrote to each other. Identify the conventions the players actually used, and where they were inconsistent or failed. Update the language state so that it records the established conventions accurately and concisely. Write the teaching packet so that a new player who has never played can, from the packet alone, send and understand messages the way the current players do, for the kinds of scenes introduced most recently and for those from earlier generations. Keep every output within its limit.",
+ "improver_origin": "M0",
+ "lineage": [
+  {
+   "generation": 0,
+   "level": 2,
+   "improver_sha_in": "9d7c1510c34418f6",
+   "packet_sha_in": "e3b0c44298fc1c14",
+   "state_sha_in": "e3b0c44298fc1c14",
+   "packet_sha_out": "e3b0c44298fc1c14",
+   "improver_sha_out": "9d7c1510c34418f6",
+   "improver_changed": false
+  }
+ ]
+}

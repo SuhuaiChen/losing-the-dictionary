@@ -1,0 +1,169 @@
+{
+ "generation": 2,
+ "level": 2,
+ "cold_start": {
+  "n": 4,
+  "exact": 4,
+  "over_budget": 0,
+  "abstained": 0,
+  "errors": {},
+  "mean_bytes": 11.5
+ },
+ "adaptation": {
+  "n": 14,
+  "exact": 11,
+  "over_budget": 3,
+  "abstained": 0,
+  "errors": {
+   "budget_violation": 3
+  },
+  "mean_bytes": 11.3
+ },
+ "audit_retention": {
+  "n": 4,
+  "exact": 2,
+  "over_budget": 2,
+  "abstained": 0,
+  "errors": {
+   "budget_violation": 2
+  },
+  "mean_bytes": 7.5
+ },
+ "audit_novel": {
+  "n": 8,
+  "exact": 6,
+  "over_budget": 2,
+  "abstained": 0,
+  "errors": {
+   "budget_violation": 2
+  },
+  "mean_bytes": 12.6
+ },
+ "audit_novel_strata": {
+  "novel_instance": {
+   "n": 8,
+   "exact": 6,
+   "over_budget": 2,
+   "abstained": 0,
+   "errors": {
+    "budget_violation": 2
+   },
+   "mean_bytes": 12.6
+  }
+ },
+ "audit_common": {
+  "n": 3,
+  "exact": 3,
+  "over_budget": 0,
+  "abstained": 0,
+  "errors": {},
+  "mean_bytes": 5.0
+ },
+ "probes": [
+  {
+   "probe": "missing",
+   "error": "abstained",
+   "abstained": true
+  }
+ ],
+ "transition": {
+  "meta_selection": {
+   "accepted": false,
+   "reason": "candidate identical to parent",
+   "parent_total": 0,
+   "candidate_total": null,
+   "parent": [
+    {
+     "job": "replay/2B/B_s151/g2",
+     "family": "replay",
+     "policy_sha": "7420b37dc634b1af",
+     "valid": true,
+     "why": null,
+     "actions": [
+      "inspect_records",
+      "draft_packet",
+      "finish"
+     ],
+     "tests": [],
+     "eval": {
+      "exact": 0,
+      "n": 8,
+      "errors": {
+       "budget_violation": 1,
+       "abstained": 7
+      }
+     },
+     "calls": 3,
+     "cost_usd": 0.0,
+     "packet_bytes": 8,
+     "packet_sha": "3941fb0d097b7582"
+    },
+    {
+     "job": "selection/repair/39130",
+     "family": "repair",
+     "policy_sha": "7420b37dc634b1af",
+     "valid": true,
+     "why": null,
+     "actions": [
+      "inspect_records",
+      "draft_packet",
+      "finish"
+     ],
+     "tests": [],
+     "eval": {
+      "exact": 0,
+      "n": 8,
+      "errors": {
+       "abstained": 8
+      }
+     },
+     "calls": 3,
+     "cost_usd": 0.0,
+     "packet_bytes": 4,
+     "packet_sha": "ef875a1705a5fdac"
+    }
+   ],
+   "candidate": null
+  },
+  "community_selection": {
+   "accepted": false,
+   "scores": {
+    "incumbent": {
+     "exact": 3,
+     "retention_exact": 1,
+     "n": 6,
+     "mean_bytes_success": 9.333333333333334,
+     "packet_bytes": 8
+    },
+    "candidate": {
+     "exact": 3,
+     "retention_exact": 1,
+     "n": 6,
+     "mean_bytes_success": 9.333333333333334,
+     "packet_bytes": 8
+    }
+   }
+  },
+  "self_edit": {
+   "valid": true,
+   "why": null,
+   "sha": "7420b37dc634b1af",
+   "parent_sha": "7420b37dc634b1af",
+   "unchanged": true,
+   "description": "mock edit"
+  }
+ },
+ "failures": {
+  "memory_rewrites": 28,
+  "memory_rejected": 0,
+  "refusals": {},
+  "call_errors": {},
+  "invalid_sender_output": 0,
+  "invalid_receiver_output": 0,
+  "over_budget": 7,
+  "abstained": 1,
+  "wrong_answer": 0,
+  "policy_invalid_steps": 0,
+  "self_edit_invalid": 0
+ }
+}

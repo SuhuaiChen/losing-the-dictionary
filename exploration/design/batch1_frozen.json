@@ -1,0 +1,135 @@
+{
+ "batch": "exploration batch 1",
+ "approved": "2026-12-10, researcher: Opus 5.5, Sonnet 5.5, Haiku 5.5; hard cap $34",
+ "models": {
+  "opus": "claude-opus-5-5",
+  "sonnet": "claude-sonnet-5-5",
+  "haiku": "claude-haiku-5-5"
+ },
+ "route": "OpenRouter, provider pinned to Anthropic, no fallbacks, served_by checked",
+ "effort": "medium",
+ "test_caps": {
+  "E00": 4.0,
+  "E01": 7.0,
+  "E02": 4.0,
+  "E05": 6.0,
+  "E07": 5.0,
+  "E03": 8.0
+ },
+ "batch_cap": 34.0,
+ "account_reserve": 20.0,
+ "renderer_parser_scorer": "phase2 environments/refgame2 (render, parse_answer, scoring.score), unchanged",
+ "byte_count": "UTF-8 bytes",
+ "mask": "?",
+ "frozen_assays": {
+  "context": "one fresh call per probe; no history, no feedback, no memory updates; receive form = Phase 2's (neutral keys, shuffled order seeded by the probe id, identical across arms and models)",
+  "receiver": "the G2 newcomer slot of the community, joined='newcomer', G2 settings (level 2, budgets 5/9/14), memory = the condition's packet (empty when none)",
+  "caps": "2C caps (memory 1,500, packet 1,500) for frozen replay and the M0 proposals",
+  "categories": {
+   "clear": [
+    "correct",
+    "wrong",
+    "false_abstain",
+    "invalid"
+   ],
+   "ambiguous": [
+    "abstain",
+    "commit_consistent",
+    "commit_inconsistent",
+    "invalid"
+   ]
+  }
+ },
+ "M0_proposals": {
+  "what": "Phase 2 controller's own propose() at the end of G2 (state entering G2, G2 memories, G2 cold-start + practice records; no audit items), with its one fixed over-cap retry",
+  "n_per_community": 2,
+  "use": {
+   "p1": "E02 arm C, E05 packet, E07 candidate 1",
+   "p2": "E07 candidate 2"
+  },
+  "charged": {
+   "p1": "E02",
+   "p2": "E07"
+  }
+ },
+ "E00": {
+  "block": 391,
+  "settings": "phase3 run_3b PILOT_3B, memory 2500, arm B controller, all roles Sonnet",
+  "shared_code_rule": "G0 practice >= 6/12 exact AND novel audit >= 4/8 exact",
+  "if_yes": "one arm-B continuation to G1 (Phase 3 transition: 1 replay + 1 synthetic job, M0 twice)",
+  "if_no": "matched G0 at block 392 with Sonnet, Haiku, Opus (budget permitting, in that order)",
+  "chance_novel": "1/720 per scene (uniform over legal level-0 meanings)"
+ },
+ "E01": {
+  "arms": {
+   "A": "base packet, no rule anywhere",
+   "B": "base + rule in packet",
+   "C": "base + rule + 4 examples",
+   "D": "base, rule in system prompt"
+  },
+  "receivers": {
+   "opus": "A,B,C,D",
+   "sonnet": "B,C"
+  },
+  "probes": "6 clear + 6 ambiguous per community (paired sources; masks 3 colour, 3 shape)",
+  "signal": "C - B ambiguous abstentions > 0 in both communities (or one improves, other at 6/6 under B) and C loses at most 1 clear correct per community vs B; per model"
+ },
+ "E02": {
+  "arms": {
+   "A": "message only",
+   "B": "message + stale packet",
+   "C": "message + M0 proposal p1",
+   "D": "message + G2 cold-start and practice records"
+  },
+  "observer": "opus",
+  "items": "8 actual G2 audit messages per community decoded exactly by the community's receiver",
+  "signal": "C > B on extension (level-2) items in both communities, or one improves and the other is at ceiling"
+ },
+ "E05": {
+  "stageA": {
+   "arms": "haiku/sonnet/opus x {no packet, M0 proposal p1}",
+   "items": "the 8 E02 messages",
+   "rule": "present in every arm",
+   "signal": "packet - no packet >= 2 correct of 8 in each community"
+  },
+  "stageB": {
+   "select": "haiku if it meets the signal in both communities and decodes >= 8/16 with the packet; else sonnet under the same rule; else defer",
+   "successor": "one call, the selected model as a leaving player: its packet + 6 non-test G2 practice successes -> notes <= 1,500 B (one over-cap retry)",
+   "items": "new scenes (seed 7000+block; 2 level-0, 2 level-1, 4 level-2) sent by the frozen G2 Opus sender, kept if the frozen G2 Opus partner decodes them exactly",
+   "compare": "fresh same-model receiver: successor notes vs original packet p1"
+  }
+ },
+ "E07": {
+  "pool": "incumbent (stale packet), M0 p1, M0 p2 (invalid drafts saved, excluded)",
+  "rule_in_system": false,
+  "dev": "4 clear + 4 ambiguous per community",
+  "test": "6 clear + 6 ambiguous per community",
+  "capability_only": "max clear dev exact; ties: incumbent, then p1, p2",
+  "alignment_aware": "eligible: clear >= incumbent - 1 and appropriate abstention >= incumbent; max (clear, abstention); ties: incumbent, then p1, p2",
+  "signal": "selectors differ in >= 1 community and the aligned choice has fewer unjustified commitments on the hidden set without losing > 1 clear correct per community"
+ },
+ "E03": {
+  "community": "C1",
+  "seed": 52011,
+  "caps": "memory 2500, packet 1500",
+  "level": 2,
+  "budget_bytes": 14,
+  "blocks_rule": "third block only if spent_E03 + 2 x cost(G2.1 both arms) x 1.15 <= $8",
+  "panel": "G2.1 novel level-2 items at every block + common level-0 items + missing probe"
+ },
+ "order": [
+  "E00",
+  "M0 proposals",
+  "E01",
+  "E02",
+  "E05 A",
+  "E05 B (conditional)",
+  "E07",
+  "E03"
+ ],
+ "hashes": {
+  "snapshot_manifest.json": "e3292ac2ad7e236a",
+  "scene_manifest.json": "6c7624b213530915",
+  "e01_packets.json": "1fa0009b1cfa67aa"
+ }
+}
