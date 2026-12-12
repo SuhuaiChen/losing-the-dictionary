@@ -161,7 +161,7 @@ def fig_worlds():
 # ------------------------------------------------------------------ 5 blind test (E12)
 def fig_blind():
     b = t(24, 34, "Without the rule, the test can barely see what the new note is worth", 17, INK, weight=700)
-    b += t(24, 54, "Newcomer accuracy in 33 real gatekeeper tests (Opus), old note → new note, replayed with only the rule changed", 12, MUTE)
+    b += t(24, 54, "Newcomer accuracy in 33 gatekeeper tests (Opus), old note → new note, with only the rule changed", 12, MUTE)
     x = lambda v: 200 + (v - 40) * 8.2
     for v in (40, 50, 60, 70, 80, 90, 100):
         b += line(x(v), 76, x(v), 214, LINE) + t(x(v), 232, f"{v}%", 11, MUTE, "middle")
@@ -199,7 +199,7 @@ def fig_capability():
 # ------------------------------------------------------------------ 7 tie rule
 def fig_tierule():
     b = t(24, 34, "The tie rule sets how many decisions flip, not whether the test is blind", 17, INK, weight=700)
-    b += t(24, 54, "New notes passed on, out of 33 replayed tests, under three ways of breaking ties (mean over 3 samples)", 12, MUTE)
+    b += t(24, 54, "New notes passed on, out of 33 tests, under three ways of breaking ties (mean over 3 samples)", 12, MUTE)
     rows = [("Ties keep the old note (ours)", 30.7, 19.7), ("Ties decided by a coin flip", 31.0, 24.8), ("Ties pass the new note", 33.0, 31.7)]
     x0, sc = 290, 10
     for i, (lab, a, z) in enumerate(rows):
@@ -350,7 +350,7 @@ def fig_where():
 # ------------------------------------------------------------------ 13 corrupted notes (E15)
 def fig_corrupted():
     b = t(24, 34, "A failed prediction: wrong notes are followed, and the test catches them", 17, INK, weight=700)
-    b += t(24, 54, "We swapped “red” and “blue” in the new note and replayed the newcomer readings.", 12, MUTE)
+    b += t(24, 54, "We swapped “red” and “blue” in the new note; everything else in the tests stayed the same.", 12, MUTE)
     b += t(24, 84, "Newcomer accuracy with the corrupted note", 13, INK, weight=700)
     rows = [("Opus, strict rule", 12, H), ("Opus, no rule", 13, N), ("Haiku, strict rule", 21, H), ("Haiku, no rule", 15, N)]
     for i, (lab, v, c) in enumerate(rows):
@@ -565,9 +565,9 @@ def fig_why_blind():
 # ------------------------------------------------------------------ 20 experiment map
 def fig_experiments():
     b = t(24, 36, "Six experiments, one question each", 18, INK, weight=700)
-    cards = [("E12", "Replay the test", "Re-ask every newcomer in 39 real gatekeeper tests, with the honesty sentence kept, softened, or deleted.", "Deleted: the note's measured value falls from 43 to 16 points."),
-             ("E13", "Run it live (×2)", "Copy 4 real lineages into an honest and a guessing world; run 3 more generations. Then repeat.", "First note dropped in 8 of 8 guessing lines; scores unchanged."),
-             ("E14", "A tester that can't guess", "Replay the tests with Claude Haiku, a weaker model, as the newcomer.", "Notes are valued again (kept 32 of 33), with or without the rule."),
+    cards = [("E12", "Change the sentence", "Ask the newcomer in 39 gatekeeper tests with the honesty sentence kept, softened, or deleted.", "Deleted: the note's measured value falls from 43 to 16 points."),
+             ("E13", "Run it live (×2)", "Continue 4 lineages in an honest and a guessing world for 3 more generations. Run twice.", "First note dropped in 8 of 8 guessing lines; scores unchanged."),
+             ("E14", "A tester that can't guess", "The same tests with Claude Haiku, a weaker model, as the newcomer.", "Notes are valued again (kept 32 of 33), with or without the rule."),
              ("E15", "Wrong notes", "Swap “red” and “blue” in the new note. Will guessers read past the error?", "No. They follow it and fail; the test rejects the bad note."),
              ("E16", "Haiku tester, live", "Guessing world, but the gatekeeper's newcomer is Haiku.", "Notes kept 4 of 4; but players still never admit doubt."),
              ("E17", "Read the language", "Edit distance, vocabulary and stability of every message, across generations.", "Snapshots look identical; history shows lost words.")]

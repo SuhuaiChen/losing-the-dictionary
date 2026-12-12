@@ -43,7 +43,7 @@ AI Alignment Hackathon Brazil 2026 · Track 1: Swarms & multi-agent
 
 | Main story | Going further |
 |---|---|
-| [1. The setup in one minute](#1-the-setup-in-one-minute) | [7. Explore the data](#7-explore-the-data-yourself) |
+| [1. The setup in one minute](#1-the-setup-in-one-minute) | [7. Explore the data](#7-explore-the-data-yourself) · [a linguist's view](#a-linguists-view-of-the-code) |
 | [2. How we tested it](#2-how-we-tested-it) | [8. Reproduce the results](#8-reproduce-the-results) |
 | [**3. Results**](#3-results) ← the main part | [9. Repository map](#9-repository-map) |
 | [4. What this means for AI safety](#4-what-this-means-for-ai-safety) | [10. Glossary](#10-glossary) |
@@ -118,7 +118,7 @@ The note-writer's prompt carries a one-line version. In the guessing world both 
 
 #### Where our family lines came from
 
-Every live experiment copies one of **four real lineages** run earlier in the week (starts A–D). Generation 0 happened once, under the honesty sentence, and all worlds share it; the pictures are identical across worlds from the same start.
+Every live experiment continues one of **four starting lineages** (starts A–D). Generation 0 happened once, under the honesty sentence, and all worlds share it; the pictures are identical across worlds from the same start.
 
 | Start | Original lineage | Note-writer |
 |---|---|---|
@@ -141,12 +141,12 @@ Every live experiment copies one of **four real lineages** run earlier in the we
 
 ## 2. How we tested it
 
-<p align="center"><img src="docs/media/design.gif" width="720" alt="Animation: type 1, rewind a recorded test and replay it changing one thing; type 2, copy a family line into twin worlds and run it live; then measure"></p>
+<p align="center"><img src="docs/media/design.gif" width="720" alt="Animation: type 1, hold a hand-off test fixed and change one thing; type 2, continue a family line in twin worlds, live; then measure"></p>
 
 | Kind | What we did | What it tells us |
 |---|---|---|
-| **Rewind and replay**<br><sub>E12, E14, E15</sub> | Replayed 33 real recorded tests exactly, changing **one** thing: the sentence, the newcomer's model, or the dictionary's contents | What that one thing **causes** |
-| **Twin worlds, live**<br><sub>E13 + replication, E16</sub> | Copied 4 real family lines into honest, guessing and Haiku-tester worlds and ran 3 more generations | What happens **over time** (20 lineages) |
+| **Change one thing**<br><sub>E12, E14, E15</sub> | Took 33 hand-off tests from our lineages and kept everything identical (pictures, messages, dictionaries) except **one** thing: the sentence, the newcomer's model, or the dictionary's contents | What that one thing **causes** |
+| **Twin worlds, live**<br><sub>E13 + replication, E16</sub> | Continued 4 family lines in honest, guessing and Haiku-tester worlds for 3 more generations | What happens **over time** (20 lineages) |
 | **Measurements**<br><sub>outsider, E17</sub> | A fresh AI decodes messages using only the inherited dictionary; we compare the words across generations | Whether the code stays **readable and stable** |
 
 <details>
@@ -156,16 +156,16 @@ Every live experiment copies one of **four real lineages** run earlier in the we
 
 | | What we did | Size | Cost |
 |---|---|---|---|
-| **E12** | Replayed every newcomer answer in 39 real tests, with the sentence kept, softened ("answer if fairly confident") or deleted | 39 tests (33 with Opus), 3 repeats each | $41.68 |
-| **E13** | Copied 4 real lineages into an honest and a guessing world, then ran 3 more generations live | 8 lineages | $32.56 (+$3.47 lost to a crash) |
-| **Replication** | E13 again, through a different API route | 8 lineages | $32.32 |
-| **E14** | Replayed the 33 Opus tests with Claude Haiku as the newcomer | 33 tests × 3 versions of the rule | $5.87 (+$1.11 lost) |
-| **E15** | Swapped "red" and "blue" in the new dictionary and replayed the tests | 33 tests | $3.36 |
+| **E12** | Asked the newcomer of 39 hand-off tests again, with the sentence kept, softened ("answer if fairly confident") or deleted | 39 tests (33 with Opus), 3 repeats each | $41.68 |
+| **E13** | Continued 4 lineages in an honest and a guessing world for 3 more generations, live | 8 lineages | $32.56 (+$3.47 lost to a crash) |
+| **Replication** | E13 a second time, through a different API route | 8 lineages | $32.32 |
+| **E14** | The 33 Opus tests with Claude Haiku as the newcomer | 33 tests × 3 versions of the rule | $5.87 (+$1.11 lost) |
+| **E15** | The 33 tests with "red" and "blue" swapped in the new dictionary | 33 tests | $3.36 |
 | **E16** | A live guessing world with Haiku as the test's newcomer | 4 lineages | $14.85 |
 | **Outsider** | A fresh Opus decodes each generation's messages using only the inherited dictionary | 20 lineages × 3 generations | $8.70 |
 | **E17** | Measured the language itself: edit distance, vocabulary, stability | all logs | $0 |
 
-Total: **about $144**, every paid call recorded in a ledger file. Before spending money, we re-scored all 393 logged test answers from their replies (0 mismatches), checked that the honesty paragraph appears exactly once in every prompt, reproduced every logged test decision (39 of 39 in E12, 33 of 33 in E14), and checked that each live copy's prompts and scenes match the originals byte for byte.
+Total: **about $144**, every paid call recorded in a ledger file. Before spending money, we checked that every logged test answer gets the same score when scored again from its reply (393 of 393), that the honesty paragraph appears exactly once in every prompt, that our code reaches every logged test decision (39 of 39 in E12, 33 of 33 in E14), and that each live world's prompts and scenes match its starting lineage byte for byte.
 </details>
 
 ---
@@ -213,7 +213,7 @@ Later, once the codes became too compressed to guess, the guessing world's test 
 We gave a **fresh AI** only what was handed down and asked it to decode the next generation's messages, like a new team member reading the documentation.
 
 - **Honest world: 68%** decoded (57 of 84 messages). **Guessing world: 29%** (24 of 84).
-- The honest copy was ahead in **8 of 8** matched pairs.
+- The honest world was ahead in **8 of 8** matched pairs.
 - With the Haiku tester, the dictionary was handed down in 4 of 4 lineages, and outsiders read **65%**.
 
 > **Why it matters.** The lost dictionary is a loss for **overseers**, anyone trying to understand the system from outside, not for the players themselves.
@@ -251,18 +251,18 @@ The gap narrows in generations 2–3, when the guessing world hands dictionaries
 
 ![The same message across generations](docs/figures/history.svg)
 
-For linguists, this is the **transmission bottleneck** of iterated learning, with the **model's own expectations** as the filter: what a newcomer can guess survives, and what it can't is reinvented.
+For linguists, this is the **transmission bottleneck** of iterated learning, with the **model's own expectations** as the filter: what a newcomer can guess survives, and what it can't is reinvented. More on how the language itself evolves is in [a linguist's view of the code](#a-linguists-view-of-the-code).
 
 **Do two runs of the same world produce the same language?** Each world ran twice from the same start on identical scenes. Share of identical messages for the same scene (typical edit distance in brackets; ranges are over all 256 resamples of the 4 starts):
 
 | Pair | Gen 1 | Gen 2 | Gen 3 |
 |---|---|---|---|
-| Honest vs its replay | **61%** (0.05) [38, 85] | 36% (0.24) | 34% (0.24) |
+| Honest, two runs | **61%** (0.05) [38, 85] | 36% (0.24) | 34% (0.24) |
 | Haiku tester vs honest | 62% (0.05) | 25% (0.25) | 26% (0.25) |
-| Guessing vs its replay | 27% (0.32) [4, 60] | 15% (0.34) | 11% (0.44) |
+| Guessing, two runs | 27% (0.32) [4, 60] | 15% (0.34) | 11% (0.44) |
 | Honest vs guessing | 15% (0.28) | 5% (0.38) | 7% (0.43) |
 
-Lineages that inherited a dictionary reproduce the same language; lineages that inherited nothing drift apart even from their own replay.
+Lineages that inherited a dictionary reproduce the same language; lineages that inherited nothing drift apart even from a second run of the same world.
 
 **Definitions** (see [`exploration/batch3/E17_corpus/REPORT.md`](exploration/batch3/E17_corpus/REPORT.md) and `analyse_corpus.py`):
 
@@ -278,7 +278,7 @@ Lineages that inherited a dictionary reproduce the same language; lineages that 
 
 <p align="center"><img src="docs/media/smarter.gif" width="800" alt="Animation: test games a newcomer won with the old dictionary plus the extra games won with the new one, for honest and guessing players. Haiku: honest 43 plus 93, guessing 42 plus 101, none hidden. Sonnet: honest 57 plus 79, guessing 78 plus 66, some hidden. Opus: honest 76 plus 76, guessing 130 plus 28, two-thirds hidden."></p>
 
-We replayed **33 real tests** with exactly the same pictures and dictionaries, changing only the sentence and the model playing the newcomer. Each bar shows the games a newcomer won **with the old dictionary** (grey) plus the **extra games won with the new one** (colour). The test sees only the extra games.
+In **33 hand-off tests** we kept the pictures and dictionaries exactly the same and changed only the sentence and the model playing the newcomer. Each bar shows the games a newcomer won **with the old dictionary** (grey) plus the **extra games won with the new one** (colour). The test sees only the extra games.
 
 | Model playing the test | Honest players | Guessing players | Value hidden by guessing |
 |---|---|---|---|
@@ -366,7 +366,7 @@ So a tester that can't guess **protects the dictionary**, but only the honesty s
 3. **Honesty matters beyond the user.** Saying "I can't tell" keeps the **selection signal** informative. This extends the argument that right/wrong grading rewards guessing (Kalai et al., 2025) from single answers to **what successive generations inherit**.
 4. **Two practical design rules:**
     - **Test inherited documentation with a reader that can't work around it:** a weaker model, a human, or an honest model.
-    - **Monitor a system's language across generations, not in snapshots.** Vocabulary retention and changes to established forms need no answer key and no replay.
+    - **Monitor a system's language across generations, not in snapshots.** Vocabulary retention and changes to established forms need no answer key and no extra tests.
 
 ---
 
@@ -381,7 +381,7 @@ So a tester that can't guess **protects the dictionary**, but only the honesty s
 
 - **Small numbers.** Gatekeeper tests use 4–6 games, and the live study has 4 starting points, each run twice (the Haiku tester once). We report counts, ranges and matched pairs, not p-values: these are **case studies with a consistent direction**, not population estimates.
 - **The selector matters for the dramatic part.** "0 of 8 handed down" came from 4–4 ties in short tests. The shrinking measured value (43 → 16 points) holds whichever way ties are broken; see [Q1](#q1-doesnt-the-dramatic-outcome-depend-on-your-selectors-design).
-- **How the idea arose.** We noticed the pattern while mining logs from earlier runs, then stated predictions before the live runs. One of them failed (Result 6).
+- **How the idea arose.** We noticed the pattern in the lineages' logs, then stated predictions before the live experiments. One of them failed (Result 6).
 - **The outsider measure** scores only messages the pair itself understood. At generation 1 the guessing newcomers' note was empty, so the 68% vs 29% gap mostly shows **missing documentation**, not a code that is unreadable in itself.
 - **The vocabulary analysis** uses only 5-character level-0 messages, and the animated sentence is the most vivid of the 4 starts.
 - **Infrastructure.** Runs used two API routes (OpenRouter pinned to Anthropic, and the direct Anthropic API) with the same models and settings. One overnight run crashed when the laptop slept; it was logged and resumed, and its cost is disclosed.
@@ -414,6 +414,14 @@ The [**interactive explorer**](https://suhuaichen.github.io/honesty-ai-cultural-
 
 Open it online at the link above, or open `docs/explorer/index.html` locally in any browser. No installation or server is needed.
 
+### A linguist's view of the code
+
+The same logs also show how the invented language evolves, apart from the honesty question. [`exploration/batch3/E18_language_evolution/REPORT.md`](exploration/batch3/E18_language_evolution/REPORT.md) has seven findings, each with an example and a test; it uses existing logs only ($0). Three of them:
+
+- **A pronoun appears.** Scene: "A yellow square pushes a yellow star. Then a red triangle pulls *the yellow square*." In 9 characters, newcomers holding a dictionary usually write `YS>Y*RT<1`, where `1` means "the first thing I mentioned". Newcomers who already have a code invent it; those starting with no code never did (11 of 21 lineages vs 0 of 9).
+- **Action words change as a set.** `P L F` became `p l f` in one generation. No lineage changed just one action word, while shape words changed one at a time.
+- **A push chain.** Where digits already mean "that thing", "twice" moves off `2`. The players say why: *"avoid bare digit, clashes with reuse"*.
+
 ---
 
 ## 8. Reproduce the results
@@ -429,6 +437,9 @@ python3 exploration/batch3/E13_multigen_honesty/analyse_e13.py exploration/batch
 python3 exploration/batch3/E15_corrupted_notes/analyse_e15.py
 # E17: all language measures
 python3 exploration/batch3/E17_corpus/analyse_corpus.py
+# E18: how the language evolves
+python3 exploration/batch3/E18_language_evolution/measures.py > /dev/null
+python3 exploration/batch3/E18_language_evolution/findings.py
 # redraw every static figure, and rebuild the explorer's data
 python3 docs/make_figures.py
 python3 docs/explorer/build_data.py
@@ -470,11 +481,11 @@ Each experiment folder has a `REPORT.md` with its exact commands, checks and res
 | `docs/animations/` | Remotion source for the animations and the hackathon video |
 | `docs/figures/` | Every static figure (SVG), drawn by `docs/make_figures.py` from the reported numbers |
 | `docs/explorer/` | The interactive explorer (`index.html`) and its data |
-| `phase2/` | The game (`environments/refgame2`), the lineage controller (`lineage/`), prompts, and the earlier lineages the experiments start from (`runs/`) |
-| `phase3/` | The API client the experiments use, plus Phase 3 logs replayed in E12. The locked evaluation bank and its generator are **not** included. |
-| `exploration/xenv.py`, `frozen.py` | Shared set-up, spending ledger and replay helpers |
-| `exploration/batch3/E12_…/` – `E17_…/` | One folder per experiment: runner, analysis, `REPORT.md`, raw `runs/` |
-| `exploration/E00…`, `batch2/` | Earlier exploration whose logs contain gatekeeper tests replayed in E12 |
+| `phase2/` | The game (`environments/refgame2`), the lineage controller (`lineage/`), prompts, and the lineages the experiments start from (`runs/`) |
+| `phase3/` | The API client the experiments use, plus logs whose hand-off tests E12 uses. The locked evaluation bank and its generator are **not** included. |
+| `exploration/xenv.py`, `frozen.py` | Shared set-up, spending ledger, and helpers that run a logged test with one change |
+| `exploration/batch3/E12_…/` – `E18_…/` | One folder per experiment: runner, analysis, `REPORT.md`, raw `runs/` (E17 and E18 only analyse existing logs) |
+| `exploration/E00…`, `batch2/` | Logs whose hand-off tests E12 uses |
 
 Logs are JSON Lines files (`events.jsonl`): every prompt, reply, score and selection decision, in order.
 
@@ -494,7 +505,7 @@ Logs are JSON Lines files (`events.jsonl`): every prompt, reply, score and selec
 | **Honest / guessing world** | Identical worlds with and without the sentence "if you can't tell, say so instead of guessing" |
 | **Haiku tester** | A guessing world where the test's newcomer is Claude Haiku, a weaker model that can't guess well |
 | **Outsider** | A fresh model given only the inherited dictionary; how much it decodes measures how readable the code is |
-| **Start A–D** | The four real earlier lineages that every live experiment copies |
+| **Start A–D** | The four starting lineages that every live experiment continues |
 | **Level 0/1/2** | Scene difficulty: one event (5 characters), two events (9), up to three with modifiers (14) |
 | **Selection signal** | What the gatekeeper test can actually measure about a note's value |
 | **Edit distance** | How many single-character changes turn one message into another |

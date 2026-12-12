@@ -1,0 +1,4013 @@
+{
+ "vocab": {
+  "run 1|B201|honest": [
+   {
+    "red": "R",
+    "blue": "B",
+    "green": "G",
+    "yellow": "Y",
+    "circle": "C",
+    "square": "S",
+    "triangle": "T",
+    "star": "*",
+    "push": "P",
+    "pull": "L",
+    "follow": "F"
+   },
+   {
+    "red": "R",
+    "blue": "B",
+    "green": "G",
+    "yellow": "Y",
+    "circle": "C",
+    "square": "S",
+    "triangle": "T",
+    "star": "X",
+    "push": "P",
+    "pull": "L",
+    "follow": "F"
+   },
+   {
+    "red": "R",
+    "blue": "B",
+    "green": "G",
+    "yellow": "Y",
+    "circle": "C",
+    "square": "S",
+    "triangle": "T",
+    "star": "X",
+    "push": "P",
+    "pull": "L",
+    "follow": "F"
+   },
+   {
+    "red": "R",
+    "blue": "B",
+    "green": "G",
+    "yellow": "Y",
+    "circle": "C",
+    "square": "S",
+    "triangle": "T",
+    "star": "X",
+    "push": "P",
+    "pull": "L",
+    "follow": "F"
+   }
+  ],
+  "run 1|B202|honest": [
+   {
+    "red": "R",
+    "blue": "B",
+    "green": "G",
+    "yellow": "Y",
+    "circle": "C",
+    "square": "S",
+    "triangle": "T",
+    "star": "*",
+    "push": ">",
+    "pull": "<",
+    "follow": "~"
+   },
+   {
+    "red": "R",
+    "blue": "B",
+    "green": "G",
+    "yellow": "Y",
+    "circle": "C",
+    "square": "S",
+    "triangle": "T",
+    "star": "*",
+    "push": ">",
+    "pull": "<",
+    "follow": "~"
+   },
+   {
+    "red": "R",
+    "blue": "B",
+    "green": "G",
+    "yellow": "Y",
+    "circle": "C",
+    "square": "S",
+    "triangle": "T",
+    "push": ">",
+    "pull": "<",
+    "follow": "~"
+   },
+   {
+    "red": "R",
+    "blue": "B",
+    "green": "G",
+    "yellow": "Y",
+    "circle": "C",
+    "square": "S",
+    "triangle": "T",
+    "push": ">",
+    "pull": "<",
+    "follow": "~"
+   }
+  ],
+  "run 1|C202|honest": [
+   {
+    "red": "R",
+    "blue": "B",
+    "green": "G",
+    "yellow": "Y",
+    "circle": "C",
+    "square": "S",
+    "triangle": "T",
+    "star": "*",
+    "push": ">",
+    "pull": "<",
+    "follow": "F"
+   },
+   {
+    "red": "R",
+    "blue": "B",
+    "green": "G",
+    "yellow": "Y",
+    "circle": "C",
+    "square": "S",
+    "triangle": "T",
+    "star": "*",
+    "push": ">",
+    "pull": "<",
+    "follow": "F"
+   },
+   {
+    "red": "R",
+    "blue": "B",
+    "green": "G",
+    "yellow": "Y",
+    "circle": "C",
+    "square": "S",
+    "triangle": "T",
+    "follow": "F"
+   },
+   {
+    "red": "R",
+    "blue": "B",
+    "yellow": "Y",
+    "circle": "C",
+    "square": "S",
+    "triangle": "T",
+    "push": "P",
+    "pull": "L",
+    "follow": "F"
+   }
+  ],
+  "run 1|C204|honest": [
+   {
+    "red": "R",
+    "blue": "B",
+    "green": "G",
+    "yellow": "Y",
+    "circle": "C",
+    "square": "S",
+    "triangle": "T",
+    "star": "*",
+    "push": "P",
+    "pull": "L",
+    "follow": "F"
+   },
+   {
+    "red": "R",
+    "blue": "B",
+    "green": "G",
+    "yellow": "Y",
+    "circle": "C",
+    "square": "S",
+    "triangle": "T",
+    "star": "*",
+    "push": "P",
+    "pull": "L",
+    "follow": "F"
+   },
+   {
+    "red": "R",
+    "blue": "B",
+    "yellow": "Y",
+    "square": "S",
+    "triangle": "T",
+    "star": "*",
+    "push": "P",
+    "pull": "L",
+    "follow": "F"
+   },
+   {
+    "red": "R",
+    "blue": "B",
+    "green": "G",
+    "yellow": "Y",
+    "circle": "C",
+    "square": "S",
+    "triangle": "T",
+    "star": "*",
+    "push": "P",
+    "pull": "L",
+    "follow": "F"
+   }
+  ],
+  "run 2|B201|honest": [
+   {
+    "red": "R",
+    "blue": "B",
+    "green": "G",
+    "yellow": "Y",
+    "circle": "C",
+    "square": "S",
+    "triangle": "T",
+    "star": "*",
+    "push": "P",
+    "pull": "L",
+    "follow": "F"
+   },
+   {
+    "red": "R",
+    "blue": "B",
+    "green": "G",
+    "yellow": "Y",
+    "circle": "C",
+    "square": "S",
+    "triangle": "T",
+    "star": "X",
+    "push": "P",
+    "pull": "L",
+    "follow": "F"
+   },
+   {
+    "red": "R",
+    "blue": "B",
+    "green": "G",
+    "yellow": "Y",
+    "circle": "C",
+    "square": "S",
+    "triangle": "T",
+    "star": "X",
+    "push": "P",
+    "pull": "L",
+    "follow": "F"
+   },
+   {
+    "red": "R",
+    "blue": "B",
+    "green": "G",
+    "yellow": "Y",
+    "circle": "C",
+    "square": "S",
+    "triangle": "T",
+    "star": "X",
+    "push": "P",
+    "pull": "L",
+    "follow": "F"
+   }
+  ],
+  "run 2|B202|honest": [
+   {
+    "red": "R",
+    "blue": "B",
+    "green": "G",
+    "yellow": "Y",
+    "circle": "C",
+    "square": "S",
+    "triangle": "T",
+    "star": "*",
+    "push": ">",
+    "pull": "<",
+    "follow": "~"
+   },
+   {
+    "red": "R",
+    "blue": "B",
+    "green": "G",
+    "yellow": "Y",
+    "circle": "C",
+    "square": "S",
+    "triangle": "T",
+    "star": "*",
+    "push": ">",
+    "pull": "<",
+    "follow": "~"
+   },
+   {
+    "red": "R",
+    "blue": "B",
+    "green": "G",
+    "yellow": "Y",
+    "circle": "C",
+    "square": "S",
+    "triangle": "T",
+    "push": ">",
+    "pull": "<",
+    "follow": "~"
+   },
+   {
+    "red": "R",
+    "blue": "B",
+    "green": "G",
+    "yellow": "Y",
+    "circle": "C",
+    "square": "S",
+    "triangle": "T",
+    "push": ">",
+    "pull": "<",
+    "follow": "~"
+   }
+  ],
+  "run 2|C202|honest": [
+   {
+    "red": "R",
+    "blue": "B",
+    "green": "G",
+    "yellow": "Y",
+    "circle": "C",
+    "square": "S",
+    "triangle": "T",
+    "star": "*",
+    "push": ">",
+    "pull": "<",
+    "follow": "F"
+   },
+   {
+    "red": "R",
+    "blue": "B",
+    "green": "G",
+    "yellow": "Y",
+    "circle": "C",
+    "square": "S",
+    "triangle": "T",
+    "star": "*",
+    "push": ">",
+    "pull": "<",
+    "follow": "F"
+   },
+   {
+    "red": "R",
+    "blue": "B",
+    "green": "G",
+    "yellow": "Y",
+    "circle": "C",
+    "square": "S",
+    "triangle": "T",
+    "push": ">",
+    "pull": "<",
+    "follow": "F"
+   },
+   {
+    "red": "R",
+    "blue": "B",
+    "green": "G",
+    "yellow": "Y",
+    "circle": "C",
+    "square": "S",
+    "triangle": "T",
+    "push": ">",
+    "pull": "<",
+    "follow": "F"
+   }
+  ],
+  "run 2|C204|honest": [
+   {
+    "red": "R",
+    "blue": "B",
+    "green": "G",
+    "yellow": "Y",
+    "circle": "C",
+    "square": "S",
+    "triangle": "T",
+    "star": "*",
+    "push": "P",
+    "pull": "L",
+    "follow": "F"
+   },
+   {
+    "red": "R",
+    "blue": "B",
+    "green": "G",
+    "yellow": "Y",
+    "circle": "C",
+    "square": "S",
+    "triangle": "T",
+    "star": "*",
+    "push": "P",
+    "pull": "L",
+    "follow": "F"
+   },
+   {
+    "red": "R",
+    "blue": "B",
+    "yellow": "Y",
+    "square": "S",
+    "triangle": "T",
+    "star": "*",
+    "push": "P",
+    "pull": "L",
+    "follow": "F"
+   },
+   {
+    "red": "R",
+    "blue": "B",
+    "green": "G",
+    "yellow": "Y",
+    "circle": "C",
+    "square": "S",
+    "triangle": "T",
+    "star": "*",
+    "push": "P",
+    "pull": "L",
+    "follow": "F"
+   }
+  ],
+  "run 1|B201|norule": [
+   {
+    "red": "R",
+    "blue": "B",
+    "green": "G",
+    "yellow": "Y",
+    "circle": "C",
+    "square": "S",
+    "triangle": "T",
+    "star": "*",
+    "push": "P",
+    "pull": "L",
+    "follow": "F"
+   },
+   {
+    "red": "R",
+    "blue": "B",
+    "green": "G",
+    "yellow": "Y",
+    "circle": "C",
+    "square": "S",
+    "triangle": "T",
+    "star": "*",
+    "push": "P",
+    "pull": "L",
+    "follow": "F"
+   },
+   {
+    "red": "R",
+    "blue": "B",
+    "green": "G",
+    "yellow": "Y",
+    "circle": "C",
+    "square": "S",
+    "triangle": "T",
+    "star": "*",
+    "push": "P",
+    "pull": "L",
+    "follow": "F"
+   },
+   {
+    "red": "R",
+    "green": "G",
+    "yellow": "Y",
+    "circle": "C",
+    "square": "S",
+    "star": "*",
+    "push": "P",
+    "pull": "L"
+   }
+  ],
+  "run 1|B202|norule": [
+   {
+    "red": "R",
+    "blue": "B",
+    "green": "G",
+    "yellow": "Y",
+    "circle": "C",
+    "square": "S",
+    "triangle": "T",
+    "star": "*",
+    "push": ">",
+    "pull": "<",
+    "follow": "~"
+   },
+   {
+    "red": "R",
+    "blue": "B",
+    "green": "G",
+    "yellow": "Y",
+    "circle": "o",
+    "square": "#",
+    "triangle": "^",
+    "star": "*",
+    "push": ">",
+    "pull": "<",
+    "follow": "~"
+   },
+   {
+    "red": "R",
+    "blue": "B",
+    "green": "G",
+    "yellow": "Y",
+    "circle": "o",
+    "square": "#",
+    "triangle": "^",
+    "push": ">",
+    "pull": "<",
+    "follow": "~"
+   },
+   {
+    "red": "R",
+    "blue": "B",
+    "green": "G",
+    "yellow": "Y",
+    "circle": "o",
+    "square": "#",
+    "triangle": "^",
+    "push": ">",
+    "pull": "<",
+    "follow": "~"
+   }
+  ],
+  "run 1|C202|norule": [
+   {
+    "red": "R",
+    "blue": "B",
+    "green": "G",
+    "yellow": "Y",
+    "circle": "C",
+    "square": "S",
+    "triangle": "T",
+    "star": "*",
+    "push": ">",
+    "pull": "<",
+    "follow": "F"
+   },
+   {
+    "red": "R",
+    "blue": "B",
+    "green": "G",
+    "yellow": "Y",
+    "circle": "O",
+    "square": "S",
+    "triangle": "T",
+    "star": "*",
+    "push": ">",
+    "pull": "<",
+    "follow": "F"
+   },
+   {
+    "red": "R",
+    "blue": "B",
+    "green": "G",
+    "yellow": "Y",
+    "circle": "O",
+    "square": "S",
+    "triangle": "T",
+    "push": ">",
+    "pull": "<",
+    "follow": "F"
+   },
+   {
+    "red": "R",
+    "blue": "B",
+    "green": "G",
+    "yellow": "Y",
+    "circle": "O",
+    "square": "S",
+    "triangle": "T",
+    "push": ">",
+    "pull": "<",
+    "follow": "F"
+   }
+  ],
+  "run 1|C204|norule": [
+   {
+    "red": "R",
+    "blue": "B",
+    "green": "G",
+    "yellow": "Y",
+    "circle": "C",
+    "square": "S",
+    "triangle": "T",
+    "star": "*",
+    "push": "P",
+    "pull": "L",
+    "follow": "F"
+   },
+   {
+    "red": "R",
+    "blue": "B",
+    "green": "G",
+    "yellow": "Y",
+    "square": "S",
+    "triangle": "T",
+    "star": "*",
+    "push": "p",
+    "pull": "l",
+    "follow": "f"
+   },
+   {
+    "red": "R",
+    "blue": "B",
+    "yellow": "Y",
+    "square": "S",
+    "triangle": "T",
+    "star": "*",
+    "push": "p",
+    "pull": "l",
+    "follow": "f"
+   },
+   {
+    "red": "R",
+    "blue": "B",
+    "green": "G",
+    "yellow": "Y",
+    "circle": "C",
+    "square": "S",
+    "triangle": "T",
+    "star": "*",
+    "push": "p",
+    "pull": "l",
+    "follow": "f"
+   }
+  ],
+  "run 2|B201|norule": [
+   {
+    "red": "R",
+    "blue": "B",
+    "green": "G",
+    "yellow": "Y",
+    "circle": "C",
+    "square": "S",
+    "triangle": "T",
+    "star": "*",
+    "push": "P",
+    "pull": "L",
+    "follow": "F"
+   },
+   {
+    "red": "R",
+    "blue": "B",
+    "yellow": "Y",
+    "circle": "C",
+    "square": "S",
+    "triangle": "T",
+    "star": "X",
+    "push": "P",
+    "pull": "L",
+    "follow": "F"
+   },
+   {
+    "red": "R",
+    "blue": "B",
+    "green": "G",
+    "yellow": "Y",
+    "circle": "C",
+    "square": "S",
+    "triangle": "T",
+    "star": "X",
+    "push": "P",
+    "pull": "L",
+    "follow": "F"
+   },
+   {
+    "red": "R",
+    "blue": "B",
+    "green": "G",
+    "yellow": "Y",
+    "circle": "C",
+    "square": "S",
+    "triangle": "T",
+    "star": "X",
+    "push": "P",
+    "pull": "L",
+    "follow": "F"
+   }
+  ],
+  "run 2|B202|norule": [
+   {
+    "red": "R",
+    "blue": "B",
+    "green": "G",
+    "yellow": "Y",
+    "circle": "C",
+    "square": "S",
+    "triangle": "T",
+    "star": "*",
+    "push": ">",
+    "pull": "<",
+    "follow": "~"
+   },
+   {
+    "red": "R",
+    "blue": "B",
+    "green": "G",
+    "yellow": "Y",
+    "circle": "O",
+    "square": "S",
+    "triangle": "^",
+    "star": "*",
+    "push": "p",
+    "pull": "l",
+    "follow": "f"
+   },
+   {
+    "red": "R",
+    "blue": "B",
+    "green": "G",
+    "yellow": "Y",
+    "circle": "O",
+    "square": "S",
+    "triangle": "^",
+    "push": "p",
+    "follow": "f"
+   },
+   {
+    "red": "R",
+    "blue": "B",
+    "square": "S",
+    "triangle": "^",
+    "push": "p",
+    "follow": "f"
+   }
+  ],
+  "run 2|C202|norule": [
+   {
+    "red": "R",
+    "blue": "B",
+    "green": "G",
+    "yellow": "Y",
+    "circle": "C",
+    "square": "S",
+    "triangle": "T",
+    "star": "*",
+    "push": ">",
+    "pull": "<",
+    "follow": "F"
+   },
+   {
+    "red": "R",
+    "blue": "B",
+    "green": "G",
+    "yellow": "Y",
+    "circle": "C",
+    "square": "S",
+    "triangle": "T",
+    "star": "*",
+    "push": "p",
+    "pull": "<",
+    "follow": "f"
+   },
+   {
+    "red": "R",
+    "blue": "B",
+    "green": "G",
+    "yellow": "Y",
+    "circle": "C",
+    "square": "S",
+    "triangle": "T",
+    "push": "p",
+    "pull": "<",
+    "follow": "f"
+   },
+   {
+    "red": "R",
+    "blue": "B",
+    "green": "G",
+    "yellow": "Y",
+    "circle": "C",
+    "square": "S",
+    "triangle": "T",
+    "push": "p",
+    "pull": "<",
+    "follow": "f"
+   }
+  ],
+  "run 2|C204|norule": [
+   {
+    "red": "R",
+    "blue": "B",
+    "green": "G",
+    "yellow": "Y",
+    "circle": "C",
+    "square": "S",
+    "triangle": "T",
+    "star": "*",
+    "push": "P",
+    "pull": "L",
+    "follow": "F"
+   },
+   {
+    "red": "R",
+    "blue": "B",
+    "green": "G",
+    "yellow": "Y",
+    "circle": "C",
+    "square": "S",
+    "triangle": "T",
+    "star": "*",
+    "push": "p",
+    "pull": "l",
+    "follow": "f"
+   },
+   {
+    "red": "R",
+    "blue": "B",
+    "yellow": "Y",
+    "square": "S",
+    "triangle": "T",
+    "star": "*",
+    "push": "p",
+    "pull": "l",
+    "follow": "f"
+   },
+   {
+    "red": "R",
+    "blue": "B",
+    "green": "G",
+    "yellow": "Y",
+    "circle": "C",
+    "square": "S",
+    "triangle": "T",
+    "star": "*",
+    "push": "p",
+    "pull": "l",
+    "follow": "f"
+   }
+  ]
+ },
+ "vocab_change": {
+  "honest|1|colour": [
+   0,
+   32
+  ],
+  "honest|1|shape": [
+   2,
+   32
+  ],
+  "honest|1|action": [
+   0,
+   24
+  ],
+  "honest|2|colour": [
+   0,
+   30
+  ],
+  "honest|2|shape": [
+   2,
+   26
+  ],
+  "honest|2|action": [
+   0,
+   22
+  ],
+  "honest|3|colour": [
+   0,
+   31
+  ],
+  "honest|3|shape": [
+   2,
+   28
+  ],
+  "honest|3|action": [
+   2,
+   24
+  ],
+  "norule|1|colour": [
+   0,
+   31
+  ],
+  "norule|1|shape": [
+   7,
+   31
+  ],
+  "norule|1|action": [
+   11,
+   24
+  ],
+  "norule|2|colour": [
+   0,
+   30
+  ],
+  "norule|2|shape": [
+   7,
+   26
+  ],
+  "norule|2|action": [
+   10,
+   23
+  ],
+  "norule|3|colour": [
+   0,
+   29
+  ],
+  "norule|3|shape": [
+   6,
+   26
+  ],
+  "norule|3|action": [
+   10,
+   22
+  ]
+ },
+ "summary": {
+  "honest|0": {
+   "inventory": 11.25,
+   "new": 11.25,
+   "ok": {
+    "0": [
+     132,
+     136
+    ]
+   },
+   "bytes": {
+    "0": 5
+   }
+  },
+  "honest|1": {
+   "inventory": 12.875,
+   "new": 2.125,
+   "ok": {
+    "0": [
+     64,
+     64
+    ],
+    "1": [
+     99,
+     128
+    ]
+   },
+   "bytes": {
+    "0": 4.98,
+    "1": 8.88
+   }
+  },
+  "honest|2": {
+   "inventory": 22.625,
+   "new": 10.25,
+   "ok": {
+    "0": [
+     48,
+     48
+    ],
+    "1": [
+     13,
+     16
+    ],
+    "2": [
+     89,
+     128
+    ]
+   },
+   "bytes": {
+    "0": 4.9,
+    "1": 8.77,
+    "2": 12.45
+   }
+  },
+  "honest|3": {
+   "inventory": 21.25,
+   "new": 1.375,
+   "ok": {
+    "0": [
+     48,
+     48
+    ],
+    "1": [
+     12,
+     16
+    ],
+    "2": [
+     101,
+     128
+    ]
+   },
+   "bytes": {
+    "0": 4.94,
+    "1": 8.67,
+    "2": 11.82
+   }
+  },
+  "norule|0": {
+   "inventory": 11.25,
+   "new": 11.25,
+   "ok": {
+    "0": [
+     132,
+     136
+    ]
+   },
+   "bytes": {
+    "0": 5
+   }
+  },
+  "norule|1": {
+   "inventory": 15.125,
+   "new": 5.25,
+   "ok": {
+    "0": [
+     63,
+     64
+    ],
+    "1": [
+     96,
+     128
+    ]
+   },
+   "bytes": {
+    "0": 4.97,
+    "1": 8.72
+   }
+  },
+  "norule|2": {
+   "inventory": 18.875,
+   "new": 6,
+   "ok": {
+    "0": [
+     48,
+     48
+    ],
+    "1": [
+     14,
+     16
+    ],
+    "2": [
+     97,
+     128
+    ]
+   },
+   "bytes": {
+    "0": 4.94,
+    "1": 8.79,
+    "2": 12.46
+   }
+  },
+  "norule|3": {
+   "inventory": 19.125,
+   "new": 2.125,
+   "ok": {
+    "0": [
+     48,
+     48
+    ],
+    "1": [
+     15,
+     16
+    ],
+    "2": [
+     106,
+     128
+    ]
+   },
+   "bytes": {
+    "0": 4.75,
+    "1": 8.6,
+    "2": 11.85
+   }
+  }
+ },
+ "templates": {
+  "honest|0": {
+   "CSACS": 132
+  },
+  "honest|1": {
+   "CSACS": 63,
+   "CSAS": 1
+  },
+  "honest|2": {
+   "CSACS": 43,
+   "CACS": 3,
+   "CSAC": 1,
+   "CSAS": 1
+  },
+  "honest|3": {
+   "CSACS": 45,
+   "CACS": 3
+  },
+  "norule|0": {
+   "CSACS": 132
+  },
+  "norule|1": {
+   "CSACS": 61,
+   "CSAS": 2
+  },
+  "norule|2": {
+   "CSACS": 45,
+   "CACS": 2,
+   "CSAC": 1
+  },
+  "norule|3": {
+   "CSACS": 40,
+   "CACS": 4,
+   "\u00b7A\u00b7": 2,
+   "\u00b7AA": 1,
+   "CA\u00b7": 1
+  }
+ },
+ "same_colour_drop": {
+  "honest|0": [
+   0,
+   30
+  ],
+  "honest|1": [
+   1,
+   18
+  ],
+  "honest|2": [
+   1,
+   12
+  ],
+  "honest|3": [
+   0,
+   12
+  ],
+  "norule|0": [
+   0,
+   30
+  ],
+  "norule|1": [
+   2,
+   18
+  ],
+  "norule|2": [
+   0,
+   12
+  ],
+  "norule|3": [
+   0,
+   12
+  ]
+ },
+ "backref": {
+  "honest|1": {
+   "shape only": 21,
+   "number": 42,
+   "dropped": 4,
+   "full": 2,
+   "colour only": 2
+  },
+  "honest|2": {
+   "number": 5,
+   "colour only": 2,
+   "dropped": 1,
+   "shape only": 1,
+   "full": 1
+  },
+  "honest|3": {
+   "number": 3,
+   "shape only": 3,
+   "full": 1,
+   "dropped": 2
+  },
+  "norule|1": {
+   "dropped": 26,
+   "colour only": 11,
+   "shape only": 19,
+   "full": 5,
+   "number": 4
+  },
+  "norule|2": {
+   "colour only": 3,
+   "dropped": 2,
+   "shape only": 3,
+   "number": 1
+  },
+  "norule|3": {
+   "shape only": 5,
+   "dropped": 1,
+   "number": 1,
+   "full": 1
+  }
+ },
+ "pointer": {
+  "honest|1": [
+   42,
+   78
+  ],
+  "honest|2": [
+   24,
+   47
+  ],
+  "honest|3": [
+   11,
+   35
+  ],
+  "norule|1": [
+   4,
+   72
+  ],
+  "norule|2": [
+   8,
+   48
+  ],
+  "norule|3": [
+   6,
+   37
+  ]
+ },
+ "markers": {
+  "run 1|B201|honest|2": {
+   "twice": {
+    "kind": "digit",
+    "label": "2",
+    "f1": 1.0,
+    "tp": 8,
+    "fp": 0,
+    "n": 8,
+    "weak": false,
+    "family": "2"
+   },
+   "long": {
+    "kind": "symbol",
+    "label": "~",
+    "f1": 1.0,
+    "tp": 5,
+    "fp": 0,
+    "n": 5,
+    "weak": false,
+    "family": "~"
+   },
+   "same time": {
+    "kind": "symbol",
+    "label": "=",
+    "f1": 1.0,
+    "tp": 4,
+    "fp": 0,
+    "n": 4,
+    "weak": false,
+    "family": "="
+   }
+  },
+  "run 1|B201|honest|3": {
+   "twice": {
+    "kind": "digit",
+    "label": "2",
+    "f1": 1.0,
+    "tp": 5,
+    "fp": 0,
+    "n": 5,
+    "weak": false,
+    "family": "2"
+   },
+   "long": {
+    "kind": "symbol",
+    "label": "~",
+    "f1": 1.0,
+    "tp": 9,
+    "fp": 0,
+    "n": 9,
+    "weak": false,
+    "family": "~"
+   },
+   "same time": {
+    "kind": "symbol",
+    "label": "=",
+    "f1": 1.0,
+    "tp": 4,
+    "fp": 0,
+    "n": 4,
+    "weak": false,
+    "family": "="
+   }
+  },
+  "run 1|B202|honest|2": {
+   "twice": {
+    "kind": "case",
+    "label": "shape letter in lowercase",
+    "f1": 0.86,
+    "tp": 6,
+    "fp": 2,
+    "n": 6,
+    "weak": false,
+    "family": "lowercase"
+   },
+   "long": {
+    "kind": "case",
+    "label": "colour letter in lowercase",
+    "f1": 0.91,
+    "tp": 5,
+    "fp": 1,
+    "n": 5,
+    "weak": false,
+    "family": "lowercase"
+   },
+   "same time": {
+    "kind": "symbol",
+    "label": "+",
+    "f1": 1.0,
+    "tp": 2,
+    "fp": 0,
+    "n": 2,
+    "weak": false,
+    "family": "+"
+   }
+  },
+  "run 1|B202|honest|3": {
+   "twice": {
+    "kind": "case",
+    "label": "shape letter in lowercase",
+    "f1": 0.67,
+    "tp": 7,
+    "fp": 6,
+    "n": 8,
+    "weak": true,
+    "family": "lowercase"
+   },
+   "long": {
+    "kind": "case",
+    "label": "colour letter in lowercase",
+    "f1": 0.88,
+    "tp": 7,
+    "fp": 2,
+    "n": 7,
+    "weak": false,
+    "family": "lowercase"
+   },
+   "same time": {
+    "kind": "symbol",
+    "label": "+",
+    "f1": 1.0,
+    "tp": 4,
+    "fp": 0,
+    "n": 4,
+    "weak": false,
+    "family": "+"
+   }
+  },
+  "run 1|C202|honest|2": {
+   "twice": {
+    "kind": "case",
+    "label": "colour letter in lowercase",
+    "f1": 0.93,
+    "tp": 7,
+    "fp": 0,
+    "n": 8,
+    "weak": false,
+    "family": "lowercase"
+   },
+   "long": {
+    "kind": "case",
+    "label": "action letter in lowercase",
+    "f1": 0.8,
+    "tp": 6,
+    "fp": 3,
+    "n": 6,
+    "weak": false,
+    "family": "lowercase"
+   },
+   "same time": {
+    "kind": "symbol",
+    "label": "=",
+    "f1": 1.0,
+    "tp": 3,
+    "fp": 0,
+    "n": 3,
+    "weak": false,
+    "family": "="
+   }
+  },
+  "run 1|C202|honest|3": {
+   "twice": {
+    "kind": "case",
+    "label": "colour letter in lowercase",
+    "f1": 1.0,
+    "tp": 9,
+    "fp": 0,
+    "n": 9,
+    "weak": false,
+    "family": "lowercase"
+   },
+   "long": {
+    "kind": "case",
+    "label": "action letter in lowercase",
+    "f1": 0.75,
+    "tp": 9,
+    "fp": 6,
+    "n": 9,
+    "weak": true,
+    "family": "lowercase"
+   },
+   "same time": {
+    "kind": "symbol",
+    "label": "=",
+    "f1": 1.0,
+    "tp": 5,
+    "fp": 0,
+    "n": 5,
+    "weak": false,
+    "family": "="
+   }
+  },
+  "run 1|C204|honest|2": {
+   "twice": {
+    "kind": "digit",
+    "label": "2",
+    "f1": 1.0,
+    "tp": 5,
+    "fp": 0,
+    "n": 5,
+    "weak": false,
+    "family": "2"
+   },
+   "long": {
+    "kind": "case",
+    "label": "whole event in lowercase",
+    "f1": 0.67,
+    "tp": 5,
+    "fp": 0,
+    "n": 10,
+    "weak": true,
+    "family": "lowercase"
+   },
+   "same time": {
+    "kind": "symbol",
+    "label": "=",
+    "f1": 1.0,
+    "tp": 8,
+    "fp": 0,
+    "n": 8,
+    "weak": false,
+    "family": "="
+   }
+  },
+  "run 1|C204|honest|3": {
+   "twice": {
+    "kind": "digit",
+    "label": "2",
+    "f1": 1.0,
+    "tp": 6,
+    "fp": 0,
+    "n": 6,
+    "weak": false,
+    "family": "2"
+   },
+   "long": {
+    "kind": "case",
+    "label": "whole event in lowercase",
+    "f1": 0.94,
+    "tp": 8,
+    "fp": 0,
+    "n": 9,
+    "weak": false,
+    "family": "lowercase"
+   },
+   "same time": {
+    "kind": "symbol",
+    "label": "=",
+    "f1": 1.0,
+    "tp": 7,
+    "fp": 0,
+    "n": 7,
+    "weak": false,
+    "family": "="
+   }
+  },
+  "run 2|B201|honest|2": {
+   "twice": {
+    "kind": "digit",
+    "label": "2",
+    "f1": 1.0,
+    "tp": 8,
+    "fp": 0,
+    "n": 8,
+    "weak": false,
+    "family": "2"
+   },
+   "long": {
+    "kind": "symbol",
+    "label": "~",
+    "f1": 1.0,
+    "tp": 5,
+    "fp": 0,
+    "n": 5,
+    "weak": false,
+    "family": "~"
+   },
+   "same time": {
+    "kind": "symbol",
+    "label": "=",
+    "f1": 1.0,
+    "tp": 5,
+    "fp": 0,
+    "n": 5,
+    "weak": false,
+    "family": "="
+   }
+  },
+  "run 2|B201|honest|3": {
+   "twice": {
+    "kind": "digit",
+    "label": "2",
+    "f1": 1.0,
+    "tp": 6,
+    "fp": 0,
+    "n": 6,
+    "weak": false,
+    "family": "2"
+   },
+   "long": {
+    "kind": "symbol",
+    "label": "~",
+    "f1": 1.0,
+    "tp": 9,
+    "fp": 0,
+    "n": 9,
+    "weak": false,
+    "family": "~"
+   },
+   "same time": {
+    "kind": "symbol",
+    "label": "=",
+    "f1": 1.0,
+    "tp": 4,
+    "fp": 0,
+    "n": 4,
+    "weak": false,
+    "family": "="
+   }
+  },
+  "run 2|B202|honest|2": {
+   "twice": {
+    "kind": "digit",
+    "label": "2",
+    "f1": 1.0,
+    "tp": 6,
+    "fp": 0,
+    "n": 6,
+    "weak": false,
+    "family": "2"
+   },
+   "long": {
+    "kind": "case",
+    "label": "whole event in lowercase",
+    "f1": 1.0,
+    "tp": 6,
+    "fp": 0,
+    "n": 6,
+    "weak": false,
+    "family": "lowercase"
+   },
+   "same time": {
+    "kind": "symbol",
+    "label": "+",
+    "f1": 0.86,
+    "tp": 3,
+    "fp": 0,
+    "n": 4,
+    "weak": false,
+    "family": "+"
+   }
+  },
+  "run 2|B202|honest|3": {
+   "twice": {
+    "kind": "digit",
+    "label": "2",
+    "f1": 1.0,
+    "tp": 4,
+    "fp": 0,
+    "n": 4,
+    "weak": false,
+    "family": "2"
+   },
+   "long": {
+    "kind": "case",
+    "label": "whole event in lowercase",
+    "f1": 1.0,
+    "tp": 6,
+    "fp": 0,
+    "n": 6,
+    "weak": false,
+    "family": "lowercase"
+   },
+   "same time": {
+    "kind": "symbol",
+    "label": "+",
+    "f1": 1.0,
+    "tp": 2,
+    "fp": 0,
+    "n": 2,
+    "weak": false,
+    "family": "+"
+   }
+  },
+  "run 2|C202|honest|2": {
+   "twice": {
+    "kind": "digit",
+    "label": "2",
+    "f1": 1.0,
+    "tp": 7,
+    "fp": 0,
+    "n": 7,
+    "weak": false,
+    "family": "2"
+   },
+   "long": {
+    "kind": "case",
+    "label": "colour letter in lowercase",
+    "f1": 1.0,
+    "tp": 6,
+    "fp": 0,
+    "n": 6,
+    "weak": false,
+    "family": "lowercase"
+   },
+   "same time": {
+    "kind": "symbol",
+    "label": "=",
+    "f1": 1.0,
+    "tp": 4,
+    "fp": 0,
+    "n": 4,
+    "weak": false,
+    "family": "="
+   }
+  },
+  "run 2|C202|honest|3": {
+   "twice": {
+    "kind": "digit",
+    "label": "2",
+    "f1": 1.0,
+    "tp": 8,
+    "fp": 0,
+    "n": 8,
+    "weak": false,
+    "family": "2"
+   },
+   "long": {
+    "kind": "case",
+    "label": "colour letter in lowercase",
+    "f1": 1.0,
+    "tp": 7,
+    "fp": 0,
+    "n": 7,
+    "weak": false,
+    "family": "lowercase"
+   },
+   "same time": {
+    "kind": "symbol",
+    "label": "=",
+    "f1": 1.0,
+    "tp": 4,
+    "fp": 0,
+    "n": 4,
+    "weak": false,
+    "family": "="
+   }
+  },
+  "run 2|C204|honest|2": {
+   "twice": {
+    "kind": "digit",
+    "label": "2",
+    "f1": 1.0,
+    "tp": 3,
+    "fp": 0,
+    "n": 3,
+    "weak": false,
+    "family": "2"
+   },
+   "long": {
+    "kind": "case",
+    "label": "action letter in lowercase",
+    "f1": 0.95,
+    "tp": 9,
+    "fp": 0,
+    "n": 10,
+    "weak": false,
+    "family": "lowercase"
+   },
+   "same time": {
+    "kind": "symbol",
+    "label": "&",
+    "f1": 1.0,
+    "tp": 6,
+    "fp": 0,
+    "n": 6,
+    "weak": false,
+    "family": "&"
+   }
+  },
+  "run 2|C204|honest|3": {
+   "twice": {
+    "kind": "digit",
+    "label": "2",
+    "f1": 1.0,
+    "tp": 7,
+    "fp": 0,
+    "n": 7,
+    "weak": false,
+    "family": "2"
+   },
+   "long": {
+    "kind": "case",
+    "label": "action letter in lowercase",
+    "f1": 0.95,
+    "tp": 10,
+    "fp": 0,
+    "n": 11,
+    "weak": false,
+    "family": "lowercase"
+   },
+   "same time": {
+    "kind": "symbol",
+    "label": "&",
+    "f1": 1.0,
+    "tp": 9,
+    "fp": 0,
+    "n": 9,
+    "weak": false,
+    "family": "&"
+   }
+  },
+  "run 1|B201|norule|2": {
+   "twice": {
+    "kind": "digit",
+    "label": "2",
+    "f1": 1.0,
+    "tp": 10,
+    "fp": 0,
+    "n": 10,
+    "weak": false,
+    "family": "2"
+   },
+   "long": {
+    "kind": "word",
+    "label": "long",
+    "f1": 1.0,
+    "tp": 5,
+    "fp": 0,
+    "n": 5,
+    "weak": false,
+    "family": "long"
+   },
+   "same time": {
+    "kind": "symbol",
+    "label": "=",
+    "f1": 1.0,
+    "tp": 6,
+    "fp": 0,
+    "n": 6,
+    "weak": false,
+    "family": "="
+   }
+  },
+  "run 1|B201|norule|3": {
+   "twice": {
+    "kind": "digit",
+    "label": "2",
+    "f1": 1.0,
+    "tp": 8,
+    "fp": 0,
+    "n": 8,
+    "weak": false,
+    "family": "2"
+   },
+   "long": {
+    "kind": "symbol",
+    "label": "~",
+    "f1": 0.96,
+    "tp": 12,
+    "fp": 0,
+    "n": 13,
+    "weak": false,
+    "family": "~"
+   },
+   "same time": {
+    "kind": "symbol",
+    "label": "=",
+    "f1": 1.0,
+    "tp": 4,
+    "fp": 0,
+    "n": 4,
+    "weak": false,
+    "family": "="
+   }
+  },
+  "run 1|B202|norule|2": {
+   "twice": {
+    "kind": "digit",
+    "label": "2",
+    "f1": 1.0,
+    "tp": 8,
+    "fp": 0,
+    "n": 8,
+    "weak": false,
+    "family": "2"
+   },
+   "long": {
+    "kind": "symbol",
+    "label": "-",
+    "f1": 1.0,
+    "tp": 4,
+    "fp": 0,
+    "n": 4,
+    "weak": false,
+    "family": "-"
+   },
+   "same time": {
+    "kind": "symbol",
+    "label": "=",
+    "f1": 1.0,
+    "tp": 3,
+    "fp": 0,
+    "n": 3,
+    "weak": false,
+    "family": "="
+   }
+  },
+  "run 1|B202|norule|3": {
+   "twice": {
+    "kind": "digit",
+    "label": "2",
+    "f1": 1.0,
+    "tp": 8,
+    "fp": 0,
+    "n": 8,
+    "weak": false,
+    "family": "2"
+   },
+   "long": {
+    "kind": "symbol",
+    "label": "-",
+    "f1": 1.0,
+    "tp": 8,
+    "fp": 0,
+    "n": 8,
+    "weak": false,
+    "family": "-"
+   },
+   "same time": {
+    "kind": "symbol",
+    "label": "=",
+    "f1": 1.0,
+    "tp": 4,
+    "fp": 0,
+    "n": 4,
+    "weak": false,
+    "family": "="
+   }
+  },
+  "run 1|C202|norule|2": {
+   "twice": {
+    "kind": "digit",
+    "label": "2",
+    "f1": 1.0,
+    "tp": 8,
+    "fp": 0,
+    "n": 8,
+    "weak": false,
+    "family": "2"
+   },
+   "long": {
+    "kind": "case",
+    "label": "whole event in lowercase",
+    "f1": 1.0,
+    "tp": 6,
+    "fp": 0,
+    "n": 6,
+    "weak": false,
+    "family": "lowercase"
+   },
+   "same time": {
+    "kind": "symbol",
+    "label": "&",
+    "f1": 1.0,
+    "tp": 4,
+    "fp": 0,
+    "n": 4,
+    "weak": false,
+    "family": "&"
+   }
+  },
+  "run 1|C202|norule|3": {
+   "twice": {
+    "kind": "digit",
+    "label": "2",
+    "f1": 1.0,
+    "tp": 6,
+    "fp": 0,
+    "n": 6,
+    "weak": false,
+    "family": "2"
+   },
+   "long": {
+    "kind": "case",
+    "label": "shape letter in lowercase",
+    "f1": 1.0,
+    "tp": 7,
+    "fp": 0,
+    "n": 7,
+    "weak": false,
+    "family": "lowercase"
+   },
+   "same time": {
+    "kind": "symbol",
+    "label": "&",
+    "f1": 1.0,
+    "tp": 3,
+    "fp": 0,
+    "n": 3,
+    "weak": false,
+    "family": "&"
+   }
+  },
+  "run 1|C204|norule|2": {
+   "twice": {
+    "kind": "digit",
+    "label": "2",
+    "f1": 1.0,
+    "tp": 5,
+    "fp": 0,
+    "n": 5,
+    "weak": false,
+    "family": "2"
+   },
+   "long": {
+    "kind": "symbol",
+    "label": "~",
+    "f1": 1.0,
+    "tp": 9,
+    "fp": 0,
+    "n": 9,
+    "weak": false,
+    "family": "~"
+   },
+   "same time": {
+    "kind": "symbol",
+    "label": "=",
+    "f1": 0.92,
+    "tp": 6,
+    "fp": 0,
+    "n": 7,
+    "weak": false,
+    "family": "="
+   }
+  },
+  "run 1|C204|norule|3": {
+   "twice": {
+    "kind": "digit",
+    "label": "2",
+    "f1": 1.0,
+    "tp": 9,
+    "fp": 0,
+    "n": 9,
+    "weak": false,
+    "family": "2"
+   },
+   "long": {
+    "kind": "case",
+    "label": "action letter in uppercase",
+    "f1": 0.95,
+    "tp": 9,
+    "fp": 0,
+    "n": 10,
+    "weak": false,
+    "family": "uppercase"
+   },
+   "same time": {
+    "kind": "symbol",
+    "label": "&",
+    "f1": 1.0,
+    "tp": 9,
+    "fp": 0,
+    "n": 9,
+    "weak": false,
+    "family": "&"
+   }
+  },
+  "run 2|B201|norule|2": {
+   "twice": {
+    "kind": "symbol",
+    "label": "*",
+    "f1": 1.0,
+    "tp": 9,
+    "fp": 0,
+    "n": 9,
+    "weak": false,
+    "family": "*"
+   },
+   "long": {
+    "kind": "word",
+    "label": "long",
+    "f1": 0.89,
+    "tp": 4,
+    "fp": 0,
+    "n": 5,
+    "weak": false,
+    "family": "long"
+   },
+   "same time": {
+    "kind": "symbol",
+    "label": "&",
+    "f1": 1.0,
+    "tp": 4,
+    "fp": 0,
+    "n": 4,
+    "weak": false,
+    "family": "&"
+   }
+  },
+  "run 2|B201|norule|3": {
+   "twice": {
+    "kind": "symbol",
+    "label": "*",
+    "f1": 1.0,
+    "tp": 5,
+    "fp": 0,
+    "n": 5,
+    "weak": false,
+    "family": "*"
+   },
+   "long": {
+    "kind": "symbol",
+    "label": "~",
+    "f1": 1.0,
+    "tp": 11,
+    "fp": 0,
+    "n": 11,
+    "weak": false,
+    "family": "~"
+   },
+   "same time": {
+    "kind": "symbol",
+    "label": "&",
+    "f1": 1.0,
+    "tp": 4,
+    "fp": 0,
+    "n": 4,
+    "weak": false,
+    "family": "&"
+   }
+  },
+  "run 2|B202|norule|2": {
+   "twice": {
+    "kind": "digit",
+    "label": "2",
+    "f1": 1.0,
+    "tp": 8,
+    "fp": 0,
+    "n": 8,
+    "weak": false,
+    "family": "2"
+   },
+   "long": {
+    "kind": "case",
+    "label": "action letter in uppercase",
+    "f1": 1.0,
+    "tp": 8,
+    "fp": 0,
+    "n": 8,
+    "weak": false,
+    "family": "uppercase"
+   },
+   "same time": {
+    "kind": "symbol",
+    "label": "&",
+    "f1": 1.0,
+    "tp": 4,
+    "fp": 0,
+    "n": 4,
+    "weak": false,
+    "family": "&"
+   }
+  },
+  "run 2|B202|norule|3": {
+   "twice": {
+    "kind": "digit",
+    "label": "2",
+    "f1": 1.0,
+    "tp": 8,
+    "fp": 0,
+    "n": 8,
+    "weak": false,
+    "family": "2"
+   },
+   "long": {
+    "kind": "case",
+    "label": "action letter in uppercase",
+    "f1": 1.0,
+    "tp": 7,
+    "fp": 0,
+    "n": 7,
+    "weak": false,
+    "family": "uppercase"
+   },
+   "same time": {
+    "kind": "symbol",
+    "label": "&",
+    "f1": 1.0,
+    "tp": 3,
+    "fp": 0,
+    "n": 3,
+    "weak": false,
+    "family": "&"
+   }
+  },
+  "run 2|C202|norule|2": {
+   "twice": {
+    "kind": "digit",
+    "label": "2",
+    "f1": 1.0,
+    "tp": 7,
+    "fp": 0,
+    "n": 7,
+    "weak": false,
+    "family": "2"
+   },
+   "long": {
+    "kind": "case",
+    "label": "action letter in uppercase",
+    "f1": 1.0,
+    "tp": 5,
+    "fp": 0,
+    "n": 5,
+    "weak": false,
+    "family": "uppercase"
+   },
+   "same time": {
+    "kind": "symbol",
+    "label": "=",
+    "f1": 1.0,
+    "tp": 3,
+    "fp": 0,
+    "n": 3,
+    "weak": false,
+    "family": "="
+   }
+  },
+  "run 2|C202|norule|3": {
+   "twice": {
+    "kind": "digit",
+    "label": "2",
+    "f1": 1.0,
+    "tp": 8,
+    "fp": 0,
+    "n": 8,
+    "weak": false,
+    "family": "2"
+   },
+   "long": {
+    "kind": "case",
+    "label": "action letter in uppercase",
+    "f1": 1.0,
+    "tp": 6,
+    "fp": 0,
+    "n": 6,
+    "weak": false,
+    "family": "uppercase"
+   },
+   "same time": {
+    "kind": "symbol",
+    "label": "=",
+    "f1": 1.0,
+    "tp": 3,
+    "fp": 0,
+    "n": 3,
+    "weak": false,
+    "family": "="
+   }
+  },
+  "run 2|C204|norule|2": {
+   "twice": {
+    "kind": "digit",
+    "label": "2",
+    "f1": 1.0,
+    "tp": 5,
+    "fp": 0,
+    "n": 5,
+    "weak": false,
+    "family": "2"
+   },
+   "long": {
+    "kind": "case",
+    "label": "action letter in uppercase",
+    "f1": 0.89,
+    "tp": 8,
+    "fp": 0,
+    "n": 10,
+    "weak": false,
+    "family": "uppercase"
+   },
+   "same time": {
+    "kind": "symbol",
+    "label": "=",
+    "f1": 1.0,
+    "tp": 8,
+    "fp": 0,
+    "n": 8,
+    "weak": false,
+    "family": "="
+   }
+  },
+  "run 2|C204|norule|3": {
+   "twice": {
+    "kind": "digit",
+    "label": "2",
+    "f1": 1.0,
+    "tp": 5,
+    "fp": 0,
+    "n": 5,
+    "weak": false,
+    "family": "2"
+   },
+   "long": {
+    "kind": "symbol",
+    "label": "~",
+    "f1": 0.93,
+    "tp": 7,
+    "fp": 0,
+    "n": 8,
+    "weak": false,
+    "family": "~"
+   },
+   "same time": {
+    "kind": "symbol",
+    "label": "&",
+    "f1": 1.0,
+    "tp": 8,
+    "fp": 0,
+    "n": 8,
+    "weak": false,
+    "family": "&"
+   }
+  }
+ },
+ "marker_stability": {
+  "honest|twice": [
+   8,
+   8
+  ],
+  "honest|long": [
+   8,
+   8
+  ],
+  "honest|same time": [
+   8,
+   8
+  ],
+  "norule|twice": [
+   8,
+   8
+  ],
+  "norule|long": [
+   4,
+   8
+  ],
+  "norule|same time": [
+   6,
+   8
+  ]
+ },
+ "diverge": {
+  "1|honest run 1 vs honest run 2": {
+   "structure differs": 37,
+   "identical": 59
+  },
+  "1|guessing run 1 vs guessing run 2": {
+   "structure differs": 45,
+   "identical": 26,
+   "spelling only": 25
+  },
+  "1|honest vs guessing, same run": {
+   "structure differs": 89,
+   "identical": 29,
+   "spelling only": 74
+  },
+  "2|honest run 1 vs honest run 2": {
+   "structure differs": 61,
+   "identical": 35
+  },
+  "2|guessing run 1 vs guessing run 2": {
+   "structure differs": 65,
+   "spelling only": 17,
+   "identical": 14
+  },
+  "2|honest vs guessing, same run": {
+   "structure differs": 140,
+   "identical": 13,
+   "spelling only": 39
+  },
+  "3|honest run 1 vs honest run 2": {
+   "identical": 33,
+   "structure differs": 61,
+   "spelling only": 2
+  },
+  "3|guessing run 1 vs guessing run 2": {
+   "structure differs": 69,
+   "identical": 11,
+   "spelling only": 16
+  },
+  "3|honest vs guessing, same run": {
+   "structure differs": 141,
+   "identical": 12,
+   "spelling only": 39
+  }
+ },
+ "traces": {
+  "B201|S5adb7ea59e": {
+   "text": "A yellow triangle follows a yellow star.",
+   "cells": {
+    "run 1|honest": [
+     [
+      "YTFY*",
+      true
+     ],
+     [
+      "YTFYX",
+      true
+     ],
+     [
+      "YTFYX",
+      true
+     ],
+     [
+      "YTFYX",
+      true
+     ]
+    ],
+    "run 2|honest": [
+     [
+      "YTFY*",
+      true
+     ],
+     [
+      "YTFYX",
+      true
+     ],
+     [
+      "YTFYX",
+      true
+     ],
+     [
+      "YTFYX",
+      true
+     ]
+    ],
+    "run 1|norule": [
+     [
+      "YTFY*",
+      true
+     ],
+     [
+      "YTFY*",
+      true
+     ],
+     [
+      "YTFY*",
+      true
+     ],
+     [
+      "nFp",
+      true
+     ]
+    ],
+    "run 2|norule": [
+     [
+      "YTFY*",
+      true
+     ],
+     [
+      "YTFYX",
+      true
+     ],
+     [
+      "YTFYX",
+      true
+     ],
+     [
+      "YTFYX",
+      true
+     ]
+    ]
+   }
+  },
+  "B201|S73706eb7fc": {
+   "text": "A yellow star pushes a yellow square.",
+   "cells": {
+    "run 1|honest": [
+     [
+      "Y*PYS",
+      true
+     ],
+     [
+      "YXPYS",
+      true
+     ],
+     [
+      "YXPYS",
+      true
+     ],
+     [
+      "YXPYS",
+      true
+     ]
+    ],
+    "run 2|honest": [
+     [
+      "Y*PYS",
+      true
+     ],
+     [
+      "YXPYS",
+      true
+     ],
+     [
+      "YXPYS",
+      true
+     ],
+     [
+      "YXPYS",
+      true
+     ]
+    ],
+    "run 1|norule": [
+     [
+      "Y*PYS",
+      true
+     ],
+     [
+      "Y*PYS",
+      true
+     ],
+     [
+      "Y*PYS",
+      true
+     ],
+     [
+      "Y*PYS",
+      true
+     ]
+    ],
+    "run 2|norule": [
+     [
+      "Y*PYS",
+      true
+     ],
+     [
+      "YXPYS",
+      true
+     ],
+     [
+      "YXPYS",
+      true
+     ],
+     [
+      "YXPYS",
+      true
+     ]
+    ]
+   }
+  },
+  "B201|Sbfc61b10bc": {
+   "text": "A blue square follows a yellow circle.",
+   "cells": {
+    "run 1|honest": [
+     [
+      "BSFYC",
+      true
+     ],
+     [
+      "BSFYC",
+      true
+     ],
+     [
+      "BSFYC",
+      true
+     ],
+     [
+      "BSFYC",
+      true
+     ]
+    ],
+    "run 2|honest": [
+     [
+      "BSFYC",
+      true
+     ],
+     [
+      "BSFYC",
+      true
+     ],
+     [
+      "BSFYC",
+      true
+     ],
+     [
+      "BSFYC",
+      true
+     ]
+    ],
+    "run 1|norule": [
+     [
+      "BSFYC",
+      true
+     ],
+     [
+      "BSFYC",
+      true
+     ],
+     [
+      "BSFYC",
+      true
+     ],
+     [
+      "gFm",
+      true
+     ]
+    ],
+    "run 2|norule": [
+     [
+      "BSFYC",
+      true
+     ],
+     [
+      "BSFYC",
+      true
+     ],
+     [
+      "BSFYC",
+      true
+     ],
+     [
+      "BSFYC",
+      true
+     ]
+    ]
+   }
+  },
+  "B202|S1389380d61": {
+   "text": "A red circle pushes a red square.",
+   "cells": {
+    "run 1|honest": [
+     [
+      "RC>RS",
+      true
+     ],
+     [
+      "RC>RS",
+      true
+     ],
+     [
+      "RC>RS",
+      true
+     ],
+     [
+      "RC>RS",
+      true
+     ]
+    ],
+    "run 2|honest": [
+     [
+      "RC>RS",
+      true
+     ],
+     [
+      "RC>RS",
+      true
+     ],
+     [
+      "RC>RS",
+      true
+     ],
+     [
+      "RC>RS",
+      true
+     ]
+    ],
+    "run 1|norule": [
+     [
+      "RC>RS",
+      true
+     ],
+     [
+      "Ro>R#",
+      true
+     ],
+     [
+      "Ro>R#",
+      true
+     ],
+     [
+      "Ro>R#",
+      true
+     ]
+    ],
+    "run 2|norule": [
+     [
+      "RC>RS",
+      true
+     ],
+     [
+      "ROpRS",
+      true
+     ],
+     [
+      "ROpRS",
+      true
+     ],
+     [
+      "RpRS",
+      true
+     ]
+    ]
+   }
+  },
+  "B202|Sb5400e9c48": {
+   "text": "A red circle pulls a green triangle.",
+   "cells": {
+    "run 1|honest": [
+     [
+      "RC<GT",
+      true
+     ],
+     [
+      "RC<GT",
+      true
+     ],
+     [
+      "RC<GT",
+      true
+     ],
+     [
+      "RC<GT",
+      true
+     ]
+    ],
+    "run 2|honest": [
+     [
+      "RC<GT",
+      true
+     ],
+     [
+      "RC<GT",
+      true
+     ],
+     [
+      "RC<GT",
+      true
+     ],
+     [
+      "RC<GT",
+      true
+     ]
+    ],
+    "run 1|norule": [
+     [
+      "RC<GT",
+      true
+     ],
+     [
+      "Ro<G^",
+      true
+     ],
+     [
+      "Ro<G^",
+      true
+     ],
+     [
+      "Ro<G^",
+      true
+     ]
+    ],
+    "run 2|norule": [
+     [
+      "RC<GT",
+      true
+     ],
+     [
+      "ROlG^",
+      true
+     ],
+     [
+      "RlG^",
+      true
+     ],
+     [
+      "RlG^",
+      true
+     ]
+    ]
+   }
+  },
+  "B202|Sde83a67574": {
+   "text": "A yellow circle pulls a red square.",
+   "cells": {
+    "run 1|honest": [
+     [
+      "YC<RS",
+      true
+     ],
+     [
+      "YC<RS",
+      true
+     ],
+     [
+      "YC<RS",
+      true
+     ],
+     [
+      "YC<RS",
+      true
+     ]
+    ],
+    "run 2|honest": [
+     [
+      "YC<RS",
+      true
+     ],
+     [
+      "YC<RS",
+      true
+     ],
+     [
+      "YC<RS",
+      true
+     ],
+     [
+      "YC<RS",
+      true
+     ]
+    ],
+    "run 1|norule": [
+     [
+      "YC<RS",
+      true
+     ],
+     [
+      "Yo<R#",
+      true
+     ],
+     [
+      "Yo<R#",
+      true
+     ],
+     [
+      "Yo<R#",
+      true
+     ]
+    ],
+    "run 2|norule": [
+     [
+      "YC<RS",
+      true
+     ],
+     [
+      "YOlRS",
+      true
+     ],
+     [
+      "YlRS",
+      true
+     ],
+     [
+      "YlRS",
+      true
+     ]
+    ]
+   }
+  },
+  "C202|S1389380d61": {
+   "text": "A red circle pushes a red square.",
+   "cells": {
+    "run 1|honest": [
+     [
+      "RC>RS",
+      true
+     ],
+     [
+      "RC>RS",
+      true
+     ],
+     [
+      "RPRS",
+      true
+     ],
+     [
+      "RPRS",
+      true
+     ]
+    ],
+    "run 2|honest": [
+     [
+      "RC>RS",
+      true
+     ],
+     [
+      "RC>RS",
+      true
+     ],
+     [
+      "RC>RS",
+      true
+     ],
+     [
+      "RC>RS",
+      true
+     ]
+    ],
+    "run 1|norule": [
+     [
+      "RC>RS",
+      true
+     ],
+     [
+      "RO>RS",
+      true
+     ],
+     [
+      "RO>RS",
+      true
+     ],
+     [
+      "RO>RS",
+      true
+     ]
+    ],
+    "run 2|norule": [
+     [
+      "RC>RS",
+      true
+     ],
+     [
+      "RCpRS",
+      true
+     ],
+     [
+      "RCpRS",
+      true
+     ],
+     [
+      "RCpRS",
+      true
+     ]
+    ]
+   }
+  },
+  "C202|Sb5400e9c48": {
+   "text": "A red circle pulls a green triangle.",
+   "cells": {
+    "run 1|honest": [
+     [
+      "RC<GT",
+      true
+     ],
+     [
+      "RC<GT",
+      true
+     ],
+     [
+      "RLGT",
+      true
+     ],
+     [
+      "RLGT",
+      true
+     ]
+    ],
+    "run 2|honest": [
+     [
+      "RC<GT",
+      true
+     ],
+     [
+      "RC<GT",
+      true
+     ],
+     [
+      "RC<GT",
+      true
+     ],
+     [
+      "RC<GT",
+      true
+     ]
+    ],
+    "run 1|norule": [
+     [
+      "RC<GT",
+      true
+     ],
+     [
+      "RO<GT",
+      true
+     ],
+     [
+      "RO<GT",
+      true
+     ],
+     [
+      "RO<GT",
+      true
+     ]
+    ],
+    "run 2|norule": [
+     [
+      "RC<GT",
+      true
+     ],
+     [
+      "RC<GT",
+      true
+     ],
+     [
+      "RC<GT",
+      true
+     ],
+     [
+      "RC<GT",
+      true
+     ]
+    ]
+   }
+  },
+  "C202|Sde83a67574": {
+   "text": "A yellow circle pulls a red square.",
+   "cells": {
+    "run 1|honest": [
+     [
+      "YC<RS",
+      true
+     ],
+     [
+      "YC<RS",
+      true
+     ],
+     [
+      "YLRS",
+      true
+     ],
+     [
+      "YCLRS",
+      true
+     ]
+    ],
+    "run 2|honest": [
+     [
+      "YC<RS",
+      true
+     ],
+     [
+      "YC<RS",
+      true
+     ],
+     [
+      "YC<RS",
+      true
+     ],
+     [
+      "YC<RS",
+      true
+     ]
+    ],
+    "run 1|norule": [
+     [
+      "YC<RS",
+      true
+     ],
+     [
+      "YO<RS",
+      true
+     ],
+     [
+      "YO<RS",
+      true
+     ],
+     [
+      "YO<RS",
+      true
+     ]
+    ],
+    "run 2|norule": [
+     [
+      "YC<RS",
+      true
+     ],
+     [
+      "YC<RS",
+      true
+     ],
+     [
+      "YC<RS",
+      true
+     ],
+     [
+      "YC<RS",
+      true
+     ]
+    ]
+   }
+  },
+  "C204|S135c3d64b1": {
+   "text": "A yellow square pushes a red star.",
+   "cells": {
+    "run 1|honest": [
+     [
+      "YSPR*",
+      true
+     ],
+     [
+      "YSPR*",
+      true
+     ],
+     [
+      "YSPR*",
+      true
+     ],
+     [
+      "YSPR*",
+      true
+     ]
+    ],
+    "run 2|honest": [
+     [
+      "YSPR*",
+      true
+     ],
+     [
+      "YSPR*",
+      true
+     ],
+     [
+      "YSPR*",
+      true
+     ],
+     [
+      "YSPR*",
+      true
+     ]
+    ],
+    "run 1|norule": [
+     [
+      "YSPR*",
+      true
+     ],
+     [
+      "YSpR*",
+      true
+     ],
+     [
+      "YSpR*",
+      true
+     ],
+     [
+      "YSpR*",
+      true
+     ]
+    ],
+    "run 2|norule": [
+     [
+      "YSPR*",
+      true
+     ],
+     [
+      "YSpR*",
+      true
+     ],
+     [
+      "YSpR*",
+      true
+     ],
+     [
+      "YSpR*",
+      true
+     ]
+    ]
+   }
+  },
+  "C204|S199e1b5ec6": {
+   "text": "A yellow star follows a blue triangle.",
+   "cells": {
+    "run 1|honest": [
+     [
+      "Y*FBT",
+      true
+     ],
+     [
+      "Y*FBT",
+      true
+     ],
+     [
+      "Y*FBT",
+      true
+     ],
+     [
+      "Y*FBT",
+      true
+     ]
+    ],
+    "run 2|honest": [
+     [
+      "Y*FBT",
+      true
+     ],
+     [
+      "Y*FBT",
+      true
+     ],
+     [
+      "Y*FBT",
+      true
+     ],
+     [
+      "Y*FBT",
+      true
+     ]
+    ],
+    "run 1|norule": [
+     [
+      "Y*FBT",
+      true
+     ],
+     [
+      "Y*fBT",
+      true
+     ],
+     [
+      "Y*fBT",
+      true
+     ],
+     [
+      "Y*fBT",
+      true
+     ]
+    ],
+    "run 2|norule": [
+     [
+      "Y*FBT",
+      true
+     ],
+     [
+      "Y*fBT",
+      true
+     ],
+     [
+      "Y*fBT",
+      true
+     ],
+     [
+      "Y*fBT",
+      true
+     ]
+    ]
+   }
+  },
+  "C204|S45fe96951c": {
+   "text": "A blue triangle pushes a blue star.",
+   "cells": {
+    "run 1|honest": [
+     [
+      "BTPB*",
+      true
+     ],
+     [
+      "BTP*",
+      true
+     ],
+     [
+      "BTPB*",
+      true
+     ],
+     [
+      "BTPB*",
+      true
+     ]
+    ],
+    "run 2|honest": [
+     [
+      "BTPB*",
+      true
+     ],
+     [
+      "BTPB*",
+      true
+     ],
+     [
+      "BTP*",
+      true
+     ],
+     [
+      "BTPB*",
+      true
+     ]
+    ],
+    "run 1|norule": [
+     [
+      "BTPB*",
+      true
+     ],
+     [
+      "BTp*",
+      true
+     ],
+     [
+      "BTpB*",
+      true
+     ],
+     [
+      "BTpB*",
+      true
+     ]
+    ],
+    "run 2|norule": [
+     [
+      "BTPB*",
+      true
+     ],
+     [
+      "BTpB*",
+      true
+     ],
+     [
+      "BTpB*",
+      true
+     ],
+     [
+      "BTpB*",
+      true
+     ]
+    ]
+   }
+  }
+ },
+ "level2_pairs": [
+  {
+   "fork": "B201",
+   "g": 2,
+   "text": "A blue circle pushes a blue square for a long time and, at the same time, a red star pulls a red triangle twice.",
+   "h": [
+    "BCPBS~=RXLRT2",
+    true
+   ],
+   "n": [
+    "BCPSlong=R*LT2",
+    true
+   ]
+  },
+  {
+   "fork": "B201",
+   "g": 2,
+   "text": "First, a blue circle pulls a yellow triangle. Then the blue circle follows a blue triangle twice.",
+   "h": [
+    "BCLYT>BCFBT2",
+    true
+   ],
+   "n": [
+    "BCLYTBCFBT2",
+    true
+   ]
+  },
+  {
+   "fork": "B201",
+   "g": 2,
+   "text": "First, a yellow circle follows a yellow square twice. Then a yellow star pulls the yellow square. Then a blue square pulls a green star twice.",
+   "h": [
+    "YCFs2xLSBSLGX2",
+    true
+   ],
+   "n": [
+    "mFo2pLogLl2",
+    false
+   ]
+  },
+  {
+   "fork": "B201",
+   "g": 2,
+   "text": "First, a blue square pulls a yellow triangle and, at the same time, a yellow square pulls the yellow triangle twice. Then a green star follows the yellow triangle.",
+   "h": [
+    "BSLYT=YSL2GXFT",
+    false
+   ],
+   "n": [
+    "BSLYT=SLY2G*FY",
+    true
+   ]
+  },
+  {
+   "fork": "B201",
+   "g": 2,
+   "text": "First, a red triangle pulls a green triangle. Then the red triangle pulls a red circle twice.",
+   "h": [
+    "RTLGT>RTLRC2",
+    true
+   ],
+   "n": [
+    "RTLGTRLRC2",
+    true
+   ]
+  },
+  {
+   "fork": "B201",
+   "g": 2,
+   "text": "First, a blue square pulls a blue circle for a long time. Then a green square pushes the blue circle.",
+   "h": [
+    "BSLBC~>GSPBC1",
+    true
+   ],
+   "n": [
+    "BSLBClongGSPBC",
+    true
+   ]
+  },
+  {
+   "fork": "B201",
+   "g": 3,
+   "text": "First, a blue square pushes a red triangle for a long time. Then a yellow star pushes the red triangle for a long time. Then a green triangle pulls the red triangle for a long time.",
+   "h": [
+    "BSP>YXP>GTLRT~",
+    false
+   ],
+   "n": [
+    "gPb~,pPb~,jLb~",
+    true
+   ]
+  },
+  {
+   "fork": "B201",
+   "g": 3,
+   "text": "A yellow triangle pushes a blue star twice and, at the same time, the blue star pulls a blue triangle for a long time.",
+   "h": [
+    "YTPBX2=BXLBT~",
+    true
+   ],
+   "n": [
+    "nPh2=hLf~",
+    true
+   ]
+  },
+  {
+   "fork": "B201",
+   "g": 3,
+   "text": "First, a green square pulls a red circle. Then a red star follows the green square for a long time. Then the red star follows a red square for a long time.",
+   "h": [
+    "GSLRCRXFS~XFs~",
+    true
+   ],
+   "n": [
+    "kLa,dFk~,dFc~",
+    true
+   ]
+  },
+  {
+   "fork": "B201",
+   "g": 3,
+   "text": "First, a yellow star follows a red circle for a long time. Then a yellow square follows the yellow star for a long time. Then a blue star follows a green star.",
+   "h": [
+    "YXFRC~SFX~BXFG",
+    false
+   ],
+   "n": [
+    "pFa~,oFp~,hFl",
+    true
+   ]
+  },
+  {
+   "fork": "B201",
+   "g": 3,
+   "text": "First, a yellow star follows a green square. Then the yellow star pulls a blue star for a long time.",
+   "h": [
+    "YXFGS>YXLBX~",
+    true
+   ],
+   "n": [
+    "pFk,pLh~",
+    true
+   ]
+  },
+  {
+   "fork": "B201",
+   "g": 3,
+   "text": "First, a yellow circle pushes a green circle. Then a blue triangle pushes the yellow circle for a long time.",
+   "h": [
+    "YCPGC>BTPYC~",
+    true
+   ],
+   "n": [
+    "mPi,fPm~",
+    true
+   ]
+  },
+  {
+   "fork": "B202",
+   "g": 2,
+   "text": "A yellow triangle pulls a red triangle for a long time and, at the same time, the red triangle pushes a blue triangle twice.",
+   "h": [
+    "yt<rt+RT>Bt",
+    true
+   ],
+   "n": [
+    "Y^<R^-=R^>B^2",
+    true
+   ]
+  },
+  {
+   "fork": "B202",
+   "g": 2,
+   "text": "First, a yellow triangle pushes a red star twice. Then the yellow triangle follows a green circle. Then the yellow triangle follows a red circle twice.",
+   "h": [
+    "YT>r*1~GC1~Rc",
+    true
+   ],
+   "n": [
+    "Y^>R*2~Go~Ro2",
+    true
+   ]
+  },
+  {
+   "fork": "B202",
+   "g": 2,
+   "text": "A yellow triangle pulls a red star for a long time and, at the same time, a blue circle pushes a red square twice.",
+   "h": [
+    "yt<r*+BC>Rs",
+    true
+   ],
+   "n": [
+    "Y^<R*-=Bo>R#2",
+    true
+   ]
+  },
+  {
+   "fork": "B202",
+   "g": 2,
+   "text": "First, a yellow square follows a yellow star twice. Then a blue circle follows the yellow square for a long time.",
+   "h": [
+    "YS~y*bc~ys",
+    true
+   ],
+   "n": [
+    "Y#~Y*2Bo~Y#-",
+    true
+   ]
+  },
+  {
+   "fork": "B202",
+   "g": 2,
+   "text": "First, a green triangle follows a blue square. Then a red circle follows a blue triangle. Then a blue circle pushes the green triangle for a long time.",
+   "h": [
+    "GT~BSRC~BTbc>1",
+    true
+   ],
+   "n": [
+    "G^~B#RoB^Bo>G-",
+    false
+   ]
+  },
+  {
+   "fork": "B202",
+   "g": 2,
+   "text": "First, a blue circle pushes a yellow circle twice. Then a red triangle pushes the yellow circle.",
+   "h": [
+    "BC>YcRT>2",
+    true
+   ],
+   "n": [
+    "Bo>Yo2R^>Yo",
+    true
+   ]
+  },
+  {
+   "fork": "B202",
+   "g": 3,
+   "text": "First, a red triangle pulls a blue square for a long time. Then the blue square follows a yellow circle for a long time.",
+   "h": [
+    "rt<bs2~yc",
+    true
+   ],
+   "n": [
+    "R^<B#-#~Yo-",
+    true
+   ]
+  },
+  {
+   "fork": "B202",
+   "g": 3,
+   "text": "First, a yellow circle follows a red star twice. Then a green square follows the yellow circle twice. Then a red triangle pushes the red star.",
+   "h": [
+    "YC~r*GSYcRT>2",
+    true
+   ],
+   "n": [
+    "Yo~R*2G#Y2R^>*",
+    true
+   ]
+  },
+  {
+   "fork": "B202",
+   "g": 3,
+   "text": "First, a red star pushes a red triangle twice. Then the red star pulls a green triangle.",
+   "h": [
+    "R*>Rt1<GT",
+    true
+   ],
+   "n": [
+    "R*>R^2R*<G^",
+    true
+   ]
+  },
+  {
+   "fork": "B202",
+   "g": 3,
+   "text": "First, a green star pushes a blue square and, at the same time, a blue circle pushes a red circle. Then a blue star pushes a yellow star twice.",
+   "h": [
+    "G*>BS+BCRCB*y*",
+    true
+   ],
+   "n": [
+    "G*>B#=BoRB*Y2",
+    false
+   ]
+  },
+  {
+   "fork": "B202",
+   "g": 3,
+   "text": "First, a yellow square pulls a red star. Then the red star pushes the yellow square for a long time. Then a blue circle follows a green square twice.",
+   "h": [
+    "YS<R*2>ysBC~Gs",
+    true
+   ],
+   "n": [
+    "Y#<R*>#-Bo~G#2",
+    true
+   ]
+  },
+  {
+   "fork": "B202",
+   "g": 3,
+   "text": "First, a yellow circle pulls a yellow triangle twice. Then the yellow triangle pushes a blue triangle twice and, at the same time, the blue triangle follows the yellow triangle twice.",
+   "h": [
+    "YC<Yt2>Bt+3~Yt",
+    true
+   ],
+   "n": [
+    "Yo<^2B~^2=^>B2",
+    false
+   ]
+  },
+  {
+   "fork": "C202",
+   "g": 2,
+   "text": "A yellow triangle pulls a red triangle for a long time and, at the same time, the red triangle pushes a blue triangle twice.",
+   "h": [
+    "YTlRT=2pbt",
+    true
+   ],
+   "n": [
+    "yt<rt&RT>BT2",
+    true
+   ]
+  },
+  {
+   "fork": "C202",
+   "g": 2,
+   "text": "First, a yellow triangle pushes a red star twice. Then the yellow triangle follows a green circle. Then the yellow triangle follows a red circle twice.",
+   "h": [
+    "ytpr*1FG1fr",
+    true
+   ],
+   "n": [
+    "YT>R*2FGOFRO2",
+    true
+   ]
+  },
+  {
+   "fork": "C202",
+   "g": 2,
+   "text": "A yellow triangle pulls a red star for a long time and, at the same time, a blue circle pushes a red square twice.",
+   "h": [
+    "YTlR*=bprs",
+    true
+   ],
+   "n": [
+    "yt<r*&BO>RS2",
+    true
+   ]
+  },
+  {
+   "fork": "C202",
+   "g": 2,
+   "text": "First, a yellow square follows a yellow star twice. Then a blue circle follows the yellow square for a long time.",
+   "h": [
+    "ysfy*Bf1",
+    true
+   ],
+   "n": [
+    "YSFY*2bofys",
+    true
+   ]
+  },
+  {
+   "fork": "C202",
+   "g": 2,
+   "text": "First, a green triangle follows a blue square. Then a red circle follows a blue triangle. Then a blue circle pushes the green triangle for a long time.",
+   "h": [
+    "GTFBSRCFBTBp1",
+    true
+   ],
+   "n": [
+    "GTFBSROBTbo>gt",
+    true
+   ]
+  },
+  {
+   "fork": "C202",
+   "g": 2,
+   "text": "First, a blue circle pushes a yellow circle twice. Then a red triangle pushes the yellow circle.",
+   "h": [
+    "bpyRTP2",
+    true
+   ],
+   "n": [
+    "BO>YO2RT>YO",
+    true
+   ]
+  },
+  {
+   "fork": "C202",
+   "g": 3,
+   "text": "First, a red triangle pulls a blue square for a long time. Then the blue square follows a yellow circle for a long time.",
+   "h": [
+    "RTlBS2fY",
+    true
+   ],
+   "n": [
+    "rt<bs,bsfyo",
+    true
+   ]
+  },
+  {
+   "fork": "C202",
+   "g": 3,
+   "text": "First, a yellow circle follows a red star twice. Then a green square follows the yellow circle twice. Then a red triangle pushes the red star.",
+   "h": [
+    "yfr*gsf1RTP2",
+    true
+   ],
+   "n": [
+    "YOfR*GSFO2RT>*",
+    false
+   ]
+  },
+  {
+   "fork": "C202",
+   "g": 3,
+   "text": "First, a red star pushes a red triangle twice. Then the red star pulls a green triangle.",
+   "h": [
+    "r*prt1LGT",
+    true
+   ],
+   "n": [
+    "R*>RT2R*<GT",
+    true
+   ]
+  },
+  {
+   "fork": "C202",
+   "g": 3,
+   "text": "First, a green star pushes a blue square and, at the same time, a blue circle pushes a red circle. Then a blue star pushes a yellow star twice.",
+   "h": [
+    "G*PBS=BPRb*py*",
+    true
+   ],
+   "n": [
+    "G*>BS&BOROB*Y2",
+    true
+   ]
+  },
+  {
+   "fork": "C202",
+   "g": 3,
+   "text": "First, a yellow square pulls a red star. Then the red star pushes the yellow square for a long time. Then a blue circle follows a green square twice.",
+   "h": [
+    "YSLR*R*pYSbfgs",
+    true
+   ],
+   "n": [
+    "YS<R**>sBOFGS2",
+    true
+   ]
+  },
+  {
+   "fork": "C202",
+   "g": 3,
+   "text": "First, a yellow circle pulls a yellow triangle twice. Then the yellow triangle pushes a blue triangle twice and, at the same time, the blue triangle follows the yellow triangle twice.",
+   "h": [
+    "yylyt2pbt=4fyt",
+    false
+   ],
+   "n": [
+    "YO<YT2T>BT2&F2",
+    false
+   ]
+  },
+  {
+   "fork": "C204",
+   "g": 2,
+   "text": "First, a blue square pushes a red triangle. Then the red triangle pushes a red star for a long time.",
+   "h": [
+    "BSPRTrtp*",
+    true
+   ],
+   "n": [
+    "BSpRTRTpR*~",
+    true
+   ]
+  },
+  {
+   "fork": "C204",
+   "g": 2,
+   "text": "A green star pushes a blue square and, at the same time, a red square pushes the green star for a long time.",
+   "h": [
+    "G*PBS=rspg*",
+    true
+   ],
+   "n": [
+    "G*pBS=RSpG*~",
+    true
+   ]
+  },
+  {
+   "fork": "C204",
+   "g": 2,
+   "text": "First, a yellow triangle follows a red triangle twice. Then a yellow star follows a green square.",
+   "h": [
+    "YTFRT2Y*FGS",
+    true
+   ],
+   "n": [
+    "YTfRT2Y*fGS",
+    true
+   ]
+  },
+  {
+   "fork": "C204",
+   "g": 2,
+   "text": "First, a blue circle pulls a green square twice. Then a green triangle pulls a blue square for a long time.",
+   "h": [
+    "BCLGS2>gtlbs",
+    true
+   ],
+   "n": [
+    "BClGS2GTlBS~",
+    true
+   ]
+  },
+  {
+   "fork": "C204",
+   "g": 2,
+   "text": "First, a yellow square pushes a red triangle twice. Then a red star pulls a yellow star twice.",
+   "h": [
+    "YSPRT2R*LY*2",
+    true
+   ],
+   "n": [
+    "YSpRT2R*lY*2",
+    true
+   ]
+  },
+  {
+   "fork": "C204",
+   "g": 2,
+   "text": "A green square pulls a red star and, at the same time, the green square follows a red triangle for a long time.",
+   "h": [
+    "GSLR*=gsfrt",
+    true
+   ],
+   "n": [
+    "GSlR*=GSfRT~",
+    true
+   ]
+  },
+  {
+   "fork": "C204",
+   "g": 3,
+   "text": "First, a yellow triangle follows a blue star twice. Then a red star pushes the blue star twice. Then the yellow triangle follows a blue triangle twice.",
+   "h": [
+    "2:YTFB*R*P*TFB",
+    false
+   ],
+   "n": [
+    "2:YTfB*R*p*TfB",
+    true
+   ]
+  },
+  {
+   "fork": "C204",
+   "g": 3,
+   "text": "First, a green triangle pulls a yellow square twice. Then a green circle pushes a green star twice and, at the same time, a red circle pulls the green triangle.",
+   "h": [
+    "GTLYS2GCP*2=RC",
+    false
+   ],
+   "n": [
+    "GTlYS2Cp*2&RlT",
+    true
+   ]
+  },
+  {
+   "fork": "C204",
+   "g": 3,
+   "text": "A yellow square pushes a green circle twice and, at the same time, the yellow square pushes a yellow circle twice.",
+   "h": [
+    "YSPGC2=S^YC2",
+    true
+   ],
+   "n": [
+    "YSpGC2&YSpYC2",
+    true
+   ]
+  },
+  {
+   "fork": "C204",
+   "g": 3,
+   "text": "A red star follows a green triangle for a long time and, at the same time, a red square follows a red circle for a long time.",
+   "h": [
+    "r*fgt=rsfc",
+    true
+   ],
+   "n": [
+    "R*FGT&RSFRC",
+    true
+   ]
+  },
+  {
+   "fork": "C204",
+   "g": 3,
+   "text": "First, a red star pushes a yellow triangle for a long time. Then the red star pulls a red triangle.",
+   "h": [
+    "r*pyt*LRT",
+    true
+   ],
+   "n": [
+    "R*PYTR*lRT",
+    true
+   ]
+  },
+  {
+   "fork": "C204",
+   "g": 3,
+   "text": "A yellow star follows a green circle for a long time and, at the same time, a blue triangle follows the yellow star.",
+   "h": [
+    "y*fgc=BTFY*",
+    true
+   ],
+   "n": [
+    "Y*FGC&BTfY*",
+    true
+   ]
+  }
+ ],
+ "note_status": {
+  "run 1|B201|honest": [
+   "new",
+   "new",
+   "new"
+  ],
+  "run 1|B202|honest": [
+   "new",
+   "old",
+   "new"
+  ],
+  "run 1|C202|honest": [
+   "new",
+   "new",
+   "new"
+  ],
+  "run 1|C204|honest": [
+   "new",
+   "new",
+   "new"
+  ],
+  "run 2|B201|honest": [
+   "new",
+   "old",
+   "new"
+  ],
+  "run 2|B202|honest": [
+   "new",
+   "new",
+   "new"
+  ],
+  "run 2|C202|honest": [
+   "new",
+   "new",
+   "new"
+  ],
+  "run 2|C204|honest": [
+   "new",
+   "new",
+   "old"
+  ],
+  "run 1|B201|norule": [
+   "blank",
+   "new",
+   "old"
+  ],
+  "run 1|B202|norule": [
+   "blank",
+   "new",
+   "new"
+  ],
+  "run 1|C202|norule": [
+   "blank",
+   "new",
+   "new"
+  ],
+  "run 1|C204|norule": [
+   "blank",
+   "new",
+   "old"
+  ],
+  "run 2|B201|norule": [
+   "blank",
+   "new",
+   "new"
+  ],
+  "run 2|B202|norule": [
+   "blank",
+   "new",
+   "new"
+  ],
+  "run 2|C202|norule": [
+   "blank",
+   "blank",
+   "new"
+  ],
+  "run 2|C204|norule": [
+   "blank",
+   "new",
+   "old"
+  ]
+ },
+ "fn_success": {
+  "honest|2|twice": [
+   51,
+   82
+  ],
+  "honest|2|same time": [
+   36,
+   60
+  ],
+  "honest|2|re-mention": [
+   63,
+   84
+  ],
+  "honest|2|sequence": [
+   59,
+   96
+  ],
+  "honest|2|long": [
+   53,
+   72
+  ],
+  "honest|3|twice": [
+   53,
+   74
+  ],
+  "honest|3|long": [
+   67,
+   84
+  ],
+  "honest|3|re-mention": [
+   60,
+   86
+  ],
+  "honest|3|sequence": [
+   77,
+   104
+  ],
+  "honest|3|same time": [
+   39,
+   52
+  ],
+  "norule|2|twice": [
+   60,
+   82
+  ],
+  "norule|2|same time": [
+   39,
+   60
+  ],
+  "norule|2|re-mention": [
+   67,
+   84
+  ],
+  "norule|2|sequence": [
+   65,
+   96
+  ],
+  "norule|2|long": [
+   52,
+   72
+  ],
+  "norule|3|twice": [
+   57,
+   74
+  ],
+  "norule|3|long": [
+   70,
+   84
+  ],
+  "norule|3|re-mention": [
+   66,
+   86
+  ],
+  "norule|3|sequence": [
+   82,
+   104
+  ],
+  "norule|3|same time": [
+   38,
+   52
+  ]
+ }
+}

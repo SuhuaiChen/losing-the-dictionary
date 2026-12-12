@@ -121,13 +121,13 @@ export function Design() {
   const spin = lerp(f, 70, 100, 0, -360);
   return (
     <Canvas>
-      <Headline beats={[[0, 310, "Type 1: rewind a real test, change one thing"], [310, 560, "Type 2: copy a family line into twin worlds"], [560, 720, "Then measure, with no AI judge"]]} />
+      <Headline beats={[[0, 310, "Type 1: hold a test fixed, change one thing"], [310, 560, "Type 2: continue a family line in twin worlds"], [560, 720, "Then measure, with no AI judge"]]} />
       {f < 310 && (
         <>
-          <Abs x={60} y={140}><div style={{ fontSize: 24, fontWeight: 700, color: K.mute }}>A recorded test from the logs</div></Abs>
+          <Abs x={60} y={140}><div style={{ fontSize: 24, fontWeight: 700, color: K.mute }}>A hand-off test from the logs</div></Abs>
           <Tape x={60} y={180} at={10} />
           <Abs x={800} y={180} o={lerp(f, 60, 70, 0, 1)}><div style={{ fontSize: 80, fontWeight: 900, color: K.ink, transform: `rotate(${spin}deg)` }}>⟲</div></Abs>
-          <Abs x={890} y={186} o={lerp(f, 70, 80, 0, 1)}><div style={{ fontSize: 27, fontWeight: 800, lineHeight: 1.2 }}>Replay it: same pictures,<br />messages, dictionary…</div></Abs>
+          <Abs x={890} y={186} o={lerp(f, 70, 80, 0, 1)}><div style={{ fontSize: 27, fontWeight: 800, lineHeight: 1.2 }}>Keep it fixed: same pictures,<br />messages, dictionary…</div></Abs>
           {REPLAYS.map(([what, tag, q], i) => (
             <Abs key={tag} x={60} y={340 + i * 92} o={lerp(f, 110 + i * 40, 122 + i * 40, 0, 1)}>
               <div style={{ display: "flex", alignItems: "center", gap: 20 }}>
@@ -138,7 +138,7 @@ export function Design() {
               </div>
             </Abs>
           ))}
-          <Caption beats={[[250, 310, "33 real tests, each replayed 3 times. Any difference is caused by the one change."]]} size={29} />
+          <Caption beats={[[250, 310, "33 tests, each asked 3 times. Any difference is caused by the one change."]]} size={29} />
         </>
       )}
       {f >= 310 && f < 560 && (() => {

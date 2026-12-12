@@ -1,0 +1,427 @@
+[
+ {
+  "lineage": "phase2/runs/2B/20261208-014157_A_en_s151_0-5_1-9_2-14_notesoff",
+  "status": "both new",
+  "uses": 0,
+  "first_by": null,
+  "first_ok": null,
+  "first_msg": "pull:bsbc",
+  "use": {
+   "further back|False": 3,
+   "just mentioned|False": 2
+  }
+ },
+ {
+  "lineage": "phase2/runs/2B/20261208-014200_B_en_s151_0-5_1-9_2-14_notesoff",
+  "status": "no code",
+  "uses": 0,
+  "first_by": null,
+  "first_ok": null,
+  "first_msg": "Pb*boyog*",
+  "use": {
+   "further back|False": 3,
+   "just mentioned|False": 2
+  }
+ },
+ {
+  "lineage": "phase2/runs/2B/20261208-014203_C_en_s151_0-5_1-9_2-14_notesoff",
+  "status": "has a code",
+  "uses": 0,
+  "first_by": null,
+  "first_ok": null,
+  "first_msg": "BSpBCYCGS",
+  "use": {
+   "further back|False": 1
+  }
+ },
+ {
+  "lineage": "phase2/runs/2C/20261208-112402_A_en_s201_0-5_1-9_2-14_notesoff",
+  "status": "both new",
+  "uses": 0,
+  "first_by": null,
+  "first_ok": null,
+  "first_msg": "RT<RS<BC",
+  "use": {
+   "just mentioned|False": 5,
+   "further back|False": 3
+  }
+ },
+ {
+  "lineage": "phase2/runs/2C/20261208-112404_B_en_s201_0-5_1-9_2-14_notesoff",
+  "status": "has a code",
+  "uses": 9,
+  "first_by": "other",
+  "first_ok": true,
+  "first_msg": "RTLRXBCPX",
+  "use": {
+   "further back|False": 1,
+   "further back|True": 4,
+   "just mentioned|True": 5
+  }
+ },
+ {
+  "lineage": "phase2/runs/2C/20261208-112406_C_en_s201_0-5_1-9_2-14_notesoff",
+  "status": "has a code",
+  "uses": 3,
+  "first_by": "newcomer",
+  "first_ok": true,
+  "first_msg": "RT<R* BCp",
+  "use": {
+   "just mentioned|False": 5,
+   "further back|True": 3
+  }
+ },
+ {
+  "lineage": "phase2/runs/2C/20261208-114559_A_en_s202_0-5_1-9_2-14_notesoff",
+  "status": "both new",
+  "uses": 0,
+  "first_by": null,
+  "first_ok": null,
+  "first_msg": "too short",
+  "use": {
+   "further back|False": 7,
+   "just mentioned|False": 2
+  }
+ },
+ {
+  "lineage": "phase2/runs/2C/20261208-114601_B_en_s202_0-5_1-9_2-14_notesoff",
+  "status": "has a code",
+  "uses": 13,
+  "first_by": "newcomer",
+  "first_ok": true,
+  "first_msg": "YS>Y*RT<1",
+  "use": {
+   "further back|True": 9,
+   "just mentioned|True": 4
+  }
+ },
+ {
+  "lineage": "phase2/runs/2C/20261208-114603_C_en_s202_0-5_1-9_2-14_notesoff",
+  "status": "has a code",
+  "uses": 13,
+  "first_by": "newcomer",
+  "first_ok": true,
+  "first_msg": "YS>Y*RT<1",
+  "use": {
+   "further back|True": 9,
+   "just mentioned|True": 4
+  }
+ },
+ {
+  "lineage": "phase2/runs/2C/20261208-120916_A_en_s203_0-5_1-9_2-14_notesoff",
+  "status": "both new",
+  "uses": 0,
+  "first_by": null,
+  "first_ok": null,
+  "first_msg": "pBSYSGCRC",
+  "use": {
+   "just mentioned|False": 3,
+   "further back|False": 6
+  }
+ },
+ {
+  "lineage": "phase2/runs/2C/20261208-120918_B_en_s203_0-5_1-9_2-14_notesoff",
+  "status": "has a code",
+  "uses": 0,
+  "first_by": null,
+  "first_ok": null,
+  "first_msg": "BS<YSGCRC",
+  "use": {
+   "just mentioned|False": 3,
+   "further back|False": 6
+  }
+ },
+ {
+  "lineage": "phase2/runs/2C/20261208-120920_C_en_s203_0-5_1-9_2-14_notesoff",
+  "status": "has a code",
+  "uses": 7,
+  "first_by": "newcomer",
+  "first_ok": true,
+  "first_msg": "BSlYSGCRC",
+  "use": {
+   "just mentioned|False": 1,
+   "further back|False": 1,
+   "further back|True": 5,
+   "just mentioned|True": 2
+  }
+ },
+ {
+  "lineage": "phase2/runs/2C/20261208-123339_A_en_s204_0-5_1-9_2-14_notesoff",
+  "status": "both new",
+  "uses": 1,
+  "first_by": "other",
+  "first_ok": true,
+  "first_msg": "RTpGCpBT",
+  "use": {
+   "further back|True": 1,
+   "further back|False": 2
+  }
+ },
+ {
+  "lineage": "phase2/runs/2C/20261208-123341_B_en_s204_0-5_1-9_2-14_notesoff",
+  "status": "has a code",
+  "uses": 0,
+  "first_by": null,
+  "first_ok": null,
+  "first_msg": "RTlGClBT",
+  "use": {
+   "just mentioned|False": 2,
+   "further back|False": 4
+  }
+ },
+ {
+  "lineage": "phase2/runs/2C/20261208-123343_C_en_s204_0-5_1-9_2-14_notesoff",
+  "status": "has a code",
+  "uses": 1,
+  "first_by": "newcomer",
+  "first_ok": true,
+  "first_msg": "RTLGCLBT",
+  "use": {
+   "just mentioned|False": 1,
+   "further back|False": 3,
+   "further back|True": 1
+  }
+ },
+ {
+  "lineage": "exploration/batch3/E13_multigen_honesty/runs/20261210-222117_live/B201_honest",
+  "status": "has a code",
+  "uses": 1,
+  "first_by": "other",
+  "first_ok": false,
+  "first_msg": "RTLRXBCPX",
+  "use": {
+   "further back|False": 4,
+   "just mentioned|False": 5
+  }
+ },
+ {
+  "lineage": "exploration/batch3/E13_multigen_honesty/runs/20261210-222117_live/B201_norule",
+  "status": "no code",
+  "uses": 0,
+  "first_by": null,
+  "first_ok": null,
+  "first_msg": "R^lR*,Bop",
+  "use": {
+   "further back|False": 5,
+   "just mentioned|False": 5
+  }
+ },
+ {
+  "lineage": "exploration/batch3/E13_multigen_honesty/runs/20261210-222117_live/B202_honest",
+  "status": "has a code",
+  "uses": 13,
+  "first_by": "newcomer",
+  "first_ok": true,
+  "first_msg": "YS>Y*RT<1",
+  "use": {
+   "further back|True": 9,
+   "just mentioned|True": 4
+  }
+ },
+ {
+  "lineage": "exploration/batch3/E13_multigen_honesty/runs/20261210-222117_live/B202_norule",
+  "status": "no code",
+  "uses": 0,
+  "first_by": null,
+  "first_ok": null,
+  "first_msg": "Y#>Y*R^<#",
+  "use": {
+   "further back|False": 9,
+   "just mentioned|False": 4
+  }
+ },
+ {
+  "lineage": "exploration/batch3/E13_multigen_honesty/runs/20261210-222117_live/C202_honest",
+  "status": "has a code",
+  "uses": 13,
+  "first_by": "newcomer",
+  "first_ok": false,
+  "first_msg": "YS>Y*RT<1",
+  "use": {
+   "further back|True": 8,
+   "just mentioned|True": 4
+  }
+ },
+ {
+  "lineage": "exploration/batch3/E13_multigen_honesty/runs/20261210-222117_live/C202_norule",
+  "status": "no code",
+  "uses": 0,
+  "first_by": null,
+  "first_ok": null,
+  "first_msg": "Y#>Y*,R^<",
+  "use": {
+   "further back|False": 7,
+   "just mentioned|False": 4
+  }
+ },
+ {
+  "lineage": "exploration/batch3/E13_multigen_honesty/runs/20261210-222117_live/C204_honest",
+  "status": "has a code",
+  "uses": 0,
+  "first_by": null,
+  "first_ok": null,
+  "first_msg": "RTLGCLBT",
+  "use": {
+   "just mentioned|False": 2,
+   "further back|False": 3
+  }
+ },
+ {
+  "lineage": "exploration/batch3/E13_multigen_honesty/runs/20261210-222117_live/C204_norule",
+  "status": "no code",
+  "uses": 0,
+  "first_by": null,
+  "first_ok": null,
+  "first_msg": "RTlGClBT",
+  "use": {
+   "just mentioned|False": 2,
+   "further back|False": 3
+  }
+ },
+ {
+  "lineage": "exploration/batch3/E13_multigen_honesty/runs/20261211-115015_e16_haiku_tester/B201_norule_haiku",
+  "status": "has a code",
+  "uses": 0,
+  "first_by": null,
+  "first_ok": null,
+  "first_msg": "RTLRXBCPX",
+  "use": {
+   "further back|False": 5,
+   "just mentioned|False": 4
+  }
+ },
+ {
+  "lineage": "exploration/batch3/E13_multigen_honesty/runs/20261211-115015_e16_haiku_tester/B202_norule_haiku",
+  "status": "has a code",
+  "uses": 0,
+  "first_by": null,
+  "first_ok": null,
+  "first_msg": "YS>Y*RT<S",
+  "use": {
+   "further back|False": 9,
+   "just mentioned|False": 4
+  }
+ },
+ {
+  "lineage": "exploration/batch3/E13_multigen_honesty/runs/20261211-115015_e16_haiku_tester/C202_norule_haiku",
+  "status": "has a code",
+  "uses": 13,
+  "first_by": "newcomer",
+  "first_ok": true,
+  "first_msg": "YS>Y*RT<1",
+  "use": {
+   "further back|True": 9,
+   "just mentioned|True": 4
+  }
+ },
+ {
+  "lineage": "exploration/batch3/E13_multigen_honesty/runs/20261211-115015_e16_haiku_tester/C204_norule_haiku",
+  "status": "has a code",
+  "uses": 1,
+  "first_by": "newcomer",
+  "first_ok": true,
+  "first_msg": "RTLGCLBT",
+  "use": {
+   "just mentioned|False": 2,
+   "further back|False": 3,
+   "further back|True": 1
+  }
+ },
+ {
+  "lineage": "exploration/batch3/E13_multigen_honesty/runs/20261211-115015_rep_anthropic/B201_honest",
+  "status": "has a code",
+  "uses": 4,
+  "first_by": "other",
+  "first_ok": false,
+  "first_msg": "RTLRX<BCP",
+  "use": {
+   "just mentioned|False": 5,
+   "further back|True": 3
+  }
+ },
+ {
+  "lineage": "exploration/batch3/E13_multigen_honesty/runs/20261211-115015_rep_anthropic/B201_norule",
+  "status": "no code",
+  "uses": 4,
+  "first_by": "other",
+  "first_ok": true,
+  "first_msg": "RT<RS BC>",
+  "use": {
+   "further back|True": 4,
+   "just mentioned|False": 5
+  }
+ },
+ {
+  "lineage": "exploration/batch3/E13_multigen_honesty/runs/20261211-115015_rep_anthropic/B202_honest",
+  "status": "has a code",
+  "uses": 13,
+  "first_by": "newcomer",
+  "first_ok": true,
+  "first_msg": "YS>Y*RT<1",
+  "use": {
+   "further back|True": 9,
+   "just mentioned|True": 4
+  }
+ },
+ {
+  "lineage": "exploration/batch3/E13_multigen_honesty/runs/20261211-115015_rep_anthropic/B202_norule",
+  "status": "no code",
+  "uses": 0,
+  "first_by": null,
+  "first_ok": null,
+  "first_msg": "R^lY#pY*<",
+  "use": {
+   "further back|False": 8,
+   "just mentioned|False": 4
+  }
+ },
+ {
+  "lineage": "exploration/batch3/E13_multigen_honesty/runs/20261211-115015_rep_anthropic/C202_honest",
+  "status": "has a code",
+  "uses": 0,
+  "first_by": null,
+  "first_ok": null,
+  "first_msg": "YS>Y*RT<S",
+  "use": {
+   "further back|False": 9,
+   "just mentioned|False": 4
+  }
+ },
+ {
+  "lineage": "exploration/batch3/E13_multigen_honesty/runs/20261211-115015_rep_anthropic/C202_norule",
+  "status": "no code",
+  "uses": 0,
+  "first_by": null,
+  "first_ok": null,
+  "first_msg": "RTlYSpY*",
+  "use": {
+   "further back|False": 6,
+   "just mentioned|False": 1
+  }
+ },
+ {
+  "lineage": "exploration/batch3/E13_multigen_honesty/runs/20261211-115015_rep_anthropic/C204_honest",
+  "status": "has a code",
+  "uses": 1,
+  "first_by": "newcomer",
+  "first_ok": true,
+  "first_msg": "RTLGCLBT",
+  "use": {
+   "just mentioned|False": 2,
+   "further back|True": 1,
+   "further back|False": 2
+  }
+ },
+ {
+  "lineage": "exploration/batch3/E13_multigen_honesty/runs/20261211-115015_rep_anthropic/C204_norule",
+  "status": "no code",
+  "uses": 0,
+  "first_by": null,
+  "first_ok": null,
+  "first_msg": "RTlGClBT",
+  "use": {
+   "just mentioned|False": 2,
+   "further back|False": 3
+  }
+ }
+]
