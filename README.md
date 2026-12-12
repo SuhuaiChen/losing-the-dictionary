@@ -101,6 +101,7 @@ Every live experiment copies one of **four real lineages** run earlier in the we
 
 | Idea | Source | How it shows up here |
 |---|---|---|
+| Self-improving systems propose a change and keep it only if it scores better | Fernando et al. (2024), *Promptbreeder*; Zhang et al. (2026), *Darwin Gödel Machine* | Our gatekeeper test is this keep-if-better rule, applied to the document a successor inherits |
 | Grading only right/wrong answers rewards guessing | Kalai, Nachum, Vempala & Zhang (2025), *Why language models hallucinate* | We ask what guessing does to **what gets inherited** |
 | Only what each new learner can rebuild survives a "transmission bottleneck" | Kirby, Cornish & Smith (2008), *Cumulative cultural evolution in the laboratory* | Our newcomers are the learners |
 | AI agents develop their own languages in multi-agent games | Stengel-Eskin et al. (2026), *GlossoGen* | We reproduced GlossoGen first, then built this smaller, controlled setup |
@@ -473,6 +474,8 @@ Logs are JSON Lines files (`events.jsonl`): every prompt, reply, score and selec
     - The animations are made with [Remotion](https://www.remotion.dev/), which has its own licence (free for individuals and small teams).
 - **Licence.** Our code and documents are under the MIT licence (see `LICENSE`).
 - **References.**
+    - Fernando, C., Banarse, D., Michalewski, H., Osindero, S., & Rocktäschel, T. (2024). Promptbreeder: Self-referential self-improvement via prompt evolution. *ICML 2024* (PMLR 235). arXiv:2309.16797.
     - Kalai, A. T., Nachum, O., Vempala, S. S., & Zhang, E. (2025). *Why language models hallucinate.* arXiv:2509.04664.
     - Kirby, S., Cornish, H., & Smith, K. (2008). Cumulative cultural evolution in the laboratory. *PNAS* 105(31).
     - Stengel-Eskin, E., et al. (2026). *GlossoGen: Emergent language in complex multi-agent LLM interactions.* arXiv:2609.01491.
+    - Zhang, J., Hu, S., Lu, C., Lange, R., & Clune, J. (2026). Darwin Gödel Machine: Open-ended evolution of self-improving agents. *ICLR 2026*. arXiv:2505.22954.
