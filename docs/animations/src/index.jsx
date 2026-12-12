@@ -3,6 +3,7 @@ import { Composition, Still, registerRoot } from "remotion";
 import { Loop, Game2, Relay, Sentence, Quiz } from "./setup.jsx";
 import { Grow, Design, Poster, Scoreboard, Banner } from "./extra.jsx";
 import { Hero, Dropped, Outsider, Drift2, Smarter, Trade, WrongDict } from "./results.jsx";
+import { Talk, TALK_FRAMES } from "./talk.jsx";
 
 // id, component, length in frames (30 fps). All 1280x720. Order = order in the README.
 export const CLIPS = [
@@ -34,6 +35,7 @@ const Root = () => (
     {CLIPS.map(([id, Comp, n]) => (
       <Composition key={id} id={id} component={Comp} durationInFrames={n} fps={30} width={1280} height={720} />
     ))}
+    <Composition id="talk" component={Talk} durationInFrames={TALK_FRAMES} fps={30} width={1920} height={1080} />
     {STILLS.map(([id, Comp, w, h]) => <Still key={id} id={id} component={Comp} width={w} height={h} />)}
   </>
 );

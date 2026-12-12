@@ -1,0 +1,297 @@
+{
+ "length": 173.49,
+ "anchors": {
+  "s1": 0.0,
+  "s2": 14.4,
+  "s3": 36.58,
+  "s4": 60.89,
+  "s5": 84.0,
+  "s6": 92.64,
+  "s7": 115.04,
+  "s8": 137.34,
+  "s10": 149.84,
+  "s11": 164.84,
+  "a1_culture": 9.93,
+  "a1_people": 11.21,
+  "a2_sys": 18.36,
+  "a2_read": 25.68,
+  "a2_kalai": 30.19,
+  "a3_luck": 37.7,
+  "a3_bin": 43.8,
+  "a3_gap": 48.66,
+  "a3_q1": 54.2,
+  "a3_q2": 56.98,
+  "a4_game": 67.64,
+  "a4_relay": 73.64,
+  "a4_test": 79.64,
+  "a5_honest": 87.74,
+  "a5_guess": 91.74,
+  "a6_h": 95.74,
+  "a6_g": 100.74,
+  "a6_small": 105.79,
+  "a6_models": 107.94,
+  "a7_scores": 125.34,
+  "a7_out": 127.44,
+  "a8_later": 145.94,
+  "a10_ans": 153.99,
+  "a10_adv": 157.34,
+  "a10_track": 162.24
+ },
+ "cues": [
+  {
+   "s": 0.32,
+   "e": 3.28,
+   "text": "AI agents pass documents to each other all the time."
+  },
+  {
+   "s": 3.32,
+   "e": 6.0,
+   "text": "Hand-off notes, memory files, instructions."
+  },
+  {
+   "s": 6.04,
+   "e": 9.96,
+   "text": "When an AI system improves itself, the new version often starts from documents like these."
+  },
+  {
+   "s": 10.0,
+   "e": 11.24,
+   "text": "They are a kind of culture."
+  },
+  {
+   "s": 11.28,
+   "e": 14.53,
+   "text": "They are also how people check what a system knows."
+  },
+  {
+   "s": 14.57,
+   "e": 18.39,
+   "text": "So who decides which document gets passed on? Usually, a test."
+  },
+  {
+   "s": 18.43,
+   "e": 22.89,
+   "text": "Self-improving systems like the Darwin Gödel Machine and Promptbreeder test each change,"
+  },
+  {
+   "s": 22.93,
+   "e": 25.71,
+   "text": "and keep it only if the score goes up."
+  },
+  {
+   "s": 25.75,
+   "e": 27.53,
+   "text": "But a test can't read a document."
+  },
+  {
+   "s": 27.57,
+   "e": 30.22,
+   "text": "It only sees how much the score improves with it."
+  },
+  {
+   "s": 30.26,
+   "e": 32.54,
+   "text": "These tests mark answers right or wrong,"
+  },
+  {
+   "s": 32.58,
+   "e": 36.71,
+   "text": "and Kalai and colleagues argue that this teaches models to guess."
+  },
+  {
+   "s": 36.75,
+   "e": 40.87,
+   "text": "Here's the risk. A model that guesses is sometimes right by luck."
+  },
+  {
+   "s": 40.91,
+   "e": 43.83,
+   "text": "So without its document, it doesn't lose many points."
+  },
+  {
+   "s": 43.87,
+   "e": 48.69,
+   "text": "The document looks less useful than it is, and the test may throw it away."
+  },
+  {
+   "s": 48.73,
+   "e": 51.03,
+   "text": "Most research asks whether the score goes up."
+  },
+  {
+   "s": 51.07,
+   "e": 54.23,
+   "text": "We ask what gets lost while the score looks fine."
+  },
+  {
+   "s": 54.27,
+   "e": 57.01,
+   "text": "Does guessing hide a document's value from the test?"
+  },
+  {
+   "s": 57.05,
+   "e": 61.02,
+   "text": "And does asking models to admit uncertainty bring that value back?"
+  },
+  {
+   "s": 61.06,
+   "e": 63.37,
+   "text": "To find out, we built a small world."
+  },
+  {
+   "s": 63.41,
+   "e": 67.67,
+   "text": "GlossoGen showed that AI models can invent their own languages."
+  },
+  {
+   "s": 67.71,
+   "e": 69.67,
+   "text": "So two Claude agents play a game and invent one."
+  },
+  {
+   "s": 69.71,
+   "e": 73.67,
+   "text": "One describes a simple picture in a few characters, and the other rebuilds it."
+  },
+  {
+   "s": 73.71,
+   "e": 75.35,
+   "text": "Each generation, one player retires."
+  },
+  {
+   "s": 75.39,
+   "e": 79.67,
+   "text": "The newcomer gets one thing, a written dictionary. That's our document."
+  },
+  {
+   "s": 79.71,
+   "e": 84.13,
+   "text": "A new dictionary is kept only if a newcomer using it wins more test games."
+  },
+  {
+   "s": 84.17,
+   "e": 87.77,
+   "text": "We compared two versions of this world that differ by one sentence."
+  },
+  {
+   "s": 87.81,
+   "e": 91.77,
+   "text": "Honest players are told: if you can't tell, say so instead of guessing."
+  },
+  {
+   "s": 91.81,
+   "e": 92.77,
+   "text": "Guessing players are not."
+  },
+  {
+   "s": 92.81,
+   "e": 95.77,
+   "text": "First, guessing hides what a dictionary is worth."
+  },
+  {
+   "s": 95.81,
+   "e": 100.77,
+   "text": "With honest players, a new dictionary lifted correct answers from 47% to 90%."
+  },
+  {
+   "s": 100.81,
+   "e": 105.82,
+   "text": "With guessing players, newcomers already got 79% right without it."
+  },
+  {
+   "s": 105.86,
+   "e": 107.97,
+   "text": "So the test saw only a small gain."
+  },
+  {
+   "s": 108.01,
+   "e": 110.47,
+   "text": "And the stronger the model, the smaller the gain looked."
+  },
+  {
+   "s": 110.51,
+   "e": 115.17,
+   "text": "Only with Haiku, a poor guesser, did the full value show."
+  },
+  {
+   "s": 115.21,
+   "e": 119.17,
+   "text": "Second, the guessing world threw its dictionaries away, and nobody noticed."
+  },
+  {
+   "s": 119.21,
+   "e": 123.22,
+   "text": "The first time a player retired, all eight honest newcomers got a dictionary."
+  },
+  {
+   "s": 123.26,
+   "e": 125.37,
+   "text": "All eight guessing newcomers got nothing."
+  },
+  {
+   "s": 125.41,
+   "e": 127.47,
+   "text": "Scores stayed about the same."
+  },
+  {
+   "s": 127.51,
+   "e": 131.7,
+   "text": "But a fresh model, reading the new messages with the inherited dictionary,"
+  },
+  {
+   "s": 131.74,
+   "e": 137.47,
+   "text": "understood 68% of them in the honest world, and only 29% in the guessing world."
+  },
+  {
+   "s": 137.51,
+   "e": 139.47,
+   "text": "Third, the loss was permanent."
+  },
+  {
+   "s": 139.51,
+   "e": 143.47,
+   "text": "Without a dictionary, newcomers invented new words for what they couldn't guess."
+  },
+  {
+   "s": 143.51,
+   "e": 145.97,
+   "text": "Circle became the letter o. Square became a hash sign."
+  },
+  {
+   "s": 146.01,
+   "e": 149.97,
+   "text": "Later, dictionaries came back. But the original words never returned."
+  },
+  {
+   "s": 150.01,
+   "e": 154.02,
+   "text": "So, does honesty shape AI cultural evolution?"
+  },
+  {
+   "s": 154.06,
+   "e": 157.37,
+   "text": "In our experiments, it decided what got passed down."
+  },
+  {
+   "s": 157.41,
+   "e": 162.27,
+   "text": "Our advice: check inherited documents with a reader that can't guess around them,"
+  },
+  {
+   "s": 162.31,
+   "e": 164.97,
+   "text": "and track what is lost over generations."
+  },
+  {
+   "s": 165.01,
+   "e": 167.77,
+   "text": "Everything you've seen was run during the hackathon week."
+  },
+  {
+   "s": 167.81,
+   "e": 173.45,
+   "text": "Before it, we only reproduced GlossoGen and ran small pilots that we didn't use for this hackathon."
+  }
+ ]
+}

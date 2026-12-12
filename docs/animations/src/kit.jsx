@@ -1,5 +1,5 @@
 // Visual kit for the explainer clips: big type, one idea per beat, concrete objects.
-import React from "react";
+import React, { createContext, useContext } from "react";
 import { interpolate, spring, useCurrentFrame, useVideoConfig } from "remotion";
 
 export const K = {
@@ -12,6 +12,9 @@ export const K = {
 export const FONT = "-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif";
 export const MONO = "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace";
 const CL = { extrapolateLeft: "clamp", extrapolateRight: "clamp" };
+
+// Set by the video (talk.jsx): the scene's own headlines and captions are hidden, the talk draws its own.
+export const TalkMode = createContext(false);
 
 export const lerp = (f, a, b, x, y) => interpolate(f, [a, b], [x, y], CL);
 export const inOut = (f, a, b, d = 10) => Math.min(lerp(f, a, a + d, 0, 1), lerp(f, b - d, b, 1, 0));
@@ -26,8 +29,9 @@ export function Canvas({ children }) {
 }
 
 // big headline that can change per beat: beats = [[from, to, text], ...]
-export function Headline({ beats, top = 46 }) {
+export function Headline({ beats, top = 46, force = false }) {
   const f = useCurrentFrame();
+  if (useContext(TalkMode) && !force) return null;
   return (
     <>
       {beats.map(([a, b, text], i) => (
@@ -40,6 +44,7 @@ export function Headline({ beats, top = 46 }) {
 
 export function Caption({ beats, bottom = 44, size = 34 }) {
   const f = useCurrentFrame();
+  if (useContext(TalkMode)) return null;
   return (
     <>
       {beats.map(([a, b, text], i) => (
