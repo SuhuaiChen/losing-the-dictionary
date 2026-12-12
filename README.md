@@ -484,7 +484,7 @@ Each experiment folder has a `REPORT.md` with its exact commands, checks and res
 | `phase2/` | The game (`environments/refgame2`), the lineage controller (`lineage/`), prompts, and the lineages the experiments start from (`runs/`) |
 | `phase3/` | The API client the experiments use, plus logs whose hand-off tests E12 uses. The locked evaluation bank and its generator are **not** included. |
 | `exploration/xenv.py`, `frozen.py` | Shared set-up, spending ledger, and helpers that run a logged test with one change |
-| `exploration/batch3/E12_…/` – `E18_…/` | One folder per experiment: runner, analysis, `REPORT.md`, raw `runs/` (E17 and E18 only analyse existing logs) |
+| `exploration/batch3/E12_…/` – `E18_…/` | One folder per experiment: runner, analysis, `REPORT.md`, raw `runs/` (E17 and E18 only analyse existing logs). Each `REPORT.md` is a working lab note, written in the order things were run, so its wording matches the folder and script names. |
 | `exploration/E00…`, `batch2/` | Logs whose hand-off tests E12 uses |
 
 Logs are JSON Lines files (`events.jsonl`): every prompt, reply, score and selection decision, in order.
