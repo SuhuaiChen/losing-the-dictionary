@@ -131,34 +131,56 @@ export function Drift2() {
   );
 }
 
-// ---------------------------------------------------------------- R4 · the smarter the AI, the blinder the test (E12 reader swap)
-const MODELS = [["Haiku", 0.75, 93, 101], ["Sonnet", 0.9, 79, 66], ["Opus", 1.08, 76, 28]];
+// ---------------------------------------------------------------- R4 · the smarter the AI, the blinder the test (E12 reader swap, one run)
+// test games won with the old dictionary (or none) -> with the new one, of 167 (E12 round3.txt)
+const MODELS = [
+  ["Haiku", 0.75, [43, 136], [42, 143], "none hidden"],
+  ["Sonnet", 0.9, [57, 136], [78, 144], "some hidden"],
+  ["Opus", 1.08, [76, 152], [130, 158], "2/3 hidden"],
+];
 export function Smarter() {
   const f = useCurrentFrame();
+  const S = 3.5;
   return (
     <Canvas>
       <Headline beats={[[0, 360, "The smarter the AI, the blinder the test"]]} />
-      <Abs x={60} y={140}><div style={{ fontSize: 26, color: K.mute, fontWeight: 650 }}>How much the new dictionary seems to help (test games gained, 33 tests)</div></Abs>
-      {MODELS.map(([name, s, on, off], i) => {
-        const g = lerp(f, 40 + i * 40, 75 + i * 40, 0, 1);
+      <Abs x={60} y={124}><div style={{ fontSize: 24, color: K.mute, fontWeight: 650 }}>Test games a newcomer won (same 33 tests, 167 games), played by each model</div></Abs>
+      <Abs x={60} y={160}>
+        <div style={{ display: "flex", alignItems: "center", gap: 10, fontSize: 21, fontWeight: 700, color: K.mute }}>
+          <div style={{ width: 26, height: 18, background: "#8c959f", borderRadius: 4 }} />with the old dictionary
+          <div style={{ width: 13, height: 18, background: K.honest, borderRadius: "4px 0 0 4px", marginLeft: 22 }} /><div style={{ width: 13, height: 18, background: K.guess, borderRadius: "0 4px 4px 0", marginLeft: -10 }} />extra games won with the new one: all the test sees
+        </div>
+      </Abs>
+      {MODELS.map(([name, s, hon, gue, note], i) => {
+        const at = 20 + i * 40;
+        const g1 = lerp(f, at + 6, at + 16, 0, 1), g2 = lerp(f, at + 18, at + 42, 0, 1);
         return (
-          <Abs key={name} x={60} y={185 + i * 122} o={lerp(f, 30 + i * 40, 40 + i * 40, 0, 1)}>
-            <div style={{ display: "flex", alignItems: "center", gap: 30 }}>
-              <div style={{ width: 170, display: "flex", justifyContent: "center" }}><Bot size={100 * s} label={name} /></div>
-              <div>
-                {[[on, K.honest, "with the rule"], [off, K.guess, "without it"]].map(([v, c, l]) => (
-                  <div key={l} style={{ display: "flex", alignItems: "center", gap: 14, marginBottom: 10 }}>
-                    <div style={{ width: v * 6.4 * g, height: 34, background: c, borderRadius: 6 }} />
-                    <div style={{ fontSize: 28, fontWeight: 800 }}>{Math.round(v * g)}</div>
-                    <div style={{ fontSize: 22, color: K.mute }}>{l}</div>
-                  </div>
-                ))}
+          <React.Fragment key={name}>
+            <Abs x={60} y={208 + i * 128} o={lerp(f, at, at + 8, 0, 1)}>
+              <div style={{ display: "flex", alignItems: "center", gap: 16 }}>
+                <div style={{ width: 130, display: "flex", justifyContent: "center" }}><Bot size={82 * s} label={name} /></div>
+                <div>
+                  {[[hon, K.honest, "honest"], [gue, K.guess, "guessing"]].map(([[a, b], c, l]) => (
+                    <div key={l} style={{ display: "flex", alignItems: "center", gap: 14, marginBottom: 10 }}>
+                      <div style={{ width: 112, fontSize: 23, fontWeight: 800, color: c, textAlign: "right" }}>{l}</div>
+                      <div style={{ position: "relative", width: 168 * S, height: 34, background: K.soft, borderRadius: 6 }}>
+                        <div style={{ position: "absolute", left: 0, top: 0, bottom: 0, width: a * S * g1, background: "#8c959f", borderRadius: "6px 0 0 6px", color: "#fff", fontSize: 20, fontWeight: 850, display: "flex", alignItems: "center", paddingLeft: 10, boxSizing: "border-box", overflow: "hidden" }}>{a}</div>
+                        <div style={{ position: "absolute", left: a * S, top: 0, bottom: 0, width: (b - a) * S * g2, background: c, borderRadius: "0 6px 6px 0", color: "#fff", fontSize: 21, fontWeight: 900, display: "flex", alignItems: "center", justifyContent: "center", overflow: "hidden", whiteSpace: "nowrap" }}>
+                          <span style={{ opacity: lerp(f, at + 36, at + 42, 0, 1) }}>+{b - a}</span>
+                        </div>
+                      </div>
+                    </div>
+                  ))}
+                </div>
               </div>
-            </div>
-          </Abs>
+            </Abs>
+            <Abs x={1000} y={240 + i * 128} o={lerp(f, at + 46, at + 56, 0, 1)}>
+              <div style={{ fontSize: 26, fontWeight: 850, color: i === 2 ? K.guess : K.mute }}>{note}</div>
+            </Abs>
+          </React.Fragment>
         );
       })}
-      <Caption beats={[[170, 360, "Weaker models can't guess, so the dictionary still matters to them. Opus guesses, so the test sees a third of its value."]]} size={30} />
+      <Caption beats={[[190, 360, "Guessing, Opus already wins 130 games with the old dictionary, so the new one adds only +28 instead of +76. Haiku can't guess, so nothing is hidden."]]} size={28} />
     </Canvas>
   );
 }
